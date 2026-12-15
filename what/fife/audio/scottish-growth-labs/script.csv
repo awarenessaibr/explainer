@@ -1,0 +1,44 @@
+file,text,characters
+"beats/01-welcome.mp3","Welcome — The big picture",25
+"beats/02-sgl-accelerator-for-established-smes.mp3","SGL: accelerator for established SMEs — Olivia: software that learns people",75
+"beats/03-sgl-today.mp3","SGL today — Scottish Growth Labs",32
+"beats/04-games-studio-marketing-firm-property-company-so-far.mp3","Games studio, marketing firm, property company so far — Based at The Flour Mill, Commercial Street",98
+"beats/05-the-gap.mp3","The gap — Where growth sticks",29
+"beats/06-pipeline-pricing-and-referral-routines.mp3","Pipeline, pricing and referral routines — Onboarding and team handover",70
+"beats/07-olivia.mp3","Olivia — The engine",19
+"beats/08-no-coding-required.mp3","No coding required — Learning happens while solving a real problem",66
+"beats/09-how-it-connects.mp3","How it connects — One weekly loop",33
+"beats/10-same-weekly-rhythm-sgl-already-runs.mp3","Same weekly rhythm SGL already runs — Fits the 1:1 and the community",68
+"beats/11-benefits.mp3","Benefits — Who gains what",25
+"beats/12-benefits-are-hypotheses-until-measured.mp3","Benefits are hypotheses until measured — Tools stay with the firm",65
+"beats/13-principles.mp3","Principles — Shared values",26
+"beats/14-people-first-not-software-first.mp3","People first, not software first — Community over isolation",59
+"beats/15-potential.mp3","Potential — Beyond one cohort",29
+"beats/16-maps-to-2b-1a-3a-1c-enabling.mp3","Maps to 2B, 1A, 3A, 1C (enabling) — Hospitality focus differs from SGL’s mix",76
+"beats/17-pilot-idea.mp3","Pilot idea — Proposed first step",32
+"beats/18-no-cost-to-sgls-existing-structure-assumed.mp3","No cost to SGL’s existing structure assumed — Privacy rules agreed up front",75
+"beats/19-your-turn.mp3","Your turn — Questions for Scott",31
+"beats/20-most-common-bottleneck.mp3","Most common bottleneck? — First trial area?",43
+"qa/what.mp3","What is this?",15
+"qa/for.mp3","What is it for?",15
+"qa/local.mp3","Is it local?",12
+"qa/how.mp3","How does it work?",18
+"qa/stages.mp3","What are the stages?",18
+"qa/fps.mp3","What about performance?",20
+"qa/motion.mp3","How does motion detection work?",25
+"qa/hyst.mp3","What about hysteresis?",18
+"qa/keyframe.mp3","What are keyframes?",18
+"qa/vision.mp3","What does vision do?",18
+"qa/ocr.mp3","What does OCR do?",15
+"qa/safe.mp3","Is it safe?",12
+"qa/score.mp3","How are highlights scored?",22
+"qa/asr.mp3","What about audio transcription?",22
+"qa/outputs.mp3","What are the outputs?",18
+"qa/chapters.mp3","What are chapters?",15
+"qa/recursion.mp3","What about recursion?",18
+"qa/limits.mp3","What are the limits?",15
+"qa/next.mp3","What is next?",12
+"qa/who.mp3","Who are you?",12
+"system/ask-prompt.mp3","Do you have a question? Pick one below, or type your own.",57
+"system/not-found.mp3","I don't have a prepared answer for that yet. Try one of these. A smarter, AI-powered me is on the roadmap!",106
+"system/thinking.mp3","Let me think…",13

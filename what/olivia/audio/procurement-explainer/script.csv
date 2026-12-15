@@ -1,0 +1,47 @@
+file,text,characters
+"beats/01-olivias-1190-loc-ui-unmodified.mp3","Olivia’s 1,190-LOC UI, unmodified — Text documents work; scans need OCR",71
+"beats/02-what.mp3","what — who",10
+"beats/03-source-file-stays-attached.mp3","Source file stays attached — Prompt and schema differ by profile",64
+"beats/04-register-and-totals-for-an-operator.mp3","Register and totals for an operator — Local, single-user store",62
+"beats/05-up-to-25-mib-per-file.mp3","Up to 25 MiB per file — Re-running replaces, not duplicates",59
+"beats/06-supplier-count-distinct-suppliers.mp3","Supplier count: distinct suppliers — Same shared report formatter",65
+"beats/07-code-level-verified-by-reading.mp3","Code-level, verified by reading — Needs a currency rule",55
+"beats/08-shared-checks-verified.mp3","Shared checks: verified — Profile asserted indirectly",53
+"beats/09-no-auth-audit-or-retention.mp3","No auth, audit or retention — Cost unpriced",43
+"beats/10-architecture-win-one-pipeline.mp3","Architecture win: one pipeline — Two defects block trusted totals",65
+"beats/11-next.mp3","next — limits",13
+"beats/12-what-is-procurement.mp3","what is procurement — about procurement",39
+"beats/13-why.mp3","why — reason",12
+"beats/14-who-is-it-for.mp3","who is it for — audience",24
+"beats/15-run.mp3","run — pipeline",14
+"beats/16-field.mp3","field — schema",14
+"beats/17-total.mp3","total — currency",16
+"beats/18-ocr.mp3","ocr — scan",10
+"beats/19-verified.mp3","verified — evidence",19
+"beats/20-limit.mp3","limit — issue",13
+"beats/21-next.mp3","next — roadmap",14
+"beats/22-mp3.mp3","mp3 — wav",9
+"beats/23-auto.mp3","auto — beat",11
+"qa/what.mp3","What is this?",15
+"qa/for.mp3","What is it for?",15
+"qa/local.mp3","Is it local?",12
+"qa/how.mp3","How does it work?",18
+"qa/stages.mp3","What are the stages?",18
+"qa/fps.mp3","What about performance?",20
+"qa/motion.mp3","How does motion detection work?",25
+"qa/hyst.mp3","What about hysteresis?",18
+"qa/keyframe.mp3","What are keyframes?",18
+"qa/vision.mp3","What does vision do?",18
+"qa/ocr.mp3","What does OCR do?",15
+"qa/safe.mp3","Is it safe?",12
+"qa/score.mp3","How are highlights scored?",22
+"qa/asr.mp3","What about audio transcription?",22
+"qa/outputs.mp3","What are the outputs?",18
+"qa/chapters.mp3","What are chapters?",15
+"qa/recursion.mp3","What about recursion?",18
+"qa/limits.mp3","What are the limits?",15
+"qa/next.mp3","What is next?",12
+"qa/who.mp3","Who are you?",12
+"system/ask-prompt.mp3","Do you have a question? Pick one below, or type your own.",57
+"system/not-found.mp3","I don't have a prepared answer for that yet. Try one of these. A smarter, AI-powered me is on the roadmap!",106
+"system/thinking.mp3","Let me think…",13

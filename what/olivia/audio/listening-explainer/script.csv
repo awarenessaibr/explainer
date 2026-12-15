@@ -1,0 +1,48 @@
+file,text,characters
+"beats/01-transcription-verified-local.mp3","Transcription: verified, local — Review: verified",49
+"beats/02-what.mp3","what — who",10
+"beats/03-file-first-service-optional.mp3","File-first, service-optional — Read half works without an engine",64
+"beats/04-hearings-interviews-depositions.mp3","Hearings, interviews, depositions — Archives of long audio",58
+"beats/05-model-set-by-oia-whisper-model.mp3","Model set by OIA_WHISPER_MODEL — Also an /async spelling, same result",69
+"beats/06-path-safety-on-every-read.mp3","Path safety on every read — Independent of the engine",53
+"beats/07-speaker-panel-shows-one-unknown-group.mp3","Speaker panel shows one unknown group — No label editing possible",65
+"beats/08-config-stored-in-localstorage-only.mp3","Config stored in localStorage only — Transcript already saved by transcribe",75
+"beats/09-verified-local-pipeline.mp3","Verified: local pipeline — Not exercised: direct paths",54
+"beats/10-not-production-ready.mp3","Not production-ready — Uploaded audio is kept",45
+"beats/11-local-spine-works.mp3","Local spine works — Speaker labels deferred",43
+"beats/12-next.mp3","next — limits",13
+"beats/13-what-is-listening.mp3","what is listening — about listening",35
+"beats/14-why.mp3","why — file",10
+"beats/15-who-is-it-for.mp3","who is it for — audience",24
+"beats/16-transcri.mp3","transcri — whisper",18
+"beats/17-read.mp3","read — search",13
+"beats/18-speaker.mp3","speaker — diaris",16
+"beats/19-inert.mp3","inert — ai analysis",19
+"beats/20-verified.mp3","verified — evidence",19
+"beats/21-limit.mp3","limit — issue",13
+"beats/22-next.mp3","next — roadmap",14
+"beats/23-mp3.mp3","mp3 — wav",9
+"beats/24-auto.mp3","auto — beat",11
+"qa/what.mp3","What is this?",15
+"qa/for.mp3","What is it for?",15
+"qa/local.mp3","Is it local?",12
+"qa/how.mp3","How does it work?",18
+"qa/stages.mp3","What are the stages?",18
+"qa/fps.mp3","What about performance?",20
+"qa/motion.mp3","How does motion detection work?",25
+"qa/hyst.mp3","What about hysteresis?",18
+"qa/keyframe.mp3","What are keyframes?",18
+"qa/vision.mp3","What does vision do?",18
+"qa/ocr.mp3","What does OCR do?",15
+"qa/safe.mp3","Is it safe?",12
+"qa/score.mp3","How are highlights scored?",22
+"qa/asr.mp3","What about audio transcription?",22
+"qa/outputs.mp3","What are the outputs?",18
+"qa/chapters.mp3","What are chapters?",15
+"qa/recursion.mp3","What about recursion?",18
+"qa/limits.mp3","What are the limits?",15
+"qa/next.mp3","What is next?",12
+"qa/who.mp3","Who are you?",12
+"system/ask-prompt.mp3","Do you have a question? Pick one below, or type your own.",57
+"system/not-found.mp3","I don't have a prepared answer for that yet. Try one of these. A smarter, AI-powered me is on the roadmap!",106
+"system/thinking.mp3","Let me think…",13

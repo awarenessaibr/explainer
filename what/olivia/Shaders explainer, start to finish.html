@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Shaders explainer, start to finish</title>
+<meta name="claude:search" content="An animated, step-by-step explainer of Shaders, an Olivia module: a 2D and 3D scene studio: load order for the ES-module 3D engine, the bridge contract, wired versus unverified versus absent, evidence and limits. Play, keyboard and timeline controls and a talking guide. Looks like an interactive module walkthrough.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f3ec;--fg:#1d1b18;--mut:#6b655b;--card:#fffdf8;--line:#ddd5c6;--ac:#1565c0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1116;--fg:#ecebe6;--mut:#99a0a8;--card:#161a21;--line:#29303a;--ac:#6ea8ff}}
+:root[data-theme=dark]{--bg:#0e1116;--fg:#ecebe6;--mut:#99a0a8;--card:#161a21;--line:#29303a;--ac:#6ea8ff}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;height:100%;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;display:grid;grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden}
+header{display:flex;align-items:center;gap:16px;padding:8px 16px 4px}.brand{font-weight:800;letter-spacing:.14em;font-size:15px;white-space:nowrap}.brand span{font-weight:500;letter-spacing:0;color:var(--mut);margin-left:8px}
+#rail{flex:1;min-width:0;display:flex;gap:6px;overflow-x:auto;padding:4px 28px 4px 0;scrollbar-width:none}
+#rail button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:99px;padding:5px 11px;font:600 12px system-ui;cursor:pointer;transition:.25s}
+#rail button.on{background:var(--c);border-color:var(--c);color:#fff}#rail button.done{color:var(--fg);border-color:var(--c)}
+@media(max-width:760px){header{flex-direction:column;align-items:stretch;gap:2px}}
+main{position:relative;min-height:0}
+.stage{position:absolute;inset:0 8px 8px;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:22px 22px;overflow:hidden}
+#pf{position:relative;flex:1;min-height:0}
+#sv{position:absolute;left:14px;top:10px;width:calc(100% - 28px);height:calc(100% - 14px);display:block;overflow:visible}
+#cap{flex:none;max-height:44%;overflow:auto;border-top:1px solid var(--line);background:color-mix(in srgb,var(--bg) 60%,var(--card));padding:14px 22px 16px}#cap.off{display:none}
+#tx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,.95fr);gap:10px 32px;align-items:start;max-width:1800px;margin:auto}
+@media(max-width:900px){#tx{grid-template-columns:1fr}#cap{max-height:40%}}
+.t{font:600 13px system-ui;fill:var(--fg)}.s{font:11px system-ui;fill:var(--mut)}.m{font:11.5px ui-monospace,Menlo,monospace;fill:var(--fg)}.big{font:800 40px system-ui;fill:var(--fg)}
+#tx .k{display:inline-block;font:700 11px system-ui;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--c);padding:3px 10px;border-radius:99px}
+#tx h2{font-size:clamp(20px,2.3vw,32px);line-height:1.15;margin:10px 0 0;letter-spacing:-.01em}#tx p{color:var(--mut);margin:0 0 10px;font-size:15px}
+#tx ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}#tx li{border-left:3px solid var(--c);background:color-mix(in srgb,var(--c) 8%,transparent);border-radius:0 10px 10px 0;padding:6px 12px;font-size:14px;animation:in .5s both}
+#tx>*{animation:in .5s both}#tx>:nth-child(2){animation-delay:.12s}#tx>:nth-child(3){animation-delay:.24s}
+footer{position:relative;background:color-mix(in srgb,var(--bg) 88%,transparent);border-top:1px solid var(--line);padding:8px 16px;display:flex;gap:10px;align-items:center;justify-content:center}
+footer button{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:12px;padding:8px 16px;font:600 14px system-ui;cursor:pointer}footer #pl{background:var(--c);border-color:var(--c);color:#fff;min-width:130px}
+footer .rt{position:absolute;right:16px;display:flex;gap:8px}footer .rt button{padding:8px 12px;font-size:13px}footer .rt button[aria-pressed=false]{color:var(--mut)}
+@media(max-width:900px){footer .rt{position:static}}
+#bar{flex:1;max-width:380px;min-width:60px;height:5px;background:var(--line);border-radius:9px;overflow:hidden}#bar i{display:block;height:100%;width:0;background:var(--c)}#bar i.go{animation:bar var(--dur,11s) linear forwards}#ct{font:600 12px system-ui;color:var(--mut);min-width:44px}
+@keyframes bar{to{width:100%}}@keyframes in{from{opacity:0;transform:translateY(8px)}}@keyframes dash{to{stroke-dashoffset:-22}}@keyframes dr{to{stroke-dashoffset:0}}@keyframes gr{from{transform:scaleY(0)}}@keyframes ty{to{clip-path:inset(0 0 0 0)}}@keyframes pu{50%{opacity:.35}}@keyframes rg{from{stroke-dasharray:0 100}}@keyframes sc{from{transform:translateY(0)}to{transform:translateY(112px)}}
+.a{animation:in .55s ease both;animation-delay:var(--d,0s)}.fl{stroke-dasharray:6 5;animation:in .55s ease both,dash .9s linear infinite;animation-delay:var(--d,0s),0s}
+.dr{fill:none;stroke-dasharray:1;stroke-dashoffset:1;animation:dr var(--du,2.6s) ease forwards;animation-delay:var(--d,0s)}
+.gr{transform-box:fill-box;transform-origin:bottom;animation:gr .8s ease both;animation-delay:var(--d,0s)}
+.ty{clip-path:inset(0 100% 0 0);animation:ty .9s steps(26) forwards;animation-delay:var(--d,0s)}.pu{animation:pu 1.6s ease-in-out infinite}.ring{animation:rg 1.4s ease both;animation-delay:var(--d,0s)}.scan{animation:sc 2.4s linear infinite alternate}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;animation-iteration-count:1!important}}
+
+:root{--aw:clamp(96px,7vw,134px);--pop:color-mix(in srgb,var(--card) 88%,var(--fg) 12%)}
+#gd{position:absolute;left:0;top:0;z-index:20;width:var(--aw);transition:transform 1.15s cubic-bezier(.45,.05,.25,1);will-change:transform}
+#gd.drag{transition:none}#gd.inst{transition:none}
+#bw{position:relative}#gd.walk #bw{animation:hop .29s ease-in-out 4}
+@keyframes hop{50%{transform:translateY(-9px) rotate(-1.5deg)}}
+#av{position:relative;width:100%;aspect-ratio:348/546;transform-origin:50% 100%;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;outline-offset:4px;border-radius:12px}#gd.drag #av{cursor:grabbing}#av:focus-visible{outline:2px solid var(--c)}
+#av .g{position:absolute;inset:0}#av .rl{position:absolute;pointer-events:none;user-select:none}#av img.fb{width:100%;height:100%;object-fit:contain;position:absolute;inset:0;pointer-events:none}
+#tip{position:absolute;left:50%;bottom:calc(100% + 6px);transform:translateX(calc(-50% + var(--dx,0px)));white-space:nowrap;background:var(--fg);color:var(--bg);font:600 12px system-ui;padding:5px 10px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .18s .25s}
+#gd.tipdn #tip{bottom:auto;top:calc(100% + 6px)}
+#gd:hover:not(.drag):not(.talk) #tip,#av:focus-visible~#tip{opacity:1}
+#bub{position:absolute;left:50%;bottom:calc(100% + 14px);width:max-content;min-width:160px;max-width:min(380px,calc(100vw - 48px));transform:translateX(calc(-50% + var(--dx,0px)));background:var(--pop);border:1.5px solid var(--c);border-radius:16px;padding:12px 15px;font-size:15px;line-height:1.45;box-shadow:0 14px 36px rgba(0,0,0,.34);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+#bub.on{opacity:1;visibility:visible}#bub.ask{max-width:min(430px,calc(100vw - 48px));width:min(430px,calc(100vw - 48px))}
+#bub:after{content:"";position:absolute;left:calc(50% - var(--dx,0px));bottom:-8px;width:13px;height:13px;background:var(--pop);border-right:1.5px solid var(--c);border-bottom:1.5px solid var(--c);transform:translateX(-50%) rotate(45deg)}
+#gd.side-r #bub,#gd.side-l #bub{bottom:auto;top:0;transform:translateY(var(--dy,0px))}
+#gd.side-r #bub{left:calc(100% + 16px)}#gd.side-l #bub{left:auto;right:calc(100% + 16px)}
+#gd.side-r #bub:after,#gd.side-l #bub:after{bottom:auto;top:min(calc(50px - var(--dy,0px)),calc(100% - 24px));border:0;transform:rotate(45deg)}
+#gd.side-r #bub:after{left:-7px;border-left:1.5px solid var(--c);border-bottom:1.5px solid var(--c)}
+#gd.side-l #bub:after{left:auto;right:-7px;border-right:1.5px solid var(--c);border-top:1.5px solid var(--c)}
+#bt{cursor:pointer}#bt .gh{visibility:hidden}
+#bq{display:none;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}#bub.ask #bq{display:block}
+#qc{display:flex;flex-wrap:wrap;gap:6px;max-height:176px;overflow:auto}#qc button{border:1px solid var(--c);background:transparent;color:var(--fg);border-radius:99px;padding:5px 11px;font:600 12.5px system-ui;cursor:pointer}#qc button:hover{background:var(--c);color:#fff}#qc .ct{background:var(--c);color:#fff}
+#qf{display:flex;gap:6px;margin-top:10px}#qf input{flex:1;min-width:0;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:10px;padding:8px 11px;font:14px system-ui}#qf button{border:0;background:var(--c);color:#fff;border-radius:10px;padding:0 14px;font:700 13px system-ui;cursor:pointer}
+#qm{display:flex;justify-content:space-between;margin-top:8px}#qm button{border:0;background:none;color:var(--mut);font:600 12px system-ui;cursor:pointer;padding:2px 0}#qm button:hover{color:var(--fg)}
+@media(prefers-reduced-motion:reduce){#gd{transition:none}#gd.walk #bw{animation:none}}
+.pw{border:1px dashed var(--c);border-radius:12px;padding:9px 12px;margin:0 0 12px;font-size:14px;background:color-mix(in srgb,var(--c) 7%,transparent)}.pw b{display:block;font:700 11px system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--c);margin-bottom:2px}
+@keyframes sp{to{transform:rotate(360deg)}}.spin{transform-box:fill-box;transform-origin:center;animation:sp 14s linear infinite}
+#cfg-zone{position:fixed;top:0;right:0;z-index:60;width:44px;height:44px;display:flex;align-items:flex-start;justify-content:flex-end;padding:8px}
+#cfg-btn{width:24px;height:24px;border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:99px;display:grid;place-items:center;cursor:pointer;padding:0;opacity:0;transform:scale(.92);transition:opacity .2s ease,transform .25s ease,color .2s ease,border-color .2s ease}
+#cfg-zone:hover #cfg-btn,#cfg-btn:focus-visible,body.cfg-open #cfg-btn{opacity:1;transform:scale(1)}
+#cfg-btn:hover{color:var(--fg);border-color:var(--c)}#cfg-btn svg{width:13px;height:13px;display:block;transition:transform .3s ease}#cfg-btn:hover svg{transform:rotate(45deg)}
+#cfg-bg{position:fixed;inset:0;z-index:65;background:rgba(0,0,0,.22);opacity:0;visibility:hidden;transition:opacity .22s,visibility .22s}
+body.cfg-open #cfg-bg{opacity:1;visibility:visible}
+#cfg-side{position:fixed;top:0;right:0;bottom:0;z-index:70;width:min(320px,90vw);background:var(--card);border-left:1px solid var(--line);box-shadow:-12px 0 36px rgba(0,0,0,.22);transform:translateX(100%);transition:transform .24s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;padding:18px;gap:14px;overflow:auto}
+body.cfg-open #cfg-side{transform:translateX(0)}
+.cfg-hd{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:10px}
+.cfg-hd h3{margin:0;font:700 15px system-ui}.cfg-x{border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;width:28px;height:28px;cursor:pointer;font:600 16px system-ui;line-height:1}
+.cfg-modes{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.cfg-modes button{border:1px solid var(--line);background:var(--bg);color:var(--mut);border-radius:10px;padding:7px 6px;font:600 12px system-ui;cursor:pointer;transition:.2s}
+.cfg-modes button.on{background:var(--c);border-color:var(--c);color:#fff}
+.cfg-field{display:grid;gap:6px;font:600 13px system-ui}.cfg-field.off{opacity:.45;pointer-events:none}
+.cfg-row{display:flex;align-items:center;gap:10px}.cfg-row input[type=range]{flex:1;accent-color:var(--c)}
+.cfg-num{width:70px;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;padding:5px 8px;font:600 13px system-ui;text-align:right}
+.cfg-info{background:color-mix(in srgb,var(--bg) 70%,var(--card));border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:13px/1.45 system-ui;color:var(--mut);display:grid;gap:4px}
+.cfg-info strong{color:var(--fg)}
+.cfg-foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding-top:10px;border-top:1px solid var(--line)}
+.cfg-rst{border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:10px;padding:7px 12px;font:600 12.5px system-ui;cursor:pointer}
+</style></head><body>
+<div id="cfg-zone"><button id="cfg-btn" aria-label="Narration timing settings" aria-expanded="false" aria-controls="cfg-side" title="Narration timing"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></div>
+<div id="cfg-bg"></div>
+<aside id="cfg-side" aria-label="Narration timing settings">
+<div class="cfg-hd"><h3>Narration timing</h3><button id="cfg-x" class="cfg-x" aria-label="Close settings">×</button></div>
+<p style="margin:0;font-size:13px;color:var(--mut)">Define how long the story narration runs during playback.</p>
+<div class="cfg-modes" role="group" aria-label="Timing mode">
+<button data-tm="auto" class="on">Auto</button><button data-tm="beat">Per beat</button><button data-tm="total">Total story</button>
+</div>
+<label class="cfg-field" id="cfg-f-beat"><span>Seconds per beat</span><div class="cfg-row"><input id="cfg-beat-r" type="range" min="4" max="60" step="1"><input id="cfg-beat-n" class="cfg-num" type="number" min="4" max="120" step="1"></div></label>
+<label class="cfg-field" id="cfg-f-total"><span>Total narration length (seconds)</span><div class="cfg-row"><input id="cfg-tot-r" type="range" min="45" max="600" step="5"><input id="cfg-tot-n" class="cfg-num" type="number" min="30" max="1800" step="5"></div></label>
+<div class="cfg-info" id="cfg-info"></div>
+<div class="cfg-foot"><button id="cfg-rst" class="cfg-rst">Reset to Auto</button><span style="font-size:12px;color:var(--mut)">Saved locally</span></div>
+</aside>
+<header><div class="brand">SHADERS<span>how it works, start to finish</span></div><nav id="rail"></nav></header>
+<main><section class="stage"><div id="pf"><svg id="sv" viewBox="0 0 800 420" role="img" aria-label="Animated diagram"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs><g id="st"></g></svg>
+<div id="gd"><div id="bw"><div id="av" role="button" tabindex="0" aria-haspopup="true" aria-label="Beards, your guide. Press Enter to ask a question."></div></div>
+<div id="tip">Right-click to ask me · drag to move me</div>
+<div id="bub" role="status" aria-live="polite"><div id="bt" title="Click to skip the typing"><span id="ty"></span><span class="gh" id="gh"></span></div>
+<div id="bq"><div id="qc"></div><div id="qf"><input id="qi" placeholder="Ask Beards about Shaders…" aria-label="Ask a question"><button id="qb">Ask</button></div><div id="qm"><button id="pin"></button><button id="qx">Close</button></div></div></div></div></div>
+<div id="cap"><div id="tx"></div></div></section></main>
+<footer><button id="pv" aria-label="Previous">←</button><button id="pl">▶ Play story</button><button id="nx" aria-label="Next">→</button><div id="bar"><i></i></div><span id="ct"></span><div class="rt"><button id="sd" hidden aria-pressed="false" title="Turn Beards’ voice on or off (M)">🔇 Sound off</button><button id="tg" aria-pressed="true" title="Show or hide the text (T)">Text</button></div></footer>
+<script>
+const C={v:'#ef6c00',a:'#2e7d32',b:'#1565c0',c:'#c2185b',d:'#7b1fa2',e:'#00695c',f:'#d99a06',g:'#7d8590'},$=s=>document.querySelector(s);
+const A=(dl,h)=>`<g class="a" style="--d:${dl}s">${h}</g>`,T=(x,y,s,c='t',an='middle',e='')=>`<text x="${x}" y="${y}" class="${c}" text-anchor="${an}" ${e}>${s}</text>`;
+const R=(x,y,w,h,c,o=.14,rx=10)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${c}" fill-opacity="${o}" stroke="${c}" stroke-width="1.5"/>`;
+const B=(x,y,w,h,c,l,s,dl)=>A(dl,R(x,y,w,h,c)+T(x+w/2,y+h/2+(s?-2:4),l)+(s?T(x+w/2,y+h/2+13,s,'s'):''));
+const Ar=(x1,y1,x2,y2,c,dl,w=2)=>`<line class="fl" style="--d:${dl}s" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${w}" marker-end="url(#ah)"/>`;
+const nz=i=>Math.abs(Math.sin(i*127.1)*43758.5453)%1,X=s=>40+s/3327*720;
+const b=(r,k,h,p,bl,c,pl,sy,ex,q)=>[r,k,h,p,bl,c,pl,sy,ex,q];
+const Q=(id,q,k,a,e)=>({id,q,k,a,e});
+const WH='style="fill:#fff"',HD='style="fill:#fff;font-size:15px"';
+const FLOW=(n,cs,tail,y=120)=>{const w=Math.floor((780-20*(n.length-1))/n.length);return n.map((q,i)=>B(10+i*(w+20),y,w,70,cs[i%cs.length],q[0],q[1],.2+i*.35)).join('')+n.slice(1).map((q,i)=>Ar(10+i*(w+20)+w+2,y+35,10+(i+1)*(w+20)-2,y+35,cs[i%cs.length],.4+i*.35,1.6)).join('')+(tail?A(2.4,tail):'')};
+const AUD=r=>{const s=Math.min(74,330/r.length);return r.map((q,i)=>A(.2+i*.45,R(40,40+i*s,720,s-12,q[3],.08)+T(58,40+i*s+(s-12)/2-3,q[0],'t','start')+T(58,40+i*s+(s-12)/2+15,q[1],'s','start')+R(600,40+i*s+(s-12)/2-15,140,30,q[3],.9,15)+T(670,40+i*s+(s-12)/2+5,q[2],'t','middle',WH))).join('')};
+const EVI=c=>c.map((c,i)=>A(.2+i*.6,R(24+i*258,40,244,330,c[1],.08,14)+R(24+i*258,40,244,40,c[1],.9,14)+T(146+i*258,66,c[0],'t','middle',HD)+c[2].map((l,j)=>A(.6+i*.6+j*.25,T(40+i*258,112+j*44,l,'s','start'))).join(''))).join('');
+const LIM=(it,foot,title)=>A(0,T(400,40,title||'The honest list','t'))+it.map((w,i)=>A(.3+i*.35,R(30+i%2*380,70+Math.floor(i/2)*84,340,64,C.v,.1,12)+T(48+i%2*380,108+Math.floor(i/2)*84,w,'t','start'))).join('')+(foot?A(3,T(400,358,foot,'s')):'');
+const VER=(w,o,n,ft)=>A(0,T(200,34,'Worked ✅','t'))+w.map((x,i)=>A(.3+i*.3,R(40,50+i*40,330,32,C.a,.1,8)+T(54,71+i*40,x,'s','start'))).join('')+A(.2,T(590,34,'Still open ⚠','t'))+o.map((x,i)=>A(.5+i*.3,R(430,50+i*40,330,32,C.v,.1,8)+T(444,71+i*40,x,'s','start'))).join('')+n.map((r,i)=>A(2.4+i*.5,R(40+i*252,244,238,84,[C.a,C.b,C.d][i],.1)+T(56+i*252,272,r[0],'t','start')+T(56+i*252,296,r[1],'s','start'))).join('')+A(3.8,T(400,370,ft||'no dates are set for any of these','s'));
+const WHO=Q('who','Who are you?',['who are you','your name','beards','who is'],'I’m Beards, your guide: a little cut-out puppet who blinks, lip-syncs and emotes. I read prepared answers; an AI brain can plug in later.','happy');
+
+const V=[
+()=>['Preview','Editor','Brainstorm','Settings'].map((l,i)=>A(.2+i*.25,R(40+i*120,50,108,34,[C.b,C.a,C.d,C.g][i],.15,8)+T(94+i*120,72,l,'s'))).join('')+A(1.2,R(560,50,200,34,C.c,.12,8)+T(620,72,'2D','t')+T(700,72,'3D','t'))+R(40,100,200,240,C.g,.08)+T(140,126,'Scenes','s')+T(140,222,'empty list','s')+A(1.6,R(260,100,500,240,C.g,.14)+T(510,222,'black preview: no scene','t')),
+()=>B(60,120,300,100,C.a,'2D · SVG','works without WebGL',0)+B(440,120,300,100,C.b,'3D · three.js','needs WebGL',.5)+A(1.4,R(160,260,480,56,C.v,.1)+T(400,294,'if 3D can’t start, the studio falls back to 2D','t')),
+()=>AUD([['Creators making SVG scenes','draw, preview, edit','Supported',C.a],['Operators with a WebGL browser','a 3D preview','Wiring only',C.f],['Developers evaluating the port','269 KB module mounted','Verified',C.b],['Visitors wanting a demo','scene library is empty','Not yet',C.v]]),
+()=>FLOW([['Import map','three.js 0.163'],['scene3d.js','ES module'],['Poll bridge','150 ms · 20 s'],['sandbox.js','classic script'],['shaders.js','the studio']],[C.d,C.b,C.f,C.g,C.a],T(400,260,'if the bridge never appears, it logs and continues in 2D','t')),
+()=>R(120,60,560,100,C.b,.08)+T(400,92,'window.Sh3dBridge  v: 1','t')+['applyConfig','restoreState','loadGLB','capturePNG','exportUSDZ'].map((l,i)=>A(.4+i*.3,R(140+i*108,112,100,30,C.b,.15,8)+T(190+i*108,132,l,'s'))).join('')+A(2.2,B(220,200,360,70,C.a,'window.THREE exists','proof the import map resolved',0))+A(3,T(400,320,'the bridge’s contract is probed; a rendered frame is not','t')),
+()=>[['3D plumbing','bridge v1 · THREE loaded · control enabled','Verified',C.a],['3D render','headless has no WebGL → reverts to 2D','Unverified',C.f],['Scene library','manifests answer 404','Absent',C.v]].map((q,i)=>A(.2+i*.6,R(30+i*255,80,235,220,q[3],.1,14)+T(147+i*255,130,q[0],'t')+T(147+i*255,160,q[1].slice(0,28),'s')+T(147+i*255,178,q[1].slice(28),'s')+R(77+i*255,220,140,32,q[3],.9,16)+T(147+i*255,241,q[2],'t','middle',WH))).join('')+A(2.4,T(400,350,'three facts that must not be merged','t')),
+()=>EVI([['Verified',C.a,['view loads, no errors','bridge v1 and THREE present','3D control enabled','2D selected by default','source hashes match']],['Unverified',C.f,['any 3D frame','import, Workbench, brainstorm','3D capture and USDZ export']],['Missing',C.v,['scene manifests and assets','server persistence']]]),
+()=>LIM(['Scene library absent (404)','No 3D frame ever observed','3D loads from a third-party CDN','State lives in localStorage','Import and Workbench unexercised','No backend, export or publishing'],'a CDN failure is harsher than a WebGL failure: the studio may never start'),
+()=>VER(['269 KB module mounts and degrades','ES-module seam with a ready gate','Reusable moduleDeps pattern','Honest empty state'],['Where are the scene manifests?','Capture 3D in a WebGL browser?','Which scene schema?','Keep or drop the studio?'],[['Next','find or recreate scenes'],['Next','first 3D frame in WebGL'],['Later','keep or drop decision']])];
+const M=[
+b('What is it','Start here','What is Shaders?','Shaders is Olivia’s Shader Studio: a scene workspace with Preview, Editor, Brainstorm and Settings tabs, a 2D (SVG) and 3D (three.js) mode and a scene list. The interface renders in the shell unmodified.',['5,533-line studio + 2,444-line 3D engine','No backend involved','Status: Partial'],C.b,'A model-making studio with the shelves still bare.','Hi, I’m Beards! Shaders is the studio. The tools are here; the scenes are not.','happy',['what','who']),
+b('Why','The design','Two paths, one studio','It grew from Olivia’s creative suite rather than the legal core, which her own review says “outgrew” the case workspace. The sensible design is a 2D SVG path that works anywhere and a 3D path when WebGL exists.',['Fallback by design','Both halves part of the frontend','Creative, not legal'],C.c,'A pencil that turns into a 3D printer when one is available.','2D works anywhere. 3D joins in when the browser supports WebGL.','neutral',['why']),
+b('Audience','Who it serves','Who is it for?','Creators making SVG scenes and operators with a WebGL browser are the intended users. Developers can see a large module mount, but a visitor expecting a working demo will find an empty scene list.',['No users or scenes recorded','3D: plumbing verified, render unverified','Not a general 3D engine'],C.a,'For creators, once there is something to create with.','The intended users are creators. A visitor hoping for a demo would find an empty list.','think',['who2']),
+b('Load order','The seam','Modules before scripts','The registry’s moduleDeps loads scene3d.js as an ES module, polls for the bridge every 150 ms up to 20 s, then loads the classic scene-sandbox and the studio. A timeout logs and continues in 2D.',['Import map pins three.js 0.163.0','Not a lock: later bridges still work','A fetch failure stops the studio'],C.d,'Wait for the engine to start before opening the shop.','The 3D engine loads first. If it’s late, the studio opens in 2D and carries on.','neutral',['order']),
+b('The bridge','Contract','Sh3dBridge version 1','At the end of its module body, scene3d.js sets window.Sh3dBridge with methods such as applyConfig, restoreState, loadGLB, capturePNG and exportUSDZ. A live probe saw v1 and window.THREE, proof the import map resolved.',['Capture and export implemented','Not exercised without WebGL','Control not disabled'],C.b,'A socket the studio plugs into.','A small contract lets the studio talk to the 3D engine. The probe confirmed it’s plugged in.','happy',['bridge']),
+b('Three facts','Keep them apart','Wired, unverified, absent','3D plumbing is verified. The 3D render is unverified because the headless browser has no WebGL (it logs no-webgl and reverts to 2D). And the scene library is absent: both manifests answer 404, which limits 2D and 3D alike.',['Pre-existing in Olivia too','Black preview with no scene','No 3D frame observed anywhere'],C.v,'The stage is wired, the lights untested and the actors missing.','Wired, untested, and missing content. Those are three different things, and I keep them apart.','think',['three']),
+b('Evidence','How sure are we','What was checked','The view loads without errors, the bridge and THREE are present, 3D is enabled and 2D is the default. No 3D frame, import, Workbench or export has been exercised.',['Browser pass: view loads clean','Bridge probe: v1','Never activated 3D in the suite'],C.e,'Seen, probed, or never tried.','I saw it load and probed the bridge. Rendering a 3D frame is still untried.','think',['trust']),
+b('Limits','Known issues','What to know','No scenes, no observed 3D render, a third-party CDN dependency for three.js, browser-local state, unexercised import and Workbench panels, and no backend, export or publishing.',['State key: olivia.shaders.state','Stale payload logs a schema warning','Not under js/modules/'],C.v,'A shell with a good engine and an empty garage.','No scenes, a CDN dependency and no backend. It’s a shell, not yet a tool.','sad',['limits']),
+b('Verdict','What worked, what is next','Potential plus two porting results','The studio’s own value is not yet demonstrated. What is: a large module mounts and degrades cleanly, and the shell has a reusable ES-module seam with a ready gate. Next: find scenes and capture a 3D frame.',['Public claim: 2D shell + 3D that needs WebGL','Scene library not included','No dates are set'],C.a,'A great engine waiting for its first scene.','That’s Shaders! A solid engine and an empty stage. Find scenes, then we’ll see it shine.','happy',['next','limits','who'])];
+const QA=[
+Q('what','What is Shaders?',['what is shaders','about shaders','explain shaders','shaders?','studio'],'Olivia’s Shader Studio: a scene workspace with 2D SVG and 3D three.js modes. The interface renders in the shell, but no scene library is included.','happy'),
+Q('why','Why 2D and 3D?',['why','2d','fallback','design','creative'],'A 2D SVG path works without WebGL and a 3D path loads when it’s available, so the studio degrades gracefully.','neutral'),
+Q('who2','Who is it for?',['who is it for','audience','users','creator','who uses'],'Creators of SVG scenes and operators with WebGL. No users or published scenes are recorded.','think'),
+Q('order','How does 3D load?',['load','order','moduledeps','import map','poll','three.js','cdn'],'An import map pins three.js, scene3d.js loads as an ES module, the shell polls for the bridge for up to 20 s, then loads the studio.','neutral'),
+Q('bridge','What is the bridge?',['bridge','sh3d','contract','applyconfig','glb','usdz','three'],'window.Sh3dBridge v1: methods such as applyConfig, restoreState, loadGLB, capturePNG and exportUSDZ. window.THREE proves the import map resolved.','happy'),
+Q('three','What’s missing exactly?',['missing','scene','library','manifest','404','webgl','render'],'Scene manifests (404), and a 3D frame has never been observed because the headless browser has no WebGL.','sad'),
+Q('trust','How verified is it?',['verified','evidence','test','proof','check'],'The view loads cleanly and the bridge and 3D control are probed. Rendering, import, Workbench and export are unexercised.','think'),
+Q('limits','What are the limits?',['limit','issue','problem','weak','risk','state','export'],'No scenes, no observed render, a CDN dependency, browser-local state and no backend or export.','sad'),
+Q('next','What’s next?',['next','roadmap','future','plan','todo'],'Find or recreate a scene manifest, capture 3D in a WebGL browser, add a headless-safe wiring check, then decide keep or drop.','happy'),WHO];
+
+/* ===== Beards rig (cut-out layers from beards/assets, driven like composition.json rig v3) ===== */
+const RIG=[],BASE='beards/',av=$('#av'),bub=$('#bub'),G={on:0,expr:'neutral',gx:-.6,gy:-.15,tg:[-.6,-.15],ns:0,nb:2,bl:0,spk:0,vis:'rest',ms:{},br:{},lid:{half:[],closed:[]},pu:[],iv:0,aud:null,blocked:0,sid:0};
+const VM={m:'mbp',b:'mbp',p:'mbp',f:'fv',v:'fv',l:'l',t:'l',d:'l',n:'l',w:'wq',q:'wq',s:'i',z:'i',c:'e',k:'e',g:'e',h:'e',r:'e',y:'e',j:'e',x:'e'};
+/* ===== voice: optional recorded/TTS clips, one file per line, dropped into beards/audio/ =====
+   beards/audio/beats/NN-slug.mp3|wav   what Beards says on each beat
+   beards/audio/qa/<id>.mp3|wav         his prepared answers
+   beards/audio/system/<name>.mp3|wav   small fixed lines
+   A line with no file simply stays silent (text only). Run OLIVIA_AUDIO_REPORT() in the console to see which files are found. */
+const SND={dir:BASE+'audio/',exts:['mp3','wav'],on:false},clips={};
+try{SND.on=localStorage.getItem('olivia.sound')==='1'}catch(_){}
+const SYS={'system/ask-prompt':'Do you have a question? Pick one below, or type your own.','system/not-found':"I don't have a prepared answer for that yet. Try one of these. A smarter, AI-powered me is on the roadmap!",'system/thinking':'Let me think…'};
+const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const beatKey=i=>'beats/'+String(i+1).padStart(2,'0')+'-'+slug(M[i][0]);
+function audioLines(){return[...M.map((m,i)=>({key:beatKey(i),text:m[7]})),...QA.map(q=>({key:'qa/'+q.id,text:q.a})),...Object.entries(SYS).map(([k,t])=>({key:k,text:t}))]}
+function loadClip(key){return clips[key]||(clips[key]=new Promise(res=>{let i=0,tm;const fin=a=>{clearTimeout(tm);res(a)};tm=setTimeout(()=>fin(null),5000);
+ const next=()=>{if(i>=SND.exts.length)return fin(null);const a=new Audio();a.preload='auto';a.addEventListener('loadedmetadata',()=>isFinite(a.duration)&&a.duration>0?fin(a):next(),{once:true});a.addEventListener('error',next,{once:true});a.src=SND.dir+key+'.'+SND.exts[i++];a.load()};next()}))}
+function stopAudio(){if(G.aud){try{G.aud.pause();G.aud.currentTime=0}catch(_){}G.aud=null}}
+function paintSound(){sd.textContent=SND.on?'🔊 Sound on':'🔇 Sound off';sd.setAttribute('aria-pressed',String(SND.on))}
+function setSound(on){SND.on=on;try{localStorage.setItem('olivia.sound',on?'1':'0')}catch(_){}paintSound();
+ if(!on){stopAudio();if(G.skip)G.skip()}
+ else{loadClip(beatKey(cur));if(G.last)say(G.last[0],G.last[1],null,G.last[2],G.last[3])}}
+window.OLIVIA_AUDIO_REPORT=async()=>{const r=[];for(const l of audioLines()){const a=await loadClip(l.key);r.push({file:SND.dir+l.key+'.mp3 | .wav',found:a?'yes':'MISSING',seconds:a?+a.duration.toFixed(1):''})}console.table(r);return r};
+const EXB={neutral:'neutral',happy:'raised',sad:'sad',surprised:'raised',angry:'furrowed',think:'furrowed'},EXM={happy:'smile',sad:'frown',surprised:'open'};
+function buildRig(){const mk=c=>{const d=document.createElement('div');d.className='g';d.style.zIndex=c;av.appendChild(d);return d},bd=mk(1),hd=mk(2),hn=mk(3);G.hd=hd;G.bd=bd;
+ RIG.forEach(r=>{const im=new Image();im.src=BASE+'assets/'+r[0];im.className='rl';im.alt='';im.draggable=false;const s=im.style;s.left=r[1]+'%';s.top=r[2]+'%';s.width=r[3]+'%';s.height=r[4]+'%';s.zIndex=Math.round(r[5]*100);s.opacity=r[9];
+  (r[6]=='body'?bd:r[6]=='hands'?hn:hd).appendChild(im);const g=r[7],v=r[8];
+  if(g=='mouth')G.ms[v]=im;else if(g.startsWith('brow'))(G.br[v]=G.br[v]||[]).push(im);else if(g.startsWith('eyelid'))G.lid[v].push(im);else if(g.startsWith('pupil')||g.startsWith('highlight'))G.pu.push(im)});
+ hd.style.transformOrigin='50% 62%';bd.style.transformOrigin='50% 100%';G.on=1;setExpr('neutral')}
+function buildFallback(){av.innerHTML='<img class="fb" src="'+BASE+'reference.png" alt="Beards">'}
+function buildSvg(){const sk='#e8b992',hr='#4a3326',bd='#5a3d2b',mo={rest:[14,2],a:[15,14],e:[18,8],i:[16,5],o:[9,11],u:[7,8],mbp:[14,2],fv:[12,4],l:[12,8],wq:[7,7],open:[17,15]};
+let m='';for(const k in mo)m+=`<ellipse class="mo-${k}" cx="174" cy="302" rx="${mo[k][0]}" ry="${mo[k][1]}" fill="#2a0f0f" stroke="${sk}" stroke-width="2" opacity="${k=='rest'?1:0}"/>`;
+m+=`<path class="mo-smile" d="M148 296Q174 322 200 296" fill="none" stroke="${sk}" stroke-width="5" stroke-linecap="round" opacity="0"/><path class="mo-frown" d="M150 308Q174 290 198 308" fill="none" stroke="${sk}" stroke-width="5" stroke-linecap="round" opacity="0"/>`;
+const br={neutral:[[112,160,158,160],[190,160,236,160]],raised:[[112,150,158,150],[190,150,236,150]],furrowed:[[112,154,158,166],[190,166,236,154]],sad:[[112,168,158,156],[190,156,236,168]]};
+let b='';for(const k in br)br[k].forEach(l=>b+=`<line class="br-${k}" x1="${l[0]}" y1="${l[1]}" x2="${l[2]}" y2="${l[3]}" stroke="#3a2a1f" stroke-width="7" stroke-linecap="round" opacity="${k=='neutral'?1:0}"/>`);
+const eye=x=>`<ellipse cx="${x}" cy="192" rx="23" ry="15" fill="#fff"/><circle class="pu" cx="${x}" cy="193" r="8" fill="#222"/><circle class="pu" cx="${x+3}" cy="189" r="2.5" fill="#fff"/><ellipse class="lid-half" cx="${x}" cy="184" rx="24" ry="8" fill="${sk}" opacity="0"/><ellipse class="lid-closed" cx="${x}" cy="192" rx="24" ry="15" fill="${sk}" opacity="0"/>`;
+av.innerHTML=`<svg viewBox="0 0 348 546" style="width:100%;height:100%;display:block;overflow:visible" aria-hidden="true"><g class="gb"><path d="M50 546Q56 392 174 378Q292 392 298 546Z" fill="#2f5d8a"/><rect x="146" y="320" width="56" height="64" fill="${sk}"/></g><g class="gh"><ellipse cx="174" cy="190" rx="122" ry="134" fill="${hr}"/><ellipse cx="174" cy="208" rx="94" ry="110" fill="${sk}"/><path d="M80 214Q82 340 174 356Q266 340 268 214Q250 272 174 272Q98 272 80 214Z" fill="${bd}"/><path d="M62 190Q68 70 174 66Q280 70 286 190Q262 112 174 112Q86 112 62 190Z" fill="${hr}"/>${eye(137)}${eye(211)}${b}<path d="M132 276Q174 262 216 276Q174 292 132 276Z" fill="${bd}"/>${m}</g></svg>`;
+const q=c=>[...av.querySelectorAll(c)];G.ms={};q('[class^="mo-"]').forEach(e=>G.ms[e.getAttribute('class').slice(3)]=e);
+G.br={};q('[class^="br-"]').forEach(e=>{const k=e.getAttribute('class').slice(3);(G.br[k]=G.br[k]||[]).push(e)});
+G.lid={half:q('.lid-half'),closed:q('.lid-closed')};G.pu=q('.pu');G.hd=av.querySelector('.gh');G.bd=av.querySelector('.gb');
+G.hd.style.cssText+='transform-box:fill-box;transform-origin:50% 62%';G.bd.style.cssText+='transform-box:fill-box;transform-origin:50% 100%';G.on=1;setExpr('neutral')}
+buildSvg();
+function setOp(o,v){for(const k in o)(Array.isArray(o[k])?o[k]:[o[k]]).forEach(i=>i.style.opacity=k==v?1:0)}
+function restV(){return EXM[G.expr]||'rest'}
+function setV(v){if(G.on&&v!==G.vis){G.vis=v;setOp(G.ms,v)}}
+function setExpr(e){G.expr=e;if(!G.on)return;setOp(G.br,EXB[e]||'neutral');G.by=e=='think'?-.5:-.15;G.bx=e=='think'?-.2:-.6;if(!G.spk)setV(restV())}
+function tick(ms){const t=ms/1000;requestAnimationFrame(tick);const W=av.clientWidth,s=G.spk;
+ if(!G.on){av.style.transform=`translateY(${Math.sin(t*1.6)*-2}px) scale(${1+(s?Math.abs(Math.sin(t*9))*.015:0)})`;return}
+ if(t>G.ns){G.ns=t+.5+Math.random()*1.6;G.tg=[G.bx+(Math.random()-.5)*.5,G.by+(Math.random()-.5)*.3]}
+ G.gx+=(G.tg[0]-G.gx)*.12;G.gy+=(G.tg[1]-G.gy)*.12;const pt=`translate(${(G.gx*W*.02).toFixed(1)}px,${(G.gy*W*.011).toFixed(1)}px)`;G.pu.forEach(i=>i.style.transform=pt);
+ G.hd.style.transform=`translateY(${(Math.sin(t*1.5)*W*.004).toFixed(1)}px) rotate(${(Math.sin(t*.7)*1.1+s*Math.sin(t*5.3)*.6).toFixed(2)}deg)`;G.bd.style.transform=`scaleY(${(1+.012*Math.sin(t*1.5)).toFixed(4)})`;
+ if(t>G.nb&&!G.bl){G.bl=t;G.nb=t+2.5+Math.random()*3.5}
+ if(G.bl){const d=t-G.bl,k=d<.07||(d>=.14&&d<.2)?'half':d<.14?'closed':null;if(!k)G.bl=0;setOp(G.lid,k||'-')}}
+requestAnimationFrame(tick);
+/* ===== Beards: free-roaming guide. Balloon only while he talks; right-click for questions; drag to move ===== */
+const gd=$('#gd'),pf=$('#pf'),svg=$('#sv'),tyEl=$('#ty'),ghEl=$('#gh'),tip=$('#tip'),pinBtn=$('#pin'),capEl=$('#cap'),tg=$('#tg'),sd=$('#sd');
+let gl=0,gt=0,askOpen=false,pinned=false,fr=[.9,1];
+/* where Beards stands in each beat: feet position in diagram coordinates (800x420). Values past 0..800 are the side margins. */
+const POS=[[-75,430],[880,330],[120,430],[880,420],[-75,350],[880,400],[-75,430],[880,320],[-75,400],[880,430],[880,380],[-75,380],[-75,300],[880,400],[-75,430]];
+function box(){return{pw:pf.clientWidth,ph:pf.clientHeight,gw:gd.offsetWidth,gH:gd.offsetHeight}}
+function clampPos(l,t){const b=box();return[Math.max(6,Math.min(b.pw-b.gw-6,l)),Math.max(6,Math.min(b.ph-b.gH-6,t))]}
+function setPos(l,t){gl=l;gt=t;gd.style.transform=`translate(${l.toFixed(1)}px,${t.toFixed(1)}px)`}
+function target(){const b=box();let cx,fy;
+ if(pinned){cx=fr[0]*b.pw;fy=fr[1]*b.ph}
+ else{const p=POS[cur]||POS[0],sr=svg.getBoundingClientRect(),pr=pf.getBoundingClientRect(),s=Math.min(sr.width/800,sr.height/420);
+  cx=sr.left-pr.left+(sr.width-800*s)/2+p[0]*s;fy=sr.top-pr.top+(sr.height-420*s)/2+p[1]*s}
+ return clampPos(cx-b.gw/2,fy-b.gH)}
+function roam(instant){const[l,t]=target(),far=Math.hypot(l-gl,t-gt)>30;
+ if(instant)gd.classList.add('inst');setPos(l,t);
+ if(instant){void gd.offsetWidth;gd.classList.remove('inst')}
+ else if(far){gd.classList.add('walk');clearTimeout(G.wt);G.wt=setTimeout(()=>gd.classList.remove('walk'),1200)}
+ placeBub()}
+function pin(on){pinned=on;if(on){const b=box();fr=[(gl+b.gw/2)/b.pw,(gt+b.gH)/b.ph]}else roam();pinBtn.textContent=pinned?'Let me roam again':'Stay here'}
+/* keep the balloon (and the hover hint) inside the stage: above his head, or beside him when he is near the top */
+function placeBub(){const b=box();gd.classList.remove('side-l','side-r');bub.style.setProperty('--dx','0px');bub.style.setProperty('--dy','0px');
+ const bw=bub.offsetWidth,bh=bub.offsetHeight;
+ if(gt>=bh+24){const cx=gl+b.gw/2,l=cx-bw/2,r=cx+bw/2;let dx=0;if(l<8)dx=8-l;else if(r>b.pw-8)dx=b.pw-8-r;bub.style.setProperty('--dx',dx+'px')}
+ else{const roomR=b.pw-(gl+b.gw),side=(roomR>=bw+20||roomR>=gl)?'r':'l';gd.classList.add('side-'+side);let dy=0;if(gt+bh>b.ph-8)dy=b.ph-8-(gt+bh);if(gt+dy<8)dy=8-gt;bub.style.setProperty('--dy',dy+'px')}
+ gd.classList.toggle('tipdn',gt<40);const tw=tip.offsetWidth,c=gl+b.gw/2;let td=0;if(c-tw/2<6)td=6-(c-tw/2);else if(c+tw/2>b.pw-6)td=b.pw-6-(c+tw/2);tip.style.setProperty('--dx',td+'px')}
+
+/* ===== speech: the balloon types while the mouth follows the letters, then fades ===== */
+const SPD=46;function steps(x){const o=[];for(let i=0;i<x.length;i++){const c=x[i].toLowerCase();o.push([i+1,c==' '?'rest':/[aeiou]/.test(c)?c:VM[c]||'rest']);if(/[.!?]/.test(c))for(let k=0;k<7;k++)o.push([i+1,'rest']);else if(c==',')for(let k=0;k<3;k++)o.push([i+1,'rest'])}return o}
+function sayDur(x){return steps(x).length*SPD}
+function openBub(){gd.classList.add('talk');bub.classList.add('on')}
+function closeBub(){if(askOpen)return;bub.classList.remove('on');gd.classList.remove('talk')}
+function hold(x,ms){clearTimeout(G.ht);if(askOpen)return;G.ht=setTimeout(closeBub,ms||Math.max(3200,x.length*38))}
+function say(x,e,done,key,ready){clearInterval(G.iv);clearTimeout(G.ht);stopAudio();const id=++G.sid;G.last=[x,e,key,ready];setExpr(e||G.expr);const st=steps(x);G.spk=1;
+ const paint=n=>{tyEl.textContent=x.slice(0,n);ghEl.textContent=x.slice(n)};
+ const end=()=>{clearInterval(G.iv);paint(x.length);G.spk=0;setV(restV());G.skip=null;const a=G.aud,left=a&&!a.ended&&isFinite(a.duration)?(a.duration-a.currentTime)*1000+1500:0;hold(x,Math.max(left,3200,x.length*38));done&&done()};
+ /* with a clip, the typing and the mouth are stretched to the clip's length so they stay in sync with the voice */
+ const start=a=>{if(id!==G.sid)return;const dur=a?a.duration*1000:0,spd=a?Math.max(18,dur/st.length):SPD,t0=performance.now();ready&&dur&&ready(dur);G.skip=end;
+  G.iv=setInterval(()=>{const k=Math.floor((performance.now()-t0)/spd);if(k>=st.length)return end();paint(st[k][0]);setV(st[k][1])},30)};
+ paint(0);openBub();placeBub();
+ if(SND.on&&key){let fired=0;const go=a=>{if(fired||id!==G.sid)return;fired=1;if(!a)return start(null);
+   a.currentTime=0;G.aud=a;const p=a.play();
+   if(p&&p.then)p.then(()=>start(a),()=>{if(G.aud===a)G.aud=null;G.blocked=1;start(null)});else start(a)};
+  loadClip(key).then(go);setTimeout(()=>go(null),2000)}
+ else start(null)}
+function replay(){if(!G.last)return;if(SND.on&&G.last[2])return say(G.last[0],G.last[1],null,G.last[2],G.last[3]);clearInterval(G.iv);stopAudio();G.spk=0;G.skip=null;setV(restV());tyEl.textContent=G.last[0];ghEl.textContent='';openBub();placeBub();hold(G.last[0])}
+$('#bt').onclick=()=>G.skip&&G.skip();
+bub.addEventListener('mouseenter',()=>clearTimeout(G.ht));
+bub.addEventListener('mouseleave',()=>{if(!askOpen&&!G.spk)hold('',1800)});
+
+/* ===== questions: right-click Beards, the balloon turns into the Q&A panel ===== */
+const qc=$('#qc');let showAll=0;
+function chips(ids){qc.innerHTML='';const add=(l,f,c)=>{const b=document.createElement('button');b.textContent=l;if(c)b.className='ct';b.onclick=f;qc.appendChild(b)};
+ (showAll?QA.map(x=>x.id):ids).forEach(id=>{const x=QA.find(q=>q.id==id);x&&add(x.q,()=>answer(x))});
+ add(showAll?'Fewer questions':'More questions…',()=>{showAll=!showAll;chips(ids)});add('Continue the tour →',()=>{showAll=0;closeAsk();show(cur+1)},1);if(askOpen)placeBub()}
+function openAsk(kind){if(askOpen){if(kind!=='touch')$('#qi').focus({preventScroll:true});return}
+ askOpen=true;stop();bub.classList.add('ask');showAll=0;chips(M[cur][9]);say(SYS['system/ask-prompt'],'happy',null,'system/ask-prompt');
+ if(kind!=='touch')setTimeout(()=>$('#qi').focus({preventScroll:true}),60)}
+function closeAsk(){if(!askOpen)return;askOpen=false;bub.classList.remove('ask');placeBub();if(!G.spk)hold('',1800)}
+function answer(x){stop();say(x.a,x.e,null,'qa/'+x.id);chips(M[cur][9])}
+function nf(){say(SYS['system/not-found'],'sad',null,'system/not-found');chips(M[cur][9])}
+function ask(raw){const q=' '+raw.toLowerCase().trim()+' ';if(!raw.trim())return;stop();let best=null,bs=0;QA.forEach(x=>{let s=0;x.k.forEach(w=>{if(q.includes(w))s+=w.length>4?2:1});if(s>bs){bs=s;best=x}});
+ if(best)return answer(best);
+ if(typeof window.OLIVIA_ASK=='function'){say(SYS['system/thinking'],'think',null,'system/thinking');Promise.resolve(window.OLIVIA_ASK(raw,{beat:M[cur][0],qa:QA})).then(r=>{say(String(r),'happy');chips(M[cur][9])}).catch(nf)}else nf()}
+$('#qb').onclick=()=>{ask($('#qi').value);$('#qi').value=''};
+$('#qi').addEventListener('keydown',e=>{e.stopPropagation();if(e.key=='Enter')$('#qb').click();else if(e.key=='Escape')closeAsk()});
+$('#qx').onclick=closeAsk;pinBtn.onclick=()=>pin(!pinned);pinBtn.textContent='Stay here';
+gd.addEventListener('contextmenu',e=>{e.preventDefault();openAsk('mouse')});
+document.addEventListener('pointerdown',e=>{if(askOpen&&!gd.contains(e.target))closeAsk()});
+av.addEventListener('keydown',e=>{if(e.key=='Enter'){e.preventDefault();e.stopPropagation();openAsk('key')}});
+/* drag to move: Beards stays where you put him until you choose "Let me roam again" */
+let dr=null;
+av.addEventListener('pointerdown',e=>{if(e.button)return;dr={x:e.clientX,y:e.clientY,l:gl,t:gt,m:0,pt:e.pointerType};try{av.setPointerCapture(e.pointerId)}catch(_){}});
+av.addEventListener('pointermove',e=>{if(!dr)return;const dx=e.clientX-dr.x,dy=e.clientY-dr.y;
+ if(!dr.m){if(Math.hypot(dx,dy)<5)return;dr.m=1;gd.classList.add('drag');gd.classList.remove('walk')}
+ const[l,t]=clampPos(dr.l+dx,dr.t+dy);setPos(l,t);placeBub()});
+av.addEventListener('pointerup',()=>{if(!dr)return;const d=dr;dr=null;
+ if(d.m){gd.classList.remove('drag');pin(true)}else if(d.pt==='mouse')replay();else askOpen?closeAsk():openAsk('touch')});
+av.addEventListener('pointercancel',()=>{if(dr&&dr.m)gd.classList.remove('drag');dr=null});
+function guide(m){showAll=0;say(m[7],m[8],null,beatKey(cur),ms=>{if(play)schedule(beatDurMs(m,ms))});chips(m[9])}
+
+const TIMING={mode:'auto',beatSec:12,totalSec:180};
+try{const sv=JSON.parse(localStorage.getItem('olivia.timing')||'null');if(sv&&['auto','beat','total'].includes(sv.mode)){TIMING.mode=sv.mode;if(+sv.beatSec>=4)TIMING.beatSec=+sv.beatSec;if(+sv.totalSec>=30)TIMING.totalSec=+sv.totalSec}}catch(_){}
+function fmtSec(s){s=Math.round(s);const m=Math.floor(s/60),r=s%60;return m?`${m}m ${String(r).padStart(2,'0')}s`:`${r}s`}
+function beatDurMs(m,audioMs){
+ if(TIMING.mode==='beat')return Math.max(2000,TIMING.beatSec*1000);
+ if(TIMING.mode==='total')return Math.max(2000,Math.round(TIMING.totalSec*1000/M.length));
+ return audioMs?Math.max(12000,audioMs+3000):Math.max(12000,sayDur(m[7])+3500)}
+function saveTiming(){try{localStorage.setItem('olivia.timing',JSON.stringify(TIMING))}catch(_){}}
+const cfgBtn=$('#cfg-btn'),cfgBg=$('#cfg-bg'),cfgX=$('#cfg-x'),cfgBeatR=$('#cfg-beat-r'),cfgBeatN=$('#cfg-beat-n'),cfgTotR=$('#cfg-tot-r'),cfgTotN=$('#cfg-tot-n'),cfgInfo=$('#cfg-info');
+function paintTiming(){
+ document.querySelectorAll('.cfg-modes button').forEach(b=>b.classList.toggle('on',b.dataset.tm===TIMING.mode));
+ $('#cfg-f-beat').classList.toggle('off',TIMING.mode!=='beat');
+ $('#cfg-f-total').classList.toggle('off',TIMING.mode!=='total');
+ cfgBeatR.value=Math.min(60,Math.max(4,TIMING.beatSec));cfgBeatN.value=TIMING.beatSec;
+ cfgTotR.value=Math.min(600,Math.max(45,TIMING.totalSec));cfgTotN.value=TIMING.totalSec;
+ const aDur=G.aud&&isFinite(G.aud.duration)?G.aud.duration*1000:0;
+ const curMs=beatDurMs(M[cur],aDur);
+ const totSec=TIMING.mode==='auto'?M.reduce((s,m)=>s+Math.max(12000,sayDur(m[7])+3500),0)/1000:(TIMING.mode==='beat'?TIMING.beatSec*M.length:TIMING.totalSec);
+ cfgInfo.innerHTML=`<div>Mode: <strong>${TIMING.mode==='auto'?'Auto (text & voice)':TIMING.mode==='beat'?'Fixed per beat':'Target total length'}</strong></div><div>Current beat: <strong>${(curMs/1000).toFixed(1)}s</strong></div><div>Total story (${M.length} beats): <strong>${fmtSec(totSec)}</strong></div>`}
+function applyTiming(){saveTiming();paintTiming();if(play){const aDur=G.aud&&isFinite(G.aud.duration)?G.aud.duration*1000:0;schedule(beatDurMs(M[cur],aDur))}}
+function setCfgOpen(open){document.body.classList.toggle('cfg-open',open);cfgBtn.setAttribute('aria-expanded',String(open));if(open)paintTiming()}
+cfgBtn.onclick=()=>setCfgOpen(!document.body.classList.contains('cfg-open'));
+cfgBg.onclick=()=>setCfgOpen(false);cfgX.onclick=()=>setCfgOpen(false);
+document.querySelectorAll('.cfg-modes button').forEach(b=>b.onclick=()=>{TIMING.mode=b.dataset.tm;applyTiming()});
+cfgBeatR.oninput=()=>{TIMING.beatSec=+cfgBeatR.value;applyTiming()};
+cfgBeatN.onchange=()=>{TIMING.beatSec=Math.max(4,Math.min(120,+cfgBeatN.value||12));applyTiming()};
+cfgTotR.oninput=()=>{TIMING.totalSec=+cfgTotR.value;applyTiming()};
+cfgTotN.onchange=()=>{TIMING.totalSec=Math.max(30,Math.min(1800,+cfgTotN.value||180));applyTiming()};
+$('#cfg-rst').onclick=()=>{TIMING.mode='auto';TIMING.beatSec=12;TIMING.totalSec=180;applyTiming()};
+
+let cur=0,play=false,tm;const rail=$('#rail');
+rail.innerHTML=M.map((m,i)=>`<button style="--c:${m[5]}" data-i="${i}">${m[0]}</button>`).join('');
+function show(i){cur=(i+M.length)%M.length;const m=M[cur];document.documentElement.style.setProperty('--c',m[5]);
+ roam(!G.placed);G.placed=1;guide(m);$('#st').innerHTML=V[cur]();
+ $('#tx').innerHTML=`<div><span class="k">${m[1]}</span><h2>${m[2]}</h2></div><div><p>${m[3]}</p><div class="pw"><b>In plain words</b>${m[6]}</div></div><ul>${m[4].map((f,j)=>`<li style="animation-delay:${.4+j*.2}s">${f}</li>`).join('')}</ul>`;
+ [...rail.children].forEach((b,j)=>{b.className=j==cur?'on':j<cur?'done':'';b.style.setProperty('--c',M[j][5])});rail.children[cur].scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});
+ $('#ct').textContent=(cur+1)+' / '+M.length;try{history.replaceState(null,'','#b'+(cur+1))}catch(e){}
+ document.querySelectorAll('[data-n]').forEach(e=>{const n=+e.dataset.n,t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1500);e.textContent=Math.round(n*(1-Math.pow(1-p,3))).toLocaleString();if(p<1)requestAnimationFrame(f)})(t0)});
+ schedule(beatDurMs(m,0));if(document.body.classList.contains('cfg-open'))paintTiming();if(SND.on)loadClip(beatKey((cur+1)%M.length))}
+function schedule(D){const b=$('#bar i');b.className='';void b.offsetWidth;if(play){b.style.setProperty('--dur',D+'ms');b.className='go';clearTimeout(tm);tm=setTimeout(()=>cur<M.length-1?show(cur+1):stop(),D)}else{clearTimeout(tm)}}
+function stop(){play=false;$('#pl').textContent='▶ Play story';$('#bar i').className='';clearTimeout(tm)}
+function paintText(){const on=!capEl.classList.contains('off');tg.setAttribute('aria-pressed',String(on));tg.textContent=on?'Text':'Text off'}
+function setText(on){capEl.classList.toggle('off',!on);try{localStorage.setItem('olivia.text',on?'1':'0')}catch(_){}paintText()}
+function toggleText(){setText(capEl.classList.contains('off'))}
+try{if(localStorage.getItem('olivia.text')==='0')capEl.classList.add('off')}catch(_){}
+paintText();
+tg.onclick=toggleText;
+$('#pl').onclick=()=>{if(play)return stop();closeAsk();play=true;$('#pl').textContent='❚❚ Pause';show(cur===M.length-1?0:cur)};
+$('#nx').onclick=()=>show(cur+1);$('#pv').onclick=()=>show(cur-1);rail.onclick=e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)};
+sd.onclick=()=>setSound(!SND.on);paintSound();
+addEventListener('keydown',e=>{if(e.key=='ArrowRight')show(cur+1);else if(e.key=='ArrowLeft')show(cur-1);else if(e.key==' '){e.preventDefault();$('#pl').click()}else if(e.key=='Escape'){if(document.body.classList.contains('cfg-open'))setCfgOpen(false);else closeAsk()}else if(e.key=='t'||e.key=='T')toggleText();});
+if(window.ResizeObserver)new ResizeObserver(()=>roam(true)).observe(pf);else addEventListener('resize',()=>roam(true));
+const h=location.hash.match(/^#b(\d+)$/);show(h?Math.min(M.length,Math.max(1,+h[1]))-1:0);
+</script></body></html>

@@ -1,0 +1,39 @@
+file,text,characters
+"beats/01-what-is-it.mp3","Hi, I'm Beards, your guide! Atlas watches a screen recording for you and writes up what happened, like patient meeting notes.",125
+"beats/02-use-cases.mp3","Recordings are easy to make and hard to revisit. Atlas gives you a table of contents for your own work.",103
+"beats/03-big-picture.mp3","Here's the assembly line. Each station does one small job. Let's follow a recording from first frame to final document.",119
+"beats/04-video.mp3","First, the recording. Instead of studying every frame, Atlas looks at one per second. That's thirty times less work.",116
+"beats/05-s1-motion.mp3","Step one: spot the difference. A big change means something is happening. A small one means someone is reading.",111
+"beats/06-s2-keyframes.mp3","Many frames look the same. Atlas fingerprints each one and keeps only those that look genuinely new.",100
+"beats/07-s3-vision.mp3","Now a small AI model describes each keyframe. It runs right here on this machine, so nothing leaves.",100
+"beats/08-s4-ocr.mp3","Next, OCR reads the text on screen: commands, errors, links and file names. That's the hard evidence.",101
+"beats/09-s5-s9-fusion.mp3","Fusion is the detective. It lays every clue side by side, groups them into events and scores how interesting each one is.",121
+"beats/10-audio.mp3","Audio runs in parallel. Honestly, this session is almost all silence, and I can't transcribe it yet.",100
+"beats/11-outputs.mp3","Everything lands as files you can reuse: an event map, keyframes, captions, OCR and the final document.",103
+"beats/12-the-session.mp3","Atlas noticed the rhythm of the work: busy build windows, then long quiet review. That became the chapters.",107
+"beats/13-zoom-in.mp3","Zoom into the last five minutes. From pixels and text alone, Atlas rebuilt who did what, and in what order.",107
+"beats/14-recursion.mp3","My favourite part: Atlas documents the work that built Atlas. It's a camera filming its own making-of!",102
+"beats/15-verdict.mp3","Verdict: it works, and it tells you where it doesn't. Now it's your turn. Ask me anything!",90
+"qa/what.mp3","Atlas is a fully local pipeline that watches a screen recording and turns it into events, a timeline, highlight rankings and a readable document.",145
+"qa/for.mp3","It makes a session reconstructable: remember what you did, show your process, jump to key moments, and see the rhythm of your work.",131
+"qa/local.mp3","No. Every stage runs on this machine: numpy, dhash, Tesseract and a small Ollama vision model. Inference costs $0 and no project data leaves.",141
+"qa/how.mp3","Video, then S1 motion, S2 keyframes, S3 vision captions and S4 OCR, then S5 to S9 fusion into scored events. Audio VAD runs alongside, then outputs are written.",160
+"qa/stages.mp3","S1 finds changes, S2 picks distinct frames, S3 describes them, S4 reads the text, and S5 to S9 fuse everything into events. Audio is a side path.",145
+"qa/fps.mp3","It keeps the work small: 3,327 frames for a 55.5 minute video instead of nearly 100,000 at 30 fps. Cheap signals decide what matters.",133
+"qa/motion.mp3","S1 compares each frame with the previous one using absolute difference. Big changes create boundaries; calm stretches stay quiet.",129
+"qa/hyst.mp3","Two thresholds instead of one: a higher bar to start an event and a lower bar to end it, so flickery noise does not create dozens of tiny events.",145
+"qa/keyframe.mp3","A frame worth keeping because it looks new, judged by a 64-bit dhash and Hamming distance. OCR text hits can add frames, but alone they cause false positives.",158
+"qa/vision.mp3","A small local model (qwen3.5:4b on Ollama) fills a structured caption: app, event type, description, notable elements and a sensitivity flag.",141
+"qa/ocr.mp3","Tesseract reads text from keyframes and entity extraction pulls out commands, errors, URLs and file names: the hard evidence.",125
+"qa/safe.mp3","High-entropy frames are flagged and redacted. Honest gap: a client_secret file name was read by OCR but not flagged yet. Unified sensitivity is on the roadmap.",159
+"qa/score.mp3","Rules plus hash-ngram-v1 embeddings type each event and score its highlight value. Known weakness: activity is not the same as narrative, so scores need calibration.",165
+"qa/asr.mp3","faster-whisper is not installed yet. Audio VAD only labels speech, music and silence, and 96.55% of this session is silence.",124
+"qa/outputs.mp3","eventmap.json, keyframes/*.jpg, captions/*.json, ocr/*.json, audio_vad.json, plus a Markdown document with the timeline and highlight ranking.",142
+"qa/chapters.mp3","S1 motion regimes become chapters: launch, auth and design, a dense build, quiet review, and the Copilot plus OBS handoff.",122
+"qa/recursion.mp3","The developer builds Olivia, SegStudio and atlas while recording. Atlas then analyses that recording and documents all three, itself included.",142
+"qa/limits.mp3","Keyframe false positives, export truncation, event types collapsing on ""failed"", inconsistent sensitivity, uncalibrated highlights, and no transcript yet.",154
+"qa/next.mp3","Now: install faster-whisper and gate text hits on novelty. Soon: promote handoffs and unify sensitivity. Structural: a chapter layer from S1 regimes and versioned exports.",171
+"qa/who.mp3","I'm Beards, your guide: a layered cut-out puppet that blinks, lip-syncs and emotes in real time. Today I read prepared answers; an AI brain can plug in later.",158
+"system/ask-prompt.mp3","Do you have a question? Pick one below, or type your own.",57
+"system/not-found.mp3","I don't have a prepared answer for that yet. Try one of these. A smarter, AI-powered me is on the roadmap!",106
+"system/thinking.mp3","Let me think…",13

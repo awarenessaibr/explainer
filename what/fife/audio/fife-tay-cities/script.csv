@@ -1,0 +1,40 @@
+file,text,characters
+"beats/01-fife.mp3","FIFE — The project",18
+"beats/02-3-pages-data-explorer-tay-cities-x-olivia-documentation.mp3","3 pages: Data Explorer, Tay Cities × Olivia, documentation — No install or build step",85
+"beats/03-region.mp3","Region — Tay Cities",19
+"beats/04-tayside-53000-fife-54900-scotland-57700.mp3","Tayside £53,000 · Fife £54,900 · Scotland £57,700 — 29,400 workers by 2028, 66,000 by 2035",90
+"beats/05-trends.mp3","Trends — SDS briefing · Nov 2026",32
+"beats/06-ageing-population-tightens-the-labour-market.mp3","Ageing population tightens the labour market — Net Zero transition favours reskilling",85
+"beats/07-olivia.mp3","Olivia — The idea",17
+"beats/08-no-coding-required.mp3","No coding required — People bring context, judgment, priorities",63
+"beats/09-alignment.mp3","Alignment — Action Plan × Olivia",32
+"beats/10-direct-1a-1b.mp3","Direct: 1A, 1B — Enabling: 1C, 1E, 2B, 2C, 3A",45
+"beats/11-evidence.mp3","Evidence — Hospitality · North-East Fife",40
+"beats/12-group-sourcing-notes-from-head-chefs.mp3","Group sourcing notes from head chefs — Training path from casual to fine dining",79
+"beats/13-challenges.mp3","Challenges — Problems and answers",33
+"beats/14-training-cost-and-staff-time-build-in-an-afternoon.mp3","Training cost and staff time → build in an afternoon — Siloed working → federated tools",87
+"beats/15-next-steps.mp3","Next steps — Recommendations",28
+"beats/16-pilot-in-10-15-smes.mp3","Pilot in 10–15 SMEs — Measure onboarding, errors, confidence",60
+"qa/what.mp3","What is this?",15
+"qa/for.mp3","What is it for?",15
+"qa/local.mp3","Is it local?",12
+"qa/how.mp3","How does it work?",18
+"qa/stages.mp3","What are the stages?",18
+"qa/fps.mp3","What about performance?",20
+"qa/motion.mp3","How does motion detection work?",25
+"qa/hyst.mp3","What about hysteresis?",18
+"qa/keyframe.mp3","What are keyframes?",18
+"qa/vision.mp3","What does vision do?",18
+"qa/ocr.mp3","What does OCR do?",15
+"qa/safe.mp3","Is it safe?",12
+"qa/score.mp3","How are highlights scored?",22
+"qa/asr.mp3","What about audio transcription?",22
+"qa/outputs.mp3","What are the outputs?",18
+"qa/chapters.mp3","What are chapters?",15
+"qa/recursion.mp3","What about recursion?",18
+"qa/limits.mp3","What are the limits?",15
+"qa/next.mp3","What is next?",12
+"qa/who.mp3","Who are you?",12
+"system/ask-prompt.mp3","Do you have a question? Pick one below, or type your own.",57
+"system/not-found.mp3","I don't have a prepared answer for that yet. Try one of these. A smarter, AI-powered me is on the roadmap!",106
+"system/thinking.mp3","Let me think…",13

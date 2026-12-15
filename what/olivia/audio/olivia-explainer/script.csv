@@ -1,0 +1,71 @@
+file,text,characters
+"beats/01-one-python-server-one-no-build-ui.mp3","One Python server, one no-build UI — Single operator, runs on your machine",74
+"beats/02-what.mp3","what — local",12
+"beats/03-origin-one-real-legal-matter.mp3","Origin: one real legal matter — Case context injected into every run",68
+"beats/04-why.mp3","why — scope",11
+"beats/05-operator-and-small-team-supported.mp3","Operator and small team: supported — Developer setup: verified",62
+"beats/06-who2.mp3","who2 — scope",12
+"beats/07-stdlib-httpserver-on-port-3229.mp3","stdlib http.server on port 3229 — Default-deny API gate, loopback bind",70
+"beats/08-how.mp3","how — deps",10
+"beats/09-progress-steps-come-from-the-stream.mp3","Progress steps come from the stream — Budget guards and a reasoning policy",74
+"beats/10-turn.mp3","turn — cost",11
+"beats/11-the-reviews-main-risk-finding.mp3","The review’s main risk finding — The structural reason for the OIA experiment",77
+"beats/12-mono.mp3","mono — silent",13
+"beats/13-34-sidebar-sections-one-registry.mp3","34 sidebar sections, one registry — No build step",49
+"beats/14-chat-case-writing-review-audio-design-admin.mp3","Chat, case, writing, review, audio, design, admin — Design outgrew its legal origin",83
+"beats/15-jobs.mp3","jobs — scope",12
+"beats/16-core-python-310-node-20-openclaude.mp3","Core: Python ≥ 3.10, Node ≥ 20, OpenClaude — Confidential material stays local",78
+"beats/17-local.mp3","local — deps",12
+"beats/18-12-byte-identical-files-1-verbatim-split.mp3","12 byte-identical files + 1 verbatim split — 192 checks pass, both UIs stream",77
+"beats/19-verified-counts-23-servers-no-licence.mp3","Verified: counts, 23 servers, no licence — Reported: 855 tests, ~13% route coverage",83
+"beats/20-trust.mp3","trust — cost",12
+"beats/21-855-tests-do-not-mean-full-coverage.mp3","855 tests do not mean full coverage — No LICENSE: default copyright",67
+"beats/22-limits.mp3","limits — lic",12
+"beats/23-baseline-the-same-five-tasks.mp3","Baseline: the same five tasks — Owner decisions: scope and licence",66
+"beats/24-next.mp3","next — limits",13
+"beats/25-what-is-olivia.mp3","what is olivia — about olivia",29
+"beats/26-why.mp3","why — origin",12
+"beats/27-not.mp3","not — scope",11
+"beats/28-who-uses.mp3","who uses — audience",19
+"beats/29-local.mp3","local — cloud",13
+"beats/30-how-is-it.mp3","how is it — how does",20
+"beats/31-send.mp3","send — request",14
+"beats/32-cost.mp3","cost — token",12
+"beats/33-monolith.mp3","monolith — serve.py",19
+"beats/34-swallow.mp3","swallow — except",16
+"beats/35-module.mp3","module — fragment",17
+"beats/36-capabilit.mp3","capabilit — feature",19
+"beats/37-depend.mp3","depend — qdrant",15
+"beats/38-secret.mp3","secret — credential",19
+"beats/39-oia.mp3","oia — deepseek",14
+"beats/40-verified.mp3","verified — reported",19
+"beats/41-test.mp3","test — coverage",15
+"beats/42-licen.mp3","licen — reuse",13
+"beats/43-limit.mp3","limit — debt",12
+"beats/44-next.mp3","next — roadmap",14
+"beats/45-who-are-you.mp3","who are you — your name",23
+"beats/46-mp3.mp3","mp3 — wav",9
+"beats/47-auto.mp3","auto — beat",11
+"qa/what.mp3","What is this?",15
+"qa/for.mp3","What is it for?",15
+"qa/local.mp3","Is it local?",12
+"qa/how.mp3","How does it work?",18
+"qa/stages.mp3","What are the stages?",18
+"qa/fps.mp3","What about performance?",20
+"qa/motion.mp3","How does motion detection work?",25
+"qa/hyst.mp3","What about hysteresis?",18
+"qa/keyframe.mp3","What are keyframes?",18
+"qa/vision.mp3","What does vision do?",18
+"qa/ocr.mp3","What does OCR do?",15
+"qa/safe.mp3","Is it safe?",12
+"qa/score.mp3","How are highlights scored?",22
+"qa/asr.mp3","What about audio transcription?",22
+"qa/outputs.mp3","What are the outputs?",18
+"qa/chapters.mp3","What are chapters?",15
+"qa/recursion.mp3","What about recursion?",18
+"qa/limits.mp3","What are the limits?",15
+"qa/next.mp3","What is next?",12
+"qa/who.mp3","Who are you?",12
+"system/ask-prompt.mp3","Do you have a question? Pick one below, or type your own.",57
+"system/not-found.mp3","I don't have a prepared answer for that yet. Try one of these. A smarter, AI-powered me is on the roadmap!",106
+"system/thinking.mp3","Let me think…",13

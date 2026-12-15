@@ -1,0 +1,50 @@
+file,text,characters
+"beats/01-two-panes-tree-and-preview.mp3","Two panes: tree and preview — OIA-native, not a vendored copy",61
+"beats/02-what.mp3","what — who",10
+"beats/03-reaches-any-file-type.mp3","Reaches any file type — Includes empty folders",46
+"beats/04-find-read-download.mp3","Find, read, download — Create, upload, edit",43
+"beats/05-no-vendored-bytes.mp3","No vendored bytes — Same projects layer her sidebar reads",57
+"beats/06-text-and-csv-verified.mp3","Text and CSV: verified — Media: implemented",43
+"beats/07-edit-in-place-with-save.mp3","Edit in place with Save — Move creates the destination",54
+"beats/08-mkdir-traversal-returns-403.mp3","mkdir traversal returns 403 — External links use noopener",57
+"beats/09-selection-is-remembered.mp3","Selection is remembered — The preview owns scrolling",52
+"beats/10-verified-in-headless-chrome.mp3","Verified in headless Chrome — Not exercised: media, filter",58
+"beats/11-mount-is-local-single-user.mp3","Mount is local, single-user — Archive and export routes still 404",65
+"beats/12-working-for-project-files.mp3","Working for project files — Large-file handling not stress-tested",65
+"beats/13-next.mp3","next — limits",13
+"beats/14-what-is-docs.mp3","what is docs — about docs",25
+"beats/15-why.mp3","why — reason",12
+"beats/16-who-is-it-for.mp3","who is it for — audience",24
+"beats/17-copy.mp3","copy — sidebar",14
+"beats/18-preview.mp3","preview — markdown",18
+"beats/19-operation.mp3","operation — edit",16
+"beats/20-safe.mp3","safe — security",15
+"beats/21-project.mp3","project — sync",14
+"beats/22-verified.mp3","verified — evidence",19
+"beats/23-limit.mp3","limit — issue",13
+"beats/24-next.mp3","next — roadmap",14
+"beats/25-mp3.mp3","mp3 — wav",9
+"beats/26-auto.mp3","auto — beat",11
+"qa/what.mp3","What is this?",15
+"qa/for.mp3","What is it for?",15
+"qa/local.mp3","Is it local?",12
+"qa/how.mp3","How does it work?",18
+"qa/stages.mp3","What are the stages?",18
+"qa/fps.mp3","What about performance?",20
+"qa/motion.mp3","How does motion detection work?",25
+"qa/hyst.mp3","What about hysteresis?",18
+"qa/keyframe.mp3","What are keyframes?",18
+"qa/vision.mp3","What does vision do?",18
+"qa/ocr.mp3","What does OCR do?",15
+"qa/safe.mp3","Is it safe?",12
+"qa/score.mp3","How are highlights scored?",22
+"qa/asr.mp3","What about audio transcription?",22
+"qa/outputs.mp3","What are the outputs?",18
+"qa/chapters.mp3","What are chapters?",15
+"qa/recursion.mp3","What about recursion?",18
+"qa/limits.mp3","What are the limits?",15
+"qa/next.mp3","What is next?",12
+"qa/who.mp3","Who are you?",12
+"system/ask-prompt.mp3","Do you have a question? Pick one below, or type your own.",57
+"system/not-found.mp3","I don't have a prepared answer for that yet. Try one of these. A smarter, AI-powered me is on the roadmap!",106
+"system/thinking.mp3","Let me think…",13

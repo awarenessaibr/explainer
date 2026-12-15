@@ -1,0 +1,219 @@
+{
+  "schema": "layer-studio/agent/v1",
+  "scene": {
+    "id": "boric",
+    "name": "boric",
+    "width": 1080,
+    "height": 1920,
+    "duration": 10000
+  },
+  "reference": "reference",
+  "presetVocabulary": [
+    "breathe",
+    "idle",
+    "sway",
+    "walk",
+    "float",
+    "flicker",
+    "drift",
+    "pulse",
+    "fadeIn",
+    "parallax",
+    "none"
+  ],
+  "characterPresetVocabulary": [
+    "neutral",
+    "happy",
+    "sad",
+    "surprised",
+    "angry",
+    "blink",
+    "talk",
+    "speak",
+    "gaze",
+    "pulse",
+    "idle",
+    "none"
+  ],
+  "characterPartVocabulary": [
+    "face",
+    "eyes",
+    "pupils",
+    "highlights",
+    "eyelids",
+    "brows",
+    "mouth",
+    "jaw",
+    "teeth",
+    "tongue",
+    "mustache",
+    "beard",
+    "head",
+    "body",
+    "hands",
+    "ears",
+    "neck",
+    "fx"
+  ],
+  "visemeVocabulary": [
+    "rest",
+    "a",
+    "e",
+    "i",
+    "o",
+    "u",
+    "mbp",
+    "fv",
+    "l",
+    "wq",
+    "smile",
+    "frown",
+    "open"
+  ],
+  "browPoseVocabulary": [
+    "neutral",
+    "raised",
+    "furrowed",
+    "sad"
+  ],
+  "expressionVocabulary": [
+    "neutral",
+    "happy",
+    "sad",
+    "surprised",
+    "angry"
+  ],
+  "characters": [
+    {
+      "id": "character-1",
+      "name": "Boric",
+      "rigVersion": 3,
+      "parts": {
+        "face": [
+          "boric-face-face-base"
+        ],
+        "eyes": [
+          "boric-eyes-eye-left-open",
+          "boric-eyes-eye-right-open"
+        ],
+        "pupils": [
+          "boric-pupils-pupil-left-center",
+          "boric-pupils-pupil-right-center"
+        ],
+        "highlights": [
+          "boric-highlights-highlight-left-lit",
+          "boric-highlights-highlight-right-lit"
+        ],
+        "eyelids": [
+          "boric-eyelids-eyelid-left-half",
+          "boric-eyelids-eyelid-left-closed",
+          "boric-eyelids-eyelid-right-half",
+          "boric-eyelids-eyelid-right-closed"
+        ],
+        "brows": [
+          "boric-brows-brow-left-neutral",
+          "boric-brows-brow-right-neutral",
+          "boric-brows-brow-left-raised",
+          "boric-brows-brow-right-raised",
+          "boric-brows-brow-left-furrowed",
+          "boric-brows-brow-right-furrowed",
+          "boric-brows-brow-left-sad",
+          "boric-brows-brow-right-sad"
+        ],
+        "mouth": [
+          "boric-mouth-mouth-rest",
+          "boric-mouth-mouth-a",
+          "boric-mouth-mouth-e",
+          "boric-mouth-mouth-i",
+          "boric-mouth-mouth-o",
+          "boric-mouth-mouth-u",
+          "boric-mouth-mouth-mbp",
+          "boric-mouth-mouth-fv",
+          "boric-mouth-mouth-l",
+          "boric-mouth-mouth-wq",
+          "boric-mouth-mouth-smile",
+          "boric-mouth-mouth-frown",
+          "boric-mouth-mouth-open"
+        ],
+        "jaw": [],
+        "teeth": [],
+        "tongue": [],
+        "mustache": [],
+        "beard": [],
+        "head": [],
+        "body": [
+          "boric-body-body-main"
+        ],
+        "hands": [],
+        "ears": [],
+        "neck": [],
+        "fx": [
+          "boric-fx-eye-frame-left",
+          "boric-fx-eye-frame-right"
+        ]
+      },
+      "hidden": [],
+      "settings": {
+        "expression": "neutral",
+        "blink": true,
+        "blinkRate": 13,
+        "blinkAmount": 0.95,
+        "talk": false,
+        "talkIntensity": 0.6,
+        "talkSpeed": 1,
+        "mouthOpen": 1,
+        "gazeX": 0,
+        "gazeY": 0,
+        "eyeWander": true,
+        "breathe": true,
+        "breatheAmount": 0.45,
+        "headSway": 0.7,
+        "pulseAmount": 0,
+        "saccade": true,
+        "speechText": "Oh! Well met, traveler. I have been waiting for you. Come, sit by the fire. There is much to tell.",
+        "speechRate": 0.95,
+        "speechStart": 0,
+        "mouthPose": ""
+      },
+      "applied": false
+    }
+  ],
+  "layers": [],
+  "rigLayers": [
+    "boric-body-body-main",
+    "boric-face-face-base",
+    "boric-eyes-eye-left-open",
+    "boric-pupils-pupil-left-center",
+    "boric-highlights-highlight-left-lit",
+    "boric-fx-eye-frame-left",
+    "boric-eyelids-eyelid-left-half",
+    "boric-eyelids-eyelid-left-closed",
+    "boric-brows-brow-left-neutral",
+    "boric-brows-brow-left-raised",
+    "boric-brows-brow-left-furrowed",
+    "boric-brows-brow-left-sad",
+    "boric-eyes-eye-right-open",
+    "boric-pupils-pupil-right-center",
+    "boric-highlights-highlight-right-lit",
+    "boric-fx-eye-frame-right",
+    "boric-eyelids-eyelid-right-half",
+    "boric-eyelids-eyelid-right-closed",
+    "boric-brows-brow-right-neutral",
+    "boric-brows-brow-right-raised",
+    "boric-brows-brow-right-furrowed",
+    "boric-brows-brow-right-sad",
+    "boric-mouth-mouth-rest",
+    "boric-mouth-mouth-mbp",
+    "boric-mouth-mouth-smile",
+    "boric-mouth-mouth-frown",
+    "boric-mouth-mouth-a",
+    "boric-mouth-mouth-open",
+    "boric-mouth-mouth-e",
+    "boric-mouth-mouth-i",
+    "boric-mouth-mouth-o",
+    "boric-mouth-mouth-u",
+    "boric-mouth-mouth-wq",
+    "boric-mouth-mouth-fv",
+    "boric-mouth-mouth-l"
+  ]
+}

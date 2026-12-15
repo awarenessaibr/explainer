@@ -1,0 +1,46 @@
+file,text,characters
+"beats/01-5533-line-studio-2444-line-3d-engine.mp3","5,533-line studio + 2,444-line 3D engine — No backend involved",62
+"beats/02-what.mp3","what — who",10
+"beats/03-fallback-by-design.mp3","Fallback by design — Both halves part of the frontend",53
+"beats/04-no-users-or-scenes-recorded.mp3","No users or scenes recorded — 3D: plumbing verified, render unverified",70
+"beats/05-import-map-pins-threejs-01630.mp3","Import map pins three.js 0.163.0 — Not a lock: later bridges still work",71
+"beats/06-capture-and-export-implemented.mp3","Capture and export implemented — Not exercised without WebGL",60
+"beats/07-pre-existing-in-olivia-too.mp3","Pre-existing in Olivia too — Black preview with no scene",56
+"beats/08-browser-pass-view-loads-clean.mp3","Browser pass: view loads clean — Bridge probe: v1",49
+"beats/09-state-key-oliviashadersstate.mp3","State key: olivia.shaders.state — Stale payload logs a schema warning",69
+"beats/10-public-claim-2d-shell-3d-that-needs-webgl.mp3","Public claim: 2D shell + 3D that needs WebGL — Scene library not included",73
+"beats/11-next.mp3","next — limits",13
+"beats/12-what-is-shaders.mp3","what is shaders — about shaders",31
+"beats/13-why.mp3","why — 2d",8
+"beats/14-who-is-it-for.mp3","who is it for — audience",24
+"beats/15-load.mp3","load — order",12
+"beats/16-bridge.mp3","bridge — sh3d",13
+"beats/17-missing.mp3","missing — scene",15
+"beats/18-verified.mp3","verified — evidence",19
+"beats/19-limit.mp3","limit — issue",13
+"beats/20-next.mp3","next — roadmap",14
+"beats/21-mp3.mp3","mp3 — wav",9
+"beats/22-auto.mp3","auto — beat",11
+"qa/what.mp3","What is this?",15
+"qa/for.mp3","What is it for?",15
+"qa/local.mp3","Is it local?",12
+"qa/how.mp3","How does it work?",18
+"qa/stages.mp3","What are the stages?",18
+"qa/fps.mp3","What about performance?",20
+"qa/motion.mp3","How does motion detection work?",25
+"qa/hyst.mp3","What about hysteresis?",18
+"qa/keyframe.mp3","What are keyframes?",18
+"qa/vision.mp3","What does vision do?",18
+"qa/ocr.mp3","What does OCR do?",15
+"qa/safe.mp3","Is it safe?",12
+"qa/score.mp3","How are highlights scored?",22
+"qa/asr.mp3","What about audio transcription?",22
+"qa/outputs.mp3","What are the outputs?",18
+"qa/chapters.mp3","What are chapters?",15
+"qa/recursion.mp3","What about recursion?",18
+"qa/limits.mp3","What are the limits?",15
+"qa/next.mp3","What is next?",12
+"qa/who.mp3","Who are you?",12
+"system/ask-prompt.mp3","Do you have a question? Pick one below, or type your own.",57
+"system/not-found.mp3","I don't have a prepared answer for that yet. Try one of these. A smarter, AI-powered me is on the roadmap!",106
+"system/thinking.mp3","Let me think…",13

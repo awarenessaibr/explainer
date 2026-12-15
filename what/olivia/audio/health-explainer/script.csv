@@ -1,0 +1,52 @@
+file,text,characters
+"beats/01-six-panels-rendered-unmodified.mp3","Six panels, rendered unmodified — Text documents work today",59
+"beats/02-what.mp3","what — who",10
+"beats/03-fixed-field-set-per-document.mp3","Fixed field set per document — Report built from the schema",59
+"beats/04-personal-records-supported.mp3","Personal records: supported — Clinics: unknown",46
+"beats/05-who2.mp3","who2 — med",10
+"beats/06-up-to-20-files-12k-characters-each.mp3","Up to 20 files, 12k characters each — A reply without JSON marks failed",71
+"beats/07-honest-never-marked-processed.mp3","Honest: never marked processed — Text files via drag and drop",61
+"beats/08-separate-storejson-per-profile.mp3","Separate store.json per profile — Shared report formatter",57
+"beats/09-timeline-one-key-alias-to-fix.mp3","Timeline: one key alias to fix — Vendored CSS can’t be edited",61
+"beats/10-verified-core-pipeline.mp3","Verified: core pipeline — Not exercised: assistant",50
+"beats/11-single-user-no-auth.mp3","Single user, no auth — Cost unpriced",36
+"beats/12-limits.mp3","limits — priv",13
+"beats/13-text-path-verified.mp3","Text path verified — Scans: honest deferral",43
+"beats/14-next.mp3","next — limits",13
+"beats/15-what-is-health.mp3","what is health — about health",29
+"beats/16-why.mp3","why — schema",12
+"beats/17-who-is-it-for.mp3","who is it for — audience",24
+"beats/18-medical.mp3","medical — diagnos",17
+"beats/19-run.mp3","run — pipeline",14
+"beats/20-ocr.mp3","ocr — scan",10
+"beats/21-procurement.mp3","procurement — profile",21
+"beats/22-screen.mp3","screen — timeline",17
+"beats/23-verified.mp3","verified — evidence",19
+"beats/24-privacy.mp3","privacy — safe",14
+"beats/25-limit.mp3","limit — issue",13
+"beats/26-next.mp3","next — roadmap",14
+"beats/27-mp3.mp3","mp3 — wav",9
+"beats/28-auto.mp3","auto — beat",11
+"qa/what.mp3","What is this?",15
+"qa/for.mp3","What is it for?",15
+"qa/local.mp3","Is it local?",12
+"qa/how.mp3","How does it work?",18
+"qa/stages.mp3","What are the stages?",18
+"qa/fps.mp3","What about performance?",20
+"qa/motion.mp3","How does motion detection work?",25
+"qa/hyst.mp3","What about hysteresis?",18
+"qa/keyframe.mp3","What are keyframes?",18
+"qa/vision.mp3","What does vision do?",18
+"qa/ocr.mp3","What does OCR do?",15
+"qa/safe.mp3","Is it safe?",12
+"qa/score.mp3","How are highlights scored?",22
+"qa/asr.mp3","What about audio transcription?",22
+"qa/outputs.mp3","What are the outputs?",18
+"qa/chapters.mp3","What are chapters?",15
+"qa/recursion.mp3","What about recursion?",18
+"qa/limits.mp3","What are the limits?",15
+"qa/next.mp3","What is next?",12
+"qa/who.mp3","Who are you?",12
+"system/ask-prompt.mp3","Do you have a question? Pick one below, or type your own.",57
+"system/not-found.mp3","I don't have a prepared answer for that yet. Try one of these. A smarter, AI-powered me is on the roadmap!",106
+"system/thinking.mp3","Let me think…",13

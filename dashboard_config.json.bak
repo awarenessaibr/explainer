@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "defaults": {
+    "character": null
+  },
+  "pages": {
+    "what/atlas/atlas-explainer-start-to-finish.html": {
+      "character": "edgardo-v2",
+      "updated": "2026-12-15T10:26:05+00:00"
+    }
+  }
+}

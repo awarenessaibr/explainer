@@ -1,0 +1,48 @@
+file,text,characters
+"beats/01-440-px-column-over-any-view.mp3","440 px column over any view — Browser panel with a guarded proxy",64
+"beats/02-what.mp3","what — who",10
+"beats/03-object-id-title-type-content.mp3","Object: id, title, type, content — Sandboxed iframes",52
+"beats/04-producer-missing-operators-see-nothing.mp3","Producer missing: operators see nothing — Web viewer: verified",62
+"beats/05-kind-panel-in-the-registry.mp3","kind: panel in the registry — Lazy-loaded on first click",56
+"beats/06-tabs-de-duplicate-by-id.mp3","Tabs de-duplicate by id — Auto-opens unless closed in the last 45 s",67
+"beats/07-loopback-loads-directly-no-guardrails.mp3","Loopback loads directly: no guardrails — Same-origin caveat remains",67
+"beats/08-verified-three-ways.mp3","Verified three ways — Failures are silent early returns",55
+"beats/09-six-headless-chrome-passes.mp3","Six headless Chrome passes — Proxy: 7 of 7 refusals",51
+"beats/10-no-auth-or-persistence.mp3","No auth or persistence — Sandbox CSP caveat",43
+"beats/11-producer-decides-everything.mp3","Producer decides everything — Then persistence and the route",60
+"beats/12-next.mp3","next — limits",13
+"beats/13-what-is-output.mp3","what is output — about output",29
+"beats/14-why.mp3","why — artifact",14
+"beats/15-who-is-it-for.mp3","who is it for — audience",24
+"beats/16-view.mp3","view — grid",11
+"beats/17-render.mp3","render — pdf",12
+"beats/18-proxy.mp3","proxy — ssrf",12
+"beats/19-empty.mp3","empty — producer",16
+"beats/20-verified.mp3","verified — evidence",19
+"beats/21-limit.mp3","limit — issue",13
+"beats/22-next.mp3","next — roadmap",14
+"beats/23-mp3.mp3","mp3 — wav",9
+"beats/24-auto.mp3","auto — beat",11
+"qa/what.mp3","What is this?",15
+"qa/for.mp3","What is it for?",15
+"qa/local.mp3","Is it local?",12
+"qa/how.mp3","How does it work?",18
+"qa/stages.mp3","What are the stages?",18
+"qa/fps.mp3","What about performance?",20
+"qa/motion.mp3","How does motion detection work?",25
+"qa/hyst.mp3","What about hysteresis?",18
+"qa/keyframe.mp3","What are keyframes?",18
+"qa/vision.mp3","What does vision do?",18
+"qa/ocr.mp3","What does OCR do?",15
+"qa/safe.mp3","Is it safe?",12
+"qa/score.mp3","How are highlights scored?",22
+"qa/asr.mp3","What about audio transcription?",22
+"qa/outputs.mp3","What are the outputs?",18
+"qa/chapters.mp3","What are chapters?",15
+"qa/recursion.mp3","What about recursion?",18
+"qa/limits.mp3","What are the limits?",15
+"qa/next.mp3","What is next?",12
+"qa/who.mp3","Who are you?",12
+"system/ask-prompt.mp3","Do you have a question? Pick one below, or type your own.",57
+"system/not-found.mp3","I don't have a prepared answer for that yet. Try one of these. A smarter, AI-powered me is on the roadmap!",106
+"system/thinking.mp3","Let me think…",13

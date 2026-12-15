@@ -1,0 +1,247 @@
+{
+  "schema": "layer-studio/agent/v1",
+  "scene": {
+    "id": "beards-20261019000756-e757",
+    "name": "beards",
+    "width": 1080,
+    "height": 1920,
+    "duration": 10000
+  },
+  "reference": "reference",
+  "presetVocabulary": [
+    "breathe",
+    "idle",
+    "sway",
+    "walk",
+    "float",
+    "flicker",
+    "drift",
+    "pulse",
+    "fadeIn",
+    "parallax",
+    "none"
+  ],
+  "characterPresetVocabulary": [
+    "neutral",
+    "happy",
+    "sad",
+    "surprised",
+    "angry",
+    "blink",
+    "talk",
+    "speak",
+    "gaze",
+    "pulse",
+    "idle",
+    "none"
+  ],
+  "characterPartVocabulary": [
+    "face",
+    "eyes",
+    "pupils",
+    "highlights",
+    "eyelids",
+    "brows",
+    "mouth",
+    "jaw",
+    "teeth",
+    "tongue",
+    "mustache",
+    "beard",
+    "head",
+    "body",
+    "hands",
+    "ears",
+    "neck",
+    "fx"
+  ],
+  "visemeVocabulary": [
+    "rest",
+    "a",
+    "e",
+    "i",
+    "o",
+    "u",
+    "mbp",
+    "fv",
+    "l",
+    "wq",
+    "smile",
+    "frown",
+    "open"
+  ],
+  "browPoseVocabulary": [
+    "neutral",
+    "raised",
+    "furrowed",
+    "sad"
+  ],
+  "expressionVocabulary": [
+    "neutral",
+    "happy",
+    "sad",
+    "surprised",
+    "angry"
+  ],
+  "characters": [
+    {
+      "id": "character-1",
+      "name": "Beards",
+      "rigVersion": 3,
+      "parts": {
+        "face": [
+          "beards-face-base"
+        ],
+        "eyes": [
+          "beards-eye-white-left",
+          "beards-eye-white-right"
+        ],
+        "pupils": [
+          "beards-pupil-left",
+          "beards-pupil-right"
+        ],
+        "highlights": [
+          "beards-eye-highlight-left",
+          "beards-eye-highlight-right"
+        ],
+        "eyelids": [
+          "beards-eyelid-half-left",
+          "beards-eyelid-closed-left",
+          "beards-eyelid-half-right",
+          "beards-eyelid-closed-right"
+        ],
+        "brows": [
+          "beards-brow-left-neutral",
+          "beards-brow-left-raised",
+          "beards-brow-left-furrowed",
+          "beards-brow-left-sad",
+          "beards-brow-right-neutral",
+          "beards-brow-right-raised",
+          "beards-brow-right-furrowed",
+          "beards-brow-right-sad"
+        ],
+        "mouth": [
+          "beards-mouth-rest",
+          "beards-mouth-a",
+          "beards-mouth-e",
+          "beards-mouth-i",
+          "beards-mouth-o",
+          "beards-mouth-u",
+          "beards-mouth-mbp",
+          "beards-mouth-fv",
+          "beards-mouth-l",
+          "beards-mouth-wq",
+          "beards-mouth-smile",
+          "beards-mouth-frown",
+          "beards-mouth-open"
+        ],
+        "jaw": [],
+        "teeth": [],
+        "tongue": [],
+        "mustache": [
+          "beards-mustache-upper"
+        ],
+        "beard": [
+          "beards-beard"
+        ],
+        "head": [
+          "beards-hair-front",
+          "beards-hair-back"
+        ],
+        "body": [
+          "beards-shirt"
+        ],
+        "hands": [
+          "beards-hand-left",
+          "beards-hand-right"
+        ],
+        "ears": [
+          "beards-ear-left",
+          "beards-ear-right"
+        ],
+        "neck": [],
+        "fx": []
+      },
+      "hidden": [],
+      "settings": {
+        "expression": "sad",
+        "blink": true,
+        "blinkRate": 20,
+        "blinkAmount": 0.9,
+        "talk": false,
+        "talkIntensity": 0.55,
+        "talkSpeed": 1,
+        "mouthOpen": 1,
+        "gazeX": -0.05,
+        "gazeY": -0.4,
+        "eyeWander": true,
+        "breathe": true,
+        "breatheAmount": 0.4,
+        "headSway": 0.6,
+        "pulseAmount": 0,
+        "saccade": true,
+        "speechText": "entao ta neh",
+        "speechRate": 1,
+        "speechStart": 0,
+        "mouthPose": ""
+      },
+      "applied": false
+    }
+  ],
+  "layers": [],
+  "rigLayers": [
+    "beards-face-base",
+    "layer-0-bearded-man-black-pupils-black-pupils-1",
+    "layer-1-bearded-man-black-pupils-black-pupils-2",
+    "layer-2-bearded-man-black-shirt",
+    "beards-shirt",
+    "layer-3-bearded-man-gray-beard",
+    "beards-beard",
+    "layer-4-bearded-man-hands-hands-1",
+    "beards-hand-left",
+    "layer-5-bearded-man-hands-hands-2",
+    "beards-hand-right",
+    "layer-9-bearded-man-long-gray-hair-long-gray-hair-1",
+    "beards-hair-front",
+    "layer-a-bearded-man-long-gray-hair-long-gray-hair-2",
+    "beards-hair-back",
+    "beards-ear-left",
+    "beards-ear-right",
+    "layer-b-bearded-man-mustache",
+    "beards-mouth-rest",
+    "beards-mouth-a",
+    "beards-mouth-e",
+    "beards-mouth-i",
+    "beards-mouth-o",
+    "beards-mouth-u",
+    "beards-mouth-mbp",
+    "beards-mouth-fv",
+    "beards-mouth-l",
+    "beards-mouth-wq",
+    "beards-mouth-smile",
+    "beards-mouth-frown",
+    "beards-mouth-open",
+    "layer-6-bearded-man-large-white-eyes-large-white-eyes-1",
+    "beards-mustache-upper",
+    "beards-eye-white-left",
+    "layer-7-bearded-man-large-white-eyes-large-white-eyes-2",
+    "beards-pupil-left",
+    "beards-eye-white-right",
+    "layer-8-bearded-man-large-white-eyes-large-white-eyes-3",
+    "beards-pupil-right",
+    "beards-eye-highlight-left",
+    "beards-eye-highlight-right",
+    "beards-eyelid-half-left",
+    "beards-eyelid-closed-left",
+    "beards-eyelid-half-right",
+    "beards-eyelid-closed-right",
+    "beards-brow-left-neutral",
+    "beards-brow-right-neutral",
+    "beards-brow-left-raised",
+    "beards-brow-right-raised",
+    "beards-brow-left-furrowed",
+    "beards-brow-right-furrowed",
+    "beards-brow-left-sad",
+    "beards-brow-right-sad"
+  ]
+}

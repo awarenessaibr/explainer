@@ -1,0 +1,158 @@
+{
+  "projectId": "beards-20261019000756-e757",
+  "context": "",
+  "generatedAt": "2026-10-19T00:29:43.371Z",
+  "models": {
+    "vision": "granite3.2-vision:2b",
+    "text": "qwen3.5:9b"
+  },
+  "analysis": {
+    "subject": "old man with a beard and long hair",
+    "setting": "not specified",
+    "mood": "serious",
+    "palette": [
+      "black"
+    ],
+    "keyElements": [
+      "beard, mustache, hands"
+    ],
+    "motionCues": [
+      "no motion implied"
+    ],
+    "depthNotes": "foreground: old man, midground: not visible, background: not visible"
+  },
+  "proposals": [
+    {
+      "id": "idea-1",
+      "title": "Serious Stillness",
+      "description": "A calm, static composition emphasizing the serious mood with subtle breathing and idle hand movements.",
+      "commands": [],
+      "characters": [
+        {
+          "characterId": "character-1",
+          "characterName": "Beards",
+          "settings": {
+            "expression": "neutral",
+            "blink": true,
+            "blinkRate": 12,
+            "blinkAmount": 0.9,
+            "talk": false,
+            "talkIntensity": 0.55,
+            "talkSpeed": 1,
+            "gazeX": 0.2,
+            "gazeY": -0.1,
+            "eyeWander": false,
+            "saccade": false,
+            "breathe": true,
+            "breatheAmount": 0.35,
+            "headSway": 0.18,
+            "pulseAmount": 0,
+            "speechText": "",
+            "speechRate": 1,
+            "speechStart": 0,
+            "mouthPose": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "idea-2",
+      "title": "Gentle Wind",
+      "description": "Intimate and soft motion where the hair flows slightly while eyes gently wander.",
+      "commands": [],
+      "characters": [
+        {
+          "characterId": "character-1",
+          "characterName": "Beards",
+          "settings": {
+            "expression": "neutral",
+            "blink": true,
+            "blinkRate": 12,
+            "blinkAmount": 0.9,
+            "talk": false,
+            "talkIntensity": 0.55,
+            "talkSpeed": 1,
+            "gazeX": -0.2,
+            "gazeY": 0.1,
+            "eyeWander": true,
+            "saccade": true,
+            "breathe": true,
+            "breatheAmount": 0.35,
+            "headSway": 0.75,
+            "pulseAmount": 0,
+            "speechText": "",
+            "speechRate": 1,
+            "speechStart": 0,
+            "mouthPose": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "idea-3",
+      "title": "Subtle Pulse",
+      "description": "A magical feel achieved by pulsing the eyes and beard while hands float gently.",
+      "commands": [],
+      "characters": [
+        {
+          "characterId": "character-1",
+          "characterName": "Beards",
+          "settings": {
+            "expression": "surprised",
+            "blink": true,
+            "blinkRate": 12,
+            "blinkAmount": 0.9,
+            "talk": false,
+            "talkIntensity": 0.55,
+            "talkSpeed": 1,
+            "gazeX": 0.5,
+            "gazeY": -0.3,
+            "eyeWander": false,
+            "saccade": false,
+            "breathe": true,
+            "breatheAmount": 0.32,
+            "headSway": 0.25,
+            "pulseAmount": 0.72,
+            "speechText": "",
+            "speechRate": 1,
+            "speechStart": 0,
+            "mouthPose": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "idea-4",
+      "title": "Deep Idle Focus",
+      "description": "A heroic stillness where the character maintains a neutral gaze with minimal breathing.",
+      "commands": [],
+      "characters": [
+        {
+          "characterId": "character-1",
+          "characterName": "Beards",
+          "settings": {
+            "expression": "neutral",
+            "blink": false,
+            "blinkRate": 12,
+            "blinkAmount": 0.9,
+            "talk": false,
+            "talkIntensity": 0.55,
+            "talkSpeed": 1,
+            "gazeX": 0.2,
+            "gazeY": -0.5,
+            "eyeWander": false,
+            "saccade": false,
+            "breathe": true,
+            "breatheAmount": 0.16,
+            "headSway": 0.12,
+            "pulseAmount": 0,
+            "speechText": "",
+            "speechRate": 1,
+            "speechStart": 0,
+            "mouthPose": ""
+          }
+        }
+      ]
+    }
+  ]
+}
