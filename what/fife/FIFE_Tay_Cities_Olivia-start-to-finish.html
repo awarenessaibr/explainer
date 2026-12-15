@@ -259,26 +259,6 @@ function beatDurMs(m,audioMs){
  if(TIMING.mode==='total')return Math.max(2000,Math.round(TIMING.totalSec*1000/M.length));
  return audioMs?Math.max(12000,audioMs+3000):Math.max(12000,sayDur(m[7])+3500)}
 function saveTiming(){try{localStorage.setItem('fife.timing',JSON.stringify(TIMING))}catch(_){}}
-function paintTiming(){
- document.querySelectorAll('.cfg-modes button').forEach(b=>b.classList.toggle('on',b.dataset.tm===TIMING.mode));
- $('#cfg-f-beat').classList.toggle('off',TIMING.mode!=='beat');
- $('#cfg-f-total').classList.toggle('off',TIMING.mode!=='total');
- cfgBeatR.value=Math.min(60,Math.max(4,TIMING.beatSec));cfgBeatN.value=TIMING.beatSec;
- cfgTotR.value=Math.min(600,Math.max(45,TIMING.totalSec));cfgTotN.value=TIMING.totalSec;
- const aDur=G.aud&&isFinite(G.aud.duration)?G.aud.duration*1000:0;
- const curMs=beatDurMs(M[cur],aDur);
- const totSec=TIMING.mode==='auto'?M.reduce((s,m)=>s+Math.max(12000,sayDur(m[7])+3500),0)/1000:(TIMING.mode==='beat'?TIMING.beatSec*M.length:TIMING.totalSec);
- cfgInfo.innerHTML=`<div>Mode: <strong>${TIMING.mode==='auto'?'Auto (text & voice)':TIMING.mode==='beat'?'Fixed per beat':'Target total length'}</strong></div><div>Current beat: <strong>${(curMs/1000).toFixed(1)}s</strong></div><div>Total story (${M.length} beats): <strong>${fmtSec(totSec)}</strong></div>`}
-function applyTiming(){saveTiming();paintTiming();if(play){const aDur=G.aud&&isFinite(G.aud.duration)?G.aud.duration*1000:0;schedule(beatDurMs(M[cur],aDur))}}
-function setCfgOpen(open){document.body.classList.toggle('cfg-open',open);cfgBtn.setAttribute('aria-expanded',String(open));if(open)paintTiming()}
-cfgBtn.onclick=()=>setCfgOpen(!document.body.classList.contains('cfg-open'));
-cfgBg.onclick=()=>setCfgOpen(false);cfgX.onclick=()=>setCfgOpen(false);
-document.querySelectorAll('.cfg-modes button').forEach(b=>{b.onclick=()=>{TIMING.mode=b.dataset.tm;applyTiming()}});
-cfgBeatR.oninput=()=>{TIMING.beatSec=+cfgBeatR.value;applyTiming()};
-cfgBeatN.onchange=()=>{TIMING.beatSec=Math.max(4,Math.min(120,+cfgBeatN.value||12));applyTiming()};
-cfgTotR.oninput=()=>{TIMING.totalSec=+cfgTotR.value;applyTiming()};
-cfgTotN.onchange=()=>{TIMING.totalSec=Math.max(30,Math.min(1800,+cfgTotN.value||180));applyTiming()};
-$('#cfg-rst').onclick=()=>{TIMING.mode='auto';TIMING.beatSec=12;TIMING.totalSec=180;applyTiming()};
 
 /* plain words, Beards' line, expression, suggested questions (aligned to M) */
 const XD=[

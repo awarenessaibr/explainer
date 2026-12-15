@@ -6,15 +6,23 @@
   "pages": {
     "what/atlas/atlas-explainer-start-to-finish.html": {
       "character": "beards",
-      "updated": "2026-12-15T10:26:32+00:00"
+      "updated": "2026-12-15T12:53:04+00:00"
     },
-    "what/fife/FIFE × Tay Cities × Olivia, start to finish.html": {
+    "what/fife/FIFE_Tay_Cities_Olivia-start-to-finish.html": {
       "character": "beards",
-      "updated": "2026-12-15T11:56:14+00:00"
+      "updated": "2026-12-15T12:48:49+00:00"
     },
-    "what/fife/Scottish Growth Labs × Olivia, start to finish.html": {
+    "what/fife/Scottish_Growth_Labs_Olivia.html": {
       "character": "beards",
-      "updated": "2026-12-15T11:56:20+00:00"
+      "updated": "2026-12-15T12:29:42+00:00"
+    },
+    "what/olivia/Listening explainer, start to finish.html": {
+      "character": "beards",
+      "updated": "2026-12-15T12:51:37+00:00"
+    },
+    "what/olivia/Shaders explainer, start to finish.html": {
+      "character": "beards",
+      "updated": "2026-12-15T12:52:13+00:00"
     }
   }
 }
