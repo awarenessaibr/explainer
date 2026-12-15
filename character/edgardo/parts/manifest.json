@@ -549,7 +549,7 @@
       "role": "character-part"
     },
     {
-      "file": "pupil-left.png",
+      "file": "pupil-right.png",
       "part": "pupils",
       "group": "pupil-right",
       "variant": "center",
@@ -567,7 +567,7 @@
       "role": "character-part"
     },
     {
-      "file": "eye-highlight-left.png",
+      "file": "eye-highlight-right.png",
       "part": "highlights",
       "group": "highlight-right",
       "variant": "lit",

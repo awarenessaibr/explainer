@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Scottish Growth Labs × Olivia, start to finish</title>
+<meta name="claude:search" content="An animated, step-by-step explainer of how the Olivia AI operating environment could work with Scottish Growth Labs, the Dundee business accelerator at The Flour Mill, and the Tay Cities Regional Skills Action Plan. Nine beats covering fit, benefits, shared principles, potential, a pilot idea and discussion questions. Looks like an interactive partnership walkthrough.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f3ec;--fg:#1d1b18;--mut:#6b655b;--card:#fffdf8;--line:#ddd5c6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1116;--fg:#ecebe6;--mut:#99a0a8;--card:#161a21;--line:#29303a}}
+:root[data-theme=dark]{--bg:#0e1116;--fg:#ecebe6;--mut:#99a0a8;--card:#161a21;--line:#29303a}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;height:100%;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;display:grid;grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden}
+header{display:flex;align-items:center;gap:16px;padding:8px 16px 4px}.brand{font-weight:800;letter-spacing:.12em;font-size:15px;white-space:nowrap}.brand span{font-weight:500;letter-spacing:0;color:var(--mut);margin-left:8px}
+#rail{flex:1;min-width:0;display:flex;gap:6px;overflow-x:auto;padding:4px 28px 4px 0;scrollbar-width:none}
+#rail button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:99px;padding:5px 11px;font:600 12px system-ui;cursor:pointer;transition:.25s}
+#rail button.on{background:var(--c);border-color:var(--c);color:#fff}#rail button.done{color:var(--fg);border-color:var(--c)}
+@media(max-width:760px){header{flex-direction:column;align-items:stretch;gap:2px}}
+main{position:relative;min-height:0}
+.stage{position:absolute;inset:0 8px 8px;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:22px 22px;overflow:hidden}
+#pf{position:relative;flex:1;min-height:0}
+#sv{position:absolute;left:14px;top:10px;width:calc(100% - 28px);height:calc(100% - 14px);display:block;overflow:visible}
+#cap{flex:none;max-height:44%;overflow:auto;border-top:1px solid var(--line);background:color-mix(in srgb,var(--bg) 60%,var(--card));padding:14px 22px 16px}#cap.off{display:none}
+#tx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,.95fr);gap:10px 32px;align-items:start;max-width:1800px;margin:auto}
+@media(max-width:900px){#tx{grid-template-columns:1fr}#cap{max-height:40%}}
+.t{font:600 13px system-ui;fill:var(--fg)}.s{font:11px system-ui;fill:var(--mut)}.big{font:800 36px system-ui}
+#tx .k{display:inline-block;font:700 11px system-ui;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--c);padding:3px 10px;border-radius:99px}
+#tx h2{font-size:clamp(20px,2.3vw,32px);line-height:1.15;margin:10px 0 0;letter-spacing:-.01em}#tx p{color:var(--mut);margin:0 0 10px;font-size:15px}
+.pw{border:1px dashed var(--c);border-radius:10px;padding:8px 12px;font-size:14px}.pw b{display:block;font:700 11px system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--c);margin-bottom:2px}
+#tx ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}#tx li{border-left:3px solid var(--c);background:color-mix(in srgb,var(--c) 8%,transparent);border-radius:0 10px 10px 0;padding:6px 12px;font-size:14px;animation:in .5s both}
+#tx>*{animation:in .5s both}#tx>:nth-child(2){animation-delay:.12s}#tx>:nth-child(3){animation-delay:.24s}
+footer{background:color-mix(in srgb,var(--bg) 88%,transparent);border-top:1px solid var(--line);padding:8px 16px;display:flex;gap:10px;align-items:center;justify-content:center}
+footer button{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:12px;padding:8px 16px;font:600 14px system-ui;cursor:pointer}footer #pl{background:var(--c);border-color:var(--c);color:#fff;min-width:130px}
+#bar{flex:1;max-width:380px;min-width:60px;height:5px;background:var(--line);border-radius:9px;overflow:hidden}#bar i{display:block;height:100%;width:0;background:var(--c)}#bar i.go{animation:bar var(--dur,14s) linear forwards}#ct{font:600 12px system-ui;color:var(--mut);min-width:44px}
+@keyframes bar{to{width:100%}}@keyframes in{from{opacity:0;transform:translateY(8px)}}@keyframes dash{to{stroke-dashoffset:-22}}@keyframes gr{from{transform:scaleY(0)}}
+.a{animation:in .55s ease both;animation-delay:var(--d,0s)}.fl{stroke-dasharray:6 5;animation:in .55s ease both,dash .9s linear infinite;animation-delay:var(--d,0s),0s}
+.gr{transform-box:fill-box;transform-origin:bottom;animation:gr .8s ease both;animation-delay:var(--d,0s)}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;animation-iteration-count:1!important}}
+
+:root{--aw:clamp(96px,7vw,134px);--pop:color-mix(in srgb,var(--card) 88%,var(--fg) 12%)}
+#gd{position:absolute;left:0;top:0;z-index:20;width:var(--aw);transition:transform 1.15s cubic-bezier(.45,.05,.25,1);will-change:transform}
+#gd.drag{transition:none}#gd.inst{transition:none}
+#bw{position:relative}#gd.walk #bw{animation:hop .29s ease-in-out 4}
+@keyframes hop{50%{transform:translateY(-9px) rotate(-1.5deg)}}
+#av{position:relative;width:100%;aspect-ratio:348/546;transform-origin:50% 100%;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;outline-offset:4px;border-radius:12px}#gd.drag #av{cursor:grabbing}#av:focus-visible{outline:2px solid var(--c)}
+#av .g{position:absolute;inset:0}#av .rl{position:absolute;pointer-events:none;user-select:none}#av img.fb{width:100%;height:100%;object-fit:contain;position:absolute;inset:0;pointer-events:none}
+#tip{position:absolute;left:50%;bottom:calc(100% + 6px);transform:translateX(calc(-50% + var(--dx,0px)));white-space:nowrap;background:var(--fg);color:var(--bg);font:600 12px system-ui;padding:5px 10px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .18s .25s}
+#gd.tipdn #tip{bottom:auto;top:calc(100% + 6px)}
+#gd:hover:not(.drag):not(.talk) #tip,#av:focus-visible~#tip{opacity:1}
+#bub{position:absolute;left:50%;bottom:calc(100% + 14px);width:max-content;min-width:160px;max-width:min(380px,calc(100vw - 48px));transform:translateX(calc(-50% + var(--dx,0px)));background:var(--pop);border:1.5px solid var(--c);border-radius:16px;padding:12px 15px;font-size:15px;line-height:1.45;box-shadow:0 14px 36px rgba(0,0,0,.34);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+#bub.on{opacity:1;visibility:visible}#bub.ask{max-width:min(430px,calc(100vw - 48px));width:min(430px,calc(100vw - 48px))}
+#bub:after{content:"";position:absolute;left:calc(50% - var(--dx,0px));bottom:-8px;width:13px;height:13px;background:var(--pop);border-right:1.5px solid var(--c);border-bottom:1.5px solid var(--c);transform:translateX(-50%) rotate(45deg)}
+#gd.side-r #bub,#gd.side-l #bub{bottom:auto;top:0;transform:translateY(var(--dy,0px))}
+#gd.side-r #bub{left:calc(100% + 16px)}#gd.side-l #bub{left:auto;right:calc(100% + 16px)}
+#gd.side-r #bub:after,#gd.side-l #bub:after{bottom:auto;top:min(calc(50px - var(--dy,0px)),calc(100% - 24px));border:0;transform:rotate(45deg)}
+#gd.side-r #bub:after{left:-7px;border-left:1.5px solid var(--c);border-bottom:1.5px solid var(--c)}
+#gd.side-l #bub:after{left:auto;right:-7px;border-right:1.5px solid var(--c);border-top:1.5px solid var(--c)}
+#bt{cursor:pointer}#bt .gh{visibility:hidden}
+#bq{display:none;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}#bub.ask #bq{display:block}
+#qc{display:flex;flex-wrap:wrap;gap:6px;max-height:176px;overflow:auto}#qc button{border:1px solid var(--c);background:transparent;color:var(--fg);border-radius:99px;padding:5px 11px;font:600 12.5px system-ui;cursor:pointer}#qc button:hover{background:var(--c);color:#fff}#qc .ct{background:var(--c);color:#fff}
+#qf{display:flex;gap:6px;margin-top:10px}#qf input{flex:1;min-width:0;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:10px;padding:8px 11px;font:14px system-ui}#qf button{border:0;background:var(--c);color:#fff;border-radius:10px;padding:0 14px;font:700 13px system-ui;cursor:pointer}
+#qm{display:flex;justify-content:space-between;margin-top:8px}#qm button{border:0;background:none;color:var(--mut);font:600 12px system-ui;cursor:pointer;padding:2px 0}#qm button:hover{color:var(--fg)}
+@media(prefers-reduced-motion:reduce){#gd{transition:none}#gd.walk #bw{animation:none}}
+.pw{border:1px dashed var(--c);border-radius:12px;padding:9px 12px;margin:0 0 12px;font-size:14px;background:color-mix(in srgb,var(--c) 7%,transparent)}.pw b{display:block;font:700 11px system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--c);margin-bottom:2px}
+@keyframes sp{to{transform:rotate(360deg)}}.spin{transform-box:fill-box;transform-origin:center;animation:sp 14s linear infinite}
+#cfg-zone{position:fixed;top:0;right:0;z-index:60;width:44px;height:44px;display:flex;align-items:flex-start;justify-content:flex-end;padding:8px}
+#cfg-btn{width:24px;height:24px;border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:99px;display:grid;place-items:center;cursor:pointer;padding:0;opacity:0;transform:scale(.92);transition:opacity .2s ease,transform .25s ease,color .2s ease,border-color .2s ease}
+#cfg-zone:hover #cfg-btn,#cfg-btn:focus-visible,body.cfg-open #cfg-btn{opacity:1;transform:scale(1)}
+#cfg-btn:hover{color:var(--fg);border-color:var(--c)}#cfg-btn svg{width:13px;height:13px;display:block;transition:transform .3s ease}#cfg-btn:hover svg{transform:rotate(45deg)}
+#cfg-bg{position:fixed;inset:0;z-index:65;background:rgba(0,0,0,.22);opacity:0;visibility:hidden;transition:opacity .22s,visibility .22s}
+body.cfg-open #cfg-bg{opacity:1;visibility:visible}
+#cfg-side{position:fixed;top:0;right:0;bottom:0;z-index:70;width:min(320px,90vw);background:var(--card);border-left:1px solid var(--line);box-shadow:-12px 0 36px rgba(0,0,0,.22);transform:translateX(100%);transition:transform .24s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;padding:18px;gap:14px;overflow:auto}
+body.cfg-open #cfg-side{transform:translateX(0)}
+.cfg-hd{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:10px}
+.cfg-hd h3{margin:0;font:700 15px system-ui}.cfg-x{border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;width:28px;height:28px;cursor:pointer;font:600 16px system-ui;line-height:1}
+.cfg-modes{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.cfg-modes button{border:1px solid var(--line);background:var(--bg);color:var(--mut);border-radius:10px;padding:7px 6px;font:600 12px system-ui;cursor:pointer;transition:.2s}
+.cfg-modes button.on{background:var(--c);border-color:var(--c);color:#fff}
+.cfg-field{display:grid;gap:6px;font:600 13px system-ui}.cfg-field.off{opacity:.45;pointer-events:none}
+.cfg-row{display:flex;align-items:center;gap:10px}.cfg-row input[type=range]{flex:1;accent-color:var(--c)}
+.cfg-num{width:70px;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;padding:5px 8px;font:600 13px system-ui;text-align:right}
+.cfg-info{background:color-mix(in srgb,var(--bg) 70%,var(--card));border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:13px/1.45 system-ui;color:var(--mut);display:grid;gap:4px}
+.cfg-info strong{color:var(--fg)}
+.cfg-foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding-top:10px;border-top:1px solid var(--line)}
+.cfg-rst{border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:10px;padding:7px 12px;font:600 12.5px system-ui;cursor:pointer}
+</style></head><body>
+<div id="cfg-zone"><button id="cfg-btn" aria-label="Narration timing settings" aria-expanded="false" aria-controls="cfg-side" title="Narration timing"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82-.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></div>
+<div id="cfg-bg"></div>
+<aside id="cfg-side" aria-label="Narration timing settings">
+<div class="cfg-hd"><h3>Narration timing</h3><button id="cfg-x" class="cfg-x" aria-label="Close settings">×</button></div>
+<p style="margin:0;font-size:13px;color:var(--mut)">Define how long the story narration runs during playback.</p>
+<div class="cfg-modes" role="group" aria-label="Timing mode">
+<button data-tm="auto" class="on">Auto</button><button data-tm="beat">Per beat</button><button data-tm="total">Total story</button>
+</div>
+<label class="cfg-field" id="cfg-f-beat"><span>Seconds per beat</span><div class="cfg-row"><input id="cfg-beat-r" type="range" min="4" max="60" step="1"><input id="cfg-beat-n" class="cfg-num" type="number" min="4" max="120" step="1"></div></label>
+<label class="cfg-field" id="cfg-f-total"><span>Total narration length (seconds)</span><div class="cfg-row"><input id="cfg-tot-r" type="range" min="45" max="600" step="5"><input id="cfg-tot-n" class="cfg-num" type="number" min="30" max="1800" step="5"></div></label>
+<div class="cfg-info" id="cfg-info"></div>
+<div class="cfg-foot"><button id="cfg-rst" class="cfg-rst">Reset to Auto</button><span style="font-size:12px;color:var(--mut)">Saved locally</span></div>
+</aside>
+<header><div class="brand">SGL × OLIVIA<span>how it connects, start to finish</span></div><nav id="rail"></nav></header>
+<main><section class="stage"><div id="pf"><svg id="sv" viewBox="0 0 800 420" role="img" aria-label="Animated diagram"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs><g id="st"></g></svg>
+<div id="gd"><div id="bw"><div id="av" role="button" tabindex="0" aria-haspopup="true" aria-label="Beards, your guide. Press Enter to ask a question."></div></div>
+<div id="tip">Right-click to ask me · drag to move me</div>
+<div id="bub" role="status" aria-live="polite"><div id="bt" title="Click to skip the typing"><span id="ty"></span><span class="gh" id="gh"></span></div>
+<div id="bq"><div id="qc"></div><div id="qf"><input id="qi" placeholder="Ask Beards about Scottish Growth Labs…" aria-label="Ask a question"><button id="qb">Ask</button></div><div id="qm"><button id="pin"></button><button id="qx">Close</button></div></div></div></div></div>
+<div id="cap"><div id="tx"></div></div></section></main>
+<footer><button id="pv" aria-label="Previous">←</button><button id="pl">▶ Play story</button><button id="nx" aria-label="Next">→</button><div id="bar"><i></i></div><span id="ct"></span><div class="rt"><button id="sd" aria-pressed="false" title="Turn Beards' voice on or off (M)">🔇 Sound off</button><button id="tg" aria-pressed="true" title="Show or hide the text (T)">Text</button></div></footer>
+<script>
+const C={v:'#ef6c00',a:'#2e7d32',b:'#1565c0',c:'#c2185b',d:'#7b1fa2',e:'#00695c',f:'#d99a06',g:'#7d8590'},$=s=>document.querySelector(s);
+const A=(dl,h)=>`<g class="a" style="--d:${dl}s">${h}</g>`,T=(x,y,s,c='t',an='middle')=>`<text x="${x}" y="${y}" class="${c}" text-anchor="${an}">${s}</text>`;
+const R=(x,y,w,h,c,o=.14,rx=10)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${c}" fill-opacity="${o}" stroke="${c}" stroke-width="1.5"/>`;
+const B=(x,y,w,h,c,l,s,dl)=>A(dl,R(x,y,w,h,c)+T(x+w/2,y+h/2+(s?-2:4),l)+(s?T(x+w/2,y+h/2+13,s,'s'):''));
+const Ar=(x1,y1,x2,y2,c,dl,w=2)=>`<line class="fl" style="--d:${dl}s" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${w}" marker-end="url(#ah)"/>`;
+const V=[
+()=>B(30,60,200,80,C.b,'Scottish Growth Labs','accelerator · Dundee',0)+B(30,170,200,80,C.d,'Olivia','AI operating environment',.3)+B(30,280,200,80,C.a,'Tay Cities plan','skills 2025–2029',.6)+[100,210,320].map((y,i)=>Ar(232,y,330,210,[C.b,C.d,C.a][i],.9+i*.2,1.8)).join('')+B(332,160,200,100,C.v,'📍 The Flour Mill','Commercial Street, Dundee',1.4)+Ar(534,210,590,210,C.v,1.9)+A(2.2,R(592,120,190,180,C.e,.08)+T(687,150,'Tomorrow’s question','t')+T(687,180,'Can plain-language tools','s')+T(687,196,'make weekly mentoring','s')+T(687,212,'stick between sessions,','s')+T(687,228,'and make each firm’s','s')+T(687,244,'progress visible?','s')),
+()=>[...Array(15)].map((_,i)=>A(.2+i*.1,`<circle cx="${70+i%5*50}" cy="${100+Math.floor(i/5)*50}" r="17" fill="${i<5?C.b:'none'}" fill-opacity=".85" stroke="${C.b}" stroke-width="2" ${i<5?'':'stroke-dasharray="4 3"'}/>`)).join('')+A(1.8,T(160,270,'5 signed up · seeking 10 more','t'))+[['Games studio',C.c],['Marketing firm',C.v],['Property company',C.a]].map((f,i)=>A(2+i*.3,R(30+i*115,290,108,34,f[1],.12,17)+T(84+i*115,312,f[0],'s'))).join('')+B(400,70,170,70,C.b,'Weekly 1:1','mentoring per firm',.8)+B(590,70,180,70,C.d,'Cohort community','share best practice',1.1)+Ar(485,142,485,190,C.b,1.5)+A(1.8,R(400,192,370,100,C.f,.08)+T(585,222,'Focus: the operational side','t')+T(585,244,'what is hampering growth in an','s')+T(585,260,'established firm with customers','s')+T(585,276,'and an existing customer base','s')),
+()=>[['Strategy',0],['Sales and marketing',1],['Finance',0],['Funding readiness',0],['Leadership and people',1],['Operations',1]].map((o,i)=>{const x=40+i%3*250,y=70+Math.floor(i/3)*110,h=o[1];return B(x,y,220,76,h?C.d:C.g,o[0],h?'Olivia can help here':'SGL expertise leads',.2+i*.3)}).join('')+A(2.4,T(400,316,'Six growth themes from SGL’s own description. Purple = where a custom tool can support','s')+T(400,338,'the mentoring: pipeline trackers, onboarding guides, routines.','s'))+A(3,T(400,372,'Olivia does not replace the mentor. It gives each lesson a tool that lasts.','t')),
+()=>[['Describe','in plain language',C.v],['Build','a working tool',C.b],['Use','in the daily job',C.a],['Evidence','visible capability',C.d]].map((s,i)=>B(30+i*190,80,160,76,s[2],s[0],s[1],.2+i*.5)+(i<3?Ar(192+i*190,118,218+i*190,118,C.g,.5+i*.5,1.6):'')).join('')+A(2.4,R(120,210,560,70,C.b,.08)+T(400,240,'Technology has always asked people to learn software.','t')+T(400,262,'Olivia asks software to learn people.','t'))+A(3.2,T(400,330,'Needs no coding, and each tool is built by the person who knows the work','s')+T(400,350,'The product is the person, more capable.','s')),
+()=>{const P=['Founder','Scott','Olivia','Cohort'],x=i=>100+i*200,M=[[0,1,'names this week’s bottleneck'],[1,0,'agrees a small first fix'],[0,2,'describes the routine in words'],[2,0,'tool built, tested in session'],[0,0,'uses it all week'],[0,3,'shares what worked']];return P.map((n,i)=>B(x(i)-60,20,120,34,[C.v,C.b,C.d,C.a][i],n,'',0)+`<line x1="${x(i)}" x2="${x(i)}" y1="56" y2="400" stroke="var(--line)" stroke-dasharray="3 4"/>`).join('')+M.map((q,i)=>{const y=90+i*52,a=x(q[0]),b=x(q[1]);return q[0]==q[1]?A(.6+i*.7,R(a-6,y-18,180,30,C.e,.12,15)+T(a+84,y+2,q[2],'s')):A(.6+i*.7,`<line x1="${a}" x2="${b+(b>a?-4:4)}" y1="${y}" y2="${y}" stroke="${C.b}" stroke-width="2" marker-end="url(#ah)"/>`+T((a+b)/2,y-7,q[2],'s'))}).join('')},
+()=>[['Scottish Growth Labs','Sharper mentoring sessions','Lessons turn into reusable tools','A visible record of firm progress',C.b],['Member firms','Fixes that last past the session','Less relying on one person’s memory','Staff gain digital confidence',C.d],['Dundee and Tay Cities','Practical AI skills in SMEs','Know-how stays in the region','Evidence for the skills plan',C.a]].map((c,i)=>A(.2+i*.6,R(30+i*255,40,235,300,c[4],.07)+T(147+i*255,72,c[0],'t')+[1,2,3].map(k=>R(44+i*255,92+(k-1)*80,207,64,c[4],.14,8)+`<foreignObject x="${50+i*255}" y="${96+(k-1)*80}" width="195" height="58"><div xmlns="http://www.w3.org/1999/xhtml" style="font:12.5px system-ui;color:var(--fg);display:flex;align-items:center;height:58px">${c[k]}</div></foreignObject>`).join(''))).join(''),
+()=>[['For entrepreneurs, by entrepreneurs','People at the centre: the person provides context and judgment'],['Collaboration at the heart','A shared tree: venues and firms share tools, not sensitive data'],['Practical help, accountability','Learning by building tools for real work problems'],['Second chances, capitalise on what you have','Surfacing skills and know-how people already hold']].map((p,i)=>A(.2+i*.6,R(30,50+i*80,330,56,C.b,.1)+T(46,84+i*80,p[0],'t','start'))+Ar(364,78+i*80,426,78+i*80,C.g,.5+i*.6,1.8)+A(.8+i*.6,R(430,50+i*80,340,56,C.d,.1)+T(446,84+i*80,p[1],'s','start'))).join('')+T(195,36,'Scottish Growth Labs','s')+T(600,36,'Olivia','s'),
+()=>[[5,'Now',C.b],[15,'Full first cohort',C.a]].map((b,i)=>`<rect class="gr" style="--d:${.3+i*.6}s" x="${60+i*130}" y="${330-b[0]*14}" width="100" height="${b[0]*14}" rx="6" fill="${b[2]}"/>`+A(.9+i*.6,T(110+i*130,320-b[0]*14,b[0]+' firms','t')+T(110+i*130,350,b[1],'s'))).join('')+A(1.6,`<rect x="320" y="120" width="100" height="210" rx="6" fill="none" stroke="${C.g}" stroke-dasharray="5 4"/>`+T(370,226,'more','s')+T(370,244,'cohorts','s')+T(370,350,'across Scotland','s'))+A(2,R(470,60,300,270,C.e,.07)+T(620,90,'Fit with the Tay Cities plan','t')+[['2B','Flexible, tailored provision'],['1A','Digital and AI skills'],['3A','Participation, employability'],['1C','Easier skills navigation']].map((o,i)=>T(490,126+i*38,o[0]+' · '+o[1],'s','start')).join('')+T(620,290,'Enabling fit. Firms here are games,','s')+T(620,308,'marketing and property, not hospitality.','s')),
+()=>[['1','Choose','2–3 firms from the cohort and one real bottleneck each',C.b],['2','Build','tools during the weekly sessions, with the founders',C.d],['3','Use','for a few weeks in daily work',C.a],['4','Review','what changed, what to keep, what to share',C.v]].map((s,i)=>B(30+i*190,60,170,70,s[3],s[0]+' · '+s[1],'',.2+i*.5)+A(.4+i*.5,`<foreignObject x="${34+i*190}" y="136" width="162" height="60"><div xmlns="http://www.w3.org/1999/xhtml" style="font:11.5px system-ui;color:var(--mut);text-align:center">${s[2]}</div></foreignObject>`)).join('')+A(2.4,T(400,226,'What to measure (illustrative)','t')+['Time to fix the bottleneck','Hours saved per week','Founder confidence'].map((m,i)=>R(90+i*220,240,190,44,C.e,.1)+T(185+i*220,267,m,'s')).join(''))+A(3.2,T(400,330,'A proposal to shape together tomorrow, not a finished plan','t')),
+()=>['What bottleneck do your firms mention most?','Which would you trial first: sales pipeline, onboarding, or routines?','How do you track a firm’s progress today?','What data must stay private within the cohort?'].map((q,i)=>A(.2+i*.6,R(30+i%2*385,60+Math.floor(i/2)*110,355,90,C.c,.08)+`<foreignObject x="${44+i%2*385}" y="${66+Math.floor(i/2)*110}" width="327" height="78"><div xmlns="http://www.w3.org/1999/xhtml" style="font:600 14px system-ui;color:var(--fg);display:flex;align-items:center;height:78px">${q}</div></foreignObject>`)).join('')+A(2.8,R(30,290,740,70,C.e,.1)+T(400,320,'Nothing here is agreed yet. Scott’s answers decide the first trial.','t')+T(400,342,'The right pilot is the smallest one that shows real change.','s'))
+];
+const M=[
+['Welcome','The big picture','Three threads, one city','Scottish Growth Labs launched in Dundee’s Flour Mill. Olivia is an AI operating environment that lets non-technical people build their own tools. The Tay Cities skills plan is the regional frame. This page shows how they could work together.',['SGL: accelerator for established SMEs','Olivia: software that learns people','Tay Cities: Angus, Dundee, Perth &amp; Kinross, North-East Fife'],C.b,'A Dundee mentoring programme, an AI tool-building platform, and a regional skills strategy that want the same outcome.'],
+['SGL today','Scottish Growth Labs','A cohort, a mentor, a community','Per the Courier (14 Dec 2026), five firms have joined and Scott is seeking ten more. Each firm gets weekly mentoring on the operational side of the business, and the firms learn from each other.',['Games studio, marketing firm, property company so far','Based at The Flour Mill, Commercial Street','Built “for entrepreneurs, by entrepreneurs”'],C.b,'Small, established firms get a mentor every week and a peer group to learn from.'],
+['The gap','Where growth sticks','Advice lasts a week, habits take longer','SGL covers strategy, sales, finance, funding, leadership and operations. Between sessions, a founder must turn advice into routines. A tool built around their own work can carry the lesson forward.',['Pipeline, pricing and referral routines','Onboarding and team handover','Mentor stays the expert; tools hold the habit'],C.d,'The mentor explains what to do. Olivia helps make it part of the working week.'],
+['Olivia','The engine','Describe it, build it, use it, show it','Founders describe a routine in plain language and Olivia helps produce a working tool. Because they build it themselves, they gain digital confidence and a record of what they can do.',['No coding required','Learning happens while solving a real problem','Tools can be shared across a group'],C.v,'If you can explain how you do something, you can end up with software that does it.'],
+['How it connects','One weekly loop','Fit Olivia inside the mentoring session','The founder names a bottleneck, Scott agrees a small fix, and the tool is built during the session. The founder uses it for a week, then shares what worked with the cohort.',['Same weekly rhythm SGL already runs','Fits the 1:1 and the community','Starts with one problem per firm'],C.e,'No new programme to run: Olivia sits inside the meetings that already happen.'],
+['Benefits','Who gains what','Three groups, three kinds of value','The mentor gets sharper sessions and visible progress. Firms get lasting fixes and more confident staff. Dundee gets practical AI skills inside real businesses. These are expected benefits, to be tested in a pilot.',['Benefits are hypotheses until measured','Tools stay with the firm','Regional skills evidence is a by-product'],C.a,'Everyone gets something concrete, and the pilot proves which parts are real.'],
+['Principles','Shared values','The two approaches rhyme','SGL and Olivia both start from the entrepreneur or worker, not from a curriculum. Both rely on collaboration, and both want people to build on what they already have.',['People first, not software first','Community over isolation','Practical over theoretical'],C.c,'They are built on the same idea: respect what people already know and help them use it.'],
+['Potential','Beyond one cohort','From five firms to a repeatable model','A full first cohort would be about 15 firms, matching the 10–15 SME pilot size proposed in the Tay Cities correlation. SGL’s LinkedIn page speaks of accelerators across Scotland. If it works in Dundee, it can repeat.',['Maps to 2B, 1A, 3A, 1C (enabling)','Hospitality focus differs from SGL’s mix','Evidence could support regional funding asks'],C.a,'Prove it with a small group, then reuse the recipe in the next cohort and place.'],
+['Pilot idea','Proposed first step','Small, measured, shared','Pick two or three firms and one real bottleneck each, build tools during weekly sessions, use them for a few weeks, then review. The measures and timings are illustrative and open to change.',['No cost to SGL’s existing structure assumed','Privacy rules agreed up front','Review shared back with the cohort'],C.v,'Try it on a few firms before anyone commits to anything bigger.'],
+['Your turn','Questions for Scott','Help us shape it','Four questions decide what the first trial looks like. Scott’s answers matter more than anything on these pages.',['Most common bottleneck?','First trial area?','Current progress tracking?'],C.c,'You know these firms best, so your answers set the direction.']
+];
+let cur=0,play=false,tm;const rail=$('#rail');
+rail.innerHTML=M.map((m,i)=>`<button style="--c:${m[5]}" data-i="${i}">${m[0]}</button>`).join('');
+function show(i){cur=(i+M.length)%M.length;const m=M[cur];document.documentElement.style.setProperty('--c',m[5]);$('#st').innerHTML=V[cur]();
+$('#tx').innerHTML=`<div><span class="k">${m[1]}</span><h2>${m[2]}</h2></div><div><p>${m[3]}</p><div class="pw"><b>In plain words</b>${m[6]}</div></div><ul>${m[4].map((f,j)=>`<li style="animation-delay:${.4+j*.2}s">${f}</li>`).join('')}</ul>`;
+[...rail.children].forEach((b,j)=>{b.className=j==cur?'on':j<cur?'done':'';b.style.setProperty('--c',M[j][5])});rail.children[cur].scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});
+$('#ct').textContent=(cur+1)+' / '+M.length;try{history.replaceState(null,'','#b'+(cur+1))}catch(e){}schedule(16000)}
+function schedule(D){const b=$('#bar i');b.className='';void b.offsetWidth;clearTimeout(tm);if(play){b.style.setProperty('--dur',D+'ms');b.className='go';tm=setTimeout(()=>cur<M.length-1?show(cur+1):stop(),D)}}
+function stop(){play=false;$('#pl').textContent='▶ Play story';$('#bar i').className='';clearTimeout(tm)}
+$('#pl').onclick=()=>{if(play)return stop();play=true;$('#pl').textContent='❚❚ Pause';show(cur===M.length-1?0:cur)};
+$('#nx').onclick=()=>show(cur+1);$('#pv').onclick=()=>show(cur-1);rail.onclick=e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)};
+addEventListener('keydown',e=>{if(e.key=='ArrowRight')show(cur+1);else if(e.key=='ArrowLeft')show(cur-1);else if(e.key==' '){e.preventDefault();$('#pl').click()}});
+/* ===== Beards rig (cut-out layers from beards/assets, driven like composition.json rig v3) ===== */
+const RIG=[["face-base.png",0,0,100,100,1,"face","face","base",1],["shirt.png",1.44,55.13,97.7,37.55,6,"body","shirt","main",1],["beard.png",16.67,35.16,65.8,60.99,8,"beard","beard","main",1],["hand-left.png",0.29,76.56,18.39,10.99,10,"hands","hand-left","open",1],["hand-right.png",81.03,77.11,18.97,11.17,12,"hands","hand-right","open",1],["hair-front.png",8.62,0.18,86.21,62.45,14,"head","hair-front","front",1],["hair-back.png",7.76,0.37,87.36,95.6,16,"head","hair-back","back",1],["ear-left.png",9.2,27.47,14.37,18.32,17,"ears","ear-left","base",1],["ear-right.png",77.59,27.47,17.24,20.15,17,"ears","ear-right","base",1],["mouth-rest.png",36.78,47.25,24.71,8.42,19,"mouth","mouth","rest",1],["mouth-a.png",36.78,47.25,24.71,8.42,19.01,"mouth","mouth","a",0],["mouth-e.png",36.78,47.25,24.71,8.42,19.02,"mouth","mouth","e",0],["mouth-i.png",36.78,47.25,24.71,8.42,19.03,"mouth","mouth","i",0],["mouth-o.png",36.78,47.25,24.71,8.42,19.04,"mouth","mouth","o",0],["mouth-u.png",36.78,47.25,24.71,8.42,19.05,"mouth","mouth","u",0],["mouth-mbp.png",36.78,47.25,24.71,8.42,19.06,"mouth","mouth","mbp",0],["mouth-fv.png",36.78,47.25,24.71,8.42,19.07,"mouth","mouth","fv",0],["mouth-l.png",36.78,47.25,24.71,8.42,19.08,"mouth","mouth","l",0],["mouth-wq.png",36.78,47.25,24.71,8.42,19.09,"mouth","mouth","wq",0],["mouth-smile.png",36.78,47.25,24.71,8.42,19.1,"mouth","mouth","smile",0],["mouth-frown.png",36.78,47.25,24.71,8.42,19.11,"mouth","mouth","frown",0],["mouth-open.png",36.78,47.25,24.71,8.42,19.12,"mouth","mouth","open",0],["mustache-upper.png",29.02,44.32,38.79,12.27,20,"mustache","mustache","upper",1],["eye-white-left.png",26.44,26.56,22.99,15.2,21,"eyes","eye-left","open",1],["pupil-left.png",30.46,32.97,4.31,2.75,22,"pupils","pupil-left","center",1],["eye-white-right.png",48.28,26.74,22.7,15.38,23,"eyes","eye-right","open",1],["pupil-right.png",51.44,33.15,4.31,2.75,24,"pupils","pupil-right","center",1],["eye-highlight-left.png",30.46,32.97,4.31,2.75,25,"highlights","highlight-left","lit",1],["eye-highlight-right.png",51.44,33.15,4.31,2.75,26,"highlights","highlight-right","lit",1],["eyelid-half-left.png",26.44,26.56,22.99,15.2,28,"eyelids","eyelid-left","half",0],["eyelid-closed-left.png",26.44,26.56,22.99,15.2,28,"eyelids","eyelid-left","closed",0],["eyelid-half-right.png",48.28,26.74,22.7,15.38,28,"eyelids","eyelid-right","half",0],["eyelid-closed-right.png",48.28,26.74,22.7,15.38,28,"eyelids","eyelid-right","closed",0],["brow-left-neutral.png",25.57,22.53,21.26,5.86,30,"brows","brow-left","neutral",1],["brow-right-neutral.png",50.86,22.89,21.26,5.86,30,"brows","brow-right","neutral",1],["brow-left-raised.png",25.57,22.53,21.26,5.86,31,"brows","brow-left","raised",0],["brow-right-raised.png",50.86,22.89,21.26,5.86,31,"brows","brow-right","raised",0],["brow-left-furrowed.png",25.57,22.53,21.26,5.86,32,"brows","brow-left","furrowed",0],["brow-right-furrowed.png",50.86,22.89,21.26,5.86,32,"brows","brow-right","furrowed",0],["brow-left-sad.png",25.57,22.53,21.26,5.86,33,"brows","brow-left","sad",0],["brow-right-sad.png",50.86,22.89,21.26,5.86,33,"brows","brow-right","sad",0]],BASE='beards/',av=$('#av'),bub=$('#bub'),G={on:0,expr:'neutral',gx:-.6,gy:-.15,tg:[-.6,-.15],ns:0,nb:2,bl:0,spk:0,vis:'rest',ms:{},br:{},lid:{half:[],closed:[]},pu:[],iv:0,aud:null,blocked:0,sid:0};
+const VM={m:'mbp',b:'mbp',p:'mbp',f:'fv',v:'fv',l:'l',t:'l',d:'l',n:'l',w:'wq',q:'wq',s:'i',z:'i',c:'e',k:'e',g:'e',h:'e',r:'e',y:'e',j:'e',x:'e'};
+/* ===== voice: optional recorded/TTS clips ===== */
+const SND={dir:BASE+'audio/',exts:['mp3','wav'],on:false},clips={};
+try{SND.on=localStorage.getItem('sgl.sound')==='1'}catch(_){}
+const SYS={'system/ask-prompt':'Do you have a question? Pick one below, or type your own.','system/not-found':"I don't have a prepared answer for that yet. Try one of these. A smarter, AI-powered me is on the roadmap!",'system/thinking':'Let me think…'};
+const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const beatKey=i=>'beats/'+String(i+1).padStart(2,'0')+'-'+slug(M[i][0]);
+function audioLines(){return[...M.map((m,i)=>({key:beatKey(i),text:m[7]}))]}
+function loadClip(key){return clips[key]||(clips[key]=new Promise(res=>{let i=0,tm;const fin=a=>{clearTimeout(tm);res(a)};tm=setTimeout(()=>fin(null),5000);
+ const next=()=>{if(i>=SND.exts.length)return fin(null);const a=new Audio();a.preload='auto';a.addEventListener('loadedmetadata',()=>isFinite(a.duration)&&a.duration>0?fin(a):next(),{once:true});a.addEventListener('error',next,{once:true});a.src=SND.dir+key+'.'+SND.exts[i++];a.load()};next()}))}
+function stopAudio(){if(G.aud){try{G.aud.pause();G.aud.currentTime=0}catch(_){}G.aud=null}}
+function paintSound(){sd.textContent=SND.on?'🔊 Sound on':'🔇 Sound off';sd.setAttribute('aria-pressed',String(SND.on))}
+function setSound(on){SND.on=on;try{localStorage.setItem('sgl.sound',on?'1':'0')}catch(_){}paintSound();
+ if(!on){stopAudio();if(G.skip)G.skip()}
+ else{loadClip(beatKey(cur));if(G.last)say(G.last[0],G.last[1],null,G.last[2],G.last[3])}}
+function buildRig(){const mk=c=>{const d=document.createElement('div');d.className='g';d.style.zIndex=c;av.appendChild(d);return d},bd=mk(1),hd=mk(2),hn=mk(3);G.hd=hd;G.bd=bd;
+ RIG.forEach(r=>{const im=new Image();im.src=BASE+'assets/'+r[0];im.className='rl';im.alt='';im.draggable=false;const s=im.style;s.left=r[1]+'%';s.top=r[2]+'%';s.width=r[3]+'%';s.height=r[4]+'%';s.zIndex=Math.round(r[5]*100);s.opacity=r[9];
+  (r[6]=='body'?bd:r[6]=='hands'?hn:hd).appendChild(im);const g=r[7],v=r[8];
+  if(g=='mouth')G.ms[v]=im;else if(g.startsWith('brow'))(G.br[v]=G.br[v]||[]).push(im);else if(g.startsWith('eyelid'))G.lid[v].push(im);else if(g.startsWith('pupil')||g.startsWith('highlight'))G.pu.push(im)});
+ hd.style.transformOrigin='50% 62%';bd.style.transformOrigin='50% 100%';G.on=1;setExpr('neutral')}
+function buildFallback(){av.innerHTML='<img class="fb" src="'+BASE+'reference.png" alt="Beards">'}
+const probe=new Image();probe.onload=buildRig;probe.onerror=buildFallback;probe.src=BASE+'assets/face-base.png';
+function setOp(o,v){for(const k in o)(Array.isArray(o[k])?o[k]:[o[k]]).forEach(i=>i.style.opacity=k==v?1:0)}
+function restV(){return EXM[G.expr]||'rest'}
+function setV(v){if(G.on&&v!==G.vis){G.vis=v;setOp(G.ms,v)}}
+function setExpr(e){G.expr=e;if(!G.on)return;setOp(G.br,EXB[e]||'neutral');G.by=e=='think'?-.5:-.15;G.bx=e=='think'?-.2:-.6;if(!G.spk)setV(restV())}
+function tick(ms){const t=ms/1000;requestAnimationFrame(tick);const W=av.clientWidth,s=G.spk;
+ if(!G.on){av.style.transform=`translateY(${Math.sin(t*1.6)*-2}px) scale(${1+(s?Math.abs(Math.sin(t*9))*.015:0)})`;return}
+ if(t>G.ns){G.ns=t+.5+Math.random()*1.6;G.tg=[G.bx+(Math.random()-.5)*.5,G.by+(Math.random()-.5)*.3]}
+ G.gx+=(G.tg[0]-G.gx)*.12;G.gy+=(G.tg[1]-G.gy)*.12;const pt=`translate(${(G.gx*W*.02).toFixed(1)}px,${(G.gy*W*.011).toFixed(1)}px)`;G.pu.forEach(i=>i.style.transform=pt);
+ G.hd.style.transform=`translateY(${(Math.sin(t*1.5)*W*.004).toFixed(1)}px) rotate(${(Math.sin(t*.7)*1.1+s*Math.sin(t*5.3)*.6).toFixed(2)}deg)`;G.bd.style.transform=`scaleY(${(1+.012*Math.sin(t*1.5)).toFixed(4)})`;
+ if(t>G.nb&&!G.bl){G.bl=t;G.nb=t+2.5+Math.random()*3.5}
+ if(G.bl){const d=t-G.bl,k=d<.07||(d>=.14&&d<.2)?'half':d<.14?'closed':null;if(!k)G.bl=0;setOp(G.lid,k||'-')}}
+requestAnimationFrame(tick);
+/* ===== Beards: free-roaming guide ===== */
+const gd=$('#gd'),pf=$('#pf'),svg=$('#sv'),tyEl=$('#ty'),ghEl=$('#gh'),tip=$('#tip'),pinBtn=$('#pin'),capEl=$('#cap'),tg=$('#tg'),sd=$('#sd');
+let gl=0,gt=0,askOpen=false,pinned=false,fr=[.9,1];
+const POS=[[-75,430],[880,330],[120,430],[880,420],[-75,350],[880,400],[-75,430],[880,320],[-75,400]];
+function box(){return{pw:pf.clientWidth,ph:pf.clientHeight,gw:gd.offsetWidth,gH:gd.offsetHeight}}
+function clampPos(l,t){const b=box();return[Math.max(6,Math.min(b.pw-b.gw-6,l)),Math.max(6,Math.min(b.ph-b.gH-6,t))]}
+function setPos(l,t){gl=l;gt=t;gd.style.transform=`translate(${l.toFixed(1)}px,${t.toFixed(1)}px)`}
+function target(){const b=box();let cx,fy;
+ if(pinned){cx=fr[0]*b.pw;fy=fr[1]*b.ph}
+ else{const p=POS[cur]||POS[0],sr=svg.getBoundingClientRect(),pr=pf.getBoundingClientRect(),s=Math.min(sr.width/800,sr.height/420);
+  cx=sr.left-pr.left+(sr.width-800*s)/2+p[0]*s;fy=sr.top-pr.top+(sr.height-420*s)/2+p[1]*s}
+ return clampPos(cx-b.gw/2,fy-b.gH)}
+function roam(instant){const[l,t]=target(),far=Math.hypot(l-gl,t-gt)>30;
+ if(instant)gd.classList.add('inst');setPos(l,t);
+ if(instant){void gd.offsetWidth;gd.classList.remove('inst')}
+ else if(far){gd.classList.add('walk');clearTimeout(G.wt);G.wt=setTimeout(()=>gd.classList.remove('walk'),1200)}
+ placeBub()}
+function pin(on){pinned=on;if(on){const b=box();fr=[(gl+b.gw/2)/b.pw,(gt+b.gH)/b.ph]}else roam();pinBtn.textContent=pinned?'Let me roam again':'Stay here'}
+function placeBub(){const b=box();gd.classList.remove('side-l','side-r');bub.style.setProperty('--dx','0px');bub.style.setProperty('--dy','0px');
+ const bw=bub.offsetWidth,bh=bub.offsetHeight;
+ if(gt>=bh+24){const cx=gl+b.gw/2,l=cx-bw/2,r=cx+bw/2;let dx=0;if(l<8)dx=8-l;else if(r>b.pw-8)dx=b.pw-8-r;bub.style.setProperty('--dx',dx+'px')}
+ else{const roomR=b.pw-(gl+b.gw),side=(roomR>=bw+20||roomR>=gl)?'r':'l';gd.classList.add('side-'+side);let dy=0;if(gt+bh>b.ph-8)dy=b.ph-8-(gt+bh);if(gt+dy<8)dy=8-gt;bub.style.setProperty('--dy',dy+'px')}
+ gd.classList.toggle('tipdn',gt<40);const tw=tip.offsetWidth,c=gl+b.gw/2;let td=0;if(c-tw/2<6)td=6-(c-tw/2);else if(c+tw/2>b.pw-6)td=b.pw-6-(c+tw/2);tip.style.setProperty('--dx',td+'px')}
+/* ===== speech: the balloon types while the mouth follows the letters ===== */
+const SPD=46;function steps(x){const o=[];for(let i=0;i<x.length;i++){const c=x[i].toLowerCase();o.push([i+1,c==' '?'rest':/[aeiou]/.test(c)?c:VM[c]||'rest']);if(/[.!?]/.test(c))for(let k=0;k<7;k++)o.push([i+1,'rest']);else if(c==',')for(let k=0;k<3;k++)o.push([i+1,'rest'])}return o}
+function sayDur(x){return steps(x).length*SPD}
+function openBub(){gd.classList.add('talk');bub.classList.add('on')}
+function closeBub(){if(askOpen)return;bub.classList.remove('on');gd.classList.remove('talk')}
+function hold(x,ms){clearTimeout(G.ht);if(askOpen)return;G.ht=setTimeout(closeBub,ms||Math.max(3200,x.length*38))}
+function say(x,e,done,key,ready){clearInterval(G.iv);clearTimeout(G.ht);stopAudio();const id=++G.sid;G.last=[x,e,key,ready];setExpr(e||G.expr);const st=steps(x);G.spk=1;
+ const paint=n=>{tyEl.textContent=x.slice(0,n);ghEl.textContent=x.slice(n)};
+ const end=()=>{clearInterval(G.iv);paint(x.length);G.spk=0;setV(restV());G.skip=null;hold(x,Math.max(3200,x.length*38));done&&done()};
+ const start=a=>{if(id!==G.sid)return;const dur=a?a.duration*1000:0,spd=a?Math.max(18,dur/st.length):SPD,t0=performance.now();ready&&dur&&ready(dur);G.skip=end;
+  G.iv=setInterval(()=>{const k=Math.floor((performance.now()-t0)/spd);if(k>=st.length)return end();paint(st[k][0]);setV(st[k][1])},30)};
+ paint(0);openBub();placeBub();
+ if(SND.on&&key){let fired=0;const go=a=>{if(fired||id!==G.sid)return;fired=1;if(!a)return start(null);
+   a.currentTime=0;G.aud=a;const p=a.play();
+   if(p&&p.then)p.then(()=>start(a),()=>{if(G.aud===a)G.aud=null;G.blocked=1;start(null)});else start(a)};
+  loadClip(key).then(go);setTimeout(()=>go(null),2000)}
+ else start(null)}
+function replay(){if(!G.last)return;clearInterval(G.iv);stopAudio();G.spk=0;G.skip=null;setV(restV());tyEl.textContent=G.last[0];ghEl.textContent='';openBub();placeBub();hold(G.last[0])}
+$('#bt').onclick=()=>G.skip&&G.skip();
+bub.addEventListener('mouseenter',()=>clearTimeout(G.ht));
+bub.addEventListener('mouseleave',()=>{if(!askOpen&&!G.spk)hold('',1800)});
+/* ===== questions ===== */
+const qc=$('#qc');let showAll=0;
+function chips(ids){qc.innerHTML='';const add=(l,f,c)=>{const b=document.createElement('button');b.textContent=l;if(c)b.className='ct';b.onclick=f;qc.appendChild(b)};
+ (showAll?QA.map(x=>x.id):ids).forEach(id=>{const x=QA.find(q=>q.id==id);x&&add(x.q,()=>answer(x))});
+ add(showAll?'Fewer questions':'More questions…',()=>{showAll=!showAll;chips(ids)});add('Continue the tour →',()=>{showAll=0;closeAsk();show(cur+1)},1);if(askOpen)placeBub()}
+function openAsk(kind){if(askOpen){if(kind!=='touch')$('#qi').focus({preventScroll:true});return}
+ askOpen=true;stop();bub.classList.add('ask');showAll=0;chips(M[cur][9]);say(SYS['system/ask-prompt'],'happy',null,'system/ask-prompt');
+ if(kind!=='touch')setTimeout(()=>$('#qi').focus({preventScroll:true}),60)}
+function closeAsk(){if(!askOpen)return;askOpen=false;bub.classList.remove('ask');placeBub();if(!G.spk)hold('',1800)}
+function answer(x){stop();say(x.a,x.e,null,'qa/'+x.id);chips(M[cur][9])}
+function nf(){say(SYS['system/not-found'],'sad',null,'system/not-found');chips(M[cur][9])}
+function ask(raw){const q=' '+raw.toLowerCase().trim()+' ';if(!raw.trim())return;stop();let best=null,bs=0;QA.forEach(x=>{let s=0;x.k.forEach(w=>{if(q.includes(w))s+=w.length>4?2:1});if(s>bs){bs=s;best=x}});
+ if(best)return answer(best);
+ if(typeof window.SGL_ASK=='function'){say(SYS['system/thinking'],'think',null,'system/thinking');Promise.resolve(window.SGL_ASK(raw,{beat:M[cur][0],qa:QA})).then(r=>{say(String(r),'happy');chips(M[cur][9])}).catch(nf)}else nf()}
+$('#qb').onclick=()=>{ask($('#qi').value);$('#qi').value=''};
+$('#qi').addEventListener('keydown',e=>{e.stopPropagation();if(e.key=='Enter')$('#qb').click();else if(e.key=='Escape')closeAsk()});
+$('#qx').onclick=closeAsk;pinBtn.onclick=()=>pin(!pinned);pinBtn.textContent='Stay here';
+gd.addEventListener('contextmenu',e=>{e.preventDefault();openAsk('mouse')});
+document.addEventListener('pointerdown',e=>{if(askOpen&&!gd.contains(e.target))closeAsk()});
+av.addEventListener('keydown',e=>{if(e.key=='Enter'){e.preventDefault();e.stopPropagation();openAsk('key')}});
+let dr=null;
+av.addEventListener('pointerdown',e=>{if(e.button)return;dr={x:e.clientX,y:e.clientY,l:gl,t:gt,m:0,pt:e.pointerType};try{av.setPointerCapture(e.pointerId)}catch(_){}});
+av.addEventListener('pointermove',e=>{if(!dr)return;const dx=e.clientX-dr.x,dy=e.clientY-dr.y;
+ if(!dr.m){if(Math.hypot(dx,dy)<5)return;dr.m=1;gd.classList.add('drag');gd.classList.remove('walk')}
+ const[l,t]=clampPos(dr.l+dx,dr.t+dy);setPos(l,t);placeBub()});
+av.addEventListener('pointerup',()=>{if(!dr)return;const d=dr;dr=null;
+ if(d.m){gd.classList.remove('drag');pin(true)}else if(d.pt==='mouse')replay();else askOpen?closeAsk():openAsk('touch')});
+av.addEventListener('pointercancel',()=>{if(dr&&dr.m)gd.classList.remove('drag');dr=null});
+function guide(m){showAll=0;say(m[7],m[8],null,beatKey(cur),ms=>{if(play)schedule(beatDurMs(m,ms))});chips(m[9])}
+
+const TIMING={mode:'auto',beatSec:12,totalSec:180};
+try{const sv=JSON.parse(localStorage.getItem('sgl.timing')||'null');if(sv&&['auto','beat','total'].includes(sv.mode)){TIMING.mode=sv.mode;if(+sv.beatSec>=4)TIMING.beatSec=+sv.beatSec;if(+sv.totalSec>=30)TIMING.totalSec=+sv.totalSec}}catch(_){}
+function fmtSec(s){s=Math.round(s);const m=Math.floor(s/60),r=s%60;return m?`${m}m ${String(r).padStart(2,'0')}s`:`${r}s`}
+function beatDurMs(m,audioMs){
+ if(TIMING.mode==='beat')return Math.max(2000,TIMING.beatSec*1000);
+ if(TIMING.mode==='total')return Math.max(2000,Math.round(TIMING.totalSec*1000/M.length));
+ return audioMs?Math.max(12000,audioMs+3000):Math.max(12000,sayDur(m[7])+3500)}
+function saveTiming(){try{localStorage.setItem('sgl.timing',JSON.stringify(TIMING))}catch(_){}}
+function paintTiming(){
+ document.querySelectorAll('.cfg-modes button').forEach(b=>b.classList.toggle('on',b.dataset.tm===TIMING.mode));
+ $('#cfg-f-beat').classList.toggle('off',TIMING.mode!=='beat');
+ $('#cfg-f-total').classList.toggle('off',TIMING.mode!=='total');
+ cfgBeatR.value=Math.min(60,Math.max(4,TIMING.beatSec));cfgBeatN.value=TIMING.beatSec;
+ cfgTotR.value=Math.min(600,Math.max(45,TIMING.totalSec));cfgTotN.value=TIMING.totalSec;
+ const aDur=G.aud&&isFinite(G.aud.duration)?G.aud.duration*1000:0;
+ const curMs=beatDurMs(M[cur],aDur);
+ const totSec=TIMING.mode==='auto'?M.reduce((s,m)=>s+Math.max(12000,sayDur(m[7])+3500),0)/1000:(TIMING.mode==='beat'?TIMING.beatSec*M.length:TIMING.totalSec);
+ cfgInfo.innerHTML=`<div>Mode: <strong>${TIMING.mode==='auto'?'Auto (text & voice)':TIMING.mode==='beat'?'Fixed per beat':'Target total length'}</strong></div><div>Current beat: <strong>${(curMs/1000).toFixed(1)}s</strong></div><div>Total story (${M.length} beats): <strong>${fmtSec(totSec)}</strong></div>`}
+function applyTiming(){saveTiming();paintTiming();if(play){const aDur=G.aud&&isFinite(G.aud.duration)?G.aud.duration*1000:0;schedule(beatDurMs(M[cur],aDur))}}
+function setCfgOpen(open){document.body.classList.toggle('cfg-open',open);cfgBtn.setAttribute('aria-expanded',String(open));if(open)paintTiming()}
+cfgBtn.onclick=()=>setCfgOpen(!document.body.classList.contains('cfg-open'));
+cfgBg.onclick=()=>setCfgOpen(false);cfgX.onclick=()=>setCfgOpen(false);
+document.querySelectorAll('.cfg-modes button').forEach(b=>{b.onclick=()=>{TIMING.mode=b.dataset.tm;applyTiming()}});
+cfgBeatR.oninput=()=>{TIMING.beatSec=+cfgBeatR.value;applyTiming()};
+cfgBeatN.onchange=()=>{TIMING.beatSec=Math.max(4,Math.min(120,+cfgBeatN.value||12));applyTiming()};
+cfgTotR.oninput=()=>{TIMING.totalSec=+cfgTotR.value;applyTiming()};
+cfgTotN.onchange=()=>{TIMING.totalSec=Math.max(30,Math.min(1800,+cfgTotN.value||180));applyTiming()};
+$('#cfg-rst').onclick=()=>{TIMING.mode='auto';TIMING.beatSec=12;TIMING.totalSec=180;applyTiming()};
+
+/* plain words, Beards' line, expression, suggested questions (aligned to M) */
+const XD=[
+['Scottish Growth Labs in Dundee’s Flour Mill.',"Hi, I'm Beards, your guide! Scottish Growth Labs is a Dundee accelerator, Olivia is an AI operating environment, and the Tay Cities plan is the regional frame.",'happy',['what','local','who']],
+['Five firms have joined, seeking ten more.',"Each firm gets weekly mentoring on the operational side of the business, and the firms learn from each other.",'neutral',['for','safe']],
+['Strategy, sales, finance, funding, leadership, operations.',"Between sessions, a founder must turn advice into routines. A tool built around their own work can carry the lesson forward.",'neutral',['how','stages']],
+['Describe it, build it, use it, show it.',"Founders describe a routine in plain language and Olivia helps produce a working tool.",'neutral',['fps']],
+['Fit Olivia inside the mentoring session.',"The founder names a bottleneck, Scott agrees a small fix, and the tool is built during the session.",'neutral',['motion','hyst']],
+['Three groups, three kinds of value.',"The mentor gets sharper sessions. Firms get lasting fixes. Dundee gets practical AI skills.",'think',['keyframe']],
+['People first, not software first.',"Both SGL and Olivia start from the entrepreneur, not from a curriculum.",'neutral',['vision','safe']],
+['From five firms to a repeatable model.',"A full first cohort would be about 15 firms, matching the 10–15 SME pilot size.",'happy',['ocr','safe']],
+['Four questions decide the first trial.',"Scott’s answers matter more than anything on these pages.",'neutral',['asr']]];
+M.forEach((m,i)=>{m[6]=XD[i][0];m[7]=XD[i][1];m[8]=XD[i][2];m[9]=XD[i][3]});
+/* ===== Q&A ===== */
+const QA=[
+{id:'what',q:'What is Scottish Growth Labs?',k:['what is sgl','what\'s sgl','about sgl','scottish growth labs','sgl?'],a:'Scottish Growth Labs is a Dundee business accelerator at The Flour Mill on Commercial Street. It runs weekly mentoring for established SMEs.',e:'happy'},
+{id:'for',q:'What is it for?',k:['what is it for','purpose','use case','why use','why sgl','useful','benefit'],a:'It helps established firms grow through weekly 1:1 mentoring and a peer community that shares best practice.',e:'neutral'},
+{id:'local',q:'Where is it based?',k:['where','based','location','flour mill','dundee','commercial street'],a:'At The Flour Mill, Commercial Street, Dundee. It serves firms across Dundee and the wider Tay Cities region.',e:'happy'},
+{id:'how',q:'How does it work?',k:['how does','how it work','how do','process','overview','steps'],a:'Five firms have joined and Scott is seeking ten more. Each firm gets weekly mentoring on operations, and the firms learn from each other.',e:'neutral'},
+{id:'stages',q:'What growth themes does SGL cover?',k:['theme','strategy','sales','marketing','finance','funding','leadership','operations'],a:'Strategy, sales and marketing, finance, funding readiness, leadership and people, and operations. Olivia can help with pipeline trackers, onboarding guides and routines.',e:'neutral'},
+{id:'fps',q:'Who is Olivia?',k:['olivia','who is olivia','ai operating','software that learns'],a:'Olivia is an AI operating environment. Founders describe a routine in plain language and Olivia helps produce a working tool they can use in their daily job.',e:'neutral'},
+{id:'motion',q:'How does Olivia connect to SGL?',k:['connect','fit','mentoring','session','weekly loop'],a:'The founder names a bottleneck, Scott agrees a small fix, and the tool is built during the session. The founder uses it for a week, then shares what worked with the cohort.',e:'think'},
+{id:'hyst',q:'What are the shared principles?',k:['principle','value','shared','entrepreneur','collaboration','practical'],a:'People first, not software first. Community over isolation. Practical over theoretical. Both respect what people already know.',e:'think'},
+{id:'keyframe',q:'What are the benefits?',k:['benefit','gain','value','mentor','firm','dundee'],a:'The mentor gets sharper sessions and visible progress. Firms get lasting fixes and more confident staff. Dundee gets practical AI skills inside real businesses.',e:'neutral'},
+{id:'vision',q:'What is the pilot idea?',k:['pilot','trial','first step','proposal','few firms'],a:'Pick two or three firms and one real bottleneck each, build tools during weekly sessions, use them for a few weeks, then review. Measures and timings are illustrative.',e:'surprised'},
+{id:'ocr',q:'Is data kept private?',k:['private','privacy','sensitive','data','confidential','cohort'],a:'Privacy rules would be agreed up front. Tools stay with the firm that built them, and nothing is shared without consent.',e:'neutral'},
+{id:'safe',q:'How do I get involved?',k:['involved','join','start','begin','scott','contact'],a:'Reach out to Scott at Scottish Growth Labs. The right pilot is the smallest one that shows real change.',e:'happy'},
+{id:'score',q:'What still needs fixing?',k:['limit','bug','problem','wrong','weak','fix','issue','broken'],a:'The SGL page is being updated to use the same character system as the Atlas and Olivia explainers.',e:'sad'},
+{id:'asr',q:'What\'s next?',k:['next','roadmap','future','plan','upcoming'],a:'Prove it with a small group, then reuse the recipe in the next cohort and place. Finish wiring all three characters into every explainer page.',e:'happy'},
+{id:'outputs',q:'Who are you?',k:['who are you','your name','beards','who is'],a:"I'm Beards, your guide: a layered cut-out puppet that blinks, lip-syncs and emotes in real time. Today I read prepared answers; an AI brain can plug in later.",e:'happy'}];
+/* ===== timing UI ===== */
+const cfgBtn=$('#cfg-btn'),cfgBg=$('#cfg-bg'),cfgX=$('#cfg-x'),cfgBeatR=$('#cfg-beat-r'),cfgBeatN=$('#cfg-beat-n'),cfgTotR=$('#cfg-tot-r'),cfgTotN=$('#cfg-tot-n'),cfgInfo=$('#cfg-info');
+function paintTiming(){
+ document.querySelectorAll('.cfg-modes button').forEach(b=>b.classList.toggle('on',b.dataset.tm===TIMING.mode));
+ $('#cfg-f-beat').classList.toggle('off',TIMING.mode!=='beat');
+ $('#cfg-f-total').classList.toggle('off',TIMING.mode!=='total');
+ cfgBeatR.value=Math.min(60,Math.max(4,TIMING.beatSec));cfgBeatN.value=TIMING.beatSec;
+ cfgTotR.value=Math.min(600,Math.max(45,TIMING.totalSec));cfgTotN.value=TIMING.totalSec;
+ const aDur=G.aud&&isFinite(G.aud.duration)?G.aud.duration*1000:0;
+ const curMs=beatDurMs(M[cur],aDur);
+ const totSec=TIMING.mode==='auto'?M.reduce((s,m)=>s+Math.max(12000,sayDur(m[7])+3500),0)/1000:(TIMING.mode==='beat'?TIMING.beatSec*M.length:TIMING.totalSec);
+ cfgInfo.innerHTML=`<div>Mode: <strong>${TIMING.mode==='auto'?'Auto (text & voice)':TIMING.mode==='beat'?'Fixed per beat':'Target total length'}</strong></div><div>Current beat: <strong>${(curMs/1000).toFixed(1)}s</strong></div><div>Total story (${M.length} beats): <strong>${fmtSec(totSec)}</strong></div>`}
+function applyTiming(){saveTiming();paintTiming();if(play){const aDur=G.aud&&isFinite(G.aud.duration)?G.aud.duration*1000:0;schedule(beatDurMs(M[cur],aDur))}}
+function setCfgOpen(open){document.body.classList.toggle('cfg-open',open);cfgBtn.setAttribute('aria-expanded',String(open));if(open)paintTiming()}
+cfgBtn.onclick=()=>setCfgOpen(!document.body.classList.contains('cfg-open'));
+cfgBg.onclick=()=>setCfgOpen(false);cfgX.onclick=()=>setCfgOpen(false);
+document.querySelectorAll('.cfg-modes button').forEach(b=>{b.onclick=()=>{TIMING.mode=b.dataset.tm;applyTiming()}});
+cfgBeatR.oninput=()=>{TIMING.beatSec=+cfgBeatR.value;applyTiming()};
+cfgBeatN.onchange=()=>{TIMING.beatSec=Math.max(4,Math.min(120,+cfgBeatN.value||12));applyTiming()};
+cfgTotR.oninput=()=>{TIMING.totalSec=+cfgTotR.value;applyTiming()};
+cfgTotN.onchange=()=>{TIMING.totalSec=Math.max(30,Math.min(1800,+cfgTotN.value||180));applyTiming()};
+$('#cfg-rst').onclick=()=>{TIMING.mode='auto';TIMING.beatSec=12;TIMING.totalSec=180;applyTiming()};
+
+cur=0,play=false,tm;
+rail.innerHTML=M.map((m,i)=>`<button style="--c:${m[5]}" data-i="${i}">${m[0]}</button>`).join('');
+function show(i){cur=(i+M.length)%M.length;const m=M[cur];document.documentElement.style.setProperty('--c',m[5]);
+ roam(!G.placed);G.placed=1;guide(m);$('#st').innerHTML=V[cur]();
+ $('#tx').innerHTML=`<div><span class="k">${m[1]}</span><h2>${m[2]}</h2></div><div><p>${m[3]}</p><div class="pw"><b>In plain words</b>${m[6]}</div></div><ul>${m[4].map((f,j)=>`<li style="animation-delay:${.4+j*.2}s">${f}</li>`).join('')}</ul>`;
+ [...rail.children].forEach((b,j)=>{b.className=j==cur?'on':j<cur?'done':'';b.style.setProperty('--c',M[j][5])});rail.children[cur].scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});
+ $('#ct').textContent=(cur+1)+' / '+M.length;try{history.replaceState(null,'','#b'+(cur+1))}catch(e){}
+ schedule(beatDurMs(m,0));if(document.body.classList.contains('cfg-open'))paintTiming();if(SND.on)loadClip(beatKey((cur+1)%M.length))}
+function schedule(D){const b=$('#bar i');b.className='';void b.offsetWidth;if(play){b.style.setProperty('--dur',D+'ms');b.className='go';clearTimeout(tm);tm=setTimeout(()=>cur<M.length-1?show(cur+1):stop(),D)}else{clearTimeout(tm)}}
+function stop(){play=false;$('#pl').textContent='▶ Play story';$('#bar i').className='';clearTimeout(tm)}
+function paintText(){const on=!capEl.classList.contains('off');tg.setAttribute('aria-pressed',String(on));tg.textContent=on?'Text':'Text off'}
+function setText(on){capEl.classList.toggle('off',!on);try{localStorage.setItem('sgl.text',on?'1':'0')}catch(_){}paintText()}
+function toggleText(){setText(capEl.classList.contains('off'))}
+try{if(localStorage.getItem('sgl.text')==='0')capEl.classList.add('off')}catch(_){}
+paintText();
+tg.onclick=toggleText;
+$('#pl').onclick=()=>{if(play)return stop();closeAsk();play=true;$('#pl').textContent='❚❚ Pause';show(cur===M.length-1?0:cur)};
+$('#nx').onclick=()=>show(cur+1);$('#pv').onclick=()=>show(cur-1);rail.onclick=e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)};
+sd.onclick=()=>setSound(!SND.on);paintSound();
+addEventListener('keydown',e=>{if(e.key=='ArrowRight')show(cur+1);else if(e.key=='ArrowLeft')show(cur-1);else if(e.key==' '){e.preventDefault();$('#pl').click()}else if(e.key=='Escape'){if(document.body.classList.contains('cfg-open'))setCfgOpen(false);else closeAsk()}else if(e.key=='t'||e.key=='T')toggleText();else if(e.key=='m'||e.key=='M')setSound(!SND.on)});
+if(window.ResizeObserver)new ResizeObserver(()=>roam(true)).observe(pf);else addEventListener('resize',()=>roam(true));
+const h=location.hash.match(/^#b(\d+)$/);show(h?Math.min(M.length,Math.max(1,+h[1]))-1:0);
+</script></body></html>
