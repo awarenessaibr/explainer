@@ -350,12 +350,16 @@ def derive_rig(char: dict):
 def summarise_rig(rig, char, source, extra=None):
     adir = char["assets_path"]
     on_disk = {n.lower(): n for n in os.listdir(adir)} if adir else {}
+    poses_dir = char.get("poses_path")
+    pose_files = {n.lower(): n for n in os.listdir(poses_dir) if n.lower().endswith(".png")} if poses_dir else {}
     fixed, missing = [], []
     for r in rig:
-        actual = on_disk.get(str(r[0]).lower())
+        raw_name = str(r[0])
+        pose_name = raw_name[len("poses/"):] if raw_name.startswith("poses/") else None
+        actual = pose_files.get(pose_name.lower()) if pose_name else on_disk.get(raw_name.lower())
         if actual:
             r = list(r)
-            r[0] = actual
+            r[0] = f"poses/{actual}" if pose_name else actual
             fixed.append(r)
         else:
             missing.append(r[0])
@@ -379,6 +383,30 @@ def summarise_rig(rig, char, source, extra=None):
     return (fixed if not problems else None), info
 
 
+def add_pose_rig_entries(char, rig):
+    """Append character/poses/*.png as body-pose variants to an existing rig."""
+    poses_dir = char.get("poses_path")
+    if not poses_dir or not isinstance(rig, list):
+        return rig
+    existing = {str(r[0]).lower() for r in rig if isinstance(r, list) and r}
+    result = [r for r in rig]
+    for name in sorted(os.listdir(poses_dir)):
+        if not name.lower().endswith(".png"):
+            continue
+        match = re.fullmatch(r"[^_]+_pose(\d+)\.png", name, flags=re.I)
+        if not match:
+            continue
+        number = int(match.group(1))
+        if number < 7:
+            continue
+        pose_name = f"poses/{name}"
+        if pose_name.lower() in existing:
+            continue
+        variant = "main" if number == 1 else f"pose{number}"
+        result.append([pose_name, 0, 0, 100, 100, 6, "body", f"body-pose{number}", variant, 1])
+    return result
+
+
 def resolve_rig(char: dict, embedded: dict):
     """Pick the best rig for a character: rig.json > page-embedded > manifest/composition."""
     override = os.path.join(char["path"], "rig.json")
@@ -386,12 +414,12 @@ def resolve_rig(char: dict, embedded: dict):
         data = load_json(override)
         rig = data.get("rig") if isinstance(data, dict) else data
         if isinstance(rig, list) and rig and all(isinstance(r, list) and len(r) >= 10 for r in rig):
-            return summarise_rig(rig, char, "rig.json")
+            return summarise_rig(add_pose_rig_entries(char, rig), char, "rig.json")
     if char["id"] in embedded:
-        return summarise_rig(embedded[char["id"]], char, "the explainer page itself")
+        return summarise_rig(add_pose_rig_entries(char, embedded[char["id"]]), char, "the explainer page itself")
     rig, extra = derive_rig(char)
     if rig:
-        return summarise_rig(rig, char, extra["source"], {"unclassified": extra["unclassified"]})
+        return summarise_rig(add_pose_rig_entries(char, rig), char, extra["source"], {"unclassified": extra["unclassified"]})
     return None, {"status": "none", "source": None, "layers": 0, "parts": {}, "missing_files": [],
                   "problems": [extra]}
 
@@ -572,7 +600,8 @@ def scan_catalog() -> Catalog:
         ref = next((os.path.join(cdir, n) for n in ("reference.png", "reference_states.png") if os.path.isfile(os.path.join(cdir, n))), None)
         if not ref and assets and os.path.isfile(os.path.join(assets, "face-base.png")):
             ref = os.path.join(assets, "face-base.png")
-        ch = {"id": cid, "name": name, "path": cdir, "assets_path": assets,
+        poses = os.path.join(cdir, "poses") if os.path.isdir(os.path.join(cdir, "poses")) else None
+        ch = {"id": cid, "name": name, "path": cdir, "assets_path": assets, "poses_path": poses,
               "asset_folder": os.path.basename(assets) if assets else None, "reference_path": ref,
               "asset_count": len([n for n in os.listdir(assets) if n.lower().endswith(".png")]) if assets else 0}
         rig, rinfo = resolve_rig(ch, embedded)
@@ -1370,6 +1399,15 @@ class Handler(BaseHTTPRequestHandler):
                 return self._error(404, "Not found")
             full = os.path.realpath(os.path.join(adir, name))
             if within(os.path.realpath(adir), full) and os.path.isfile(full):
+                return self._file(full)
+            return self._error(404, "Not found")
+        if tail.startswith("poses/"):
+            name = tail[len("poses/"):]
+            pdir = char.get("poses_path")
+            if not pdir or "/" in name or "\\" in name or not name.lower().endswith(IMG_EXT):
+                return self._error(404, "Not found")
+            full = os.path.realpath(os.path.join(pdir, name))
+            if within(os.path.realpath(pdir), full) and os.path.isfile(full):
                 return self._file(full)
             return self._error(404, "Not found")
         if tail.startswith("audio/"):
