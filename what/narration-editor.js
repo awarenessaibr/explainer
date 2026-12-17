@@ -37,15 +37,13 @@ body.cfg-open #cfg-side{transform:translateX(0)}
 .cfg-info{background:color-mix(in srgb,var(--bg) 70%,var(--card));border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:13px/1.45 system-ui;color:var(--mut);display:grid;gap:4px}
 .cfg-info strong{color:var(--fg)}
 .cfg-track-group{border:1px solid var(--line);border-radius:10px;overflow:hidden}
-.cfg-track-group>summary{list-style:none;cursor:pointer;padding:9px 11px;font:700 13px system-ui;color:var(--fg);background:color-mix(in srgb,var(--bg) 55%,var(--card))}
-.cfg-track-group{position:relative}
-.cfg-track-group>summary{padding-right:42px}
-.cfg-download{position:absolute;right:8px;top:8px;width:20px;height:20px;border:0;border-radius:6px;background:transparent;color:var(--mut);padding:2px;cursor:pointer;opacity:.58}
+.cfg-track-group>summary{position:relative;list-style:none;cursor:pointer;padding:9px 42px 9px 11px;font:700 13px system-ui;color:var(--fg);background:color-mix(in srgb,var(--bg) 55%,var(--card))}
+.cfg-track-group>summary::-webkit-details-marker,.cfg-track>summary::-webkit-details-marker{display:none}
+.cfg-track-group[open]>summary{border-bottom:1px solid var(--line)}
+.cfg-download{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:20px;height:20px;border:0;border-radius:6px;background:transparent;color:var(--mut);padding:2px;cursor:pointer;opacity:.58}
 .cfg-download:hover,.cfg-download:focus-visible{opacity:1;color:var(--c);background:color-mix(in srgb,var(--c) 10%,transparent);outline:none}
 .cfg-download svg{width:16px;height:16px;display:block}
 .cfg-track-group[open] .cfg-download{display:none}
-.cfg-track-group>summary::-webkit-details-marker,.cfg-track>summary::-webkit-details-marker{display:none}
-.cfg-track-group[open]>summary{border-bottom:1px solid var(--line)}
 .cfg-track-list{display:grid}
 .cfg-track{padding:8px 10px;border-bottom:1px solid var(--line)}
 .cfg-track:last-child{border-bottom:0}
@@ -134,10 +132,13 @@ body.cfg-open #cfg-side{transform:translateX(0)}
     setTimeout(() => URL.revokeObjectURL(url),0);
   }
 
-  function setSectionSummary(id,label,fileName,getItems) {
-    const details = document.querySelector(`#${id}`);
-    const summary = details && details.querySelector('summary');
-    if (!details || !summary) return;
+  function safeFileStem(text) {
+    return String(text).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'') || 'narrations';
+  }
+
+  function setSectionDownload(id,label,fileName,getItems) {
+    const summary = document.querySelector(`#${id} summary`);
+    if (!summary || summary.querySelector('.cfg-download')) return;
     summary.replaceChildren();
     const text = document.createElement('span');
     text.textContent = label;
@@ -151,9 +152,28 @@ body.cfg-open #cfg-side{transform:translateX(0)}
       event.stopPropagation();
       downloadMarkdown(fileName,manuscriptMarkdown(document.title,getItems()));
     });
-    summary.append(text);
-    details.querySelector(':scope > .cfg-download')?.remove();
-    details.append(download);
+    summary.append(text,download);
+  }
+
+  function addDownloadCapabilities() {
+    const storySummary = document.querySelector('#cfg-story-tracks summary');
+    const qaSummary = document.querySelector('#cfg-qa-tracks summary');
+    if (!storySummary) return;
+    const stem = safeFileStem(document.title);
+    const storyLabel = storySummary.textContent.trim() || `Story narrations (${M.length})`;
+    const qaLabel = qaSummary?.textContent.trim() || `Q&A narrations (${QA.length})`;
+    setSectionDownload(
+      'cfg-story-tracks',
+      storyLabel,
+      `${stem}-story-narrations.md`,
+      () => M.map((item,index) => ({heading:`${String(index+1).padStart(2,'0')} · ${item[0]}`,text:item[storyTextIndex(item)]}))
+    );
+    if (qaSummary && QA.length) setSectionDownload(
+      'cfg-qa-tracks',
+      qaLabel,
+      `${stem}-qa-narrations.md`,
+      () => QA.map(item => ({heading:item.q,text:item.a}))
+    );
   }
 
   function createSidebar() {
@@ -395,54 +415,6 @@ body.cfg-open #cfg-side{transform:translateX(0)}
     if (QA.length) document.querySelector('#cfg-qa-tracks summary').textContent = `Q&A narrations (${QA.length})`;
   }
 
-  function addDownloadButtons() {
-    setSectionSummary(
-      'cfg-story-tracks',
-      `Story narrations (${M.length})`,
-      'story-narrations.md',
-      () => M.map((item,index) => ({
-        heading:`${String(index+1).padStart(2,'0')} · ${item[0]}`,
-        text:prefs.texts.story[storyKey(index)] ?? item[storyTextIndex(item)]
-      }))
-    );
-    if (QA.length) {
-      setSectionSummary(
-        'cfg-qa-tracks',
-        `Q&A narrations (${QA.length})`,
-        'qa-narrations.md',
-        () => QA.map(item => ({
-          heading:item.q,
-          text:prefs.texts.qa['qa/'+item.id] ?? item.a
-        }))
-      );
-    }
-  }
-
-  function addFullEditorDownloadButtons() {
-    if (!hasFullEditor) return;
-    const story = document.querySelector('#cfg-story-tracks');
-    const qa = document.querySelector('#cfg-qa-tracks');
-    if (!story || !qa) return;
-    const storySummary = story.querySelector('summary');
-    const qaSummary = qa.querySelector('summary');
-    const storyLabel = storySummary.textContent.trim();
-    const qaLabel = qaSummary.textContent.trim();
-    const existingStoryDownload = story.querySelector(':scope > .cfg-download');
-    const existingQaDownload = qa.querySelector(':scope > .cfg-download');
-    if (existingStoryDownload) existingStoryDownload.remove();
-    if (existingQaDownload) existingQaDownload.remove();
-    storySummary.replaceChildren(storyLabel);
-    qaSummary.replaceChildren(qaLabel);
-    setSectionSummary('cfg-story-tracks',storyLabel,'story-narrations.md',() => M.map((item,index) => ({
-      heading:`${String(index+1).padStart(2,'0')} · ${item[0]}`,
-      text:prefs.texts.story[storyKey(index)] ?? item[storyTextIndex(item)]
-    })));
-    setSectionSummary('cfg-qa-tracks',qaLabel,'qa-narrations.md',() => QA.map(item => ({
-      heading:item.q,
-      text:prefs.texts.qa['qa/'+item.id] ?? item.a
-    })));
-  }
-
   function paintManagedTiming() {
     const mode = timing.mode;
     document.querySelectorAll('.cfg-modes button').forEach(button => button.classList.toggle('on',button.dataset.tm === mode));
@@ -484,8 +456,7 @@ body.cfg-open #cfg-side{transform:translateX(0)}
   loadPrefs();
   ensureSidebar();
   if (!hasFullEditor) buildEditors();
-  if (hasFullEditor) addFullEditorDownloadButtons();
-  else addDownloadButtons();
+  addDownloadCapabilities();
   wireManagedTiming();
 
   window.NARRATION_TRACK_DURATION_SECONDS = key => trackDuration(key.startsWith('beats/')?'story':'qa',key);

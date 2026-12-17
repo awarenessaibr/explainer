@@ -208,6 +208,10 @@ def classify(fname: str):
         if kind == "eye-white":
             return (21 if side == "left" else 23), "eyes", "eye-" + side, "open", 1
         return 27, "eyes", "eye-frame-" + side, "frame", 1
+    m = re.fullmatch(r"pose(\d+)-face", s)
+    if m:
+        num = m.group(1)
+        return 2, "face", "face", "pose" + num, 1
     fixed = {
         "face-base": (1, "face", "face", "base"), "shirt": (6, "body", "shirt", "main"),
         "beard": (8, "beard", "beard", "main"), "hand-left": (10, "hands", "hand-left", "open"),

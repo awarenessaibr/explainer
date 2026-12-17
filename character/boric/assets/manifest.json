@@ -727,6 +727,114 @@
       "opacity": 1.0,
       "rig": true,
       "role": "character-part"
+    },
+    {
+      "file": "pose1-face.png",
+      "part": "face",
+      "group": "face",
+      "variant": "pose1",
+      "name": "Face pose 1 (painted)",
+      "box": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 100.0,
+        "h": 100.0
+      },
+      "z": 2,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "pose2-face.png",
+      "part": "face",
+      "group": "face",
+      "variant": "pose2",
+      "name": "Face pose 2 (painted)",
+      "box": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 100.0,
+        "h": 100.0
+      },
+      "z": 2,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "pose3-face.png",
+      "part": "face",
+      "group": "face",
+      "variant": "pose3",
+      "name": "Face pose 3 (painted)",
+      "box": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 100.0,
+        "h": 100.0
+      },
+      "z": 2,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "pose4-face.png",
+      "part": "face",
+      "group": "face",
+      "variant": "pose4",
+      "name": "Face pose 4 (painted)",
+      "box": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 100.0,
+        "h": 100.0
+      },
+      "z": 2,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "pose5-face.png",
+      "part": "face",
+      "group": "face",
+      "variant": "pose5",
+      "name": "Face pose 5 (painted)",
+      "box": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 100.0,
+        "h": 100.0
+      },
+      "z": 2,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "pose6-face.png",
+      "part": "face",
+      "group": "face",
+      "variant": "pose6",
+      "name": "Face pose 6 (painted)",
+      "box": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 100.0,
+        "h": 100.0
+      },
+      "z": 2,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
     }
   ],
   "groups": {
@@ -764,6 +872,15 @@
       "smile",
       "frown",
       "open"
+    ],
+    "face": [
+      "base",
+      "pose1",
+      "pose2",
+      "pose3",
+      "pose4",
+      "pose5",
+      "pose6"
     ]
   },
   "notes": [

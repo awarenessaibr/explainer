@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Business Analyst, Law Society of Scotland: how I read the role</title>
+<meta name="claude:search" content="An animated, step-by-step story of how a candidate reads the Business Analyst role on the Law Society of Scotland Regulatory Transformation Programme: the 2025 Act, commencement dates, ALB entity regulation, complaints reform, the deferred ABS regime, requirements and deliverables. Fifteen beats with a guide character, play, keyboard and timeline controls. Looks like an interactive explainer walkthrough.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f3ec;--fg:#1d1b18;--mut:#6b655b;--card:#fffdf8;--line:#ddd5c6;--ac:#1565c0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1116;--fg:#ecebe6;--mut:#99a0a8;--card:#161a21;--line:#29303a;--ac:#6ea8ff}}
+:root[data-theme=dark]{--bg:#0e1116;--fg:#ecebe6;--mut:#99a0a8;--card:#161a21;--line:#29303a;--ac:#6ea8ff}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;height:100%;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;display:grid;grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden}
+header{display:flex;align-items:center;gap:16px;padding:8px 16px 4px}.brand{font-weight:800;letter-spacing:.14em;font-size:15px;white-space:nowrap}.brand span{font-weight:500;letter-spacing:0;color:var(--mut);margin-left:8px}
+#rail{flex:1;min-width:0;display:flex;gap:6px;overflow-x:auto;padding:4px 28px 4px 0;scrollbar-width:none}
+#rail button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:99px;padding:5px 11px;font:600 12px system-ui;cursor:pointer;transition:.25s}
+#rail button.on{background:var(--c);border-color:var(--c);color:#fff}#rail button.done{color:var(--fg);border-color:var(--c)}
+@media(max-width:760px){header{flex-direction:column;align-items:stretch;gap:2px}}
+main{position:relative;min-height:0}
+.stage{position:absolute;inset:0 8px 8px;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:22px 22px;overflow:hidden}
+#pf{position:relative;flex:1;min-height:0}
+#sv{position:absolute;left:14px;top:10px;width:calc(100% - 28px);height:calc(100% - 14px);display:block;overflow:visible}
+#cap{flex:none;max-height:44%;overflow:auto;border-top:1px solid var(--line);background:color-mix(in srgb,var(--bg) 60%,var(--card));padding:14px 22px 16px}#cap.off{display:none}
+#tx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,.95fr);gap:10px 32px;align-items:start;max-width:1800px;margin:auto}
+@media(max-width:900px){#tx{grid-template-columns:1fr}#cap{max-height:40%}}
+.t{font:600 13px system-ui;fill:var(--fg)}.s{font:11px system-ui;fill:var(--mut)}.m{font:11.5px ui-monospace,Menlo,monospace;fill:var(--fg)}.big{font:800 40px system-ui;fill:var(--fg)}
+#tx .k{display:inline-block;font:700 11px system-ui;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--c);padding:3px 10px;border-radius:99px}
+#tx h2{font-size:clamp(20px,2.3vw,32px);line-height:1.15;margin:10px 0 0;letter-spacing:-.01em}#tx p{color:var(--mut);margin:0 0 10px;font-size:15px}
+#tx ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}#tx li{border-left:3px solid var(--c);background:color-mix(in srgb,var(--c) 8%,transparent);border-radius:0 10px 10px 0;padding:6px 12px;font-size:14px;animation:in .5s both}
+#tx>*{animation:in .5s both}#tx>:nth-child(2){animation-delay:.12s}#tx>:nth-child(3){animation-delay:.24s}
+footer{position:relative;background:color-mix(in srgb,var(--bg) 88%,transparent);border-top:1px solid var(--line);padding:8px 16px;display:flex;gap:10px;align-items:center;justify-content:center}
+footer button{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:12px;padding:8px 16px;font:600 14px system-ui;cursor:pointer}footer #pl{background:var(--c);border-color:var(--c);color:#fff;min-width:130px}
+footer .rt{position:absolute;right:16px;display:flex;gap:8px}footer .rt button{padding:8px 12px;font-size:13px}footer .rt button[aria-pressed=false]{color:var(--mut)}
+@media(max-width:900px){footer .rt{position:static}}
+#bar{flex:1;max-width:380px;min-width:60px;height:5px;background:var(--line);border-radius:9px;overflow:hidden}#bar i{display:block;height:100%;width:0;background:var(--c)}#bar i.go{animation:bar var(--dur,11s) linear forwards}#ct{font:600 12px system-ui;color:var(--mut);min-width:44px}
+@keyframes bar{to{width:100%}}@keyframes in{from{opacity:0;transform:translateY(8px)}}@keyframes dash{to{stroke-dashoffset:-22}}@keyframes dr{to{stroke-dashoffset:0}}@keyframes gr{from{transform:scaleY(0)}}@keyframes ty{to{clip-path:inset(0 0 0 0)}}@keyframes pu{50%{opacity:.35}}@keyframes rg{from{stroke-dasharray:0 100}}@keyframes sc{from{transform:translateY(0)}to{transform:translateY(112px)}}
+.a{animation:in .55s ease both;animation-delay:var(--d,0s)}.fl{stroke-dasharray:6 5;animation:in .55s ease both,dash .9s linear infinite;animation-delay:var(--d,0s),0s}
+.dr{fill:none;stroke-dasharray:1;stroke-dashoffset:1;animation:dr var(--du,2.6s) ease forwards;animation-delay:var(--d,0s)}
+.gr{transform-box:fill-box;transform-origin:bottom;animation:gr .8s ease both;animation-delay:var(--d,0s)}
+.ty{clip-path:inset(0 100% 0 0);animation:ty .9s steps(26) forwards;animation-delay:var(--d,0s)}.pu{animation:pu 1.6s ease-in-out infinite}.ring{animation:rg 1.4s ease both;animation-delay:var(--d,0s)}.scan{animation:sc 2.4s linear infinite alternate}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;animation-iteration-count:1!important}}
+
+:root{--aw:clamp(96px,7vw,134px);--pop:color-mix(in srgb,var(--card) 88%,var(--fg) 12%)}
+#gd{position:absolute;left:0;top:0;z-index:20;width:var(--aw);transition:transform 1.15s cubic-bezier(.45,.05,.25,1);will-change:transform}
+#gd.drag{transition:none}#gd.inst{transition:none}
+#bw{position:relative}#gd.walk #bw{animation:hop .29s ease-in-out 4}
+@keyframes hop{50%{transform:translateY(-9px) rotate(-1.5deg)}}
+#av{position:relative;width:100%;aspect-ratio:348/546;transform-origin:50% 100%;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;outline-offset:4px;border-radius:12px}#gd.drag #av{cursor:grabbing}#av:focus-visible{outline:2px solid var(--c)}
+#av .g{position:absolute;inset:0}#av .rl{position:absolute;pointer-events:none;user-select:none}#av img.fb{width:100%;height:100%;object-fit:contain;position:absolute;inset:0;pointer-events:none}
+#tip{position:absolute;left:50%;bottom:calc(100% + 6px);transform:translateX(calc(-50% + var(--dx,0px)));white-space:nowrap;background:var(--fg);color:var(--bg);font:600 12px system-ui;padding:5px 10px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .18s .25s}
+#gd.tipdn #tip{bottom:auto;top:calc(100% + 6px)}
+#gd:hover:not(.drag):not(.talk) #tip,#av:focus-visible~#tip{opacity:1}
+#bub{position:absolute;left:50%;bottom:calc(100% + 14px);width:max-content;min-width:160px;max-width:min(380px,calc(100vw - 48px));transform:translateX(calc(-50% + var(--dx,0px)));background:var(--pop);border:1.5px solid var(--c);border-radius:16px;padding:12px 15px;font-size:15px;line-height:1.45;box-shadow:0 14px 36px rgba(0,0,0,.34);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+#bub.on{opacity:1;visibility:visible}#bub.ask{max-width:min(430px,calc(100vw - 48px));width:min(430px,calc(100vw - 48px))}
+#bub:after{content:"";position:absolute;left:calc(50% - var(--dx,0px));bottom:-8px;width:13px;height:13px;background:var(--pop);border-right:1.5px solid var(--c);border-bottom:1.5px solid var(--c);transform:translateX(-50%) rotate(45deg)}
+#gd.side-r #bub,#gd.side-l #bub{bottom:auto;top:0;transform:translateY(var(--dy,0px))}
+#gd.side-r #bub{left:calc(100% + 16px)}#gd.side-l #bub{left:auto;right:calc(100% + 16px)}
+#gd.side-r #bub:after,#gd.side-l #bub:after{bottom:auto;top:min(calc(50px - var(--dy,0px)),calc(100% - 24px));border:0;transform:rotate(45deg)}
+#gd.side-r #bub:after{left:-7px;border-left:1.5px solid var(--c);border-bottom:1.5px solid var(--c)}
+#gd.side-l #bub:after{left:auto;right:-7px;border-right:1.5px solid var(--c);border-top:1.5px solid var(--c)}
+#bt{cursor:pointer}#bt .gh{visibility:hidden}
+#bq{display:none;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}#bub.ask #bq{display:block}
+#qc{display:flex;flex-wrap:wrap;gap:6px;max-height:176px;overflow:auto}#qc button{border:1px solid var(--c);background:transparent;color:var(--fg);border-radius:99px;padding:5px 11px;font:600 12.5px system-ui;cursor:pointer}#qc button:hover{background:var(--c);color:#fff}#qc .ct{background:var(--c);color:#fff}
+#qf{display:flex;gap:6px;margin-top:10px}#qf input{flex:1;min-width:0;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:10px;padding:8px 11px;font:14px system-ui}#qf button{border:0;background:var(--c);color:#fff;border-radius:10px;padding:0 14px;font:700 13px system-ui;cursor:pointer}
+#qm{display:flex;justify-content:space-between;margin-top:8px}#qm button{border:0;background:none;color:var(--mut);font:600 12px system-ui;cursor:pointer;padding:2px 0}#qm button:hover{color:var(--fg)}
+@media(prefers-reduced-motion:reduce){#gd{transition:none}#gd.walk #bw{animation:none}}
+.pw{border:1px dashed var(--c);border-radius:12px;padding:9px 12px;margin:0 0 12px;font-size:14px;background:color-mix(in srgb,var(--c) 7%,transparent)}.pw b{display:block;font:700 11px system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--c);margin-bottom:2px}
+@keyframes sp{to{transform:rotate(360deg)}}.spin{transform-box:fill-box;transform-origin:center;animation:sp 14s linear infinite}
+#cfg-zone{position:fixed;top:0;right:0;z-index:60;width:44px;height:44px;display:flex;align-items:flex-start;justify-content:flex-end;padding:8px}
+#cfg-btn{width:24px;height:24px;border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:99px;display:grid;place-items:center;cursor:pointer;padding:0;opacity:0;transform:scale(.92);transition:opacity .2s ease,transform .25s ease,color .2s ease,border-color .2s ease}
+#cfg-zone:hover #cfg-btn,#cfg-btn:focus-visible,body.cfg-open #cfg-btn{opacity:1;transform:scale(1)}
+#cfg-btn:hover{color:var(--fg);border-color:var(--c)}#cfg-btn svg{width:13px;height:13px;display:block;transition:transform .3s ease}#cfg-btn:hover svg{transform:rotate(45deg)}
+#cfg-bg{position:fixed;inset:0;z-index:65;background:rgba(0,0,0,.22);opacity:0;visibility:hidden;transition:opacity .22s,visibility .22s}
+body.cfg-open #cfg-bg{opacity:1;visibility:visible}
+#cfg-side{position:fixed;top:0;right:0;bottom:0;z-index:70;width:min(320px,90vw);background:var(--card);border-left:1px solid var(--line);box-shadow:-12px 0 36px rgba(0,0,0,.22);transform:translateX(100%);transition:transform .24s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;padding:18px;gap:14px;overflow:auto}
+body.cfg-open #cfg-side{transform:translateX(0)}
+.cfg-hd{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:10px}
+.cfg-hd h3{margin:0;font:700 15px system-ui}.cfg-x{border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;width:28px;height:28px;cursor:pointer;font:600 16px system-ui;line-height:1}
+.cfg-modes{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.cfg-modes button{border:1px solid var(--line);background:var(--bg);color:var(--mut);border-radius:10px;padding:7px 6px;font:600 12px system-ui;cursor:pointer;transition:.2s}
+.cfg-modes button.on{background:var(--c);border-color:var(--c);color:#fff}
+.cfg-field{display:grid;gap:6px;font:600 13px system-ui}.cfg-field.off{opacity:.45;pointer-events:none}
+.cfg-row{display:flex;align-items:center;gap:10px}.cfg-row input[type=range]{flex:1;accent-color:var(--c)}
+.cfg-num{width:70px;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;padding:5px 8px;font:600 13px system-ui;text-align:right}
+.cfg-info{background:color-mix(in srgb,var(--bg) 70%,var(--card));border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:13px/1.45 system-ui;color:var(--mut);display:grid;gap:4px}
+.cfg-info strong{color:var(--fg)}
+.cfg-track-group{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.cfg-track-group>summary{list-style:none;cursor:pointer;padding:9px 11px;font:700 13px system-ui;color:var(--fg);background:color-mix(in srgb,var(--bg) 55%,var(--card))}
+.cfg-track-group>summary::-webkit-details-marker,.cfg-track>summary::-webkit-details-marker{display:none}
+.cfg-track-group[open]>summary{border-bottom:1px solid var(--line)}
+.cfg-track-list{display:grid;max-height:min(52vh,460px);overflow-y:auto;overscroll-behavior:contain}
+.cfg-track{padding:8px 10px;border-bottom:1px solid var(--line)}
+.cfg-track:last-child{border-bottom:0}
+.cfg-track>summary{cursor:pointer;font:600 12px/1.4 system-ui;color:var(--fg)}
+.cfg-track-body{display:grid;gap:7px;padding-top:8px}
+.cfg-track-body label{font:600 11px/1.35 system-ui;color:var(--mut)}
+.cfg-track-text{width:100%;min-height:76px;resize:vertical;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:7px;padding:7px;font:12px/1.45 system-ui}
+.cfg-track-seconds{width:82px;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:7px;padding:5px 7px;font:600 12px system-ui}
+.cfg-track-file{width:100%;font:11px system-ui;color:var(--mut)}
+.cfg-track-status{font:11px/1.35 system-ui;color:var(--mut);overflow-wrap:anywhere}
+.cfg-track-status.err{color:#c62828}
+.cfg-track-hint{margin:0;padding:7px 10px;font:11px/1.4 system-ui;color:var(--mut);border-bottom:1px solid var(--line)}
+.cfg-track-file:disabled{opacity:.5}
+.cfg-foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding-top:10px;border-top:1px solid var(--line)}
+.cfg-rst{border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:10px;padding:7px 12px;font:600 12.5px system-ui;cursor:pointer}
+.cfg-char{display:grid;gap:8px}
+.cfg-char label{font:600 11px/1.35 system-ui;color:var(--mut);display:flex;flex-direction:column;gap:4px}
+.cfg-char select{width:100%;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:7px;padding:5px 8px;font:12px system-ui}
+.cfg-char select option{background:var(--bg);color:var(--fg)}
+.cfg-char-size{display:flex;align-items:center;gap:10px}
+.cfg-char-size input[type=range]{flex:1;accent-color:var(--c)}
+.cfg-char-row{display:flex;align-items:center;gap:10px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+.cfg-char-row label{font:600 11px/1.35 system-ui;color:var(--mut);margin:0;flex:1}
+.cfg-char-sel{width:150px;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:7px;padding:4px 7px;font:11px system-ui}
+.cfg-char-beat-list{display:grid;gap:6px;max-height:260px;overflow-y:auto;overscroll-behavior:contain;padding-right:4px}
+.cfg-char-config{display:grid;gap:6px;border-top:1px solid var(--line);padding-top:8px}
+.cfg-char-config input,.cfg-char-config select{width:100%;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:7px;padding:5px 8px;font:12px system-ui}
+.cfg-char-actions{display:flex;gap:6px}
+.cfg-char-actions button{flex:1;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;padding:6px;font:600 11px system-ui;cursor:pointer}
+</style></head><body>
+<div id="cfg-zone"><button id="cfg-btn" aria-label="Narration timing settings" aria-expanded="false" aria-controls="cfg-side" title="Narration timing"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></div>
+<div id="cfg-bg"></div>
+<aside id="cfg-side" aria-label="Narration timing settings">
+<div class="cfg-hd"><h3>Narration timing</h3><button id="cfg-x" class="cfg-x" aria-label="Close settings">×</button></div>
+<p style="margin:0;font-size:13px;color:var(--mut)">Define how long the story narration runs during playback.</p>
+<div class="cfg-modes" role="group" aria-label="Timing mode">
+<button data-tm="auto" class="on">Auto</button><button data-tm="beat">Per beat</button><button data-tm="total">Total story</button>
+</div>
+<label class="cfg-field" id="cfg-f-beat"><span>Seconds per beat</span><div class="cfg-row"><input id="cfg-beat-r" type="range" min="4" max="60" step="1"><input id="cfg-beat-n" class="cfg-num" type="number" min="4" max="120" step="1"></div></label>
+<label class="cfg-field" id="cfg-f-total"><span>Total narration length (seconds)</span><div class="cfg-row"><input id="cfg-tot-r" type="range" min="45" max="600" step="5"><input id="cfg-tot-n" class="cfg-num" type="number" min="30" max="1800" step="5"></div></label>
+<div class="cfg-info" id="cfg-info"></div>
+<details class="cfg-track-group" id="cfg-story-tracks"><summary>Story narrations</summary><div class="cfg-track-list" id="cfg-story-list"><p class="cfg-track-hint">A custom duration overrides the global timing mode for that beat. Blank uses the global mode; audio plays at its natural speed.</p></div></details>
+<details class="cfg-track-group" id="cfg-qa-tracks"><summary>Q&amp;A narrations</summary><div class="cfg-track-list" id="cfg-qa-list"><p class="cfg-track-hint">Custom seconds control answer text and lip-sync timing. Uploaded audio plays at its natural speed.</p></div></details>
+<details class="cfg-track-group" id="cfg-char-tracks"><summary>Character animations</summary><div class="cfg-track-list" id="cfg-char-list"><p class="cfg-track-hint">Choose which animation/expression Beards uses on each beat, and set his overall size for all beats.</p><div class="cfg-char-size"><label for="cfg-char-size">Character size <span id="cfg-char-size-val">100%</span></label><input id="cfg-char-size" name="character-size" type="range" min="50" max="200" step="5" value="100"></div><div class="cfg-char"><label for="cfg-char-default">Default animation <span id="cfg-char-default-val">Random per beat</span></label><select id="cfg-char-default" name="character-default-animation"></select></div><div class="cfg-char-config"><label for="cfg-char-config-name">Saved configuration name</label><input id="cfg-char-config-name" name="character-config-name" type="text" maxlength="60" placeholder="e.g. Natural flow"><label for="cfg-char-config-select">Saved configurations</label><select id="cfg-char-config-select" name="character-config-select"></select><div class="cfg-char-actions"><button id="cfg-char-config-save" type="button">Save current</button><button id="cfg-char-config-load" type="button">Load selected</button><button id="cfg-char-config-delete" type="button">Delete</button></div></div><div class="cfg-char-beat-list" id="cfg-char-beat-list"></div></div></details>
+<div class="cfg-foot"><button id="cfg-rst" class="cfg-rst">Reset all timing</button><span id="cfg-save-status" role="status" style="font-size:12px;color:var(--mut)">Narration settings saved locally</span></div>
+</aside>
+<header><div class="brand">LEANDRO<span>reading the Law Society BA role, start to finish</span></div><nav id="rail"></nav></header>
+<main><section class="stage"><div id="pf"><svg id="sv" viewBox="0 0 800 420" role="img" aria-label="Animated diagram"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs><g id="st"></g></svg>
+<div id="gd"><div id="bw"><div id="av" role="button" tabindex="0" aria-haspopup="true" aria-label="Beards, your guide. Press Enter to ask a question."></div></div>
+<div id="tip">Right-click to ask me · drag to move me</div>
+<div id="bub" role="status" aria-live="polite"><div id="bt" title="Click to skip the typing"><span id="ty"></span><span class="gh" id="gh"></span></div>
+<div id="bq"><div id="qc"></div><div id="qf"><input id="qi" placeholder="Ask Beards about the role…" aria-label="Ask a question"><button id="qb">Ask</button></div><div id="qm"><button id="pin"></button><button id="qx">Close</button></div></div></div></div></div>
+<div id="cap"><div id="tx"></div></div></section></main>
+<footer><button id="pv" aria-label="Previous">←</button><button id="pl">▶ Play story</button><button id="nx" aria-label="Next">→</button><div id="bar"><i></i></div><span id="ct"></span><div class="rt"><button id="sd" aria-pressed="false" title="Turn Beards’ voice on or off (M)">🔇 Sound off</button><button id="tg" aria-pressed="true" title="Show or hide the text (T)">Text</button></div></footer>
+<script>
+const C={v:'#ef6c00',a:'#2e7d32',b:'#1565c0',c:'#c2185b',d:'#7b1fa2',e:'#00695c',f:'#d99a06',g:'#7d8590'},$=s=>document.querySelector(s);
+const A=(dl,h)=>`<g class="a" style="--d:${dl}s">${h}</g>`,T=(x,y,s,c='t',an='middle',e='')=>`<text x="${x}" y="${y}" class="${c}" text-anchor="${an}" ${e}>${s}</text>`;
+const R=(x,y,w,h,c,o=.14,rx=10)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${c}" fill-opacity="${o}" stroke="${c}" stroke-width="1.5"/>`;
+const B=(x,y,w,h,c,l,s,dl)=>A(dl,R(x,y,w,h,c)+T(x+w/2,y+h/2+(s?-2:4),l)+(s?T(x+w/2,y+h/2+13,s,'s'):''));
+const Ar=(x1,y1,x2,y2,c,dl,w=2)=>`<line class="fl" style="--d:${dl}s" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${w}" marker-end="url(#ah)"/>`;
+const nz=i=>Math.abs(Math.sin(i*127.1)*43758.5453)%1,X=s=>40+s/3327*720;
+const V=[
+()=>B(30,150,150,90,C.v,'Policy intent','Act 2025 · regulatory aims',0)+Ar(182,195,250,195,C.v,.6)+A(.8,`<circle cx="320" cy="195" r="56" fill="${C.b}" fill-opacity=".12" stroke="${C.b}" stroke-width="2"/><circle class="spin" cx="320" cy="195" r="70" fill="none" stroke="${C.b}" stroke-dasharray="10 9" stroke-width="2"/>`+T(320,192,'Business','t')+T(320,208,'Analyst','t'))+Ar(392,195,470,195,C.a,1.3)+['Requirements','Process maps','Options papers','Decisions + traceability'].map((l,i)=>B(474,70+i*68,260,46,[C.b,C.e,C.d,C.a][i],l,'',1.6+i*.3)).join('')+A(3,T(400,392,'intent → requirements → processes that hold up on day one','t')),
+()=>[['🛡️','Protect','Stronger protection for','legal services consumers.',C.b],['⚡','Resolve','Faster, simpler answers','when things go wrong.',C.c],['🔍','Show','Published decisions,','sanctions and reporting.',C.e],['🏛️','Stand apart','A Regulatory Committee','with more independence.',C.d]].map((c,i)=>{const x=30+(i%2)*380,y=50+Math.floor(i/2)*180;return A(.2+i*.5,R(x,y,350,150,c[4],.1,16)+`<text x="${x+28}" y="${y+62}" style="font-size:38px">${c[0]}</text>`+T(x+84,y+52,c[1],'t','start','style="font-size:20px;font-weight:800"')+T(x+28,y+96,c[2],'s','start')+T(x+28,y+114,c[3],'s','start'))}).join(''),
+()=>{const n=[['Policy','intent'],['Act','2025'],['Dates','commence'],['Rules','ALB'],['Process','future state'],['Systems','+ people'],['Day one','ready']],cs=[C.v,C.a,C.b,C.c,C.d,C.e,C.g];return n.map((q,i)=>B(24+i*108,130,92,64,cs[i],q[0],q[1],.2+i*.3)).join('')+n.slice(1).map((q,i)=>Ar(118+i*108,162,130+i*108,162,cs[i],.4+i*.3,1.6)).join('')+B(240,270,320,56,C.f,'Stakeholders + governance','workshops · sign-offs (parallel path)',2.4)+`<circle r="6" fill="${C.v}"><animateMotion dur="5s" begin="2.8s" repeatCount="indefinite" path="M70 162 H730"/></circle>`+A(3.2,T(400,372,'seven stops, one parallel path, every stop traceable','t'))},
+()=>{const p=[['2017','Review announced','Apr 2017'],['2021','Consultation','1 Oct 2021'],['2022','Plans published','22 Dec 2022'],['2023','Bill introduced','20 Apr 2023'],['2025','Act passed','20 May 2025']];return `<path class="dr" pathLength="1" d="M60 210 H740" stroke="${C.v}" stroke-width="3"/>`+p.map((q,i)=>{const x=90+i*155,u=i%2==0,y=u?150:270;return A(.6+i*.7,`<circle cx="${x}" cy="210" r="8" fill="${C.v}"/><line x1="${x}" x2="${x}" y1="210" y2="${u?172:248}" stroke="${C.v}" stroke-dasharray="3 3"/>`+T(x,y,q[1],'t')+T(x,y+16,q[2],'s'))}).join('')+A(4.2,T(400,60,'Regulation of Legal Services (Scotland) Act 2025','t')+T(400,82,'eight years from review to law','s'))},
+()=>{const x=m=>60+m/50*680,ev=[[2.1,'5 Mar 2026','s89 · third sector',C.a],[6,'1 Jul 2026','s48 · ALB rules duty',C.b],[12,'1 Jan 2027','new governance',C.c],[18,'1 Jul 2027','reforms wave',C.d],[48,'early 2030','entity rules (expected)',C.e]];return [0,12,24,36,48].map((m,i)=>T(x(m),330,String(2026+i),'s')).join('')+`<line x1="60" x2="740" y1="310" y2="310" stroke="var(--line)" stroke-width="2"/>`+A(.4,R(x(6),262,x(42)-x(6),30,C.b,.12,8)+T((x(6)+x(42))/2,282,'ALB rules: up to 3 years to prepare','s'))+ev.map((e,i)=>A(1+i*.6,`<line x1="${x(e[0])}" x2="${x(e[0])}" y1="${i%2?150:104}" y2="310" stroke="${e[3]}" stroke-dasharray="3 3"/><circle cx="${x(e[0])}" cy="310" r="7" fill="${e[3]}"/>`+T(x(e[0]),(i%2?140:94),e[1],'t')+T(x(e[0]),(i%2?156:110),e[2],'s'))).join('')+A(4.4,T(400,372,'order SSI 2026/357 laid 3 Dec 2026 sets the next phase','s'))},
+()=>[['ALB entity regulation','new rules for ~1,200 firms','✔ KEEP · priority',C.b],['Complaints reform','faster, simpler, less duplication','✔ KEEP · priority',C.c],['LLSP / ABS','non-solicitor ownership regime','⏸ WAIT · revisit 2027',C.g]].map((c,i)=>A(.3+i*.7,R(30+i*252,100,230,150,c[3],i<2?.14:.05,12)+T(145+i*252,150,c[0],'t')+T(145+i*252,172,c[1],'s')+T(145+i*252,222,c[2],i<2?'t':'s'))).join('')+A(3,B(100,285,600,60,C.f,'Why defer LLSPs?','limited firm interest so far · focus resources where impact is biggest',0))+A(.1,T(400,60,'Regulatory Committee decision, September 2025','t')),
+()=>B(30,130,130,70,C.v,'Law firm','incorporated practice',0)+Ar(162,165,222,165,C.c,.5)+B(224,120,130,90,C.c,'ALB rules','s41',.6)+Ar(356,165,408,165,C.c,1.1)+A(1.2,R(410,60,350,200,C.c,.07)+['{','  "regime": "Authorised Legal Business",','  "rules": "ALB rules (s41)",','  "approval": "Lord President",','  "deadline": "≤ 3 yrs from 1 Jul 2026",','  "scope": "~1,200 firms",','  "expected": "early 2030"','}'].map((l,i)=>`<g class="ty" style="--d:${1.4+i*.35}s"><text x="424" y="${88+i*21}" class="m">${l.replace(/ /g,'&#160;')}</text></g>`).join(''))+A(3.6,B(60,290,290,56,C.e,'Firm must show','systems · culture · controls',0)+B(400,290,340,56,C.f,'Society can','suspend or withdraw authorisation',0)),
+()=>B(40,60,190,56,C.g,'Client','',0)+Ar(232,88,298,88,C.d,.4)+B(300,60,190,56,C.d,'SLCC','gateway for complaints',.5)+Ar(492,88,558,88,C.d,.9)+B(560,60,190,56,C.b,'Law Society','investigates conduct',1.1)+A(1.6,T(400,150,'new in the Act','t'))+['Start complaints itself, without SLCC referral','Dispose of cases early when appropriate','Complain about a whole firm, not just a person','SLCC sets minimum standards for handling'].map((c,i)=>Ar(300,170+i*48,360,170+i*48,C.d,2+i*.4,1.5)+A(2+i*.4,R(362,152+i*48,380,34,C.d,.12,17)+T(378,174+i*48,c,'s','start'))).join(''),
+()=>['Act sections','Society rules','SLCC standards','Lord President'].map((s,i)=>B(30,70+i*66,130,48,[C.a,C.b,C.c,C.d][i],s,'',.2+i*.2)+Ar(162,94+i*66,250,190,[C.a,C.b,C.c,C.d][i],.8+i*.2,1.6)).join('')+B(252,140,150,100,C.e,'Analysis','requirements + traceability',1.6)+Ar(404,190,440,190,C.e,2.2)+[['REQ-ALB-01 · authorise a firm','traces to s41–42'],['REQ-CMP-01 · own-initiative complaint','traces to s50–55'],['REQ-REG-01 · publish sanctions','traces to register duty']].map((r,i)=>A(2.6+i*.5,R(444,100+i*72,316,60,C.e,.1)+T(458,124+i*72,r[0],'t','start')+T(458,144+i*72,r[1],'s','start'))).join('')+A(4.4,T(600,336,'illustrative IDs: my examples, not Society documents','s')),
+()=>A(0,R(50,90,690,52,C.a,.14)+T(395,121,'ALB + complaints reform · active priority','t'))+A(.8,R(50,185,340,52,C.g,.06)+T(220,216,'LLSP / ABS · deferred two years','t'))+A(1.6,`<line x1="390" x2="390" y1="165" y2="260" stroke="${C.f}" stroke-width="2" stroke-dasharray="4 4"/>`+R(392,185,348,52,C.f,.12)+T(566,216,'2027: return to the issue','t'))+A(2.4,T(220,160,'Sep 2025','s')+T(566,160,'2027','s'))+A(3,R(90,290,620,70,C.f,.1)+T(400,318,'The ad says ABS. The Society says: wait.','t')+T(400,340,'Ask how much ABS work lands in year one.','s')),
+()=>['Requirements specification|business · functional · non-functional','Process maps|current and future state','Options papers|evidence-based recommendations','Decision logs|what was decided, and why','Traceability records|policy → requirement → test'].map((f,i)=>{const[n,d]=f.split('|');return A(.2+i*.4,R(30,50+i*62,270,48,C.g,.1)+T(46,72+i*62,n,'m','start')+T(46,89+i*62,d,'s','start'))+Ar(302,74+i*62,470,215,C.g,1.2+i*.3,1.4)}).join('')+B(472,140,260,150,C.b,'✅ Ready on day one','change people can run',2.6)+A(3.2,T(602,320,'+ readiness · transition planning','s')+T(602,340,'+ acceptance criteria reviewed','s')),
+()=>{const G=m=>170+m/48*570,ch=[['A · Quick start','Mar 2026',2,3,C.a],['B · Entity rules','Jul 2026 → 2029',6,42,C.b],['C · Governance','1 Jan 2027',12,13,C.c],['D · Reforms wave','1 Jul 2027',18,19,C.d],['E · LLSP revisit','during 2027',12,24,C.f]];return `<line x1="170" x2="740" y1="64" y2="64" stroke="var(--line)"/>`+[0,12,24,36,48].map((m,i)=>T(G(m),56,String(2026+i),'s')).join('')+ch.map((c,i)=>A(.3+i*.6,T(40,102+i*48,c[0],'t','start')+T(40,116+i*48,c[1],'s','start')+`<rect x="${G(c[2])}" y="${88+i*48}" width="${Math.max(10,G(c[3])-G(c[2]))}" height="26" rx="7" fill="${c[4]}"/>`)).join('')+A(3.4,R(60,330,680,58,C.v,.1)+T(400,355,'Insight: waves overlap, so priorities must be balanced across projects.','t')+T(400,375,'Rules prepared slowly while governance and transparency go live.','s'))},
+()=>{const p=['Reg. Committee','Law Society','Solicitors','Register','Public'],x=i=>80+i*160,m=[[0,1,'1 Jan 2027 · more independent'],[1,2,'new principles · 1 Jul'],[1,4,'regulatory reporting'],[1,3,'register published'],[3,4,'sanctions visible'],[0,2,'suspend / condition certificates']];return p.map((n,i)=>B(x(i)-46,26,92,30,[C.c,C.b,C.a,C.e,C.d][i],n,'',0)+`<line x1="${x(i)}" x2="${x(i)}" y1="58" y2="400" stroke="var(--line)" stroke-dasharray="3 4"/>`).join('')+m.map((q,i)=>{const y=96+i*50,a=x(q[0]),b=x(q[1]),r=b>a;return A(.5+i*.75,`<line x1="${a}" x2="${b+(r?-4:4)}" y1="${y}" y2="${y}" stroke="${C.d}" stroke-width="2" marker-end="url(#ah)"/>`+T((a+b)/2,y-7,q[2],'s'))}).join('')},
+()=>{const N=(x,y,l,s,c,d)=>B(x-62,y-26,124,52,c,l,s,d);return N(400,50,'Lord President','approves ALB rules',C.v,0)+N(130,170,'SLCC','complaints gateway',C.d,.3)+N(400,170,'Law Society','the regulator',C.c,.5)+N(670,170,'Parliament','+ Consumer Scotland',C.a,.7)+N(190,340,'Firms','~1,200 ALBs',C.b,1.1)+N(600,340,'Public','register · sanctions',C.e,1.5)+Ar(400,78,400,142,C.v,.9)+Ar(192,170,338,170,C.d,1)+Ar(608,170,462,170,C.a,1.1)+Ar(360,196,252,314,C.c,1.9,2.4)+Ar(440,196,540,314,C.c,2.3,2.4)+A(3,T(470,112,'review · censure · direct','s','start')+T(265,160,'minimum standards','s')+T(535,160,'can request review','s'))+A(3.4,T(400,256,'The regulator is regulated too.','t')+T(400,276,'Every arrow is a requirement someone must trace end to end.','s'))},
+()=>A(0,T(200,40,'What I understood ✅','t'))+['Policy → requirements is the job','ALB + complaints come first','Dates are staged, 2026 → 2030','Matrix role: influence by analysis','The regulator is itself overseen'].map((w,i)=>A(.3+i*.3,R(40,56+i*38,320,30,C.a,.1,8)+T(54,76+i*38,w,'s','start'))).join('')+A(.2,T(580,40,'What I would ask ⚠','t'))+['How much ABS work lands in year one?','Which dates cover complaints reform?','Which systems are in scope?','Who signs off requirements?','Which workstream starts first?'].map((w,i)=>A(.5+i*.3,R(420,56+i*38,340,30,C.v,.1,8)+T(434,76+i*38,w,'s','start'))).join('')+[['Now','map current complaints + authorisation',C.a],['Soon','requirements: governance, reporting, register',C.b],['Structural','ALB rules traceability · readiness to 2030',C.d]].map((r,i)=>A(2.6+i*.5,R(40+i*252,270,238,70,r[2],.1)+T(54+i*252,294,r[0],'t','start')+`<foreignObject x="${50+i*252}" y="300" width="220" height="40"><div xmlns="http://www.w3.org/1999/xhtml" style="font:11px system-ui;color:var(--mut)">${r[1]}</div></foreignObject>`)).join('')+A(3.8,T(400,372,'my proposed first moves, to be tested with the team','s'))];
+const M=[
+['The role','Start here','What is this job?','A Business Analyst on the Law Society of Scotland’s Regulatory Transformation Programme (Edinburgh, hybrid, £50,000, via Denholm). Policy sets direction; the analyst works out what it means in practice and turns it into requirements that hold up on day one.',['Reports to the Head of Regulatory Transformation','Matrix teams, no line management','Influence from analysis quality and trust'],C.b],
+['Why','Why it exists','Why does this change matter?','The 2025 Act aims for more independent regulators, stronger public protection, clearer accountability and faster resolution when things go wrong. Someone has to make those intentions operational.',['Protect · Resolve · Show · Stand apart','Core duties of solicitors stay intact','Quality of analysis = quality of regulation'],C.c],
+['Big picture','The map','The whole thing at a glance','Intent travels through a chain: Act, commencement dates, rules, future-state processes, systems and people, then day one. Stakeholder governance runs alongside and keeps every stop honest.',['Seven stops, one parallel path','The ad’s verbs fit each stop','Next: the tour, stop by stop'],C.e],
+['The Act','The raw material','Eight years from review to law','The Regulation of Legal Services (Scotland) Act 2025 followed an independent review (2017), a Government consultation (2021), a plan (Dec 2022) and a Bill (Apr 2023). It passed on 20 May 2025.',['Law Society lobbied for a decade','Rejected a single-regulator model','Implementation is staged, not one go-live'],C.v],
+['Dates','Stage 1 · commencement','Find where the dates fall','Provisions switch on in phases: s89 on 5 Mar 2026, s48 on 1 Jul 2026, governance on 1 Jan 2027, a wave of reforms on 1 Jul 2027, and entity regulation expected in early 2030.',['Order SSI 2026/357 laid 3 Dec 2026','ALB rules: up to 3 years to prepare','Dates drive every dependency map'],C.a],
+['Priorities','Stage 2 · prioritise','Keep what matters, park the rest','In September 2025 the Regulatory Committee chose ALB entity regulation and complaints reform first, and deferred LLSP (ABS) work for two years, citing limited firm interest.',['ALB + complaints: active','LLSP / ABS: revisit in 2027','Scope clarity = analyst’s first question'],C.b],
+['ALB','Stage 3 · entity regulation','Regulating firms, not just people','Section 41 requires ALB rules; section 48 gives the Society up to three years, with Lord President approval. About 1,200 firms move to business-level regulation, and incorporated practices become ALBs.',['Systems, culture and controls','Suspend or withdraw authorisation','Expected in force early 2030'],C.c],
+['Complaints','Stage 4 · complaints reform','A faster, simpler complaints path','The SLCC stays the gateway, but the Society gains power to start complaints itself, dispose of cases early and act against a whole firm. The SLCC sets minimum handling standards.',['Less delay and duplication','Firm-level complaints','Process maps: today vs future state'],C.d],
+['Requirements','Stages 5–9 · analysis','Turning law into requirements','Act sections, Society rules, SLCC standards and Lord President approval are analysed into clear requirements, each traced to its source. Illustrative examples show the shape of the output.',['Workshops gather, validate, prioritise','Traceability from policy to test','IDs here are examples only'],C.e],
+['ABS / LLSP','Parallel path · the quiet one','What the ad says versus the plan','The ad names ABS (licensed legal services providers), but the Society paused that work until 2027. Worth understanding the 2010 Act regime, then confirming how much lands in year one.',['Authorised in 2021, not yet running','Act changes LLSP framework too','A smart question for the interview'],C.f],
+['Deliverables','Final artifacts','What the analyst produces','Requirements specifications, process maps, options papers, decision logs and traceability records, plus impact assessment, readiness planning and review of acceptance criteria.',['Evidence-based recommendations','Protect quality and benefits','Promote good BA practice'],C.g],
+['Waves','What the programme sees','Overlapping waves of change','Early provisions, a slow entity-rules build, governance in January 2027, the July 2027 wave and the LLSP revisit overlap. Balancing priorities across projects is part of the job.',['Wave B is the longest','2027 is the crowded year','Dependencies must be visible'],C.b],
+['1 Jul 2027','Zoom in · one day','A sequence you can read','Zoom into 2027: a more independent Regulatory Committee from 1 January; on 1 July new objectives and principles, regulatory reporting, a public register with sanctions, and powers to suspend or condition practising certificates.',['Governance first, transparency next','Register shows disciplinary sanctions','Each step needs process + data'],C.d],
+['The loop','Who watches whom','The regulator is regulated too','The Lord President can review, censure or direct; Parliament, Consumer Scotland and the SLCC panel can request reviews; the SLCC sets standards. The analyst traces each link from policy to practice.',['Oversight shapes requirements','FOI applies to regulatory functions','Constructive challenge is in the brief'],C.c],
+['Verdict','What I understood, what next','A clear brief with open questions','The role is rigorous, staged and public-interest driven. My reading is clear on priorities and dates; the best next step is to confirm scope, systems and sign-off, then start with current-state mapping.',['Now → Soon → Structural','Questions, not assumptions','Curious, rigorous, ready'],C.a]];
+const XD=[
+['A translator between lawmakers and the people who run the process.',"Hi, I’m Beards! Leandro asked me to walk you through how he reads this role: turning regulatory intent into working requirements.",'happy',['role','who']],
+['Like turning a promise into a checklist someone can actually follow.',"Why does it matter? More independence, stronger protection and faster answers. Those are promises, and promises need processes.",'neutral',['why']],
+['A relay race where every runner must hand over cleanly.',"Here’s the relay: intent, Act, dates, rules, process, systems, day one. Stakeholders run alongside and keep it honest.",'neutral',['reqs','deliver']],
+['Eight years from first review to a law on the books.',"First, the raw material. The Act passed in May 2025, after a long road of reviews, consultations and a Bill.",'neutral',['act']],
+['A calendar with different switches turning on at different times.',"Next, the dates. It’s a staged switch-on, from March 2026 all the way to early 2030 for entity rules.",'think',['dates']],
+['You can’t do everything first, so pick the biggest wins.',"The Society chose ALB and complaints first, and parked ABS until 2027. Good analysts ask why.",'think',['first','abs']],
+['Rules for the whole firm, not just each solicitor.',"ALB is the big one: about 1,200 firms regulated as businesses, with rules approved by the Lord President.",'surprised',['alb']],
+['A shorter road from complaint to answer.',"Complaints reform: the Society can start complaints itself, close some early and look at whole firms.",'neutral',['complaints']],
+['A detective turning clues into a case file.',"This is the analyst’s craft: lay out the law, trace each requirement to its source and make it testable.",'think',['reqs']],
+['The part of the plan that is quietly on hold.',"Honestly, the ad mentions ABS but the Society paused it. That’s a great question to raise.",'sad',['abs']],
+['The raw notes plus the finished write-up.',"Here’s what lands on the table: specs, process maps, options papers, decision logs and traceability.",'happy',['deliver']],
+['Several seasons overlapping in one year.',"Zoom out: waves of change overlap, and 2027 is the busy one. Balancing priorities matters.",'neutral',['dates']],
+['One big day when many things change together.',"Zoom into 2027: governance in January, then objectives, reporting, a public register and new powers in July.",'surprised',['dates','oversight']],
+['A referee who is also being refereed.',"My favourite part: the regulator is regulated too, by the Lord President, Parliament, Consumer Scotland and the SLCC.",'happy',['oversight']],
+['A clear brief that still has questions worth asking.',"Verdict: priorities and dates are clear. Leandro would confirm scope, systems and sign-off. Ask me anything!",'happy',['ask','who','src']]];
+M.forEach((m,i)=>{m[6]=XD[i][0];m[7]=XD[i][1];m[8]=XD[i][2];m[9]=XD[i][3]});
+const QA=[
+{id:'role',q:'What is the role?',k:['role','job','business analyst','position','salary','denholm'],a:'A Business Analyst on the Law Society of Scotland’s Regulatory Transformation Programme: Edinburgh, hybrid, £50,000, reporting to the Head of Regulatory Transformation, matrix working with no line management.',e:'happy'},
+{id:'why',q:'Why does the change matter?',k:['why','matter','purpose','aim','objective'],a:'The Act aims for more independent regulators, stronger public protection, clearer accountability and faster resolution when things go wrong.',e:'neutral'},
+{id:'act',q:'What is the Act?',k:['act','2025','law','bill','legislation','passed'],a:'The Regulation of Legal Services (Scotland) Act 2025, passed on 20 May 2025 after a 2017 review, a 2021 consultation and a Bill introduced in April 2023.',e:'neutral'},
+{id:'dates',q:'What are the key dates?',k:['date','when','timeline','commence','2027','2030','2026'],a:'5 Mar 2026: s89. 1 Jul 2026: s48. 1 Jan 2027: new governance. 1 Jul 2027: objectives, reporting, register and suspension powers. Entity regulation is expected in early 2030.',e:'think'},
+{id:'first',q:'What goes first?',k:['first','priority','prioritise','defer','order'],a:'In September 2025 the Regulatory Committee prioritised ALB entity regulation and complaints reform, and deferred LLSP work for two years.',e:'think'},
+{id:'alb',q:'What is an ALB?',k:['alb','authorised legal','entity','firm','1,200','incorporated'],a:'An Authorised Legal Business. Section 41 requires ALB rules; section 48 allows up to three years to prepare them, with Lord President approval. About 1,200 firms are affected.',e:'surprised'},
+{id:'complaints',q:'What changes for complaints?',k:['complaint','slcc','gateway','early','redress'],a:'The Society can start complaints without referral to the SLCC, dispose of cases early and act against whole firms. The SLCC gains power to set minimum standards.',e:'neutral'},
+{id:'abs',q:'What about ABS / LLSP?',k:['abs','llsp','licensed','non-solicitor','2010'],a:'The 2010 Act allows non-solicitor ownership. The Society was authorised in 2021 but deferred the work for two years in September 2025 and plans to return in 2027.',e:'sad'},
+{id:'reqs',q:'What do requirements look like?',k:['requirement','trace','specification','workshop','example'],a:'Each requirement is traced to its source, such as a section of the Act. The IDs in this story are illustrative examples of the shape, not Society documents.',e:'think'},
+{id:'deliver',q:'What does the analyst produce?',k:['deliver','output','produce','document','process map','options'],a:'Requirements specifications, process maps, options papers, decision logs and traceability records, plus impact assessments and readiness planning.',e:'happy'},
+{id:'oversight',q:'Who oversees the Society?',k:['oversight','lord president','parliament','consumer scotland','review','regulated'],a:'The Lord President can review, censure or direct the regulator. Parliament, Consumer Scotland and the SLCC advisory panel can request reviews, and the SLCC sets minimum standards.',e:'happy'},
+{id:'ask',q:'What would you ask?',k:['ask','question','unclear','open','unknown'],a:'How much ABS work lands in year one, which dates apply to complaints reform, which systems are in scope, who signs off requirements and which workstream starts first.',e:'think'},
+{id:'src',q:'Where is this from?',k:['source','sources','evidence','official','reference'],a:'The job advert, the Act on legislation.gov.uk with its explanatory notes, and Law Society pages and news (September and December 2026). Check them for the latest.',e:'neutral'},
+{id:'who',q:'Who are you?',k:['who are you','your name','beards','who is'],a:"I’m Beards, a cut-out puppet guide who blinks, lip-syncs and emotes. Today I read prepared answers on Leandro’s behalf.",e:'happy'}];
+/* ===== Beards rig (cut-out layers from beards/assets, driven like composition.json rig v3) ===== */
+const RIG=[["face-base.png",0,0,100,100,1,"face","face","base",1],["shirt.png",1.44,55.13,97.7,37.55,6,"body","shirt","main",1],["beard.png",16.67,35.16,65.8,60.99,8,"beard","beard","main",1],["hand-left.png",0.29,76.56,18.39,10.99,10,"hands","hand-left","open",1],["hand-right.png",81.03,77.11,18.97,11.17,12,"hands","hand-right","open",1],["hair-front.png",8.62,0.18,86.21,62.45,14,"head","hair-front","front",1],["hair-back.png",7.76,0.37,87.36,95.6,16,"head","hair-back","back",1],["ear-left.png",9.2,27.47,14.37,18.32,17,"ears","ear-left","base",1],["ear-right.png",77.59,27.47,17.24,20.15,17,"ears","ear-right","base",1],["mouth-rest.png",36.78,47.25,24.71,8.42,19,"mouth","mouth","rest",1],["mouth-a.png",36.78,47.25,24.71,8.42,19.01,"mouth","mouth","a",0],["mouth-e.png",36.78,47.25,24.71,8.42,19.02,"mouth","mouth","e",0],["mouth-i.png",36.78,47.25,24.71,8.42,19.03,"mouth","mouth","i",0],["mouth-o.png",36.78,47.25,24.71,8.42,19.04,"mouth","mouth","o",0],["mouth-u.png",36.78,47.25,24.71,8.42,19.05,"mouth","mouth","u",0],["mouth-mbp.png",36.78,47.25,24.71,8.42,19.06,"mouth","mouth","mbp",0],["mouth-fv.png",36.78,47.25,24.71,8.42,19.07,"mouth","mouth","fv",0],["mouth-l.png",36.78,47.25,24.71,8.42,19.08,"mouth","mouth","l",0],["mouth-wq.png",36.78,47.25,24.71,8.42,19.09,"mouth","mouth","wq",0],["mouth-smile.png",36.78,47.25,24.71,8.42,19.1,"mouth","mouth","smile",0],["mouth-frown.png",36.78,47.25,24.71,8.42,19.11,"mouth","mouth","frown",0],["mouth-open.png",36.78,47.25,24.71,8.42,19.12,"mouth","mouth","open",0],["mustache-upper.png",29.02,44.32,38.79,12.27,20,"mustache","mustache","upper",1],["eye-white-left.png",26.44,26.56,22.99,15.2,21,"eyes","eye-left","open",1],["pupil-left.png",30.46,32.97,4.31,2.75,22,"pupils","pupil-left","center",1],["eye-white-right.png",48.28,26.74,22.7,15.38,23,"eyes","eye-right","open",1],["pupil-right.png",51.44,33.15,4.31,2.75,24,"pupils","pupil-right","center",1],["eye-highlight-left.png",30.46,32.97,4.31,2.75,25,"highlights","highlight-left","lit",1],["eye-highlight-right.png",51.44,33.15,4.31,2.75,26,"highlights","highlight-right","lit",1],["eyelid-half-left.png",26.44,26.56,22.99,15.2,28,"eyelids","eyelid-left","half",0],["eyelid-closed-left.png",26.44,26.56,22.99,15.2,28,"eyelids","eyelid-left","closed",0],["eyelid-half-right.png",48.28,26.74,22.7,15.38,28,"eyelids","eyelid-right","half",0],["eyelid-closed-right.png",48.28,26.74,22.7,15.38,28,"eyelids","eyelid-right","closed",0],["brow-left-neutral.png",25.57,22.53,21.26,5.86,30,"brows","brow-left","neutral",1],["brow-right-neutral.png",50.86,22.89,21.26,5.86,30,"brows","brow-right","neutral",1],["brow-left-raised.png",25.57,22.53,21.26,5.86,31,"brows","brow-left","raised",0],["brow-right-raised.png",50.86,22.89,21.26,5.86,31,"brows","brow-right","raised",0],["brow-left-furrowed.png",25.57,22.53,21.26,5.86,32,"brows","brow-left","furrowed",0],["brow-right-furrowed.png",50.86,22.89,21.26,5.86,32,"brows","brow-right","furrowed",0],["brow-left-sad.png",25.57,22.53,21.26,5.86,33,"brows","brow-left","sad",0],["brow-right-sad.png",50.86,22.89,21.26,5.86,33,"brows","brow-right","sad",0]],BASE='beards/',av=$('#av'),bub=$('#bub'),G={on:0,expr:'neutral',gx:-.6,gy:-.15,tg:[-.6,-.15],ns:0,nb:2,bl:0,spk:0,vis:'rest',ms:{},br:{},lid:{half:[],closed:[]},pu:[],iv:0,aud:null,blocked:0,sid:0},CHAR_PREFS={size:100,default:'random',beats:{},randomByBeat:{},configs:{}};
+const VM={m:'mbp',b:'mbp',p:'mbp',f:'fv',v:'fv',l:'l',t:'l',d:'l',n:'l',w:'wq',q:'wq',s:'i',z:'i',c:'e',k:'e',g:'e',h:'e',r:'e',y:'e',j:'e',x:'e'};
+/* ===== voice: optional recorded/TTS clips, one file per line, dropped into beards/audio/ =====
+   beards/audio/beats/NN-slug.mp3|wav   what Beards says on each beat
+   beards/audio/qa/<id>.mp3|wav         his prepared answers
+   beards/audio/system/<name>.mp3|wav   small fixed lines
+   A line with no file simply stays silent (text only). Run ATLAS_AUDIO_REPORT() in the console to see which files are found. */
+const SND={dir:'audio/law-society/',exts:['mp3','wav'],on:false},clips={};
+try{SND.on=localStorage.getItem('atlas.sound')==='1'}catch(_){}
+const SYS={'system/ask-prompt':'Do you have a question? Pick one below, or type your own.','system/not-found':"I don't have a prepared answer for that yet. Try one of these. A smarter, AI-powered me is on the roadmap!",'system/thinking':'Let me think…'};
+const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const beatKey=i=>'beats/'+String(i+1).padStart(2,'0')+'-'+slug(M[i][0]);
+function audioLines(){return[...M.map((m,i)=>({key:beatKey(i),text:m[7]})),...QA.map(q=>({key:'qa/'+q.id,text:q.a})),...Object.entries(SYS).map(([k,t])=>({key:k,text:t}))]}
+function loadClip(key){return clips[key]||(clips[key]=new Promise(res=>{let i=0,tm;const fin=a=>{clearTimeout(tm);res(a)};tm=setTimeout(()=>fin(null),5000);
+ const next=()=>{if(i>=SND.exts.length)return fin(null);const a=new Audio();a.preload='auto';a.addEventListener('loadedmetadata',()=>isFinite(a.duration)&&a.duration>0?fin(a):next(),{once:true});a.addEventListener('error',next,{once:true});a.src=SND.dir+key+'.'+SND.exts[i++];a.load()};next()}))}
+function stopAudio(){if(G.aud){try{G.aud.pause();G.aud.currentTime=0}catch(_){}G.aud=null}}
+function paintSound(){sd.textContent=SND.on?'🔊 Sound on':'🔇 Sound off';sd.setAttribute('aria-pressed',String(SND.on))}
+function setSound(on){SND.on=on;try{localStorage.setItem('atlas.sound',on?'1':'0')}catch(_){}paintSound();
+ if(!on){stopAudio();if(G.skip)G.skip()}
+ else{loadClip(beatKey(cur));if(G.last)say(G.last[0],G.last[1],null,G.last[2],G.last[3])}}
+window.ATLAS_AUDIO_REPORT=async()=>{const r=[];for(const l of audioLines()){const a=await loadClip(l.key);r.push({file:SND.dir+l.key+'.mp3 | .wav',found:a?'yes':'MISSING',seconds:a?+a.duration.toFixed(1):''})}console.table(r);return r};
+const EXB={neutral:'neutral',happy:'raised',sad:'sad',surprised:'raised',angry:'furrowed',think:'furrowed'},EXM={happy:'smile',sad:'frown',surprised:'open'};
+function buildRig(){const mk=c=>{const d=document.createElement('div');d.className='g';d.style.zIndex=c;av.appendChild(d);return d},bd=mk(1),hd=mk(2),hn=mk(3);G.hd=hd;G.bd=bd;G.bp={};G.fv={};
+ RIG.forEach(r=>{const im=new Image();im.src=BASE+(r[0].startsWith('poses/')?r[0]:'assets/'+r[0]);im.className='rl';im.alt='';im.draggable=false;const s=im.style;s.left=r[1]+'%';s.top=r[2]+'%';s.width=r[3]+'%';s.height=r[4]+'%';s.zIndex=Math.round(r[5]*100);s.opacity=r[9];
+  (r[6]=='body'?bd:r[6]=='hands'?hn:hd).appendChild(im);const g=r[7],v=r[8];
+  if(g=='mouth')G.ms[v]=im;else if(g.startsWith('brow'))(G.br[v]=G.br[v]||[]).push(im);else if(g.startsWith('eyelid'))G.lid[v].push(im);else if(g.startsWith('pupil')||g.startsWith('highlight'))G.pu.push(im);else if(g==='body'||g.startsWith('body-pose')){const pose=g.startsWith('body-pose')?(g==='body-pose1'?'main':g.replace('body-pose','pose')):v;G.bp[pose]=G.bp[pose]||[];G.bp[pose].push(im);im.style.transition='opacity .45s ease'}else if(g==='face'&&(v.startsWith('pose')||v==='base')){G.fv[v]=G.fv[v]||[];G.fv[v].push(im);im.style.transition='opacity .45s ease'}});
+ hd.style.transformOrigin='50% 62%';bd.style.transformOrigin='50% 100%';G.on=1;setExpr('neutral');setBodyPose('main');setFaceVariant('base')}
+function buildFallback(){av.innerHTML='<img class="fb" src="'+BASE+'reference.png" alt="Beards">'}
+const probe=new Image();probe.onload=buildRig;probe.onerror=buildFallback;probe.src=BASE+'assets/face-base.png';
+function setOp(o,v){for(const k in o)(Array.isArray(o[k])?o[k]:[o[k]]).forEach(i=>i.style.opacity=k==v?1:0)}
+function restV(){return EXM[G.expr]||'rest'}
+function setV(v){if(G.on&&v!==G.vis){G.vis=v;setOp(G.ms,v)}}
+function setBodyPose(b){if(!G.on||!G.bp)return;G.currentBodyPose=b;for(const k in G.bp)(Array.isArray(G.bp[k])?G.bp[k]:[G.bp[k]]).forEach(i=>i.style.opacity=k===b?1:0)}
+function setExpr(e){G.expr=e;if(!G.on)return;setOp(G.br,EXB[e]||'neutral');G.by=e=='think'?-.5:-.15;G.bx=e=='think'?-.2:-.6;if(!G.spk)setV(restV())}
+function tick(ms){const t=ms/1000;requestAnimationFrame(tick);const W=av.clientWidth,s=G.spk,sc=charScale();
+ if(!G.on){av.style.transform=`translateY(${Math.sin(t*1.6)*-2}px) scale(${sc*(1+(s?Math.abs(Math.sin(t*9))*.015:0))})`;return}
+ if(t>G.ns){G.ns=t+.5+Math.random()*1.6;G.tg=[G.bx+(Math.random()-.5)*.5,G.by+(Math.random()-.5)*.3]}
+ G.gx+=(G.tg[0]-G.gx)*.12;G.gy+=(G.tg[1]-G.gy)*.12;const pt=`translate(${(G.gx*W*.02).toFixed(1)}px,${(G.gy*W*.011).toFixed(1)}px)`;G.pu.forEach(i=>i.style.transform=pt);
+ G.hd.style.transform=`translateY(${(Math.sin(t*1.5)*W*.004).toFixed(1)}px) rotate(${(Math.sin(t*.7)*1.1+s*Math.sin(t*5.3)*.6).toFixed(2)}deg)`;G.bd.style.transform=`scaleY(${(1+.012*Math.sin(t*1.5)).toFixed(4)})`;
+ if(t>G.nb&&!G.bl){G.bl=t;G.nb=t+2.5+Math.random()*3.5}
+ if(G.bl){const d=t-G.bl,k=d<.07||(d>=.14&&d<.2)?'half':d<.14?'closed':null;if(!k)G.bl=0;setOp(G.lid,k||'-')}}
+requestAnimationFrame(tick);
+/* ===== Beards: free-roaming guide. Balloon only while he talks; right-click for questions; drag to move ===== */
+const gd=$('#gd'),pf=$('#pf'),svg=$('#sv'),tyEl=$('#ty'),ghEl=$('#gh'),tip=$('#tip'),pinBtn=$('#pin'),capEl=$('#cap'),tg=$('#tg'),sd=$('#sd');
+let gl=0,gt=0,askOpen=false,pinned=false,fr=[.9,1];
+/* where Beards stands in each beat: feet position in diagram coordinates (800x420). Values past 0..800 are the side margins. */
+const POS=[[-75,430],[880,330],[120,430],[880,420],[-75,350],[880,400],[-75,430],[880,320],[-75,400],[880,430],[880,380],[-75,380],[-75,300],[880,400],[-75,430]];
+function box(){return{pw:pf.clientWidth,ph:pf.clientHeight,gw:gd.offsetWidth,gH:gd.offsetHeight}}
+function clampPos(l,t){const b=box();return[Math.max(6,Math.min(b.pw-b.gw-6,l)),Math.max(6,Math.min(b.ph-b.gH-6,t))]}
+function setPos(l,t){gl=l;gt=t;gd.style.transform=`translate(${l.toFixed(1)}px,${t.toFixed(1)}px)`}
+function target(){const b=box();let cx,fy;
+ if(pinned){cx=fr[0]*b.pw;fy=fr[1]*b.ph}
+ else{const p=POS[cur]||POS[0],sr=svg.getBoundingClientRect(),pr=pf.getBoundingClientRect(),s=Math.min(sr.width/800,sr.height/420);
+  cx=sr.left-pr.left+(sr.width-800*s)/2+p[0]*s;fy=sr.top-pr.top+(sr.height-420*s)/2+p[1]*s}
+ return clampPos(cx-b.gw/2,fy-b.gH)}
+function roam(instant){const[l,t]=target(),far=Math.hypot(l-gl,t-gt)>30;
+ if(instant)gd.classList.add('inst');setPos(l,t);
+ if(instant){void gd.offsetWidth;gd.classList.remove('inst')}
+ else if(far){gd.classList.add('walk');clearTimeout(G.wt);G.wt=setTimeout(()=>gd.classList.remove('walk'),1200)}
+ placeBub()}
+function pin(on){pinned=on;if(on){const b=box();fr=[(gl+b.gw/2)/b.pw,(gt+b.gH)/b.ph]}else roam();pinBtn.textContent=pinned?'Let me roam again':'Stay here'}
+/* keep the balloon (and the hover hint) inside the stage: above his head, or beside him when he is near the top */
+function placeBub(){const b=box();gd.classList.remove('side-l','side-r');bub.style.setProperty('--dx','0px');bub.style.setProperty('--dy','0px');
+ const bw=bub.offsetWidth,bh=bub.offsetHeight;
+ if(gt>=bh+24){const cx=gl+b.gw/2,l=cx-bw/2,r=cx+bw/2;let dx=0;if(l<8)dx=8-l;else if(r>b.pw-8)dx=b.pw-8-r;bub.style.setProperty('--dx',dx+'px')}
+ else{const roomR=b.pw-(gl+b.gw),side=(roomR>=bw+20||roomR>=gl)?'r':'l';gd.classList.add('side-'+side);let dy=0;if(gt+bh>b.ph-8)dy=b.ph-8-(gt+bh);if(gt+dy<8)dy=8-gt;bub.style.setProperty('--dy',dy+'px')}
+ gd.classList.toggle('tipdn',gt<40);const tw=tip.offsetWidth,c=gl+b.gw/2;let td=0;if(c-tw/2<6)td=6-(c-tw/2);else if(c+tw/2>b.pw-6)td=b.pw-6-(c+tw/2);tip.style.setProperty('--dx',td+'px')}
+
+/* ===== speech: the balloon types while the mouth follows the letters, then fades ===== */
+const SPD=46;function steps(x){const o=[];for(let i=0;i<x.length;i++){const c=x[i].toLowerCase();o.push([i+1,c==' '?'rest':/[aeiou]/.test(c)?c:VM[c]||'rest']);if(/[.!?]/.test(c))for(let k=0;k<7;k++)o.push([i+1,'rest']);else if(c==',')for(let k=0;k<3;k++)o.push([i+1,'rest'])}return o}
+function sayDur(x){return steps(x).length*SPD}
+function openBub(){gd.classList.add('talk');bub.classList.add('on')}
+function closeBub(){if(askOpen)return;bub.classList.remove('on');gd.classList.remove('talk')}
+function hold(x,ms){clearTimeout(G.ht);if(askOpen)return;G.ht=setTimeout(closeBub,ms||Math.max(3200,x.length*38))}
+function say(x,e,done,key,ready){clearInterval(G.iv);clearTimeout(G.ht);stopAudio();const id=++G.sid;G.last=[x,e,key,ready];setExpr(e||G.expr);const st=steps(x);G.spk=1;
+ const paint=n=>{tyEl.textContent=x.slice(0,n);ghEl.textContent=x.slice(n)};
+ const end=()=>{clearInterval(G.iv);paint(x.length);G.spk=0;setV(restV());G.skip=null;const a=G.aud,left=a&&!a.ended&&isFinite(a.duration)?(a.duration-a.currentTime)*1000+1500:0;hold(x,Math.max(left,3200,x.length*38));done&&done()};
+ /* Typing and mouth timing follow the clip duration unless this narration has a custom duration. */
+ const start=a=>{if(id!==G.sid)return;const dur=a?a.duration*1000:0,custom=key&&key.startsWith('beats/')?trackDuration('beats',key):key&&key.startsWith('qa/')?trackDuration('qa',key):0,animationMs=custom?custom*1000:dur,spd=animationMs?Math.max(18,animationMs/st.length):SPD,t0=performance.now();ready&&dur&&ready(dur);G.skip=end;
+  G.iv=setInterval(()=>{const k=Math.floor((performance.now()-t0)/spd);if(k>=st.length)return end();paint(st[k][0]);setV(st[k][1])},30)};
+ paint(0);openBub();placeBub();
+ if(SND.on&&key){let fired=0;const go=a=>{if(fired||id!==G.sid)return;fired=1;if(!a)return start(null);
+   a.currentTime=0;G.aud=a;const p=a.play();
+   if(p&&p.then)p.then(()=>start(a),()=>{if(G.aud===a)G.aud=null;G.blocked=1;start(null)});else start(a)};
+  loadClip(key).then(go);setTimeout(()=>go(null),2000)}
+ else start(null)}
+function replay(){if(!G.last)return;if(SND.on&&G.last[2])return say(G.last[0],G.last[1],null,G.last[2],G.last[3]);clearInterval(G.iv);stopAudio();G.spk=0;G.skip=null;setV(restV());tyEl.textContent=G.last[0];ghEl.textContent='';openBub();placeBub();hold(G.last[0])}
+$('#bt').onclick=()=>G.skip&&G.skip();
+bub.addEventListener('mouseenter',()=>clearTimeout(G.ht));
+bub.addEventListener('mouseleave',()=>{if(!askOpen&&!G.spk)hold('',1800)});
+
+/* ===== questions: right-click Beards, the balloon turns into the Q&A panel ===== */
+const qc=$('#qc');let showAll=0;
+function chips(ids){qc.innerHTML='';const add=(l,f,c)=>{const b=document.createElement('button');b.textContent=l;if(c)b.className='ct';b.onclick=f;qc.appendChild(b)};
+ (showAll?QA.map(x=>x.id):ids).forEach(id=>{const x=QA.find(q=>q.id==id);x&&add(x.q,()=>answer(x))});
+ add(showAll?'Fewer questions':'More questions…',()=>{showAll=!showAll;chips(ids)});add('Continue the tour →',()=>{showAll=0;closeAsk();show(cur+1)},1);if(askOpen)placeBub()}
+function openAsk(kind){if(askOpen){if(kind!=='touch')$('#qi').focus({preventScroll:true});return}
+ askOpen=true;stop();bub.classList.add('ask');showAll=0;chips(M[cur][9]);say(SYS['system/ask-prompt'],'happy',null,'system/ask-prompt');
+ if(kind!=='touch')setTimeout(()=>$('#qi').focus({preventScroll:true}),60)}
+function closeAsk(){if(!askOpen)return;askOpen=false;bub.classList.remove('ask');placeBub();if(!G.spk)hold('',1800)}
+function answer(x){stop();say(x.a,x.e,null,'qa/'+x.id);chips(M[cur][9])}
+function nf(){say(SYS['system/not-found'],'sad',null,'system/not-found');chips(M[cur][9])}
+function ask(raw){const q=' '+raw.toLowerCase().trim()+' ';if(!raw.trim())return;stop();let best=null,bs=0;QA.forEach(x=>{let s=0;x.k.forEach(w=>{if(q.includes(w))s+=w.length>4?2:1});if(s>bs){bs=s;best=x}});
+ if(best)return answer(best);
+ if(typeof window.ATLAS_ASK=='function'){say(SYS['system/thinking'],'think',null,'system/thinking');Promise.resolve(window.ATLAS_ASK(raw,{beat:M[cur][0],qa:QA})).then(r=>{say(String(r),'happy');chips(M[cur][9])}).catch(nf)}else nf()}
+$('#qb').onclick=()=>{ask($('#qi').value);$('#qi').value=''};
+$('#qi').addEventListener('keydown',e=>{e.stopPropagation();if(e.key=='Enter')$('#qb').click();else if(e.key=='Escape')closeAsk()});
+$('#qx').onclick=closeAsk;pinBtn.onclick=()=>pin(!pinned);pinBtn.textContent='Stay here';
+gd.addEventListener('contextmenu',e=>{e.preventDefault();openAsk('mouse')});
+document.addEventListener('pointerdown',e=>{if(askOpen&&!gd.contains(e.target))closeAsk()});
+av.addEventListener('keydown',e=>{if(e.key=='Enter'){e.preventDefault();e.stopPropagation();openAsk('key')}});
+/* drag to move: Beards stays where you put him until you choose "Let me roam again" */
+let dr=null;
+av.addEventListener('pointerdown',e=>{if(e.button)return;dr={x:e.clientX,y:e.clientY,l:gl,t:gt,m:0,pt:e.pointerType};try{av.setPointerCapture(e.pointerId)}catch(_){}});
+av.addEventListener('pointermove',e=>{if(!dr)return;const dx=e.clientX-dr.x,dy=e.clientY-dr.y;
+ if(!dr.m){if(Math.hypot(dx,dy)<5)return;dr.m=1;gd.classList.add('drag');gd.classList.remove('walk')}
+ const[l,t]=clampPos(dr.l+dx,dr.t+dy);setPos(l,t);placeBub()});
+av.addEventListener('pointerup',()=>{if(!dr)return;const d=dr;dr=null;
+ if(d.m){gd.classList.remove('drag');pin(true)}else if(d.pt==='mouse')replay();else askOpen?closeAsk():openAsk('touch')});
+av.addEventListener('pointercancel',()=>{if(dr&&dr.m)gd.classList.remove('drag');dr=null});
+function guide(m){showAll=0;say(m[7],m[8],null,beatKey(cur),ms=>{if(play)schedule(beatDurMs(m,ms))});chips(m[9])}
+
+const TIMING={mode:'auto',beatSec:12,totalSec:180};
+try{const sv=JSON.parse(localStorage.getItem('atlas.timing')||'null');if(sv&&['auto','beat','total'].includes(sv.mode)){TIMING.mode=sv.mode;if(+sv.beatSec>=4)TIMING.beatSec=+sv.beatSec;if(+sv.totalSec>=30)TIMING.totalSec=+sv.totalSec}}catch(_){}
+function fmtSec(s){s=Math.round(s);const m=Math.floor(s/60),r=s%60;return m?`${m}m ${String(r).padStart(2,'0')}s`:`${r}s`}
+function beatDurMs(m,audioMs){
+ const i=M.indexOf(m),custom=i>=0?trackDuration('beats',beatKey(i)):0;if(custom)return custom*1000;
+ if(TIMING.mode==='beat')return Math.max(2000,TIMING.beatSec*1000);
+ if(TIMING.mode==='total')return Math.max(2000,Math.round(TIMING.totalSec*1000/M.length));
+ return audioMs?Math.max(12000,audioMs+3000):Math.max(12000,sayDur(m[7])+3500)}
+function saveTiming(){try{localStorage.setItem('atlas.timing',JSON.stringify(TIMING))}catch(_){}}
+const cfgBtn=$('#cfg-btn'),cfgBg=$('#cfg-bg'),cfgX=$('#cfg-x'),cfgBeatR=$('#cfg-beat-r'),cfgBeatN=$('#cfg-beat-n'),cfgTotR=$('#cfg-tot-r'),cfgTotN=$('#cfg-tot-n'),cfgInfo=$('#cfg-info');
+const trackPrefsKey='atlas.narration-editor.v1:'+((window.EXPLAINER_CONFIG&&window.EXPLAINER_CONFIG.page)||location.pathname);
+const trackPrefs={beats:Object.create(null),qa:Object.create(null),texts:{beats:Object.create(null),qa:Object.create(null)}};
+const trackEditors=[];
+try{const saved=JSON.parse(localStorage.getItem(trackPrefsKey)||'null');for(const kind of ['beats','qa']){if(saved&&saved[kind]&&typeof saved[kind]==='object')for(const[k,v]of Object.entries(saved[kind]))if(Number.isFinite(+v)&&+v>=1&&+v<=1800)trackPrefs[kind][k]=+v;if(saved&&saved.texts&&saved.texts[kind]&&typeof saved.texts[kind]==='object')for(const[k,v]of Object.entries(saved.texts[kind]))if(typeof v==='string'&&v.length<=5000)trackPrefs.texts[kind][k]=v}}catch(e){console.error('Could not load narration preferences:',e)}
+function saveTrackPrefs(){const status=$('#cfg-save-status');try{localStorage.setItem(trackPrefsKey,JSON.stringify(trackPrefs));status.textContent='Narration settings saved locally';return true}catch(e){console.error('Could not save narration preferences:',e);status.textContent='Could not save narration settings locally';return false}}
+function trackDuration(kind,key){return trackPrefs[kind][key]||0}
+function buildTrackEditor(kind,key,label,textValue,list){
+ const row=document.createElement('details');row.className='cfg-track';
+ const summary=document.createElement('summary');summary.textContent=label;row.append(summary);
+ const body=document.createElement('div');body.className='cfg-track-body';
+ const durationLabel=document.createElement('label');durationLabel.textContent='Narration duration (seconds)';
+ const duration=document.createElement('input');duration.className='cfg-track-seconds';duration.type='number';duration.min='1';duration.max='1800';duration.step='.5';duration.placeholder='Auto';duration.value=trackDuration(kind,key)||'';
+ trackEditors.push({kind,key,duration});
+ durationLabel.append(duration);body.append(durationLabel);
+ const durationStatus=document.createElement('div');durationStatus.className='cfg-track-status';durationStatus.textContent=duration.value?`Custom timing: ${duration.value} seconds`:'Uses automatic timing';
+ duration.addEventListener('change',()=>{
+  const raw=duration.value.trim(),seconds=raw?Number(raw):0;
+  if(raw&&(!Number.isFinite(seconds)||seconds<1||seconds>1800)){duration.value=trackDuration(kind,key)||'';durationStatus.textContent='Enter a duration from 1 to 1800 seconds.';durationStatus.classList.add('err');return}
+  durationStatus.classList.remove('err');
+  if(seconds)trackPrefs[kind][key]=seconds;else delete trackPrefs[kind][key];
+  saveTrackPrefs();durationStatus.textContent=seconds?`Custom timing: ${seconds} seconds`:'Uses automatic timing';
+  if(kind==='beats'&&key===beatKey(cur)&&play){const aDur=G.aud&&isFinite(G.aud.duration)?G.aud.duration*1000:0;schedule(beatDurMs(M[cur],aDur))}
+  if(document.body.classList.contains('cfg-open'))paintTiming();
+ });
+ body.append(durationStatus);
+ const narrationLabel=document.createElement('label');narrationLabel.textContent='Narration text (replace audio below if it no longer matches)';
+ const narrationText=document.createElement('textarea');narrationText.className='cfg-track-text';narrationText.rows=4;narrationText.maxLength=5000;narrationText.value=Object.hasOwn(trackPrefs.texts[kind],key)?trackPrefs.texts[kind][key]:textValue;
+ narrationText.addEventListener('change',()=>{
+  const text=narrationText.value;trackPrefs.texts[kind][key]=text;
+  if(kind==='beats'){const i=M.findIndex((_,index)=>beatKey(index)===key);if(i>=0){M[i][7]=text;if(i===cur){guide(M[i]);if(play)schedule(beatDurMs(M[i],0))}}}
+  else{const q=QA.find(item=>'qa/'+item.id===key);if(q){q.a=text;if(G.last&&G.last[2]===key)say(text,q.e,null,key)}}
+  saveTrackPrefs();
+ });
+ narrationLabel.append(narrationText);body.append(narrationLabel);
+ const fileLabel=document.createElement('label');fileLabel.textContent='Import or replace audio (MP3 or WAV)';
+ const file=document.createElement('input');file.className='cfg-track-file';file.type='file';file.accept='.mp3,.wav,audio/mpeg,audio/wav';
+ const pageId=location.pathname.match(/^\/play\/([^/]+)\//)?.[1];
+ const canUpload=Boolean(pageId&&window.EXPLAINER_CONFIG&&window.EXPLAINER_CONFIG.audio);
+ file.disabled=!canUpload;
+ const fileStatus=document.createElement('div');fileStatus.className='cfg-track-status';fileStatus.textContent=canUpload?'Checking for an audio file…':'Open this page in the dashboard with an audio folder selected to upload clips.';
+ file.addEventListener('change',async()=>{
+  const selected=file.files&&file.files[0];if(!selected)return;
+  const ext=selected.name.toLowerCase().split('.').pop();
+  if(!['mp3','wav'].includes(ext)){fileStatus.textContent='Choose an MP3 or WAV file.';fileStatus.classList.add('err');file.value='';return}
+  fileStatus.classList.remove('err');fileStatus.textContent=`Uploading ${selected.name}…`;
+  try{
+   const trackName=key.slice(kind.length+1);
+   const response=await fetch(`/api/audio/${encodeURIComponent(pageId)}/${kind}/${encodeURIComponent(trackName+'.'+ext)}`,{method:'POST',headers:{'Content-Type':selected.type|| (ext==='mp3'?'audio/mpeg':'audio/wav')},body:selected});
+   let result;try{result=await response.json()}catch(_){throw new Error('The server returned an invalid upload response.')}
+   if(!response.ok)throw new Error(result.error||`Upload failed (${response.status}).`);
+   delete clips[key];fileStatus.textContent=`Saved ${selected.name} (${(selected.size/1024).toFixed(0)} KB).`;
+   if(G.last&&G.last[2]===key&&SND.on)say(G.last[0],G.last[1],null,key,G.last[3]);
+   else loadClip(key).then(audio=>{if(audio)fileStatus.textContent=`Current file: ${ext.toUpperCase()} · ${audio.duration.toFixed(1)} seconds`;});
+  }catch(e){fileStatus.textContent=`Upload failed: ${e.message}`;fileStatus.classList.add('err');console.error('Narration audio upload failed:',e)}
+  file.value='';
+ });
+ fileLabel.append(file);body.append(fileLabel,fileStatus);
+ row.append(body);list.append(row);
+ row.addEventListener('toggle',()=>{
+  if(!row.open)return;
+  loadClip(key).then(audio=>{if(audio)fileStatus.textContent=`Current file: ${audio.src.toLowerCase().endsWith('.wav')?'WAV':'MP3'} · ${audio.duration.toFixed(1)} seconds`;else fileStatus.textContent=canUpload?'No audio file uploaded yet.':'Open this page in the dashboard with an audio folder selected to upload clips.'});
+ });
+}
+function buildTrackEditors(){
+ const story=$('#cfg-story-list'),qaList=$('#cfg-qa-list');
+ M.forEach((m,i)=>{const key=beatKey(i);if(Object.hasOwn(trackPrefs.texts.beats,key))m[7]=trackPrefs.texts.beats[key];buildTrackEditor('beats',key,`${String(i+1).padStart(2,'0')} · ${m[0]}`,m[7],story)});
+ QA.forEach(q=>{const key='qa/'+q.id;if(Object.hasOwn(trackPrefs.texts.qa,key))q.a=trackPrefs.texts.qa[key];buildTrackEditor('qa',key,q.q,q.a,qaList)});
+ $('#cfg-story-tracks summary').textContent=`Story narrations (${M.length})`;
+ $('#cfg-qa-tracks summary').textContent=`Q&A narrations (${QA.length})`;
+}
+buildTrackEditors();
+function paintTiming(){
+ document.querySelectorAll('.cfg-modes button').forEach(b=>b.classList.toggle('on',b.dataset.tm===TIMING.mode));
+ $('#cfg-f-beat').classList.toggle('off',TIMING.mode!=='beat');
+ $('#cfg-f-total').classList.toggle('off',TIMING.mode!=='total');
+ cfgBeatR.value=Math.min(60,Math.max(4,TIMING.beatSec));cfgBeatN.value=TIMING.beatSec;
+ cfgTotR.value=Math.min(600,Math.max(45,TIMING.totalSec));cfgTotN.value=TIMING.totalSec;
+ const aDur=G.aud&&isFinite(G.aud.duration)?G.aud.duration*1000:0;
+ const curMs=beatDurMs(M[cur],aDur);
+ const totSec=M.reduce((s,m)=>s+beatDurMs(m,0),0)/1000;
+ cfgInfo.innerHTML=`<div>Mode: <strong>${TIMING.mode==='auto'?'Auto (text & voice)':TIMING.mode==='beat'?'Fixed per beat':'Target total length'}</strong></div><div>Current beat: <strong>${(curMs/1000).toFixed(1)}s</strong></div><div>Total story (${M.length} beats): <strong>${fmtSec(totSec)}</strong></div>`}
+function applyTiming(){saveTiming();paintTiming();if(play){const aDur=G.aud&&isFinite(G.aud.duration)?G.aud.duration*1000:0;schedule(beatDurMs(M[cur],aDur))}}
+function setCfgOpen(open){document.body.classList.toggle('cfg-open',open);cfgBtn.setAttribute('aria-expanded',String(open));if(open)paintTiming()}
+cfgBtn.onclick=()=>setCfgOpen(!document.body.classList.contains('cfg-open'));
+cfgBg.onclick=()=>setCfgOpen(false);cfgX.onclick=()=>setCfgOpen(false);
+document.querySelectorAll('.cfg-modes button').forEach(b=>b.onclick=()=>{TIMING.mode=b.dataset.tm;applyTiming()});
+cfgBeatR.oninput=()=>{TIMING.beatSec=+cfgBeatR.value;applyTiming()};
+cfgBeatN.onchange=()=>{TIMING.beatSec=Math.max(4,Math.min(120,+cfgBeatN.value||12));applyTiming()};
+cfgTotR.oninput=()=>{TIMING.totalSec=+cfgTotR.value;applyTiming()};
+cfgTotN.onchange=()=>{TIMING.totalSec=Math.max(30,Math.min(1800,+cfgTotN.value||180));applyTiming()};
+$('#cfg-rst').onclick=()=>{for(const kind of ['beats','qa'])trackPrefs[kind]=Object.create(null);for(const editor of trackEditors)editor.duration.value='';saveTrackPrefs();TIMING.mode='auto';TIMING.beatSec=12;TIMING.totalSec=180;applyTiming();document.querySelectorAll('.cfg-track').forEach(row=>{const status=row.querySelector('.cfg-track-status');if(status)status.textContent='Uses automatic timing'})};
+
+/* ===== Character animations per beat + global size ===== */
+const CHAR_ANIMS=[
+ {id:'random',name:'Random per beat',expr:null,body:null,face:'base'},
+ {id:'natural',name:'Natural preset',expr:null,body:null,face:'base'},
+ {id:'idle',name:'Idle — waiting',expr:'neutral',body:'main',face:'base'},
+ {id:'pose-cycle',name:'Pose Cycle — All Poses',expr:'neutral',body:'cycle',face:'base'},
+ {id:'pose-1-neutral',name:'Pose 1 — Neutral Stance',expr:'neutral',body:'main',face:'pose1'},
+ {id:'pose-2-relaxed',name:'Pose 2 — Relaxed Lean',expr:'happy',body:'pose2',face:'pose2'},
+ {id:'pose-3-gesture',name:'Pose 3 — Gesturing',expr:'neutral',body:'pose3',face:'pose3'},
+ {id:'pose-4-thinking',name:'Pose 4 — Thinking',expr:'sad',body:'pose4',face:'pose4'},
+ {id:'pose-5-alert',name:'Pose 5 — Alert/Attentive',expr:'surprised',body:'pose5',face:'pose5'},
+ {id:'pose-6-grounded',name:'Pose 6 — Grounded/Stable',expr:'angry',body:'pose6',face:'pose6'},
+ {id:'pose-7',name:'Pose 7',expr:'neutral',body:'pose7',face:'base'},
+ {id:'pose-8',name:'Pose 8',expr:'happy',body:'pose8',face:'base'},
+ {id:'pose-9',name:'Pose 9',expr:'neutral',body:'pose9',face:'base'},
+ {id:'pose-10',name:'Pose 10',expr:'sad',body:'pose10',face:'base'},
+ {id:'pose-11',name:'Pose 11',expr:'surprised',body:'pose11',face:'base'},
+ {id:'pose-12',name:'Pose 12',expr:'angry',body:'pose12',face:'base'},
+ {id:'talk-well-met',name:'Talk — Well met',expr:'neutral',body:'main',face:'base'},
+ {id:'talk-entao-ta-neh',name:'Talk — Então tá né',expr:'sad',body:'main',face:'base'},
+ {id:'happy',name:'Happy',expr:'happy',body:'main',face:'base'},
+ {id:'sad',name:'Sad',expr:'sad',body:'main',face:'base'},
+ {id:'surprised',name:'Surprised',expr:'surprised',body:'main',face:'base'},
+ {id:'angry',name:'Angry',expr:'angry',body:'main',face:'base'},
+ {id:'blink-test',name:'Blink test',expr:'neutral',body:'main',face:'base'},
+ {id:'talk-loop',name:'Talk loop — mumbling',expr:'neutral',body:'main',face:'base'},
+ {id:'gaze-reading',name:'Gaze — Reading',expr:'neutral',body:'main',face:'base'},
+ {id:'gaze-pointing',name:'Gaze — Pointing',expr:'neutral',body:'main',face:'base'},
+ {id:'none',name:'None (keep current)',expr:null,body:null,face:'base'}
+];
+const CHAR_PREFS_KEY='atlas.char-anim.v1:'+((window.EXPLAINER_CONFIG&&window.EXPLAINER_CONFIG.page)||location.pathname);
+const CHAR_CONFIGS_KEY='atlas.char-anim.configs.v1:'+((window.EXPLAINER_CONFIG&&window.EXPLAINER_CONFIG.page)||location.pathname);
+try{const s=JSON.parse(localStorage.getItem(CHAR_PREFS_KEY)||'null');if(s){if(Number.isFinite(+s.size)&&+s.size>=50&&+s.size<=200)CHAR_PREFS.size=+s.size;if(s.default&&CHAR_ANIMS.some(a=>a.id===s.default))CHAR_PREFS.default=s.default;if(s.beats&&typeof s.beats==='object')for(const[k,v]of Object.entries(s.beats))if(CHAR_ANIMS.some(a=>a.id===v))CHAR_PREFS.beats[k]=v;if(s.randomByBeat&&typeof s.randomByBeat==='object')for(const[k,v]of Object.entries(s.randomByBeat))if(CHAR_ANIMS.some(a=>a.id===v))CHAR_PREFS.randomByBeat[k]=v}}catch(_){}
+try{const c=JSON.parse(localStorage.getItem(CHAR_CONFIGS_KEY)||'null');if(c&&typeof c==='object')CHAR_PREFS.configs=c}catch(_){}
+buildCharUI();
+applyCharSize();
+function saveCharPrefs(){try{localStorage.setItem(CHAR_PREFS_KEY,JSON.stringify({size:CHAR_PREFS.size,default:CHAR_PREFS.default,beats:CHAR_PREFS.beats,randomByBeat:CHAR_PREFS.randomByBeat}));$('#cfg-save-status').textContent='Character settings saved locally'}catch(e){console.error('Could not save character preferences:',e);$('#cfg-save-status').textContent='Could not save character settings locally'}}
+function saveCharConfigs(){try{localStorage.setItem(CHAR_CONFIGS_KEY,JSON.stringify(CHAR_PREFS.configs));return true}catch(e){console.error('Could not save character configurations:',e);$('#cfg-save-status').textContent='Could not save character configurations locally';return false}}
+function charScale(){return CHAR_PREFS.size/100}
+const NATURAL_PRESET=['pose-1-neutral','pose-2-relaxed','pose-3-gesture','pose-4-thinking','pose-5-alert','pose-6-grounded','pose-7','pose-8','pose-9','pose-10','pose-11','pose-12'];
+function randomAnimPool(){return CHAR_ANIMS.filter(a=>!['random','natural','pose-cycle','none'].includes(a.id))}
+function randomizeRandomBeats(){const pool=randomAnimPool();M.forEach((_,i)=>{const key=beatKey(i);CHAR_PREFS.randomByBeat[key]=pool[Math.floor(Math.random()*pool.length)].id})}
+function beatSelectionForBeat(i){const key=beatKey(i);return CHAR_PREFS.beats[key]||CHAR_PREFS.default}
+function charAnimForBeat(i){const key=beatKey(i),selection=beatSelectionForBeat(i);if(selection==='random'){if(!CHAR_PREFS.randomByBeat[key])randomizeRandomBeats();return CHAR_PREFS.randomByBeat[key]}if(selection==='natural')return NATURAL_PRESET[i%NATURAL_PRESET.length];return selection}
+function applyCharSize(){$('#cfg-char-size').value=CHAR_PREFS.size;$('#cfg-char-size-val').textContent=CHAR_PREFS.size+'%';av.style.transform=`scale(${charScale()})`;setPos(gl,gt)}
+function applyCharAnim(i){const anim=CHAR_ANIMS.find(a=>a.id===charAnimForBeat(i));if(!anim||!G.on)return;
+ // Handle facial expression
+ if(anim.expr!==null)setExpr(anim.expr);
+ // Handle body pose
+ if(anim.body!==undefined&&anim.body!==null){clearTimeout(G.bpTmr);if(anim.body==='cycle'){G.bodyPoseCycle=true;nextBodyPose()}else{G.bodyPoseCycle=false;setBodyPose(anim.body)}}
+ // Handle face variant
+ if(anim.face!==undefined&&anim.face!==null){setFaceVariant(anim.face)}}
+function setFaceVariant(v){if(!G.on)return;
+ // v can be 'base' (use face-base + facial animations) or 'poseN' (use painted pose face, hide facial animations)
+ if(v==='base'){G.faceVariant='base';G.usingPoseFace=false;setOp(G.fv,'base');setOp(G.br,G.expr==='think'?'furrowed':G.expr==='happy'?'raised':G.expr==='sad'?'sad':G.expr==='angry'?'furrowed':G.expr==='surprised'?'raised':'neutral');setV(restV());if(G.pu)G.pu.forEach(p=>p.style.opacity='1')}
+ else{G.faceVariant=v;G.usingPoseFace=true;setOp(G.fv,v);setOp(G.br,'');setOp(G.lid,'');setOp(G.ms,'');if(G.pu)G.pu.forEach(p=>p.style.opacity='0')}}
+function buildCharUI(){
+ const def=$('#cfg-char-default');def.innerHTML='';CHAR_ANIMS.forEach(a=>{const o=document.createElement('option');o.value=a.id;o.textContent=a.name;o.selected=a.id===CHAR_PREFS.default;def.append(o)});
+ def.onchange=()=>{CHAR_PREFS.default=def.value;if(def.value==='random')randomizeRandomBeats();saveCharPrefs();applyCharAnim(cur);paintCharInfo();buildCharUI()};
+ const size=$('#cfg-char-size');size.oninput=()=>{CHAR_PREFS.size=+size.value;$('#cfg-char-size-val').textContent=CHAR_PREFS.size+'%';applyCharSize();saveCharPrefs()};
+ size.onchange=()=>{saveCharPrefs()};
+ const list=$('#cfg-char-beat-list');list.innerHTML='';
+ M.forEach((m,i)=>{const row=document.createElement('div');row.className='cfg-char-row';const id=`cfg-char-beat-${i+1}`,label=document.createElement('label');label.htmlFor=id;label.textContent=`${String(i+1).padStart(2,'0')} · ${m[0]}`;const sel=document.createElement('select');sel.id=id;sel.name=`character-animation-beat-${i+1}`;sel.className='cfg-char-sel';CHAR_ANIMS.forEach(a=>{const o=document.createElement('option');o.value=a.id;o.textContent=a.name;o.selected=a.id===beatSelectionForBeat(i);sel.append(o)});sel.onchange=()=>{CHAR_PREFS.beats[beatKey(i)]=sel.value;saveCharPrefs();if(i===cur)applyCharAnim(i)};row.append(label,sel);list.append(row)});
+ const autoBtn=document.createElement('button');autoBtn.type='button';autoBtn.textContent='Randomize all beats';autoBtn.style.cssText='margin-top:10px;padding:6px 12px;font:600 11px system-ui;border:1px solid var(--line);background:var(--bg);border-radius:8px;cursor:pointer;width:100%';autoBtn.onclick=()=>{CHAR_PREFS.default='random';CHAR_PREFS.beats={};randomizeRandomBeats();saveCharPrefs();buildCharUI();if(cur!==undefined)applyCharAnim(cur);$('#cfg-save-status').textContent='Beat animations randomized'};
+ list.append(autoBtn);
+ refreshCharConfigSelect();
+}
+function paintCharInfo(){$('#cfg-char-default-val').textContent=CHAR_ANIMS.find(a=>a.id===CHAR_PREFS.default)?.name||CHAR_PREFS.default}
+function refreshCharConfigSelect(){const select=$('#cfg-char-config-select');select.replaceChildren();const placeholder=document.createElement('option');placeholder.value='';placeholder.textContent='Select a saved configuration';select.append(placeholder);Object.keys(CHAR_PREFS.configs).sort().forEach(name=>{const o=document.createElement('option');o.value=name;o.textContent=name;select.append(o)})}
+function charConfigSnapshot(){return{size:CHAR_PREFS.size,default:CHAR_PREFS.default,beats:{...CHAR_PREFS.beats},randomByBeat:{...CHAR_PREFS.randomByBeat}}}
+function applyCharConfig(config){if(!config||typeof config!=='object')return false;if(Number.isFinite(+config.size)&&+config.size>=50&&+config.size<=200)CHAR_PREFS.size=+config.size;if(config.default&&CHAR_ANIMS.some(a=>a.id===config.default))CHAR_PREFS.default=config.default;CHAR_PREFS.beats={};CHAR_PREFS.randomByBeat={};if(config.beats&&typeof config.beats==='object')for(const[k,v]of Object.entries(config.beats))if(CHAR_ANIMS.some(a=>a.id===v))CHAR_PREFS.beats[k]=v;if(config.randomByBeat&&typeof config.randomByBeat==='object')for(const[k,v]of Object.entries(config.randomByBeat))if(CHAR_ANIMS.some(a=>a.id===v))CHAR_PREFS.randomByBeat[k]=v;saveCharPrefs();buildCharUI();applyCharSize();applyCharAnim(cur);paintCharInfo();return true}
+function saveNamedCharConfig(){const input=$('#cfg-char-config-name'),name=input.value.trim();if(!name){$('#cfg-save-status').textContent='Enter a configuration name';return}CHAR_PREFS.configs[name]=charConfigSnapshot();if(saveCharConfigs()){refreshCharConfigSelect();$('#cfg-char-config-select').value=name;input.value='';$('#cfg-save-status').textContent=`Saved configuration: ${name}`}}
+function loadNamedCharConfig(){const name=$('#cfg-char-config-select').value;if(!name||!CHAR_PREFS.configs[name]){$('#cfg-save-status').textContent='Select a saved configuration';return}if(applyCharConfig(CHAR_PREFS.configs[name]))$('#cfg-save-status').textContent=`Loaded configuration: ${name}`}
+function deleteNamedCharConfig(){const select=$('#cfg-char-config-select'),name=select.value;if(!name||!CHAR_PREFS.configs[name]){$('#cfg-save-status').textContent='Select a saved configuration';return}delete CHAR_PREFS.configs[name];if(saveCharConfigs()){refreshCharConfigSelect();$('#cfg-save-status').textContent=`Deleted configuration: ${name}`}}
+$('#cfg-char-config-save').onclick=saveNamedCharConfig;
+$('#cfg-char-config-load').onclick=loadNamedCharConfig;
+$('#cfg-char-config-delete').onclick=deleteNamedCharConfig;
+function resetCharPrefs(){CHAR_PREFS.size=100;CHAR_PREFS.default='random';CHAR_PREFS.beats={};CHAR_PREFS.randomByBeat={};randomizeRandomBeats();saveCharPrefs();buildCharUI();applyCharSize();applyCharAnim(cur);paintCharInfo();$('#cfg-save-status').textContent='Character settings reset'}
+
+/* ===== Body pose cycling ===== */
+const BODY_POSES=['main','pose2','pose3','pose4','pose5','pose6','pose7','pose8','pose9','pose10','pose11','pose12'];
+function nextBodyPose(){if(!G.bodyPoseCycle||!G.on)return;clearTimeout(G.bpTmr);const cur=BODY_POSES.indexOf(G.currentBodyPose||'main');const next=BODY_POSES[(cur+1)%BODY_POSES.length];setBodyPose(next);G.bpTmr=setTimeout(nextBodyPose,1667)}
+
+let cur=0,play=false,tm;const rail=$('#rail');
+rail.innerHTML=M.map((m,i)=>`<button style="--c:${m[5]}" data-i="${i}">${m[0]}</button>`).join('');
+function show(i){cur=(i+M.length)%M.length;const m=M[cur];document.documentElement.style.setProperty('--c',m[5]);
+ roam(!G.placed);G.placed=1;guide(m);$('#st').innerHTML=V[cur]();
+ $('#tx').innerHTML=`<div><span class="k">${m[1]}</span><h2>${m[2]}</h2></div><div><p>${m[3]}</p><div class="pw"><b>In plain words</b>${m[6]}</div></div><ul>${m[4].map((f,j)=>`<li style="animation-delay:${.4+j*.2}s">${f}</li>`).join('')}</ul>`;
+ [...rail.children].forEach((b,j)=>{b.className=j==cur?'on':j<cur?'done':'';b.style.setProperty('--c',M[j][5])});rail.children[cur].scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});
+ $('#ct').textContent=(cur+1)+' / '+M.length;try{history.replaceState(null,'','#b'+(cur+1))}catch(e){}
+ document.querySelectorAll('[data-n]').forEach(e=>{const n=+e.dataset.n,t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1500);e.textContent=Math.round(n*(1-Math.pow(1-p,3))).toLocaleString();if(p<1)requestAnimationFrame(f)})(t0)});
+ schedule(beatDurMs(m,0));if(document.body.classList.contains('cfg-open'))paintTiming();applyCharAnim(cur);if(SND.on)loadClip(beatKey((cur+1)%M.length))}
+function schedule(D){const b=$('#bar i');b.className='';void b.offsetWidth;if(play){b.style.setProperty('--dur',D+'ms');b.className='go';clearTimeout(tm);tm=setTimeout(()=>cur<M.length-1?show(cur+1):stop(),D)}else{clearTimeout(tm)}}
+function stop(){play=false;$('#pl').textContent='▶ Play story';$('#bar i').className='';clearTimeout(tm)}
+function paintText(){const on=!capEl.classList.contains('off');tg.setAttribute('aria-pressed',String(on));tg.textContent=on?'Text':'Text off'}
+function setText(on){capEl.classList.toggle('off',!on);try{localStorage.setItem('atlas.text',on?'1':'0')}catch(_){}paintText()}
+function toggleText(){setText(capEl.classList.contains('off'))}
+try{if(localStorage.getItem('atlas.text')==='0')capEl.classList.add('off')}catch(_){}
+paintText();
+tg.onclick=toggleText;
+$('#pl').onclick=()=>{if(play)return stop();closeAsk();play=true;$('#pl').textContent='❚❚ Pause';show(cur===M.length-1?0:cur)};
+$('#nx').onclick=()=>show(cur+1);$('#pv').onclick=()=>show(cur-1);rail.onclick=e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)};
+sd.onclick=()=>setSound(!SND.on);paintSound();
+addEventListener('keydown',e=>{const editing=e.target instanceof Element&&e.target.closest('input,textarea,select,[contenteditable="true"]');if(editing&&e.key!=='Escape')return;if(e.key=='ArrowRight')show(cur+1);else if(e.key=='ArrowLeft')show(cur-1);else if(e.key==' '){e.preventDefault();$('#pl').click()}else if(e.key=='Escape'){if(document.body.classList.contains('cfg-open'))setCfgOpen(false);else closeAsk()}else if(e.key=='t'||e.key=='T')toggleText();else if(e.key=='m'||e.key=='M')setSound(!SND.on)});
+if(window.ResizeObserver)new ResizeObserver(()=>roam(true)).observe(pf);else addEventListener('resize',()=>roam(true));
+const h=location.hash.match(/^#b(\d+)$/);show(h?Math.min(M.length,Math.max(1,+h[1]))-1:0);
+</script><script>window.M=M;window.QA=QA;</script><script src="../narration-editor.js"></script></body></html>

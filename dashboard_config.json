@@ -5,12 +5,12 @@
   },
   "pages": {
     "what/atlas/atlas-explainer-start-to-finish.html": {
-      "character": "boric",
-      "updated": "2026-12-17T07:29:39+00:00"
+      "character": "beards",
+      "updated": "2026-12-17T10:35:50+00:00"
     },
     "what/fife/FIFE_Tay_Cities_Olivia-start-to-finish.html": {
       "character": "beards",
-      "updated": "2026-12-17T06:11:55+00:00"
+      "updated": "2026-12-17T10:32:48+00:00"
     },
     "what/fife/Scottish_Growth_Labs_Olivia.html": {
       "character": "beards",
@@ -26,7 +26,7 @@
     },
     "what/atlas/awareness-ai-walkthrough.html": {
       "character": "beards",
-      "updated": "2026-12-17T06:32:41+00:00"
+      "updated": "2026-12-17T10:36:28+00:00"
     },
     "what/atlas/Awareness-AI_ from data bridges to workflow discovery.html": {
       "character": "beards",
@@ -34,7 +34,15 @@
     },
     "what/atlas/awareness-themes.html": {
       "character": "beards",
-      "updated": "2026-12-17T02:57:39+00:00"
+      "updated": "2026-12-17T10:38:35+00:00"
+    },
+    "what/law-society/How I read the Law Society BA role_ start to finish.html": {
+      "character": "beards",
+      "updated": "2026-12-17T11:04:11+00:00"
+    },
+    "what/law-society/Business Analyst Law Society of Scotland_ how I read the role.html": {
+      "character": "beards",
+      "updated": "2026-12-17T11:03:41+00:00"
     }
   }
 }

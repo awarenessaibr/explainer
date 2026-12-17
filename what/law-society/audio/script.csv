@@ -1,0 +1,30 @@
+file,text,characters
+beats/01-the-role.mp3,"Hi, I’m Beards! Leandro asked me to walk you through how he reads this role: turning regulatory intent into working requirements.",129
+beats/02-why.mp3,"Why does it matter? More independence, stronger protection and faster answers. Those are promises, and promises need processes.",127
+beats/03-big-picture.mp3,"Here’s the relay: intent, Act, dates, rules, process, systems, day one. Stakeholders run alongside and keep it honest.",118
+beats/04-the-act.mp3,"First, the raw material. The Act passed in May 2025, after a long road of reviews, consultations and a Bill.",108
+beats/05-dates.mp3,"Next, the dates. It’s a staged switch-on, from March 2026 all the way to early 2030 for entity rules.",101
+beats/06-priorities.mp3,"The Society chose ALB and complaints first, and parked ABS until 2027. Good analysts ask why.",93
+beats/07-alb.mp3,"ALB is the big one: about 1,200 firms regulated as businesses, with rules approved by the Lord President.",105
+beats/08-complaints.mp3,"Complaints reform: the Society can start complaints itself, close some early and look at whole firms.",101
+beats/09-requirements.mp3,"This is the analyst’s craft: lay out the law, trace each requirement to its source and make it testable.",104
+beats/10-abs-llsp.mp3,"Honestly, the ad mentions ABS but the Society paused it. That’s a great question to raise.",90
+beats/11-deliverables.mp3,"Here’s what lands on the table: specs, process maps, options papers, decision logs and traceability.",100
+beats/12-waves.mp3,"Zoom out: waves of change overlap, and 2027 is the busy one. Balancing priorities matters.",90
+beats/13-1-jul-2027.mp3,"Zoom into 2027: governance in January, then objectives, reporting, a public register and new powers in July.",108
+beats/14-the-loop.mp3,"My favourite part: the regulator is regulated too, by the Lord President, Parliament, Consumer Scotland and the SLCC.",117
+beats/15-verdict.mp3,"Verdict: priorities and dates are clear. Leandro would confirm scope, systems and sign-off. Ask me anything!",108
+qa/role.mp3,"A Business Analyst on the Law Society of Scotland’s Regulatory Transformation Programme: Edinburgh, hybrid, £50,000, reporting to the Head of Regulatory Transformation, matrix working with no line management.",208
+qa/why.mp3,"The Act aims for more independent regulators, stronger public protection, clearer accountability and faster resolution when things go wrong.",140
+qa/act.mp3,"The Regulation of Legal Services (Scotland) Act 2025, passed on 20 May 2025 after a 2017 review, a 2021 consultation and a Bill introduced in April 2023.",153
+qa/dates.mp3,"5 Mar 2026: s89. 1 Jul 2026: s48. 1 Jan 2027: new governance. 1 Jul 2027: objectives, reporting, register and suspension powers. Entity regulation is expected in early 2030.",173
+qa/first.mp3,"In September 2025 the Regulatory Committee prioritised ALB entity regulation and complaints reform, and deferred LLSP work for two years.",137
+qa/alb.mp3,"An Authorised Legal Business. Section 41 requires ALB rules; section 48 allows up to three years to prepare them, with Lord President approval. About 1,200 firms are affected.",175
+qa/complaints.mp3,"The Society can start complaints without referral to the SLCC, dispose of cases early and act against whole firms. The SLCC gains power to set minimum standards.",161
+qa/abs.mp3,The 2010 Act allows non-solicitor ownership. The Society was authorised in 2021 but deferred the work for two years in September 2025 and plans to return in 2027.,162
+qa/reqs.mp3,"Each requirement is traced to its source, such as a section of the Act. The IDs in this story are illustrative examples of the shape, not Society documents.",156
+qa/deliver.mp3,"Requirements specifications, process maps, options papers, decision logs and traceability records, plus impact assessments and readiness planning.",146
+qa/oversight.mp3,"The Lord President can review, censure or direct the regulator. Parliament, Consumer Scotland and the SLCC advisory panel can request reviews, and the SLCC sets minimum standards.",179
+qa/ask.mp3,"How much ABS work lands in year one, which dates apply to complaints reform, which systems are in scope, who signs off requirements and which workstream starts first.",166
+qa/src.mp3,"The job advert, the Act on legislation.gov.uk with its explanatory notes, and Law Society pages and news (September and December 2026). Check them for the latest.",162
+qa/who.mp3,"I’m Beards, a cut-out puppet guide who blinks, lip-syncs and emotes. Today I read prepared answers on Leandro’s behalf.",119

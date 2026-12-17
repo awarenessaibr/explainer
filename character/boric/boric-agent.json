@@ -90,7 +90,13 @@
       "rigVersion": 3,
       "parts": {
         "face": [
-          "boric-face-face-base"
+          "boric-face-face-base",
+          "boric-face-pose1-face",
+          "boric-face-pose2-face",
+          "boric-face-pose3-face",
+          "boric-face-pose4-face",
+          "boric-face-pose5-face",
+          "boric-face-pose6-face"
         ],
         "eyes": [
           "boric-eyes-eye-left-open",
@@ -185,13 +191,19 @@
   ],
   "layers": [],
   "rigLayers": [
+    "boric-face-face-base",
+    "boric-face-pose1-face",
+    "boric-face-pose2-face",
+    "boric-face-pose3-face",
+    "boric-face-pose4-face",
+    "boric-face-pose5-face",
+    "boric-face-pose6-face",
     "boric-body-body-main",
     "boric-body-body-pose2",
     "boric-body-body-pose3",
     "boric-body-body-pose4",
     "boric-body-body-pose5",
     "boric-body-body-pose6",
-    "boric-face-face-base",
     "boric-eyes-eye-left-open",
     "boric-pupils-pupil-left-center",
     "boric-highlights-highlight-left-lit",
