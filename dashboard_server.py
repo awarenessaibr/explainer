@@ -1227,6 +1227,8 @@ class Handler(BaseHTTPRequestHandler):
     def _post(self, path):
         if not self._origin_ok():
             return self._error(403, "Cross-site request refused")
+        if path.startswith("/api/audio/"):
+            return self._upload_audio(path)
         if "application/json" not in (self.headers.get("Content-Type") or ""):
             return self._error(415, "Send JSON")
         try:
@@ -1272,6 +1274,70 @@ class Handler(BaseHTTPRequestHandler):
             return self._error(500, "Could not save settings: %s" % e.strerror)
         self._send(200, build_state())
 
+    def _upload_audio(self, path):
+        parts = path.split("/")
+        if len(parts) != 6 or parts[1:3] != ["api", "audio"]:
+            return self._error(400, "Invalid audio upload path")
+        _, _, _, pid, group, filename = parts
+        if group not in {"beats", "qa"}:
+            return self._error(400, "Audio group must be beats or qa")
+        match = re.fullmatch(r"([a-z0-9]+(?:-[a-z0-9]+)*)\.(mp3|wav)", filename)
+        if not match:
+            return self._error(400, "Audio filename must be a safe .mp3 or .wav name")
+        cat = get_catalog()
+        page = cat.page_by_id.get(pid)
+        if not page:
+            return self._error(404, "Unknown explainer")
+        eff = effective(page, CONFIG.snapshot(), cat)
+        if not eff["audio"]:
+            return self._error(409, "Select an audio folder for this explainer in the dashboard before uploading.")
+        try:
+            size = int(self.headers.get("Content-Length") or 0)
+        except ValueError:
+            return self._error(400, "Bad content length")
+        if size < 1:
+            return self._error(400, "Audio file is empty")
+        if size > 50 * 1024 * 1024:
+            return self._error(413, "Audio file exceeds the 50 MB limit")
+        content_type = (self.headers.get("Content-Type") or "").split(";", 1)[0].lower()
+        if not content_type.startswith("audio/") and content_type != "application/octet-stream":
+            return self._error(415, "Upload an audio file")
+        raw = self.rfile.read(size)
+        if len(raw) != size:
+            return self._error(400, "Incomplete audio upload")
+
+        audio_root = os.path.realpath(page["audio_root"])
+        root = os.path.realpath(os.path.join(audio_root, eff["audio"]))
+        if not within(audio_root, root):
+            return self._error(400, "Invalid audio folder")
+        folder = os.path.realpath(os.path.join(root, group))
+        if not within(root, folder):
+            return self._error(400, "Invalid audio destination")
+        temporary = None
+        try:
+            os.makedirs(folder, exist_ok=True)
+            target = os.path.realpath(os.path.join(folder, filename))
+            if not within(folder, target):
+                return self._error(400, "Invalid audio filename")
+            fd, temporary = tempfile.mkstemp(prefix=".audio-upload-", suffix="." + match.group(2), dir=folder)
+            with os.fdopen(fd, "wb") as stream:
+                stream.write(raw)
+            os.replace(temporary, target)
+            other_ext = ".wav" if match.group(2) == "mp3" else ".mp3"
+            other = os.path.join(folder, match.group(1) + other_ext)
+            try:
+                os.remove(other)
+            except FileNotFoundError:
+                pass
+        except OSError as e:
+            if temporary:
+                try:
+                    os.remove(temporary)
+                except FileNotFoundError:
+                    pass
+            return self._error(500, "Could not save audio file: %s" % e.strerror)
+        self._send(200, {"ok": True, "file": f"{group}/{filename}"})
+
     def _play(self, rest, query):
         parts = rest.split("/", 1)
         pid = parts[0]
@@ -1309,6 +1375,11 @@ class Handler(BaseHTTPRequestHandler):
             if within(root, full) and os.path.isfile(full):
                 return self._file(full)
             return self._error(404, "No audio")
+        if tail.endswith(".js") and "/" not in tail and "\\" not in tail:
+            page_dir = os.path.realpath(os.path.dirname(page["full_path"]))
+            full = os.path.realpath(os.path.join(page_dir, tail))
+            if within(page_dir, full) and os.path.isfile(full):
+                return self._file(full)
         return self._error(404, "Not found")
 
 

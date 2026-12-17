@@ -81,6 +81,23 @@ body.cfg-open #cfg-side{transform:translateX(0)}
 .cfg-num{width:70px;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;padding:5px 8px;font:600 13px system-ui;text-align:right}
 .cfg-info{background:color-mix(in srgb,var(--bg) 70%,var(--card));border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:13px/1.45 system-ui;color:var(--mut);display:grid;gap:4px}
 .cfg-info strong{color:var(--fg)}
+.cfg-track-group{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.cfg-track-group>summary{list-style:none;cursor:pointer;padding:9px 11px;font:700 13px system-ui;color:var(--fg);background:color-mix(in srgb,var(--bg) 55%,var(--card))}
+.cfg-track-group>summary::-webkit-details-marker,.cfg-track>summary::-webkit-details-marker{display:none}
+.cfg-track-group[open]>summary{border-bottom:1px solid var(--line)}
+.cfg-track-list{display:grid}
+.cfg-track{padding:8px 10px;border-bottom:1px solid var(--line)}
+.cfg-track:last-child{border-bottom:0}
+.cfg-track>summary{cursor:pointer;font:600 12px/1.4 system-ui;color:var(--fg)}
+.cfg-track-body{display:grid;gap:7px;padding-top:8px}
+.cfg-track-body label{font:600 11px/1.35 system-ui;color:var(--mut)}
+.cfg-track-text{width:100%;min-height:76px;resize:vertical;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:7px;padding:7px;font:12px/1.45 system-ui}
+.cfg-track-seconds{width:82px;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:7px;padding:5px 7px;font:600 12px system-ui}
+.cfg-track-file{width:100%;font:11px system-ui;color:var(--mut)}
+.cfg-track-status{font:11px/1.35 system-ui;color:var(--mut);overflow-wrap:anywhere}
+.cfg-track-status.err{color:#c62828}
+.cfg-track-hint{margin:0;padding:7px 10px;font:11px/1.4 system-ui;color:var(--mut);border-bottom:1px solid var(--line)}
+.cfg-track-file:disabled{opacity:.5}
 .cfg-foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding-top:10px;border-top:1px solid var(--line)}
 .cfg-rst{border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:10px;padding:7px 12px;font:600 12.5px system-ui;cursor:pointer}
 </style></head><body>
@@ -95,7 +112,9 @@ body.cfg-open #cfg-side{transform:translateX(0)}
 <label class="cfg-field" id="cfg-f-beat"><span>Seconds per beat</span><div class="cfg-row"><input id="cfg-beat-r" type="range" min="4" max="60" step="1"><input id="cfg-beat-n" class="cfg-num" type="number" min="4" max="120" step="1"></div></label>
 <label class="cfg-field" id="cfg-f-total"><span>Total narration length (seconds)</span><div class="cfg-row"><input id="cfg-tot-r" type="range" min="45" max="600" step="5"><input id="cfg-tot-n" class="cfg-num" type="number" min="30" max="1800" step="5"></div></label>
 <div class="cfg-info" id="cfg-info"></div>
-<div class="cfg-foot"><button id="cfg-rst" class="cfg-rst">Reset to Auto</button><span style="font-size:12px;color:var(--mut)">Saved locally</span></div>
+<details class="cfg-track-group" id="cfg-story-tracks"><summary>Story narrations</summary><div class="cfg-track-list" id="cfg-story-list"><p class="cfg-track-hint">A custom duration overrides the global timing mode for that beat. Blank uses the global mode; audio plays at its natural speed.</p></div></details>
+<details class="cfg-track-group" id="cfg-qa-tracks"><summary>Q&amp;A narrations</summary><div class="cfg-track-list" id="cfg-qa-list"><p class="cfg-track-hint">Custom seconds control answer text and lip-sync timing. Uploaded audio plays at its natural speed.</p></div></details>
+<div class="cfg-foot"><button id="cfg-rst" class="cfg-rst">Reset all timing</button><span id="cfg-save-status" role="status" style="font-size:12px;color:var(--mut)">Narration settings saved locally</span></div>
 </aside>
 <header><div class="brand">ATLAS<span>how it works, start to finish</span></div><nav id="rail"></nav></header>
 <main><section class="stage"><div id="pf"><svg id="sv" viewBox="0 0 800 420" role="img" aria-label="Animated diagram"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs><g id="st"></g></svg>
@@ -268,8 +287,8 @@ function hold(x,ms){clearTimeout(G.ht);if(askOpen)return;G.ht=setTimeout(closeBu
 function say(x,e,done,key,ready){clearInterval(G.iv);clearTimeout(G.ht);stopAudio();const id=++G.sid;G.last=[x,e,key,ready];setExpr(e||G.expr);const st=steps(x);G.spk=1;
  const paint=n=>{tyEl.textContent=x.slice(0,n);ghEl.textContent=x.slice(n)};
  const end=()=>{clearInterval(G.iv);paint(x.length);G.spk=0;setV(restV());G.skip=null;const a=G.aud,left=a&&!a.ended&&isFinite(a.duration)?(a.duration-a.currentTime)*1000+1500:0;hold(x,Math.max(left,3200,x.length*38));done&&done()};
- /* with a clip, the typing and the mouth are stretched to the clip's length so they stay in sync with the voice */
- const start=a=>{if(id!==G.sid)return;const dur=a?a.duration*1000:0,spd=a?Math.max(18,dur/st.length):SPD,t0=performance.now();ready&&dur&&ready(dur);G.skip=end;
+ /* Typing and mouth timing follow the clip duration unless this narration has a custom duration. */
+ const start=a=>{if(id!==G.sid)return;const dur=a?a.duration*1000:0,custom=key&&key.startsWith('beats/')?trackDuration('beats',key):key&&key.startsWith('qa/')?trackDuration('qa',key):0,animationMs=custom?custom*1000:dur,spd=animationMs?Math.max(18,animationMs/st.length):SPD,t0=performance.now();ready&&dur&&ready(dur);G.skip=end;
   G.iv=setInterval(()=>{const k=Math.floor((performance.now()-t0)/spd);if(k>=st.length)return end();paint(st[k][0]);setV(st[k][1])},30)};
  paint(0);openBub();placeBub();
  if(SND.on&&key){let fired=0;const go=a=>{if(fired||id!==G.sid)return;fired=1;if(!a)return start(null);
@@ -317,11 +336,83 @@ const TIMING={mode:'auto',beatSec:12,totalSec:180};
 try{const sv=JSON.parse(localStorage.getItem('atlas.timing')||'null');if(sv&&['auto','beat','total'].includes(sv.mode)){TIMING.mode=sv.mode;if(+sv.beatSec>=4)TIMING.beatSec=+sv.beatSec;if(+sv.totalSec>=30)TIMING.totalSec=+sv.totalSec}}catch(_){}
 function fmtSec(s){s=Math.round(s);const m=Math.floor(s/60),r=s%60;return m?`${m}m ${String(r).padStart(2,'0')}s`:`${r}s`}
 function beatDurMs(m,audioMs){
+ const i=M.indexOf(m),custom=i>=0?trackDuration('beats',beatKey(i)):0;if(custom)return custom*1000;
  if(TIMING.mode==='beat')return Math.max(2000,TIMING.beatSec*1000);
  if(TIMING.mode==='total')return Math.max(2000,Math.round(TIMING.totalSec*1000/M.length));
  return audioMs?Math.max(12000,audioMs+3000):Math.max(12000,sayDur(m[7])+3500)}
 function saveTiming(){try{localStorage.setItem('atlas.timing',JSON.stringify(TIMING))}catch(_){}}
 const cfgBtn=$('#cfg-btn'),cfgBg=$('#cfg-bg'),cfgX=$('#cfg-x'),cfgBeatR=$('#cfg-beat-r'),cfgBeatN=$('#cfg-beat-n'),cfgTotR=$('#cfg-tot-r'),cfgTotN=$('#cfg-tot-n'),cfgInfo=$('#cfg-info');
+const trackPrefsKey='atlas.narration-editor.v1:'+((window.EXPLAINER_CONFIG&&window.EXPLAINER_CONFIG.page)||location.pathname);
+const trackPrefs={beats:Object.create(null),qa:Object.create(null),texts:{beats:Object.create(null),qa:Object.create(null)}};
+const trackEditors=[];
+try{const saved=JSON.parse(localStorage.getItem(trackPrefsKey)||'null');for(const kind of ['beats','qa']){if(saved&&saved[kind]&&typeof saved[kind]==='object')for(const[k,v]of Object.entries(saved[kind]))if(Number.isFinite(+v)&&+v>=1&&+v<=1800)trackPrefs[kind][k]=+v;if(saved&&saved.texts&&saved.texts[kind]&&typeof saved.texts[kind]==='object')for(const[k,v]of Object.entries(saved.texts[kind]))if(typeof v==='string'&&v.length<=5000)trackPrefs.texts[kind][k]=v}}catch(e){console.error('Could not load narration preferences:',e)}
+function saveTrackPrefs(){const status=$('#cfg-save-status');try{localStorage.setItem(trackPrefsKey,JSON.stringify(trackPrefs));status.textContent='Narration settings saved locally';return true}catch(e){console.error('Could not save narration preferences:',e);status.textContent='Could not save narration settings locally';return false}}
+function trackDuration(kind,key){return trackPrefs[kind][key]||0}
+function buildTrackEditor(kind,key,label,textValue,list){
+ const row=document.createElement('details');row.className='cfg-track';
+ const summary=document.createElement('summary');summary.textContent=label;row.append(summary);
+ const body=document.createElement('div');body.className='cfg-track-body';
+ const durationLabel=document.createElement('label');durationLabel.textContent='Narration duration (seconds)';
+ const duration=document.createElement('input');duration.className='cfg-track-seconds';duration.type='number';duration.min='1';duration.max='1800';duration.step='.5';duration.placeholder='Auto';duration.value=trackDuration(kind,key)||'';
+ trackEditors.push({kind,key,duration});
+ durationLabel.append(duration);body.append(durationLabel);
+ const durationStatus=document.createElement('div');durationStatus.className='cfg-track-status';durationStatus.textContent=duration.value?`Custom timing: ${duration.value} seconds`:'Uses automatic timing';
+ duration.addEventListener('change',()=>{
+  const raw=duration.value.trim(),seconds=raw?Number(raw):0;
+  if(raw&&(!Number.isFinite(seconds)||seconds<1||seconds>1800)){duration.value=trackDuration(kind,key)||'';durationStatus.textContent='Enter a duration from 1 to 1800 seconds.';durationStatus.classList.add('err');return}
+  durationStatus.classList.remove('err');
+  if(seconds)trackPrefs[kind][key]=seconds;else delete trackPrefs[kind][key];
+  saveTrackPrefs();durationStatus.textContent=seconds?`Custom timing: ${seconds} seconds`:'Uses automatic timing';
+  if(kind==='beats'&&key===beatKey(cur)&&play){const aDur=G.aud&&isFinite(G.aud.duration)?G.aud.duration*1000:0;schedule(beatDurMs(M[cur],aDur))}
+  if(document.body.classList.contains('cfg-open'))paintTiming();
+ });
+ body.append(durationStatus);
+ const narrationLabel=document.createElement('label');narrationLabel.textContent='Narration text (replace audio below if it no longer matches)';
+ const narrationText=document.createElement('textarea');narrationText.className='cfg-track-text';narrationText.rows=4;narrationText.maxLength=5000;narrationText.value=Object.hasOwn(trackPrefs.texts[kind],key)?trackPrefs.texts[kind][key]:textValue;
+ narrationText.addEventListener('change',()=>{
+  const text=narrationText.value;trackPrefs.texts[kind][key]=text;
+  if(kind==='beats'){const i=M.findIndex((_,index)=>beatKey(index)===key);if(i>=0){M[i][7]=text;if(i===cur){guide(M[i]);if(play)schedule(beatDurMs(M[i],0))}}}
+  else{const q=QA.find(item=>'qa/'+item.id===key);if(q){q.a=text;if(G.last&&G.last[2]===key)say(text,q.e,null,key)}}
+  saveTrackPrefs();
+ });
+ narrationLabel.append(narrationText);body.append(narrationLabel);
+ const fileLabel=document.createElement('label');fileLabel.textContent='Import or replace audio (MP3 or WAV)';
+ const file=document.createElement('input');file.className='cfg-track-file';file.type='file';file.accept='.mp3,.wav,audio/mpeg,audio/wav';
+ const pageId=location.pathname.match(/^\/play\/([^/]+)\//)?.[1];
+ const canUpload=Boolean(pageId&&window.EXPLAINER_CONFIG&&window.EXPLAINER_CONFIG.audio);
+ file.disabled=!canUpload;
+ const fileStatus=document.createElement('div');fileStatus.className='cfg-track-status';fileStatus.textContent=canUpload?'Checking for an audio file…':'Open this page in the dashboard with an audio folder selected to upload clips.';
+ file.addEventListener('change',async()=>{
+  const selected=file.files&&file.files[0];if(!selected)return;
+  const ext=selected.name.toLowerCase().split('.').pop();
+  if(!['mp3','wav'].includes(ext)){fileStatus.textContent='Choose an MP3 or WAV file.';fileStatus.classList.add('err');file.value='';return}
+  fileStatus.classList.remove('err');fileStatus.textContent=`Uploading ${selected.name}…`;
+  try{
+   const trackName=key.slice(kind.length+1);
+   const response=await fetch(`/api/audio/${encodeURIComponent(pageId)}/${kind}/${encodeURIComponent(trackName+'.'+ext)}`,{method:'POST',headers:{'Content-Type':selected.type|| (ext==='mp3'?'audio/mpeg':'audio/wav')},body:selected});
+   let result;try{result=await response.json()}catch(_){throw new Error('The server returned an invalid upload response.')}
+   if(!response.ok)throw new Error(result.error||`Upload failed (${response.status}).`);
+   delete clips[key];fileStatus.textContent=`Saved ${selected.name} (${(selected.size/1024).toFixed(0)} KB).`;
+   if(G.last&&G.last[2]===key&&SND.on)say(G.last[0],G.last[1],null,key,G.last[3]);
+   else loadClip(key).then(audio=>{if(audio)fileStatus.textContent=`Current file: ${ext.toUpperCase()} · ${audio.duration.toFixed(1)} seconds`;});
+  }catch(e){fileStatus.textContent=`Upload failed: ${e.message}`;fileStatus.classList.add('err');console.error('Narration audio upload failed:',e)}
+  file.value='';
+ });
+ fileLabel.append(file);body.append(fileLabel,fileStatus);
+ row.append(body);list.append(row);
+ row.addEventListener('toggle',()=>{
+  if(!row.open)return;
+  loadClip(key).then(audio=>{if(audio)fileStatus.textContent=`Current file: ${audio.src.toLowerCase().endsWith('.wav')?'WAV':'MP3'} · ${audio.duration.toFixed(1)} seconds`;else fileStatus.textContent=canUpload?'No audio file uploaded yet.':'Open this page in the dashboard with an audio folder selected to upload clips.'});
+ });
+}
+function buildTrackEditors(){
+ const story=$('#cfg-story-list'),qaList=$('#cfg-qa-list');
+ M.forEach((m,i)=>{const key=beatKey(i);if(Object.hasOwn(trackPrefs.texts.beats,key))m[7]=trackPrefs.texts.beats[key];buildTrackEditor('beats',key,`${String(i+1).padStart(2,'0')} · ${m[0]}`,m[7],story)});
+ QA.forEach(q=>{const key='qa/'+q.id;if(Object.hasOwn(trackPrefs.texts.qa,key))q.a=trackPrefs.texts.qa[key];buildTrackEditor('qa',key,q.q,q.a,qaList)});
+ $('#cfg-story-tracks summary').textContent=`Story narrations (${M.length})`;
+ $('#cfg-qa-tracks summary').textContent=`Q&A narrations (${QA.length})`;
+}
+buildTrackEditors();
 function paintTiming(){
  document.querySelectorAll('.cfg-modes button').forEach(b=>b.classList.toggle('on',b.dataset.tm===TIMING.mode));
  $('#cfg-f-beat').classList.toggle('off',TIMING.mode!=='beat');
@@ -330,7 +421,7 @@ function paintTiming(){
  cfgTotR.value=Math.min(600,Math.max(45,TIMING.totalSec));cfgTotN.value=TIMING.totalSec;
  const aDur=G.aud&&isFinite(G.aud.duration)?G.aud.duration*1000:0;
  const curMs=beatDurMs(M[cur],aDur);
- const totSec=TIMING.mode==='auto'?M.reduce((s,m)=>s+Math.max(12000,sayDur(m[7])+3500),0)/1000:(TIMING.mode==='beat'?TIMING.beatSec*M.length:TIMING.totalSec);
+ const totSec=M.reduce((s,m)=>s+beatDurMs(m,0),0)/1000;
  cfgInfo.innerHTML=`<div>Mode: <strong>${TIMING.mode==='auto'?'Auto (text & voice)':TIMING.mode==='beat'?'Fixed per beat':'Target total length'}</strong></div><div>Current beat: <strong>${(curMs/1000).toFixed(1)}s</strong></div><div>Total story (${M.length} beats): <strong>${fmtSec(totSec)}</strong></div>`}
 function applyTiming(){saveTiming();paintTiming();if(play){const aDur=G.aud&&isFinite(G.aud.duration)?G.aud.duration*1000:0;schedule(beatDurMs(M[cur],aDur))}}
 function setCfgOpen(open){document.body.classList.toggle('cfg-open',open);cfgBtn.setAttribute('aria-expanded',String(open));if(open)paintTiming()}
@@ -341,7 +432,7 @@ cfgBeatR.oninput=()=>{TIMING.beatSec=+cfgBeatR.value;applyTiming()};
 cfgBeatN.onchange=()=>{TIMING.beatSec=Math.max(4,Math.min(120,+cfgBeatN.value||12));applyTiming()};
 cfgTotR.oninput=()=>{TIMING.totalSec=+cfgTotR.value;applyTiming()};
 cfgTotN.onchange=()=>{TIMING.totalSec=Math.max(30,Math.min(1800,+cfgTotN.value||180));applyTiming()};
-$('#cfg-rst').onclick=()=>{TIMING.mode='auto';TIMING.beatSec=12;TIMING.totalSec=180;applyTiming()};
+$('#cfg-rst').onclick=()=>{for(const kind of ['beats','qa'])trackPrefs[kind]=Object.create(null);for(const editor of trackEditors)editor.duration.value='';saveTrackPrefs();TIMING.mode='auto';TIMING.beatSec=12;TIMING.totalSec=180;applyTiming();document.querySelectorAll('.cfg-track').forEach(row=>{const status=row.querySelector('.cfg-track-status');if(status)status.textContent='Uses automatic timing'})};
 
 let cur=0,play=false,tm;const rail=$('#rail');
 rail.innerHTML=M.map((m,i)=>`<button style="--c:${m[5]}" data-i="${i}">${m[0]}</button>`).join('');
@@ -363,7 +454,7 @@ tg.onclick=toggleText;
 $('#pl').onclick=()=>{if(play)return stop();closeAsk();play=true;$('#pl').textContent='❚❚ Pause';show(cur===M.length-1?0:cur)};
 $('#nx').onclick=()=>show(cur+1);$('#pv').onclick=()=>show(cur-1);rail.onclick=e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)};
 sd.onclick=()=>setSound(!SND.on);paintSound();
-addEventListener('keydown',e=>{if(e.key=='ArrowRight')show(cur+1);else if(e.key=='ArrowLeft')show(cur-1);else if(e.key==' '){e.preventDefault();$('#pl').click()}else if(e.key=='Escape'){if(document.body.classList.contains('cfg-open'))setCfgOpen(false);else closeAsk()}else if(e.key=='t'||e.key=='T')toggleText();else if(e.key=='m'||e.key=='M')setSound(!SND.on)});
+addEventListener('keydown',e=>{const editing=e.target instanceof Element&&e.target.closest('input,textarea,select,[contenteditable="true"]');if(editing&&e.key!=='Escape')return;if(e.key=='ArrowRight')show(cur+1);else if(e.key=='ArrowLeft')show(cur-1);else if(e.key==' '){e.preventDefault();$('#pl').click()}else if(e.key=='Escape'){if(document.body.classList.contains('cfg-open'))setCfgOpen(false);else closeAsk()}else if(e.key=='t'||e.key=='T')toggleText();else if(e.key=='m'||e.key=='M')setSound(!SND.on)});
 if(window.ResizeObserver)new ResizeObserver(()=>roam(true)).observe(pf);else addEventListener('resize',()=>roam(true));
 const h=location.hash.match(/^#b(\d+)$/);show(h?Math.min(M.length,Math.max(1,+h[1]))-1:0);
 </script></body></html>

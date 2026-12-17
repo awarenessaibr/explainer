@@ -38,6 +38,15 @@ Lowercase, hyphens, no spaces.
 
 Open the browser console and run `ATLAS_AUDIO_REPORT()`. It lists every expected file as found or MISSING, with its length.
 
+## Edit narration in the dashboard
+
+Open the page's timing settings and expand **Story narrations** or **Q&A narrations**, then expand a line to edit it.
+
+- Edit the narration text in the field directly above the audio import control. The change updates spoken story/answer text and is saved in this browser; replace the clip too if its recording no longer matches.
+- A story duration overrides that beat's timing mode; leave it blank to use Auto, Per beat, or Total story. Q&A durations set the answer text and lip-sync timing.
+- Upload an MP3 or WAV to replace that line's clip in the page's selected audio folder. The other format with the same name is removed so the replacement is used. Uploads are available from the dashboard when an audio folder is selected; files are limited to 50 MB.
+- Audio plays at its natural speed. Per-line durations are saved in this browser; uploaded audio is saved in the selected folder on disk.
+
 ## If you change a line
 
 Renaming a beat's rail label changes its slug, so rename the audio file to match. Editing the spoken text does not change the file name, but the old recording will still play, so re-record it.
