@@ -84,8 +84,16 @@ body.cfg-open #cfg-side{transform:translateX(0)}
 .cfg-track>summary{cursor:pointer;font:600 12px/1.4 system-ui}
 .cfg-track-body{display:grid;gap:7px;padding-top:8px}
 .cfg-track-body label{font:600 11px/1.35 system-ui;color:var(--mut)}
+.cfg-track-seconds{width:82px;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:7px;padding:5px 7px;font:600 12px system-ui}
 .cfg-track-text{width:100%;min-height:84px;resize:vertical;border:1px solid var(--line);border-radius:7px;padding:7px;background:var(--bg);color:var(--fg);font:12px/1.45 system-ui}
-.cfg-save-status{margin-top:auto;border-top:1px solid var(--line);padding-top:10px;color:var(--mut);font-size:12px}
+.cfg-track-file{width:100%;font:11px system-ui;color:var(--mut)}
+.cfg-track-file:disabled{opacity:.5}
+.cfg-track-status{font:11px/1.35 system-ui;color:var(--mut);overflow-wrap:anywhere}
+.cfg-track-status.err{color:#c62828}
+.cfg-track-hint{margin:0;padding:7px 10px;font:11px/1.4 system-ui;color:var(--mut);border-bottom:1px solid var(--line)}
+.cfg-foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding-top:10px;border-top:1px solid var(--line)}
+.cfg-rst{border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:10px;padding:7px 12px;font:600 12.5px system-ui;cursor:pointer}
+.cfg-save-status{color:var(--mut);font-size:12px}
 @media(max-width:600px){#gd{width:64px}#bub{max-width:min(270px,calc(100vw - 24px))}}
 @media(prefers-reduced-motion:reduce){#gd,#bub{transition:none}#gd.talk #av{animation:none}}
 </style></head><body>
@@ -94,9 +102,9 @@ body.cfg-open #cfg-side{transform:translateX(0)}
 <aside id="cfg-side" aria-label="Narration editor" aria-hidden="true" inert>
 <div class="cfg-hd"><h2>Edit narrations</h2><button id="cfg-x" class="cfg-x" type="button" aria-label="Close narration editor">×</button></div>
 <p class="cfg-note">Edit Beards’ story and Q&amp;A text. Changes are saved in this browser.</p>
-<details class="cfg-track-group" id="cfg-story-tracks"><summary>Story narrations</summary><div class="cfg-track-list" id="cfg-story-list"></div></details>
-<details class="cfg-track-group" id="cfg-qa-tracks"><summary>Q&amp;A narrations</summary><div class="cfg-track-list" id="cfg-qa-list"></div></details>
-<div class="cfg-save-status" id="cfg-save-status" role="status">Edits are saved locally.</div>
+<details class="cfg-track-group" id="cfg-story-tracks"><summary>Story narrations</summary><div class="cfg-track-list" id="cfg-story-list"><p class="cfg-track-hint">A custom duration overrides the 13-second story beat. Blank uses the default; audio plays at its natural speed.</p></div></details>
+<details class="cfg-track-group" id="cfg-qa-tracks"><summary>Q&amp;A narrations</summary><div class="cfg-track-list" id="cfg-qa-list"><p class="cfg-track-hint">Custom seconds control answer text and lip-sync timing. Uploaded audio plays at its natural speed.</p></div></details>
+<div class="cfg-foot"><button id="cfg-rst" class="cfg-rst" type="button">Reset all timing</button><span class="cfg-save-status" id="cfg-save-status" role="status">Edits are saved locally.</span></div>
 </aside>
 <header><div class="brand">AWARENESS-AI<span>from data bridges to workflow discovery</span></div><nav id="rail" aria-label="Story beats"></nav></header>
 <main><section class="stage"><div id="pf"><svg id="sv" viewBox="0 0 800 420" role="img" aria-label="Animated diagram"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs><g id="st"></g></svg></div>
@@ -148,7 +156,7 @@ function show(i){cur=(i+M.length)%M.length;const m=M[cur];document.documentEleme
  $('#ct').textContent=(cur+1)+' / '+M.length;try{history.replaceState(null,'','#b'+(cur+1))}catch(e){}
  document.querySelectorAll('[data-n]').forEach(e=>{const n=+e.dataset.n,t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1500);e.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)});
  schedule()}
-function schedule(){const b=$('#bar i');b.className='';void b.offsetWidth;clearTimeout(tm);if(play){b.style.setProperty('--dur','13000ms');b.className='go';tm=setTimeout(()=>cur<M.length-1?show(cur+1):stop(),13000)}}
+function schedule(){const b=$('#bar i');b.className='';void b.offsetWidth;clearTimeout(tm);if(play){const durationMs=window.AWARENESS_TRACK_DURATION_MS?.(cur)||13000;b.style.setProperty('--dur',durationMs+'ms');b.className='go';tm=setTimeout(()=>cur<M.length-1?show(cur+1):stop(),durationMs)}}
 function stop(){play=false;$('#pl').textContent='▶ Play story';$('#bar i').className='';clearTimeout(tm)}
 function setText(on){$('#cap').classList.toggle('off',!on);$('#tg').setAttribute('aria-pressed',String(on));$('#tg').textContent=on?'Text':'Text off'}
 const toggleText=()=>setText($('#cap').classList.contains('off'));
@@ -158,4 +166,5 @@ $('#nx').onclick=()=>show(cur+1);$('#pv').onclick=()=>show(cur-1);
 rail.onclick=e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)};
 addEventListener('keydown',e=>{const editing=e.target instanceof Element&&e.target.closest('input,textarea,select,[contenteditable="true"]');if(editing&&e.key!=='Escape')return;if(e.key=='ArrowRight')show(cur+1);else if(e.key=='ArrowLeft')show(cur-1);else if(e.key==' '){e.preventDefault();$('#pl').click()}else if(e.key=='t'||e.key=='T')toggleText()});
 const h=location.hash.match(/^#b(\d+)$/);show(h?Math.min(M.length,Math.max(1,+h[1]))-1:0);
+window.AWARENESS_REFRESH_TIMING=()=>{if(play)schedule()};
 </script><script>const BASE='../../character/beards/',AUDIO_BASE=window.EXPLAINER_CONFIG?BASE+'audio/':'audio/awareness-ai-walkthrough/';</script><script src="awareness-guide.js"></script></body></html>

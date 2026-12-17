@@ -120,17 +120,19 @@
   }
   const narrationPrefsKey = 'awareness.narrations.v1:' + ((window.EXPLAINER_CONFIG && window.EXPLAINER_CONFIG.page) || location.pathname);
   const saveStatus = document.querySelector('#cfg-save-status');
+  const trackPrefs = {durations:{story:Object.create(null),qa:Object.create(null)}};
   try {
     const saved = JSON.parse(localStorage.getItem(narrationPrefsKey) || 'null');
     if (saved && Array.isArray(saved.story)) saved.story.forEach((text,index) => { if (typeof text === 'string' && text.length <= 5000 && index < narration.length) narration[index] = text; });
     if (saved && Array.isArray(saved.qa)) saved.qa.forEach((text,index) => { if (typeof text === 'string' && text.length <= 5000 && index < qa.length) qa[index].a = text; });
+    if (saved && saved.durations) for (const kind of ['story','qa']) if (saved.durations[kind] && typeof saved.durations[kind] === 'object') for (const [key,value] of Object.entries(saved.durations[kind])) if (Number.isFinite(+value) && +value >= 1 && +value <= 1800) trackPrefs.durations[kind][key] = +value;
   } catch (error) {
     console.error('Could not load Awareness narration edits:', error);
     saveStatus.textContent = 'Could not load saved edits; check the browser console.';
   }
   function saveNarrationEdits() {
     try {
-      localStorage.setItem(narrationPrefsKey,JSON.stringify({story:narration,qa:qa.map(item => item.a)}));
+      localStorage.setItem(narrationPrefsKey,JSON.stringify({story:narration,qa:qa.map(item => item.a),durations:trackPrefs.durations}));
       saveStatus.textContent = 'Edits are saved locally.';
     } catch (error) {
       console.error('Could not save Awareness narration edits:', error);
@@ -182,7 +184,10 @@
     });
     summary.append(text,download);
   }
-  function addNarrationEditor(list,label,text,onChange) {
+  function trackDuration(kind,key) {
+    return trackPrefs.durations[kind][key] || 0;
+  }
+  function addNarrationEditor(list,kind,key,label,text,onChange) {
     const row = document.createElement('details');
     row.className = 'cfg-track';
     const summary = document.createElement('summary');
@@ -190,6 +195,36 @@
     row.append(summary);
     const body = document.createElement('div');
     body.className = 'cfg-track-body';
+    const durationLabel = document.createElement('label');
+    durationLabel.textContent = 'Narration duration (seconds)';
+    const duration = document.createElement('input');
+    duration.className = 'cfg-track-seconds';
+    duration.type = 'number';
+    duration.min = '1';
+    duration.max = '1800';
+    duration.step = '.5';
+    duration.placeholder = 'Auto';
+    duration.value = trackDuration(kind,key) || '';
+    const durationStatus = document.createElement('div');
+    durationStatus.className = 'cfg-track-status cfg-track-duration-status';
+    durationStatus.textContent = duration.value ? `Custom timing: ${duration.value} seconds` : 'Uses automatic timing';
+    duration.addEventListener('change',() => {
+      const raw = duration.value.trim(), seconds = raw ? Number(raw) : 0;
+      if (raw && (!Number.isFinite(seconds) || seconds < 1 || seconds > 1800)) {
+        duration.value = trackDuration(kind,key) || '';
+        durationStatus.textContent = 'Enter a duration from 1 to 1800 seconds.';
+        durationStatus.classList.add('err');
+        return;
+      }
+      durationStatus.classList.remove('err');
+      if (seconds) trackPrefs.durations[kind][key] = seconds;
+      else delete trackPrefs.durations[kind][key];
+      saveNarrationEdits();
+      durationStatus.textContent = seconds ? `Custom timing: ${seconds} seconds` : 'Uses automatic timing';
+      if (kind === 'story' && key === beatKey(cur) && window.AWARENESS_REFRESH_TIMING) window.AWARENESS_REFRESH_TIMING();
+    });
+    durationLabel.append(duration);
+    body.append(durationLabel,durationStatus);
     const fieldLabel = document.createElement('label');
     fieldLabel.textContent = 'Narration text';
     const textarea = document.createElement('textarea');
@@ -204,17 +239,79 @@
     });
     fieldLabel.append(textarea);
     body.append(fieldLabel);
+    const fileLabel = document.createElement('label');
+    fileLabel.textContent = 'Import or replace audio (MP3 or WAV)';
+    const file = document.createElement('input');
+    file.className = 'cfg-track-file';
+    file.type = 'file';
+    file.accept = '.mp3,.wav,audio/mpeg,audio/wav';
+    const pageId = location.pathname.match(/^\/play\/([^/]+)\//)?.[1];
+    const canUpload = Boolean(pageId && window.EXPLAINER_CONFIG && window.EXPLAINER_CONFIG.audio);
+    file.disabled = !canUpload;
+    const fileStatus = document.createElement('div');
+    fileStatus.className = 'cfg-track-status';
+    fileStatus.textContent = canUpload ? 'Checking for an audio file…' : 'Open this page in the dashboard with an audio folder selected to upload clips.';
+    file.addEventListener('change',async() => {
+      const selected = file.files && file.files[0];
+      if (!selected) return;
+      const extension = selected.name.toLowerCase().split('.').pop();
+      if (!['mp3','wav'].includes(extension)) {
+        fileStatus.textContent = 'Choose an MP3 or WAV file.';
+        fileStatus.classList.add('err');
+        file.value = '';
+        return;
+      }
+      fileStatus.classList.remove('err');
+      fileStatus.textContent = `Uploading ${selected.name}…`;
+      try {
+        const serverGroup = kind === 'story' ? 'beats' : 'qa';
+        const trackName = key.slice(key.indexOf('/')+1);
+        const response = await fetch(`/api/audio/${encodeURIComponent(pageId)}/${serverGroup}/${encodeURIComponent(trackName+'.'+extension)}`,{
+          method:'POST',
+          headers:{'Content-Type':selected.type || (extension==='mp3'?'audio/mpeg':'audio/wav')},
+          body:selected
+        });
+        let result;
+        try { result = await response.json(); } catch { throw new Error('The server returned an invalid upload response.'); }
+        if (!response.ok) throw new Error(result.error || `Upload failed (${response.status}).`);
+        clipCache.delete(key);
+        stopAudio();
+        fileStatus.textContent = `Saved ${selected.name} (${(selected.size/1024).toFixed(0)} KB).`;
+        if (currentKey === key && enabled) speak(currentText,key);
+        else loadClip(key).then(audio => {
+          if (audio) fileStatus.textContent = `Current file: ${audio.src.toLowerCase().endsWith('.wav')?'WAV':'MP3'} · ${audio.duration.toFixed(1)} seconds`;
+        });
+      } catch (error) {
+        fileStatus.textContent = `Upload failed: ${error.message}`;
+        fileStatus.classList.add('err');
+        console.error('Narration audio upload failed:',error);
+      }
+      file.value = '';
+    });
+    fileLabel.append(file);
+    body.append(fileLabel,fileStatus);
     row.append(body);
     list.append(row);
+    row.addEventListener('toggle',() => {
+      if (!row.open) return;
+      loadClip(key).then(audio => {
+        if (audio) fileStatus.textContent = `Current file: ${audio.src.toLowerCase().endsWith('.wav')?'WAV':'MP3'} · ${audio.duration.toFixed(1)} seconds`;
+        else fileStatus.textContent = canUpload ? 'No audio file uploaded yet.' : 'Open this page in the dashboard with an audio folder selected to upload clips.';
+      });
+    });
   }
   narration.forEach((text,index) => addNarrationEditor(
     document.querySelector('#cfg-story-list'),
+    'story',
+    beatKey(index),
     `${String(index+1).padStart(2,'0')} · ${M[index][0]}`,
     text,
     updated => { narration[index] = updated; if (index === cur) { currentQaIndex = -1; speak(updated,beatKey(index)); } }
   ));
   qa.forEach((item,index) => addNarrationEditor(
     document.querySelector('#cfg-qa-list'),
+    'qa',
+    'qa/'+item.id,
     item.q,
     item.a,
     updated => { item.a = updated; if (currentQaIndex === index) speak(updated,'qa/'+item.id); }
@@ -225,6 +322,18 @@
     'awareness-ai-story-narrations.md',
     () => narration.map((text,index) => ({heading:`${String(index+1).padStart(2,'0')} · ${M[index][0]}`,text}))
   );
+  window.AWARENESS_TRACK_DURATION_MS = index => trackDuration('story',beatKey(index))*1000 || 13000;
+  document.querySelector('#cfg-rst').addEventListener('click',() => {
+    trackPrefs.durations.story = Object.create(null);
+    trackPrefs.durations.qa = Object.create(null);
+    document.querySelectorAll('.cfg-track-seconds').forEach(input => input.value = '');
+    document.querySelectorAll('.cfg-track-duration-status').forEach(status => {
+      status.classList.remove('err');
+      status.textContent = 'Uses automatic timing';
+    });
+    saveNarrationEdits();
+    if (window.AWARENESS_REFRESH_TIMING) window.AWARENESS_REFRESH_TIMING();
+  });
   setSectionSummary(
     'cfg-qa-tracks',
     `Q&A narrations (${qa.length})`,
@@ -262,21 +371,22 @@
     setMouth('');
     speaking = null;
   }
-  function startMouth(request) {
+  function startMouth(request,durationMs=0) {
     if (request !== speakRequest) return;
     guide.classList.add('talk');
     clearInterval(speakTimer);
+    const interval = durationMs ? Math.max(60,durationMs/8) : 110;
     speakTimer = setInterval(() => {
       const visemes = ['a','e','i','o','mbp','fv','l','wq'];
       setMouth(visemes[mouthIndex++ % visemes.length]);
-    },110);
+    },interval);
   }
-  function browserSpeak(text,request) {
+  function browserSpeak(text,request,durationMs=0) {
     if (request !== speakRequest || !('speechSynthesis' in window)) { finishSpeech(request); return; }
     speechSynthesis.cancel();
     const utterance = new SpeechSynthesisUtterance(text);
     utterance.rate = 1;
-    utterance.onstart = () => startMouth(request);
+    utterance.onstart = () => startMouth(request,durationMs);
     utterance.onend = () => finishSpeech(request);
     utterance.onerror = () => finishSpeech(request);
     speaking = utterance;
@@ -288,21 +398,22 @@
     balloon.textContent = text;
     balloon.classList.add('on');
     const request = ++speakRequest;
+    const durationMs = key ? trackDuration(key.startsWith('beats/')?'story':'qa',key)*1000 : 0;
     stopAudio();
     clearInterval(speakTimer);
     if ('speechSynthesis' in window) speechSynthesis.cancel();
     if (!enabled || !text) { finishSpeech(request); return; }
-    if (!key) { browserSpeak(text,request); return; }
+    if (!key) { browserSpeak(text,request,durationMs); return; }
     loadClip(key).then(audio => {
       if (request !== speakRequest) return;
-      if (!audio) { browserSpeak(text,request); return; }
+      if (!audio) { browserSpeak(text,request,durationMs); return; }
       activeAudio = audio;
       audio.currentTime = 0;
       audio.onended = () => { if (activeAudio === audio) activeAudio = null; finishSpeech(request); };
-      audio.onerror = () => { if (activeAudio === audio) activeAudio = null; browserSpeak(text,request); };
-      audio.play().then(() => startMouth(request)).catch(() => {
+      audio.onerror = () => { if (activeAudio === audio) activeAudio = null; browserSpeak(text,request,durationMs); };
+      audio.play().then(() => startMouth(request,durationMs)).catch(() => {
         if (activeAudio === audio) activeAudio = null;
-        browserSpeak(text,request);
+        browserSpeak(text,request,durationMs);
       });
     });
   }
