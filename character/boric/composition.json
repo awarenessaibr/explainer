@@ -64,7 +64,12 @@
         "beard": [],
         "head": [],
         "body": [
-          "boric-body-body-main"
+          "boric-body-body-main",
+          "boric-body-body-pose2",
+          "boric-body-body-pose3",
+          "boric-body-body-pose4",
+          "boric-body-body-pose5",
+          "boric-body-body-pose6"
         ],
         "hands": [],
         "ears": [],
@@ -167,7 +172,293 @@
       "part": "body",
       "group": "body",
       "variant": "main",
-      "keyframes": []
+      "keyframes": [
+        {
+          "time": 0.0,
+          "opacity": 0.0
+        },
+        {
+          "time": 500.0,
+          "opacity": 1.0
+        },
+        {
+          "time": 1166.6666666666667,
+          "opacity": 1.0
+        },
+        {
+          "time": 1666.6666666666667,
+          "opacity": 0.0
+        },
+        {
+          "time": 10000,
+          "opacity": 0.0
+        }
+      ]
+    },
+    {
+      "id": "boric-body-body-pose2",
+      "url": "assets/body-pose2.png",
+      "frames": [
+        "assets/body-pose2.png"
+      ],
+      "spriteFps": 1,
+      "spriteMode": "once",
+      "role": "character-part",
+      "name": "Body pose 2",
+      "x": 0.0,
+      "y": 0.0,
+      "w": 100.0,
+      "h": 100.0,
+      "opacity": 1.0,
+      "recolorEnabled": false,
+      "recolorColor": "#ffffff",
+      "outlineEnabled": false,
+      "outlineColor": "#000000",
+      "outlineWidth": 3,
+      "z": 1,
+      "rotation": 0,
+      "fit": "contain",
+      "visible": true,
+      "locked": false,
+      "positionConfirmed": true,
+      "rig": true,
+      "part": "body",
+      "group": "body",
+      "variant": "pose2",
+      "keyframes": [
+        {
+          "time": 1666.6666666666667,
+          "opacity": 0.0
+        },
+        {
+          "time": 2166.666666666667,
+          "opacity": 1.0
+        },
+        {
+          "time": 2833.3333333333335,
+          "opacity": 1.0
+        },
+        {
+          "time": 3333.3333333333335,
+          "opacity": 0.0
+        },
+        {
+          "time": 10000,
+          "opacity": 0.0
+        }
+      ]
+    },
+    {
+      "id": "boric-body-body-pose3",
+      "url": "assets/body-pose3.png",
+      "frames": [
+        "assets/body-pose3.png"
+      ],
+      "spriteFps": 1,
+      "spriteMode": "once",
+      "role": "character-part",
+      "name": "Body pose 3",
+      "x": 0.0,
+      "y": 0.0,
+      "w": 100.0,
+      "h": 100.0,
+      "opacity": 1.0,
+      "recolorEnabled": false,
+      "recolorColor": "#ffffff",
+      "outlineEnabled": false,
+      "outlineColor": "#000000",
+      "outlineWidth": 3,
+      "z": 1,
+      "rotation": 0,
+      "fit": "contain",
+      "visible": true,
+      "locked": false,
+      "positionConfirmed": true,
+      "rig": true,
+      "part": "body",
+      "group": "body",
+      "variant": "pose3",
+      "keyframes": [
+        {
+          "time": 3333.3333333333335,
+          "opacity": 0.0
+        },
+        {
+          "time": 3833.3333333333335,
+          "opacity": 1.0
+        },
+        {
+          "time": 4500.0,
+          "opacity": 1.0
+        },
+        {
+          "time": 5000.0,
+          "opacity": 0.0
+        },
+        {
+          "time": 10000,
+          "opacity": 0.0
+        }
+      ]
+    },
+    {
+      "id": "boric-body-body-pose4",
+      "url": "assets/body-pose4.png",
+      "frames": [
+        "assets/body-pose4.png"
+      ],
+      "spriteFps": 1,
+      "spriteMode": "once",
+      "role": "character-part",
+      "name": "Body pose 4",
+      "x": 0.0,
+      "y": 0.0,
+      "w": 100.0,
+      "h": 100.0,
+      "opacity": 1.0,
+      "recolorEnabled": false,
+      "recolorColor": "#ffffff",
+      "outlineEnabled": false,
+      "outlineColor": "#000000",
+      "outlineWidth": 3,
+      "z": 1,
+      "rotation": 0,
+      "fit": "contain",
+      "visible": true,
+      "locked": false,
+      "positionConfirmed": true,
+      "rig": true,
+      "part": "body",
+      "group": "body",
+      "variant": "pose4",
+      "keyframes": [
+        {
+          "time": 5000.0,
+          "opacity": 0.0
+        },
+        {
+          "time": 5500.0,
+          "opacity": 1.0
+        },
+        {
+          "time": 6166.666666666667,
+          "opacity": 1.0
+        },
+        {
+          "time": 6666.666666666667,
+          "opacity": 0.0
+        },
+        {
+          "time": 10000,
+          "opacity": 0.0
+        }
+      ]
+    },
+    {
+      "id": "boric-body-body-pose5",
+      "url": "assets/body-pose5.png",
+      "frames": [
+        "assets/body-pose5.png"
+      ],
+      "spriteFps": 1,
+      "spriteMode": "once",
+      "role": "character-part",
+      "name": "Body pose 5",
+      "x": 0.0,
+      "y": 0.0,
+      "w": 100.0,
+      "h": 100.0,
+      "opacity": 1.0,
+      "recolorEnabled": false,
+      "recolorColor": "#ffffff",
+      "outlineEnabled": false,
+      "outlineColor": "#000000",
+      "outlineWidth": 3,
+      "z": 1,
+      "rotation": 0,
+      "fit": "contain",
+      "visible": true,
+      "locked": false,
+      "positionConfirmed": true,
+      "rig": true,
+      "part": "body",
+      "group": "body",
+      "variant": "pose5",
+      "keyframes": [
+        {
+          "time": 6666.666666666667,
+          "opacity": 0.0
+        },
+        {
+          "time": 7166.666666666667,
+          "opacity": 1.0
+        },
+        {
+          "time": 7833.333333333334,
+          "opacity": 1.0
+        },
+        {
+          "time": 8333.333333333334,
+          "opacity": 0.0
+        },
+        {
+          "time": 10000,
+          "opacity": 0.0
+        }
+      ]
+    },
+    {
+      "id": "boric-body-body-pose6",
+      "url": "assets/body-pose6.png",
+      "frames": [
+        "assets/body-pose6.png"
+      ],
+      "spriteFps": 1,
+      "spriteMode": "once",
+      "role": "character-part",
+      "name": "Body pose 6",
+      "x": 0.0,
+      "y": 0.0,
+      "w": 100.0,
+      "h": 100.0,
+      "opacity": 1.0,
+      "recolorEnabled": false,
+      "recolorColor": "#ffffff",
+      "outlineEnabled": false,
+      "outlineColor": "#000000",
+      "outlineWidth": 3,
+      "z": 1,
+      "rotation": 0,
+      "fit": "contain",
+      "visible": true,
+      "locked": false,
+      "positionConfirmed": true,
+      "rig": true,
+      "part": "body",
+      "group": "body",
+      "variant": "pose6",
+      "keyframes": [
+        {
+          "time": 8333.333333333334,
+          "opacity": 0.0
+        },
+        {
+          "time": 8833.333333333334,
+          "opacity": 1.0
+        },
+        {
+          "time": 9500.0,
+          "opacity": 1.0
+        },
+        {
+          "time": 10000.0,
+          "opacity": 0.0
+        },
+        {
+          "time": 10000,
+          "opacity": 0.0
+        }
+      ]
     },
     {
       "id": "boric-face-face-base",

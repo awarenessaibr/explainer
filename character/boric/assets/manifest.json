@@ -14,7 +14,12 @@
       "group": "face",
       "variant": "base",
       "name": "Face base",
-      "box": { "x": 0.0, "y": 0.0, "w": 100.0, "h": 100.0 },
+      "box": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 100.0,
+        "h": 100.0
+      },
       "z": 1,
       "visible": true,
       "opacity": 1.0,
@@ -27,7 +32,12 @@
       "group": "body",
       "variant": "main",
       "name": "Body pose 1",
-      "box": { "x": 0.0, "y": 0.0, "w": 100.0, "h": 100.0 },
+      "box": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 100.0,
+        "h": 100.0
+      },
       "z": 1,
       "visible": true,
       "opacity": 1.0,
@@ -40,7 +50,12 @@
       "group": "eye-left",
       "variant": "open",
       "name": "Eye white L",
-      "box": { "x": 44.63, "y": 9.01, "w": 4.074, "h": 1.302 },
+      "box": {
+        "x": 44.63,
+        "y": 9.01,
+        "w": 4.074,
+        "h": 1.302
+      },
       "z": 21,
       "visible": true,
       "opacity": 1.0,
@@ -53,7 +68,12 @@
       "group": "pupil-left",
       "variant": "center",
       "name": "Pupil L",
-      "box": { "x": 44.63, "y": 9.01, "w": 4.074, "h": 1.302 },
+      "box": {
+        "x": 44.63,
+        "y": 9.01,
+        "w": 4.074,
+        "h": 1.302
+      },
       "z": 22,
       "visible": true,
       "opacity": 1.0,
@@ -66,7 +86,12 @@
       "group": "highlight-left",
       "variant": "lit",
       "name": "Eye light L",
-      "box": { "x": 44.63, "y": 9.01, "w": 4.074, "h": 1.302 },
+      "box": {
+        "x": 44.63,
+        "y": 9.01,
+        "w": 4.074,
+        "h": 1.302
+      },
       "z": 23,
       "visible": true,
       "opacity": 1.0,
@@ -79,7 +104,12 @@
       "group": "eye-frame-left",
       "variant": "static",
       "name": "Eye frame L",
-      "box": { "x": 44.63, "y": 9.01, "w": 4.074, "h": 1.302 },
+      "box": {
+        "x": 44.63,
+        "y": 9.01,
+        "w": 4.074,
+        "h": 1.302
+      },
       "z": 27,
       "visible": true,
       "opacity": 1.0,
@@ -92,7 +122,12 @@
       "group": "eyelid-left",
       "variant": "half",
       "name": "Eyelid half L",
-      "box": { "x": 44.63, "y": 9.01, "w": 4.074, "h": 1.302 },
+      "box": {
+        "x": 44.63,
+        "y": 9.01,
+        "w": 4.074,
+        "h": 1.302
+      },
       "z": 28,
       "visible": true,
       "opacity": 0.0,
@@ -105,7 +140,12 @@
       "group": "eyelid-left",
       "variant": "closed",
       "name": "Eyelid closed L",
-      "box": { "x": 44.63, "y": 9.01, "w": 4.074, "h": 1.302 },
+      "box": {
+        "x": 44.63,
+        "y": 9.01,
+        "w": 4.074,
+        "h": 1.302
+      },
       "z": 28,
       "visible": true,
       "opacity": 0.0,
@@ -118,7 +158,12 @@
       "group": "brow-left",
       "variant": "neutral",
       "name": "Brow left neutral",
-      "box": { "x": 43.889, "y": 7.552, "w": 5.926, "h": 2.083 },
+      "box": {
+        "x": 43.889,
+        "y": 7.552,
+        "w": 5.926,
+        "h": 2.083
+      },
       "z": 50,
       "visible": true,
       "opacity": 1.0,
@@ -131,7 +176,12 @@
       "group": "brow-left",
       "variant": "raised",
       "name": "Brow left raised",
-      "box": { "x": 43.889, "y": 7.552, "w": 5.926, "h": 2.083 },
+      "box": {
+        "x": 43.889,
+        "y": 7.552,
+        "w": 5.926,
+        "h": 2.083
+      },
       "z": 51,
       "visible": true,
       "opacity": 0.0,
@@ -144,7 +194,12 @@
       "group": "brow-left",
       "variant": "furrowed",
       "name": "Brow left furrowed",
-      "box": { "x": 43.889, "y": 7.552, "w": 5.926, "h": 2.083 },
+      "box": {
+        "x": 43.889,
+        "y": 7.552,
+        "w": 5.926,
+        "h": 2.083
+      },
       "z": 52,
       "visible": true,
       "opacity": 0.0,
@@ -157,7 +212,12 @@
       "group": "brow-left",
       "variant": "sad",
       "name": "Brow left sad",
-      "box": { "x": 43.889, "y": 7.552, "w": 5.926, "h": 2.083 },
+      "box": {
+        "x": 43.889,
+        "y": 7.552,
+        "w": 5.926,
+        "h": 2.083
+      },
       "z": 53,
       "visible": true,
       "opacity": 0.0,
@@ -170,7 +230,12 @@
       "group": "eye-right",
       "variant": "open",
       "name": "Eye white R",
-      "box": { "x": 51.204, "y": 9.01, "w": 4.074, "h": 1.302 },
+      "box": {
+        "x": 51.204,
+        "y": 9.01,
+        "w": 4.074,
+        "h": 1.302
+      },
       "z": 31,
       "visible": true,
       "opacity": 1.0,
@@ -183,7 +248,12 @@
       "group": "pupil-right",
       "variant": "center",
       "name": "Pupil R",
-      "box": { "x": 51.204, "y": 9.01, "w": 4.074, "h": 1.302 },
+      "box": {
+        "x": 51.204,
+        "y": 9.01,
+        "w": 4.074,
+        "h": 1.302
+      },
       "z": 32,
       "visible": true,
       "opacity": 1.0,
@@ -196,7 +266,12 @@
       "group": "highlight-right",
       "variant": "lit",
       "name": "Eye light R",
-      "box": { "x": 51.204, "y": 9.01, "w": 4.074, "h": 1.302 },
+      "box": {
+        "x": 51.204,
+        "y": 9.01,
+        "w": 4.074,
+        "h": 1.302
+      },
       "z": 33,
       "visible": true,
       "opacity": 1.0,
@@ -209,7 +284,12 @@
       "group": "eye-frame-right",
       "variant": "static",
       "name": "Eye frame R",
-      "box": { "x": 51.204, "y": 9.01, "w": 4.074, "h": 1.302 },
+      "box": {
+        "x": 51.204,
+        "y": 9.01,
+        "w": 4.074,
+        "h": 1.302
+      },
       "z": 27,
       "visible": true,
       "opacity": 1.0,
@@ -222,7 +302,12 @@
       "group": "eyelid-right",
       "variant": "half",
       "name": "Eyelid half R",
-      "box": { "x": 51.204, "y": 9.01, "w": 4.074, "h": 1.302 },
+      "box": {
+        "x": 51.204,
+        "y": 9.01,
+        "w": 4.074,
+        "h": 1.302
+      },
       "z": 28,
       "visible": true,
       "opacity": 0.0,
@@ -235,7 +320,12 @@
       "group": "eyelid-right",
       "variant": "closed",
       "name": "Eyelid closed R",
-      "box": { "x": 51.204, "y": 9.01, "w": 4.074, "h": 1.302 },
+      "box": {
+        "x": 51.204,
+        "y": 9.01,
+        "w": 4.074,
+        "h": 1.302
+      },
       "z": 28,
       "visible": true,
       "opacity": 0.0,
@@ -248,7 +338,12 @@
       "group": "brow-right",
       "variant": "neutral",
       "name": "Brow right neutral",
-      "box": { "x": 50.741, "y": 7.552, "w": 5.926, "h": 2.083 },
+      "box": {
+        "x": 50.741,
+        "y": 7.552,
+        "w": 5.926,
+        "h": 2.083
+      },
       "z": 50,
       "visible": true,
       "opacity": 1.0,
@@ -261,7 +356,12 @@
       "group": "brow-right",
       "variant": "raised",
       "name": "Brow right raised",
-      "box": { "x": 50.741, "y": 7.552, "w": 5.926, "h": 2.083 },
+      "box": {
+        "x": 50.741,
+        "y": 7.552,
+        "w": 5.926,
+        "h": 2.083
+      },
       "z": 51,
       "visible": true,
       "opacity": 0.0,
@@ -274,7 +374,12 @@
       "group": "brow-right",
       "variant": "furrowed",
       "name": "Brow right furrowed",
-      "box": { "x": 50.741, "y": 7.552, "w": 5.926, "h": 2.083 },
+      "box": {
+        "x": 50.741,
+        "y": 7.552,
+        "w": 5.926,
+        "h": 2.083
+      },
       "z": 52,
       "visible": true,
       "opacity": 0.0,
@@ -287,7 +392,12 @@
       "group": "brow-right",
       "variant": "sad",
       "name": "Brow right sad",
-      "box": { "x": 50.741, "y": 7.552, "w": 5.926, "h": 2.083 },
+      "box": {
+        "x": 50.741,
+        "y": 7.552,
+        "w": 5.926,
+        "h": 2.083
+      },
       "z": 53,
       "visible": true,
       "opacity": 0.0,
@@ -300,7 +410,12 @@
       "group": "mouth",
       "variant": "rest",
       "name": "Mouth rest",
-      "box": { "x": 47.037, "y": 12.969, "w": 7.037, "h": 1.979 },
+      "box": {
+        "x": 47.037,
+        "y": 12.969,
+        "w": 7.037,
+        "h": 1.979
+      },
       "z": 19.0,
       "visible": true,
       "opacity": 1.0,
@@ -313,7 +428,12 @@
       "group": "mouth",
       "variant": "mbp",
       "name": "Mouth mbp",
-      "box": { "x": 47.037, "y": 12.969, "w": 7.037, "h": 1.979 },
+      "box": {
+        "x": 47.037,
+        "y": 12.969,
+        "w": 7.037,
+        "h": 1.979
+      },
       "z": 19.01,
       "visible": true,
       "opacity": 0.0,
@@ -326,7 +446,12 @@
       "group": "mouth",
       "variant": "smile",
       "name": "Mouth smile",
-      "box": { "x": 47.037, "y": 12.969, "w": 7.037, "h": 1.979 },
+      "box": {
+        "x": 47.037,
+        "y": 12.969,
+        "w": 7.037,
+        "h": 1.979
+      },
       "z": 19.02,
       "visible": true,
       "opacity": 0.0,
@@ -339,7 +464,12 @@
       "group": "mouth",
       "variant": "frown",
       "name": "Mouth frown",
-      "box": { "x": 47.037, "y": 12.969, "w": 7.037, "h": 1.979 },
+      "box": {
+        "x": 47.037,
+        "y": 12.969,
+        "w": 7.037,
+        "h": 1.979
+      },
       "z": 19.03,
       "visible": true,
       "opacity": 0.0,
@@ -352,7 +482,12 @@
       "group": "mouth",
       "variant": "a",
       "name": "Mouth a",
-      "box": { "x": 47.037, "y": 12.969, "w": 7.037, "h": 1.979 },
+      "box": {
+        "x": 47.037,
+        "y": 12.969,
+        "w": 7.037,
+        "h": 1.979
+      },
       "z": 19.04,
       "visible": true,
       "opacity": 0.0,
@@ -365,7 +500,12 @@
       "group": "mouth",
       "variant": "open",
       "name": "Mouth open",
-      "box": { "x": 47.037, "y": 12.969, "w": 7.037, "h": 1.979 },
+      "box": {
+        "x": 47.037,
+        "y": 12.969,
+        "w": 7.037,
+        "h": 1.979
+      },
       "z": 19.05,
       "visible": true,
       "opacity": 0.0,
@@ -378,7 +518,12 @@
       "group": "mouth",
       "variant": "e",
       "name": "Mouth e",
-      "box": { "x": 47.037, "y": 12.969, "w": 7.037, "h": 1.979 },
+      "box": {
+        "x": 47.037,
+        "y": 12.969,
+        "w": 7.037,
+        "h": 1.979
+      },
       "z": 19.06,
       "visible": true,
       "opacity": 0.0,
@@ -391,7 +536,12 @@
       "group": "mouth",
       "variant": "i",
       "name": "Mouth i",
-      "box": { "x": 47.037, "y": 12.969, "w": 7.037, "h": 1.979 },
+      "box": {
+        "x": 47.037,
+        "y": 12.969,
+        "w": 7.037,
+        "h": 1.979
+      },
       "z": 19.07,
       "visible": true,
       "opacity": 0.0,
@@ -404,7 +554,12 @@
       "group": "mouth",
       "variant": "o",
       "name": "Mouth o",
-      "box": { "x": 47.037, "y": 12.969, "w": 7.037, "h": 1.979 },
+      "box": {
+        "x": 47.037,
+        "y": 12.969,
+        "w": 7.037,
+        "h": 1.979
+      },
       "z": 19.08,
       "visible": true,
       "opacity": 0.0,
@@ -417,7 +572,12 @@
       "group": "mouth",
       "variant": "u",
       "name": "Mouth u",
-      "box": { "x": 47.037, "y": 12.969, "w": 7.037, "h": 1.979 },
+      "box": {
+        "x": 47.037,
+        "y": 12.969,
+        "w": 7.037,
+        "h": 1.979
+      },
       "z": 19.09,
       "visible": true,
       "opacity": 0.0,
@@ -430,7 +590,12 @@
       "group": "mouth",
       "variant": "wq",
       "name": "Mouth wq",
-      "box": { "x": 47.037, "y": 12.969, "w": 7.037, "h": 1.979 },
+      "box": {
+        "x": 47.037,
+        "y": 12.969,
+        "w": 7.037,
+        "h": 1.979
+      },
       "z": 19.1,
       "visible": true,
       "opacity": 0.0,
@@ -443,7 +608,12 @@
       "group": "mouth",
       "variant": "fv",
       "name": "Mouth fv",
-      "box": { "x": 47.037, "y": 12.969, "w": 7.037, "h": 1.979 },
+      "box": {
+        "x": 47.037,
+        "y": 12.969,
+        "w": 7.037,
+        "h": 1.979
+      },
       "z": 19.11,
       "visible": true,
       "opacity": 0.0,
@@ -456,20 +626,145 @@
       "group": "mouth",
       "variant": "l",
       "name": "Mouth l",
-      "box": { "x": 47.037, "y": 12.969, "w": 7.037, "h": 1.979 },
+      "box": {
+        "x": 47.037,
+        "y": 12.969,
+        "w": 7.037,
+        "h": 1.979
+      },
       "z": 19.12,
       "visible": true,
       "opacity": 0.0,
       "rig": true,
       "role": "character-part"
+    },
+    {
+      "file": "body-pose2.png",
+      "part": "body",
+      "group": "body",
+      "variant": "pose2",
+      "name": "Body pose 2",
+      "box": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 100.0,
+        "h": 100.0
+      },
+      "z": 1,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "body-pose3.png",
+      "part": "body",
+      "group": "body",
+      "variant": "pose3",
+      "name": "Body pose 3",
+      "box": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 100.0,
+        "h": 100.0
+      },
+      "z": 1,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "body-pose4.png",
+      "part": "body",
+      "group": "body",
+      "variant": "pose4",
+      "name": "Body pose 4",
+      "box": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 100.0,
+        "h": 100.0
+      },
+      "z": 1,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "body-pose5.png",
+      "part": "body",
+      "group": "body",
+      "variant": "pose5",
+      "name": "Body pose 5",
+      "box": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 100.0,
+        "h": 100.0
+      },
+      "z": 1,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "body-pose6.png",
+      "part": "body",
+      "group": "body",
+      "variant": "pose6",
+      "name": "Body pose 6",
+      "box": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 100.0,
+        "h": 100.0
+      },
+      "z": 1,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
     }
   ],
   "groups": {
-    "eyelid-left": [ "half", "closed" ],
-    "eyelid-right": [ "half", "closed" ],
-    "brow-left": [ "neutral", "raised", "furrowed", "sad" ],
-    "brow-right": [ "neutral", "raised", "furrowed", "sad" ],
-    "mouth": [ "rest", "a", "e", "i", "o", "u", "mbp", "fv", "l", "wq", "smile", "frown", "open" ]
+    "eyelid-left": [
+      "half",
+      "closed"
+    ],
+    "eyelid-right": [
+      "half",
+      "closed"
+    ],
+    "brow-left": [
+      "neutral",
+      "raised",
+      "furrowed",
+      "sad"
+    ],
+    "brow-right": [
+      "neutral",
+      "raised",
+      "furrowed",
+      "sad"
+    ],
+    "mouth": [
+      "rest",
+      "a",
+      "e",
+      "i",
+      "o",
+      "u",
+      "mbp",
+      "fv",
+      "l",
+      "wq",
+      "smile",
+      "frown",
+      "open"
+    ]
   },
   "notes": [
     "Converted from flat stem-keyed format to layer-studio/asset-pack/v1.",

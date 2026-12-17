@@ -1,40 +1,27 @@
 file,text,characters
-"beats/01-fife.mp3","FIFE — The project",18
-"beats/02-3-pages-data-explorer-tay-cities-x-olivia-documentation.mp3","3 pages: Data Explorer, Tay Cities × Olivia, documentation — No install or build step",85
-"beats/03-region.mp3","Region — Tay Cities",19
-"beats/04-tayside-53000-fife-54900-scotland-57700.mp3","Tayside £53,000 · Fife £54,900 · Scotland £57,700 — 29,400 workers by 2028, 66,000 by 2035",90
-"beats/05-trends.mp3","Trends — SDS briefing · Nov 2026",32
-"beats/06-ageing-population-tightens-the-labour-market.mp3","Ageing population tightens the labour market — Net Zero transition favours reskilling",85
-"beats/07-olivia.mp3","Olivia — The idea",17
-"beats/08-no-coding-required.mp3","No coding required — People bring context, judgment, priorities",63
-"beats/09-alignment.mp3","Alignment — Action Plan × Olivia",32
-"beats/10-direct-1a-1b.mp3","Direct: 1A, 1B — Enabling: 1C, 1E, 2B, 2C, 3A",45
-"beats/11-evidence.mp3","Evidence — Hospitality · North-East Fife",40
-"beats/12-group-sourcing-notes-from-head-chefs.mp3","Group sourcing notes from head chefs — Training path from casual to fine dining",79
-"beats/13-challenges.mp3","Challenges — Problems and answers",33
-"beats/14-training-cost-and-staff-time-build-in-an-afternoon.mp3","Training cost and staff time → build in an afternoon — Siloed working → federated tools",87
-"beats/15-next-steps.mp3","Next steps — Recommendations",28
-"beats/16-pilot-in-10-15-smes.mp3","Pilot in 10–15 SMEs — Measure onboarding, errors, confidence",60
-"qa/what.mp3","What is this?",15
-"qa/for.mp3","What is it for?",15
-"qa/local.mp3","Is it local?",12
-"qa/how.mp3","How does it work?",18
-"qa/stages.mp3","What are the stages?",18
-"qa/fps.mp3","What about performance?",20
-"qa/motion.mp3","How does motion detection work?",25
-"qa/hyst.mp3","What about hysteresis?",18
-"qa/keyframe.mp3","What are keyframes?",18
-"qa/vision.mp3","What does vision do?",18
-"qa/ocr.mp3","What does OCR do?",15
-"qa/safe.mp3","Is it safe?",12
-"qa/score.mp3","How are highlights scored?",22
-"qa/asr.mp3","What about audio transcription?",22
-"qa/outputs.mp3","What are the outputs?",18
-"qa/chapters.mp3","What are chapters?",15
-"qa/recursion.mp3","What about recursion?",18
-"qa/limits.mp3","What are the limits?",15
-"qa/next.mp3","What is next?",12
-"qa/who.mp3","Who are you?",12
+"beats/01-fife.mp3","Hi, I'm Beards, your guide! FIFE collects Skills Development Scotland evidence and regional data into one place you can explore.",128
+"beats/02-region.mp3","The Action Plan covers Angus, Dundee City, Perth & Kinross and North-East Fife. Output per worker trails the Scottish average.",126
+"beats/03-trends.mp3","Growth comes from productivity, digital literacy and adaptability of the current workforce.",91
+"beats/04-olivia.mp3","Olivia lets employees describe a real work problem in plain language and build a tool for it.",93
+"beats/05-alignment.mp3","Olivia directly supports digital skills and the foundational economy.",69
+"beats/06-evidence.mp3","Six venues across St Andrews and the East Coast share what they know without turning into one.",94
+"beats/07-challenges.mp3","The training comes to the workplace instead of the worker leaving to find it.",77
+"beats/08-next-steps.mp3","Start small, measure what changes, and scale what works.",56
+"qa/what.mp3","FIFE is a folder of evidence with a tiny local server: Skills Development Scotland data, regional statistics and interactive pages anyone can open without installing anything.",175
+"qa/for.mp3","It makes Tay Cities evidence reconstructable: remember what the data shows, explore the skills action plan, and see how Olivia fits in.",135
+"qa/local.mp3","No. Everything runs on this machine. The pages load CSV, GeoJSON and PDF files over HTTP via a one-line start script.",117
+"qa/how.mp3","start.sh serves the pages locally. Each page is a self-contained HTML file with animated diagrams and a guide (that's me!).",123
+"qa/stages.mp3","Angus, Dundee City, Perth & Kinross and North-East Fife. Output per worker trails the Scottish average, and many workers need replacing as people retire.",153
+"qa/fps.mp3","Olivia is an AI operating environment. Employees describe a real work problem in plain language, build a tool for it, and gain digital confidence along the way.",160
+"qa/motion.mp3","The Regional Skills Action Plan 2025–2029 covers Angus, Dundee, Perth & Kinross and North-East Fife. It focuses on digital skills, the foundational economy and employability.",174
+"qa/hyst.mp3","A group of six venues across St Andrews and the East Coast (North-East Fife) that acts as a shared layer while each venue keeps its own identity.",145
+"qa/keyframe.mp3","Recruitment difficulty, low digital and AI confidence, inflexible training, and siloed working. Olivia responds with plain-language tools built on demand.",154
+"qa/vision.mp3","Fund a pilot in 10–15 SMEs, capture retiring workers’ knowledge as training tools, and build AI literacy through practical tool-building.",137
+"qa/ocr.mp3","The pages are local-first: no project data leaves your machine. Olivia tools stay with the firm that built them.",112
+"qa/safe.mp3","Run ./start.sh to serve the pages locally, then open them in your browser. ./stop.sh ends the server.",101
+"qa/score.mp3","The FIFE pages are being updated to use the same character system as the Atlas and Olivia explainers.",101
+"qa/asr.mp3","Finish wiring all three characters (Beards, Boric, Edgardo) into every explainer page, then add dynamic eye and hand movement to Beards.",136
+"qa/outputs.mp3","I'm Beards, your guide: a layered cut-out puppet that blinks, lip-syncs and emotes in real time. Today I read prepared answers; an AI brain can plug in later.",158
 "system/ask-prompt.mp3","Do you have a question? Pick one below, or type your own.",57
 "system/not-found.mp3","I don't have a prepared answer for that yet. Try one of these. A smarter, AI-powered me is on the roadmap!",106
 "system/thinking.mp3","Let me think…",13

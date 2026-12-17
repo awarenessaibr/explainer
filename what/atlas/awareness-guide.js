@@ -24,9 +24,9 @@
     ['mouth-open.png',36.78,47.25,24.71,8.42,19.11,'mouth-open'],
     ['mustache-upper.png',29.02,44.32,38.79,12.27,20,'base'],
     ['eye-white-left.png',26.44,26.56,22.99,15.2,21,'base'],
-    ['pupil-left.png',30.46,32.97,4.31,2.75,22,'pupil'],
+    ['pupil-left.png',30.46,32.97,4.31,2.75,22,'base'],
     ['eye-white-right.png',48.28,26.74,22.7,15.38,23,'base'],
-    ['pupil-right.png',51.44,33.15,4.31,2.75,24,'pupil'],
+    ['pupil-right.png',51.44,33.15,4.31,2.75,24,'base'],
     ['eye-highlight-left.png',30.46,32.97,4.31,2.75,25,'base'],
     ['eye-highlight-right.png',51.44,33.15,4.31,2.75,26,'base'],
     ['eyelid-half-left.png',26.44,26.56,22.99,15.2,28,'lid'],
@@ -89,6 +89,13 @@
     {id:'risks',q:'What are the main risks?',k:['risk','privacy','competitor','weak'],a:'Privacy and consent, work that happens off-screen, small budgets, and an unmapped competitor landscape all need testing before making stronger claims.'},
     {id:'next',q:'What should happen next?',k:['next','test','first'],a:'Choose one real business and one process, observe it transparently, create a short report that separates measured facts from estimates, and ask whether it revealed anything useful.'}
   ];
+  window.M = M;
+  window.QA = qa;
+  window.NARRATION_EDITOR_STORY_TEXTS = narration;
+  window.NARRATION_EDITOR_CURRENT_INDEX = () => cur;
+  window.NARRATION_EDITOR_REFRESH = () => show(cur);
+  window.NARRATION_EDITOR_REFRESH_TIMING = () => { if (play) schedule(); };
+  window.NARRATION_EDITOR_REPLAY = key => { if (currentKey === key) speak(currentText,key); };
   const slug = text => text.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
   const beatKey = index => `beats/${String(index+1).padStart(2,'0')}-${slug(M[index][0])}`;
   const audioBase = typeof AUDIO_BASE === 'string' ? AUDIO_BASE : BASE + 'audio/';
@@ -128,15 +135,15 @@
     if (saved && saved.durations) for (const kind of ['story','qa']) if (saved.durations[kind] && typeof saved.durations[kind] === 'object') for (const [key,value] of Object.entries(saved.durations[kind])) if (Number.isFinite(+value) && +value >= 1 && +value <= 1800) trackPrefs.durations[kind][key] = +value;
   } catch (error) {
     console.error('Could not load Awareness narration edits:', error);
-    saveStatus.textContent = 'Could not load saved edits; check the browser console.';
+    if (saveStatus) saveStatus.textContent = 'Could not load saved edits; check the browser console.';
   }
   function saveNarrationEdits() {
     try {
       localStorage.setItem(narrationPrefsKey,JSON.stringify({story:narration,qa:qa.map(item => item.a),durations:trackPrefs.durations}));
-      saveStatus.textContent = 'Edits are saved locally.';
+      if (saveStatus) saveStatus.textContent = 'Edits are saved locally.';
     } catch (error) {
       console.error('Could not save Awareness narration edits:', error);
-      saveStatus.textContent = 'Could not save edits locally; check the browser console.';
+      if (saveStatus) saveStatus.textContent = 'Could not save edits locally; check the browser console.';
     }
   }
   function sentenceParagraphs(text) {
@@ -300,46 +307,51 @@
       });
     });
   }
-  narration.forEach((text,index) => addNarrationEditor(
-    document.querySelector('#cfg-story-list'),
-    'story',
-    beatKey(index),
-    `${String(index+1).padStart(2,'0')} · ${M[index][0]}`,
-    text,
-    updated => { narration[index] = updated; if (index === cur) { currentQaIndex = -1; speak(updated,beatKey(index)); } }
-  ));
-  qa.forEach((item,index) => addNarrationEditor(
-    document.querySelector('#cfg-qa-list'),
-    'qa',
-    'qa/'+item.id,
-    item.q,
-    item.a,
-    updated => { item.a = updated; if (currentQaIndex === index) speak(updated,'qa/'+item.id); }
-  ));
-  setSectionSummary(
-    'cfg-story-tracks',
-    `Story narrations (${narration.length})`,
-    'awareness-ai-story-narrations.md',
-    () => narration.map((text,index) => ({heading:`${String(index+1).padStart(2,'0')} · ${M[index][0]}`,text}))
-  );
-  window.AWARENESS_TRACK_DURATION_MS = index => trackDuration('story',beatKey(index))*1000 || 13000;
-  document.querySelector('#cfg-rst').addEventListener('click',() => {
-    trackPrefs.durations.story = Object.create(null);
-    trackPrefs.durations.qa = Object.create(null);
-    document.querySelectorAll('.cfg-track-seconds').forEach(input => input.value = '');
-    document.querySelectorAll('.cfg-track-duration-status').forEach(status => {
-      status.classList.remove('err');
-      status.textContent = 'Uses automatic timing';
-    });
-    saveNarrationEdits();
-    if (window.AWARENESS_REFRESH_TIMING) window.AWARENESS_REFRESH_TIMING();
-  });
-  setSectionSummary(
-    'cfg-qa-tracks',
-    `Q&A narrations (${qa.length})`,
-    'awareness-ai-qa-narrations.md',
-    () => qa.map(item => ({heading:item.q,text:item.a}))
-  );
+  if (window.NARRATION_EDITOR_DEFER !== true && document.querySelector('#cfg-story-list')) {
+    narration.forEach((text,index) => addNarrationEditor(
+      document.querySelector('#cfg-story-list'),
+      'story',
+      beatKey(index),
+      `${String(index+1).padStart(2,'0')} · ${M[index][0]}`,
+      text,
+      updated => { narration[index] = updated; if (index === cur) { currentQaIndex = -1; speak(updated,beatKey(index)); } }
+    ));
+    qa.forEach((item,index) => addNarrationEditor(
+      document.querySelector('#cfg-qa-list'),
+      'qa',
+      'qa/'+item.id,
+      item.q,
+      item.a,
+      updated => { item.a = updated; if (currentQaIndex === index) speak(updated,'qa/'+item.id); }
+    ));
+    setSectionSummary(
+      'cfg-story-tracks',
+      `Story narrations (${narration.length})`,
+      'awareness-ai-story-narrations.md',
+      () => narration.map((text,index) => ({heading:`${String(index+1).padStart(2,'0')} · ${M[index][0]}`,text}))
+    );
+    window.AWARENESS_TRACK_DURATION_MS = index => trackDuration('story',beatKey(index))*1000 || 13000;
+    const resetTimingPreferences = () => {
+      trackPrefs.durations.story = Object.create(null);
+      trackPrefs.durations.qa = Object.create(null);
+      document.querySelectorAll('.cfg-track-seconds').forEach(input => input.value = '');
+      document.querySelectorAll('.cfg-track-duration-status').forEach(status => {
+        status.classList.remove('err');
+        status.textContent = 'Uses automatic timing';
+      });
+      saveNarrationEdits();
+      if (window.AWARENESS_REFRESH_TIMING) window.AWARENESS_REFRESH_TIMING();
+    };
+    window.NARRATION_EDITOR_RESET = resetTimingPreferences;
+    const resetButton = document.querySelector('#cfg-rst');
+    if (resetButton) resetButton.addEventListener('click',resetTimingPreferences);
+    setSectionSummary(
+      'cfg-qa-tracks',
+      `Q&A narrations (${qa.length})`,
+      'awareness-ai-qa-narrations.md',
+      () => qa.map(item => ({heading:item.q,text:item.a}))
+    );
+  }
 
   let enabled = false, speaking = null, speakTimer = 0, mouthIndex = 0, currentText = '', currentKey = '', currentQaIndex = -1, drag = null, pinned = false, position = [8,8], activeAudio = null, speakRequest = 0;
   try { enabled = localStorage.getItem('awareness.voice') === '1'; } catch {}
@@ -432,6 +444,7 @@
     speak(typeof narration[index] === 'string' ? narration[index] : M[index][3],beatKey(index));
   }
   function setSettingsOpen(open) {
+    if (!settingsButton || !settingsPanel || !settingsClose) return;
     document.body.classList.toggle('cfg-open',open);
     settingsButton.setAttribute('aria-expanded',String(open));
     settingsPanel.setAttribute('aria-hidden',String(!open));
@@ -439,9 +452,9 @@
     if (open) settingsClose.focus();
     else settingsButton.focus();
   }
-  settingsButton.addEventListener('click',() => setSettingsOpen(!document.body.classList.contains('cfg-open')));
-  settingsBackdrop.addEventListener('click',() => setSettingsOpen(false));
-  settingsClose.addEventListener('click',() => setSettingsOpen(false));
+  if (settingsButton) settingsButton.addEventListener('click',() => setSettingsOpen(!document.body.classList.contains('cfg-open')));
+  if (settingsBackdrop) settingsBackdrop.addEventListener('click',() => setSettingsOpen(false));
+  if (settingsClose) settingsClose.addEventListener('click',() => setSettingsOpen(false));
   const originalShow = show;
   show = function(index) {
     originalShow(index);

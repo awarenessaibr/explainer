@@ -8,8 +8,8 @@ A line with no file stays text-only, so you can add voices a few at a time.
 ```
 beards/
   audio/
-    beats/    16 files   what Beards says as each beat opens
-    qa/       20 files   his prepared answers
+    beats/    8 files    what Beards says as each beat opens
+    qa/       15 files   his prepared answers
     system/   3 files    small fixed lines
     script.csv              the exact text for every file (feed this to your TTS)
 ```
@@ -19,7 +19,7 @@ beards/
 `<folder>/<name>.mp3` or `<folder>/<name>.wav`. The page tries `.mp3` first, then `.wav`.
 Lowercase, hyphens, no spaces.
 
-- **beats/** are `NN-slug`, where NN is the beat number (01 to 16) and the slug is the beat's rail label. Example: `beats/05-s2-keyframes.mp3`
+- **beats/** are `NN-slug`, where NN is the beat number (01 to 08) and the slug is the beat's rail label. Example: `beats/05-alignment.mp3`
 - **qa/** are the question ids used in the code. Example: `qa/local.mp3`, `qa/fps.mp3`
 - **system/** are `ask-prompt`, `not-found` and `thinking`
 

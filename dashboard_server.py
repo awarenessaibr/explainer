@@ -766,10 +766,11 @@ def js_safe_name(name: str) -> str:
 def render_page(page: dict, char: dict | None, eff: dict, embed: bool = False) -> str:
     src = read_text(page["full_path"])
     info = page["info"]
-    if not info["has_base"] or not char:
+    if not char:
         return src
-    base = f"/play/{page['id']}/"
-    src = BASE_RE.sub(lambda m: f"BASE='{base}'", src, count=1)
+    if info["has_base"]:
+        base = f"/play/{page['id']}/"
+        src = BASE_RE.sub(lambda m: f"BASE='{base}'", src, count=1)
     style = ""
     if info["rig_slot"]:
         rig = char["rig"]
@@ -1339,6 +1340,11 @@ class Handler(BaseHTTPRequestHandler):
         self._send(200, {"ok": True, "file": f"{group}/{filename}"})
 
     def _play(self, rest, query):
+        if rest == "narration-editor.js":
+            shared = os.path.realpath(os.path.join(os.path.dirname(__file__), "what", "narration-editor.js"))
+            if os.path.isfile(shared):
+                return self._file(shared)
+            return self._error(404, "Shared narration editor not found")
         parts = rest.split("/", 1)
         pid = parts[0]
         cat = get_catalog()

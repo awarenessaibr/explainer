@@ -142,7 +142,12 @@
         "beard": [],
         "head": [],
         "body": [
-          "boric-body-body-main"
+          "boric-body-body-main",
+          "boric-body-body-pose2",
+          "boric-body-body-pose3",
+          "boric-body-body-pose4",
+          "boric-body-body-pose5",
+          "boric-body-body-pose6"
         ],
         "hands": [],
         "ears": [],
@@ -181,6 +186,11 @@
   "layers": [],
   "rigLayers": [
     "boric-body-body-main",
+    "boric-body-body-pose2",
+    "boric-body-body-pose3",
+    "boric-body-body-pose4",
+    "boric-body-body-pose5",
+    "boric-body-body-pose6",
     "boric-face-face-base",
     "boric-eyes-eye-left-open",
     "boric-pupils-pupil-left-center",

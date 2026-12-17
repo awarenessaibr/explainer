@@ -1,0 +1,301 @@
+#!/usr/bin/env python3
+"""
+Update animations.json with pose-based animations.
+"""
+import json
+
+with open('character/boric/animations.json', 'r') as f:
+    anim_data = json.load(f)
+
+# New pose-based animations
+new_animations = [
+    {
+        "id": "pose-cycle",
+        "name": "Pose Cycle — All Poses",
+        "description": "Cycles through all 6 body poses continuously",
+        "duration": 10000,
+        "settings": {
+            "expression": "neutral",
+            "blink": True,
+            "blinkRate": 12,
+            "blinkAmount": 0.9,
+            "talk": False,
+            "talkIntensity": 0.55,
+            "talkSpeed": 1,
+            "mouthOpen": 1,
+            "gazeX": 0,
+            "gazeY": 0,
+            "eyeWander": True,
+            "breathe": True,
+            "breatheAmount": 0.4,
+            "headSway": 0.6,
+            "pulseAmount": 0,
+            "saccade": True,
+            "saccadeRate": 2.0,
+            "gazeRange": 0.3,
+            "handGesture": "rest",
+            "speechText": "",
+            "speechRate": 1,
+            "speechStart": 0,
+            "mouthPose": ""
+        }
+    },
+    {
+        "id": "pose-1-neutral",
+        "name": "Pose 1 — Neutral Stance",
+        "description": "Standing neutral, weight centered",
+        "duration": 10000,
+        "settings": {
+            "expression": "neutral",
+            "blink": True,
+            "blinkRate": 12,
+            "blinkAmount": 0.9,
+            "talk": False,
+            "talkIntensity": 0.55,
+            "talkSpeed": 1,
+            "mouthOpen": 1,
+            "gazeX": 0,
+            "gazeY": 0,
+            "eyeWander": True,
+            "breathe": True,
+            "breatheAmount": 0.45,
+            "headSway": 0.7,
+            "pulseAmount": 0,
+            "saccade": True,
+            "saccadeRate": 2.5,
+            "gazeRange": 0.35,
+            "handGesture": "rest",
+            "speechText": "",
+            "speechRate": 1,
+            "speechStart": 0,
+            "mouthPose": ""
+        }
+    },
+    {
+        "id": "pose-2-relaxed",
+        "name": "Pose 2 — Relaxed Lean",
+        "description": "Relaxed posture, leaning slightly",
+        "duration": 10000,
+        "settings": {
+            "expression": "happy",
+            "blink": True,
+            "blinkRate": 14,
+            "blinkAmount": 0.9,
+            "talk": False,
+            "talkIntensity": 0.55,
+            "talkSpeed": 1,
+            "mouthOpen": 1,
+            "gazeX": 0.05,
+            "gazeY": 0,
+            "eyeWander": True,
+            "breathe": True,
+            "breatheAmount": 0.5,
+            "headSway": 0.8,
+            "pulseAmount": 0,
+            "saccade": True,
+            "saccadeRate": 2.5,
+            "gazeRange": 0.35,
+            "handGesture": "rest",
+            "speechText": "",
+            "speechRate": 1,
+            "speechStart": 0,
+            "mouthPose": ""
+        }
+    },
+    {
+        "id": "pose-3-gesture",
+        "name": "Pose 3 — Gesturing",
+        "description": "Active gesturing pose, good for emphasis",
+        "duration": 10000,
+        "settings": {
+            "expression": "neutral",
+            "blink": True,
+            "blinkRate": 13,
+            "blinkAmount": 0.95,
+            "talk": True,
+            "talkIntensity": 0.6,
+            "talkSpeed": 1,
+            "mouthOpen": 1,
+            "gazeX": 0.1,
+            "gazeY": 0,
+            "eyeWander": True,
+            "breathe": True,
+            "breatheAmount": 0.45,
+            "headSway": 0.7,
+            "pulseAmount": 0,
+            "saccade": True,
+            "saccadeRate": 2.5,
+            "gazeRange": 0.35,
+            "handGesture": "rest",
+            "speechText": "Let me tell you something important.",
+            "speechRate": 0.95,
+            "speechStart": 0,
+            "mouthPose": ""
+        }
+    },
+    {
+        "id": "pose-4-thinking",
+        "name": "Pose 4 — Thinking",
+        "description": "Contemplative pose, hand near face",
+        "duration": 10000,
+        "settings": {
+            "expression": "sad",
+            "blink": True,
+            "blinkRate": 9,
+            "blinkAmount": 0.9,
+            "talk": False,
+            "talkIntensity": 0.55,
+            "talkSpeed": 1,
+            "mouthOpen": 1,
+            "gazeX": 0,
+            "gazeY": 0.25,
+            "eyeWander": True,
+            "breathe": True,
+            "breatheAmount": 0.3,
+            "headSway": 0.4,
+            "pulseAmount": 0,
+            "saccade": True,
+            "saccadeRate": 1.0,
+            "gazeRange": 0.2,
+            "handGesture": "rest",
+            "speechText": "",
+            "speechRate": 1,
+            "speechStart": 0,
+            "mouthPose": ""
+        }
+    },
+    {
+        "id": "pose-5-alert",
+        "name": "Pose 5 — Alert/Attentive",
+        "description": "Alert posture, leaning forward",
+        "duration": 10000,
+        "settings": {
+            "expression": "surprised",
+            "blink": False,
+            "blinkRate": 12,
+            "blinkAmount": 0.9,
+            "talk": False,
+            "talkIntensity": 0.55,
+            "talkSpeed": 1,
+            "mouthOpen": 1.2,
+            "gazeX": 0,
+            "gazeY": 0,
+            "eyeWander": False,
+            "breathe": True,
+            "breatheAmount": 0.35,
+            "headSway": 0.3,
+            "pulseAmount": 0,
+            "saccade": False,
+            "saccadeRate": 0,
+            "gazeRange": 0,
+            "handGesture": "rest",
+            "speechText": "",
+            "speechRate": 1,
+            "speechStart": 0,
+            "mouthPose": ""
+        }
+    },
+    {
+        "id": "pose-6-grounded",
+        "name": "Pose 6 — Grounded/Stable",
+        "description": "Wide stable stance, authoritative",
+        "duration": 10000,
+        "settings": {
+            "expression": "angry",
+            "blink": True,
+            "blinkRate": 16,
+            "blinkAmount": 0.85,
+            "talk": False,
+            "talkIntensity": 0.55,
+            "talkSpeed": 1,
+            "mouthOpen": 1,
+            "gazeX": -0.1,
+            "gazeY": 0,
+            "eyeWander": True,
+            "breathe": True,
+            "breatheAmount": 0.55,
+            "headSway": 0.5,
+            "pulseAmount": 0,
+            "saccade": True,
+            "saccadeRate": 3.0,
+            "gazeRange": 0.4,
+            "handGesture": "rest",
+            "speechText": "",
+            "speechRate": 1,
+            "speechStart": 0,
+            "mouthPose": ""
+        }
+    },
+    {
+        "id": "idle-breathing-poses",
+        "name": "Idle — Breathing with Pose Shifts",
+        "description": "Subtle pose shifts synchronized with breathing",
+        "duration": 20000,
+        "settings": {
+            "expression": "neutral",
+            "blink": True,
+            "blinkRate": 10,
+            "blinkAmount": 0.9,
+            "talk": False,
+            "talkIntensity": 0.5,
+            "talkSpeed": 1,
+            "mouthOpen": 1,
+            "gazeX": 0,
+            "gazeY": 0,
+            "eyeWander": True,
+            "breathe": True,
+            "breatheAmount": 0.5,
+            "headSway": 0.5,
+            "pulseAmount": 0,
+            "saccade": True,
+            "saccadeRate": 1.5,
+            "gazeRange": 0.25,
+            "handGesture": "rest",
+            "speechText": "",
+            "speechRate": 1,
+            "speechStart": 0,
+            "mouthPose": ""
+        }
+    },
+    {
+        "id": "talking-gestures",
+        "name": "Talking with Gestures",
+        "description": "Cycles poses while talking for natural movement",
+        "duration": 15000,
+        "settings": {
+            "expression": "neutral",
+            "blink": True,
+            "blinkRate": 14,
+            "blinkAmount": 0.9,
+            "talk": True,
+            "talkIntensity": 0.65,
+            "talkSpeed": 1.05,
+            "mouthOpen": 1.2,
+            "gazeX": 0.1,
+            "gazeY": 0,
+            "eyeWander": True,
+            "breathe": True,
+            "breatheAmount": 0.4,
+            "headSway": 0.6,
+            "pulseAmount": 0,
+            "saccade": True,
+            "saccadeRate": 2.0,
+            "gazeRange": 0.3,
+            "handGesture": "rest",
+            "speechText": "So there I was, standing at the crossroads...",
+            "speechRate": 1,
+            "speechStart": 0,
+            "mouthPose": ""
+        }
+    }
+]
+
+# Add new animations
+anim_data['animations'].extend(new_animations)
+
+# Save
+with open('character/boric/animations.json', 'w') as f:
+    json.dump(anim_data, f, indent=2)
+
+print(f"Added {len(new_animations)} new pose-based animations")
+print("Total animations:", len(anim_data['animations']))

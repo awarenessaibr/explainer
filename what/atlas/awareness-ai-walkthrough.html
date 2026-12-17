@@ -167,4 +167,4 @@ rail.onclick=e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)};
 addEventListener('keydown',e=>{const editing=e.target instanceof Element&&e.target.closest('input,textarea,select,[contenteditable="true"]');if(editing&&e.key!=='Escape')return;if(e.key=='ArrowRight')show(cur+1);else if(e.key=='ArrowLeft')show(cur-1);else if(e.key==' '){e.preventDefault();$('#pl').click()}else if(e.key=='t'||e.key=='T')toggleText()});
 const h=location.hash.match(/^#b(\d+)$/);show(h?Math.min(M.length,Math.max(1,+h[1]))-1:0);
 window.AWARENESS_REFRESH_TIMING=()=>{if(play)schedule()};
-</script><script>const BASE='../../character/beards/',AUDIO_BASE=window.EXPLAINER_CONFIG?BASE+'audio/':'audio/awareness-ai-walkthrough/';</script><script src="awareness-guide.js"></script></body></html>
+</script><script>const BASE='../../character/beards/',AUDIO_BASE=window.EXPLAINER_CONFIG?BASE+'audio/':'audio/awareness-ai-walkthrough/';window.NARRATION_EDITOR_DEFER=true;</script><script src="awareness-guide.js"></script><script src="../narration-editor.js"></script></body></html>

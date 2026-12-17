@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Awareness-AI: from data bridges to workflow discovery</title>
+<meta name="claude:search" content="An animated twelve-step walkthrough of a personal note and a grounding document about AI data readiness: a $10M seed round for a context-layer startup, a read-only data bridge, a screen-recording interpreter and a workflow discovery method. Play, keyboard and timeline controls. Looks like an interactive explainer or architecture walkthrough.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f3ec;--fg:#1d1b18;--mut:#6b655b;--card:#fffdf8;--line:#ddd5c6;--c:#1565c0;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1116;--fg:#ecebe6;--mut:#99a0a8;--card:#161a21;--line:#29303a;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0e1116;--fg:#ecebe6;--mut:#99a0a8;--card:#161a21;--line:#29303a;color-scheme:dark}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;height:100%;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;display:grid;grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden}
+header{display:flex;align-items:center;gap:16px;padding:8px 60px 4px 16px}
+.brand{font-weight:800;letter-spacing:.14em;font-size:15px;white-space:nowrap}.brand span{font-weight:500;letter-spacing:0;color:var(--mut);margin-left:8px}
+#rail{flex:1;min-width:0;display:flex;gap:6px;overflow-x:auto;padding:4px 28px 4px 0;scrollbar-width:none}
+#rail button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:99px;padding:5px 11px;font:600 12px system-ui;cursor:pointer;transition:.25s}
+#rail button.on{background:var(--c);border-color:var(--c);color:#fff}#rail button.done{color:var(--fg);border-color:var(--c)}
+@media(max-width:760px){header{flex-direction:column;align-items:stretch;gap:2px}.brand span{display:block;margin:0}}
+main{position:relative;min-height:0}
+.stage{position:absolute;inset:0 8px 8px;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:22px 22px;overflow:hidden}
+#pf{position:relative;flex:1;min-height:0}
+#sv{position:absolute;left:14px;top:10px;width:calc(100% - 28px);height:calc(100% - 14px);display:block;overflow:visible}
+#cap{flex:none;max-height:46%;overflow:auto;border-top:1px solid var(--line);background:color-mix(in srgb,var(--bg) 60%,var(--card));padding:14px 22px 16px}#cap.off{display:none}
+#tx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,.95fr);gap:10px 32px;align-items:start;max-width:1800px;margin:auto}
+@media(max-width:900px){#tx{grid-template-columns:1fr}#cap{max-height:42%}}
+.t{font:600 13px system-ui;fill:var(--fg)}.s{font:11.5px system-ui;fill:var(--mut)}.big{font:800 40px system-ui;fill:var(--fg)}
+#tx .k{display:inline-block;font:700 11px system-ui;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--c);padding:3px 10px;border-radius:99px}
+#tx h2{font-size:clamp(20px,2.3vw,32px);line-height:1.15;margin:10px 0 0;letter-spacing:-.01em}
+#tx p{color:var(--mut);margin:0 0 10px;font-size:15px}
+#tx ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+#tx li{border-left:3px solid var(--c);background:color-mix(in srgb,var(--c) 8%,transparent);border-radius:0 10px 10px 0;padding:6px 12px;font-size:14px;animation:in .5s both}
+#tx>*{animation:in .5s both}#tx>:nth-child(2){animation-delay:.12s}#tx>:nth-child(3){animation-delay:.24s}
+.pw{border:1px dashed var(--c);border-radius:12px;padding:9px 12px;font-size:14px;background:color-mix(in srgb,var(--c) 7%,transparent)}
+.pw b{display:block;font:700 11px system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--c);margin-bottom:2px}
+footer{background:color-mix(in srgb,var(--bg) 88%,transparent);border-top:1px solid var(--line);padding:8px 16px;display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap}
+footer button{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:12px;padding:8px 16px;font:600 14px system-ui;cursor:pointer}
+footer #pl{background:var(--c);border-color:var(--c);color:#fff;min-width:130px}
+#bar{flex:1;max-width:380px;min-width:60px;height:5px;background:var(--line);border-radius:9px;overflow:hidden}
+#bar i{display:block;height:100%;width:0;background:var(--c)}#bar i.go{animation:bar var(--dur,12s) linear forwards}
+#ct{font:600 12px system-ui;color:var(--mut);min-width:44px}
+@keyframes bar{to{width:100%}}@keyframes in{from{opacity:0;transform:translateY(8px)}}@keyframes dash{to{stroke-dashoffset:-22}}
+.a{animation:in .55s ease both;animation-delay:var(--d,0s)}
+.fl{stroke-dasharray:6 5;animation:in .55s ease both,dash .9s linear infinite;animation-delay:var(--d,0s),0s}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;animation-iteration-count:1!important}}
+#gd{position:absolute;left:0;top:0;z-index:20;width:clamp(68px,8vw,108px);transition:transform .75s cubic-bezier(.45,.05,.25,1);touch-action:none;user-select:none}
+#gd.drag{transition:none}
+#av{position:relative;width:100%;aspect-ratio:348/546;cursor:grab;touch-action:none}
+#gd.drag #av{cursor:grabbing}
+#av .rl{position:absolute;inset:auto;pointer-events:none}
+#bub{position:absolute;left:50%;bottom:calc(100% + 10px);transform:translateX(-50%);width:max-content;max-width:min(360px,calc(100vw - 32px));padding:10px 13px;border:1px solid var(--c);border-radius:14px;background:var(--card);color:var(--fg);box-shadow:0 8px 26px #0003;font-size:14px;line-height:1.4;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s;pointer-events:none}
+#bub.on{opacity:1;visibility:visible}
+#bub:after{content:"";position:absolute;left:50%;bottom:-7px;width:12px;height:12px;background:var(--card);border-right:1px solid var(--c);border-bottom:1px solid var(--c);transform:translateX(-50%) rotate(45deg)}
+#gd.talk #av{animation:guide-talk .32s ease-in-out infinite alternate}
+@keyframes guide-talk{to{transform:translateY(-2px) rotate(1deg)}}
+#guide-ask{display:none;position:absolute;left:50%;top:calc(100% + 10px);transform:translateX(-50%);width:min(360px,calc(100vw - 32px));padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--card);box-shadow:0 8px 26px #0003;z-index:22}
+#guide-ask.on{display:block}
+#guide-questions{display:flex;flex-wrap:wrap;gap:6px;max-height:150px;overflow:auto}
+#guide-questions button,#guide-form button{border:1px solid var(--c);border-radius:99px;background:transparent;color:var(--fg);padding:5px 9px;font:600 12px system-ui;cursor:pointer}
+#guide-questions button:hover,#guide-form button:hover{background:var(--c);color:#fff}
+#guide-form{display:flex;gap:6px;margin-top:8px}
+#guide-form input{flex:1;min-width:0;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);padding:7px 9px;font:13px system-ui}
+#guide-form button{border-radius:8px;background:var(--c);color:#fff}
+footer #voice[aria-pressed=true]{border-color:var(--c);color:var(--c)}
+#cfg-zone{position:fixed;top:8px;right:8px;z-index:90}
+#cfg-btn{width:36px;height:36px;border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:50%;display:grid;place-items:center;cursor:pointer;padding:0}
+#cfg-btn:hover,#cfg-btn:focus-visible{color:var(--c);border-color:var(--c);outline-offset:3px}
+#cfg-btn svg{width:19px;height:19px;display:block}
+#cfg-bg{position:fixed;inset:0;z-index:95;background:#0005;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
+body.cfg-open #cfg-bg{opacity:1;visibility:visible}
+#cfg-side{position:fixed;top:0;right:0;bottom:0;z-index:100;width:min(360px,92vw);display:flex;flex-direction:column;gap:12px;padding:16px;background:var(--card);border-left:1px solid var(--line);box-shadow:-12px 0 36px #0003;overflow:auto;transform:translateX(100%);transition:transform .24s cubic-bezier(.4,0,.2,1)}
+body.cfg-open #cfg-side{transform:translateX(0)}
+.cfg-hd{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:10px}
+.cfg-hd h2{margin:0;font:700 16px system-ui}
+.cfg-x{width:30px;height:30px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);font:600 17px system-ui;cursor:pointer}
+.cfg-note{margin:0;color:var(--mut);font-size:12px}
+.cfg-track-group{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.cfg-track-group>summary{position:relative;cursor:pointer;padding:9px 42px 9px 11px;background:color-mix(in srgb,var(--bg) 55%,var(--card));font:700 13px system-ui}
+.cfg-download{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:20px;height:20px;border:0;border-radius:6px;background:transparent;color:var(--mut);padding:2px;cursor:pointer;opacity:.58}
+.cfg-download:hover,.cfg-download:focus-visible{opacity:1;color:var(--c);background:color-mix(in srgb,var(--c) 10%,transparent);outline:none}
+.cfg-download svg{width:16px;height:16px;display:block}
+.cfg-track-group[open] .cfg-download{display:none}
+.cfg-track-list{display:grid}
+.cfg-track{padding:9px 10px;border-bottom:1px solid var(--line)}
+.cfg-track:last-child{border-bottom:0}
+.cfg-track>summary{cursor:pointer;font:600 12px/1.4 system-ui}
+.cfg-track-body{display:grid;gap:7px;padding-top:8px}
+.cfg-track-body label{font:600 11px/1.35 system-ui;color:var(--mut)}
+.cfg-track-text{width:100%;min-height:84px;resize:vertical;border:1px solid var(--line);border-radius:7px;padding:7px;background:var(--bg);color:var(--fg);font:12px/1.45 system-ui}
+.cfg-save-status{margin-top:auto;border-top:1px solid var(--line);padding-top:10px;color:var(--mut);font-size:12px}
+@media(max-width:600px){#gd{width:64px}#bub{max-width:min(270px,calc(100vw - 24px))}}
+@media(prefers-reduced-motion:reduce){#gd,#bub{transition:none}#gd.talk #av{animation:none}}
+</style></head><body>
+<div id="cfg-zone"><button id="cfg-btn" type="button" aria-label="Narration editor" aria-expanded="false" aria-controls="cfg-side" title="Edit narrations"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></div>
+<div id="cfg-bg"></div>
+<aside id="cfg-side" aria-label="Narration editor" aria-hidden="true" inert>
+<div class="cfg-hd"><h2>Edit narrations</h2><button id="cfg-x" class="cfg-x" type="button" aria-label="Close narration editor">×</button></div>
+<p class="cfg-note">Edit Beards’ story and Q&amp;A text. Changes are saved in this browser.</p>
+<details class="cfg-track-group" id="cfg-story-tracks"><summary>Story narrations</summary><div class="cfg-track-list" id="cfg-story-list"></div></details>
+<details class="cfg-track-group" id="cfg-qa-tracks"><summary>Q&amp;A narrations</summary><div class="cfg-track-list" id="cfg-qa-list"></div></details>
+<div class="cfg-save-status" id="cfg-save-status" role="status">Edits are saved locally.</div>
+</aside>
+<header><div class="brand">AWARENESS-AI<span>from data bridges to workflow discovery</span></div><nav id="rail" aria-label="Story beats"></nav></header>
+<main><section class="stage"><div id="pf"><svg id="sv" viewBox="0 0 800 420" role="img" aria-label="Animated diagram"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs><g id="st"></g></svg></div>
+<div id="cap"><div id="tx"></div></div></section></main>
+<footer><button id="pv" aria-label="Previous">←</button><button id="pl">▶ Play story</button><button id="nx" aria-label="Next">→</button><div id="bar"><i></i></div><span id="ct"></span><button id="voice" aria-pressed="false" title="Turn Beards’ voice on or off (M)">🔇 Voice off</button><button id="tg" aria-pressed="true" title="Show or hide the text (T)">Text</button></footer>
+<script>
+const C={v:'#ef6c00',a:'#2e7d32',b:'#1565c0',c:'#c2185b',d:'#7b1fa2',e:'#00695c',f:'#d99a06',g:'#7d8590'},$=s=>document.querySelector(s);
+const A=(d,h)=>`<g class="a" style="--d:${d}s">${h}</g>`,
+T=(x,y,s,c='t',a='middle')=>`<text x="${x}" y="${y}" class="${c}" text-anchor="${a}">${s}</text>`,
+R=(x,y,w,h,c,o=.14)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="${c}" fill-opacity="${o}" stroke="${c}" stroke-width="1.5"/>`,
+B=(x,y,w,h,c,l,s,d)=>A(d,R(x,y,w,h,c)+T(x+w/2,y+h/2+(s?-2:4),l)+(s?T(x+w/2,y+h/2+14,s,'s'):'')),
+Ar=(x1,y1,x2,y2,c,d)=>`<line class="fl" style="--d:${d}s" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="2" marker-end="url(#ah)"/>`,
+L=(x1,y1,x2,y2,c,d)=>`<line class="a" style="--d:${d}s" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="1.5" opacity=".6"/>`;
+const flow=(items,cs,y,d0)=>items.map((q,i)=>B(20+i*152,y,130,70,cs[i],q[0],q[1],d0+i*.3)).join('')+items.slice(1).map((q,i)=>Ar(150+i*152,y+35,170+i*152,y+35,cs[i],d0+.2+i*.3)).join('');
+const V=[
+()=>[['🤝','Not a pitch','Nothing to sell you'],['🧭','How I think','Seen through real projects'],['🔍','Where it’s weak','Hard objections welcome']].map((c,i)=>{const x=30+i*254;return A(.2+i*.4,R(x,100,240,170,[C.b,C.d,C.c][i])+`<text x="${x+120}" y="168" text-anchor="middle" style="font-size:40px">${c[0]}</text>`+T(x+120,208,c[1])+T(x+120,230,c[2],'s'))}).join('')+A(1.6,T(400,340,'Working mostly alone, I want a second pair of eyes'))
+,()=>A(0,R(40,60,250,200,C.v,.1)+`<text x="165" y="170" text-anchor="middle" class="big" style="font-size:72px">$<tspan data-n="10">0</tspan>M</text>`+T(165,210,'seed round','s')+T(165,230,'29 July 2026','s'))+['Led by Insight Partners','Soma Capital also took part','Context Warehouse for AI agents','Founders ex-Lusha and ex-Cyera'].map((l,i)=>A(.5+i*.4,R(330,60+i*52,430,42,C.v,.08)+T(348,86+i*52,l,'t','start'))).join('')+B(40,300,350,70,C.a,'Tells me: the problem is real','serious investors will fund it',2.4)+B(410,300,350,70,C.c,'Doesn’t prove any approach works','a seed round is a bet, not a proof',2.8)
+,()=>A(0,R(40,50,340,150,C.c,.08)+T(210,84,'The leader who knows')+T(210,120,'“We know what to fix.','s')+T(210,140,'There’s no headcount.”','s')+T(210,176,'Shimoni’s post','s'))+A(.6,R(420,50,340,150,C.v,.08)+T(590,84,'The owner who doesn’t')+T(590,120,'“We have a system.','s')+T(590,140,'Can’t you just pull it?”','s')+T(590,176,'My comment','s'))+Ar(210,204,350,270,C.c,1.2)+Ar(590,204,450,270,C.v,1.4)+B(280,262,240,56,C.e,'Agents stall on messy data','',1.8)+A(2.4,T(400,362,'having data ≠ having usable data'))
+,()=>[['1 · DataBridge','spring 2026',C.a],['2 · Atlas','screen → timeline',C.b],['3 · Discovery','where AI fits',C.f]].map((q,i)=>B(30+i*260,80,220,90,q[2],q[0],q[1],.2+i*.5)).join('')+Ar(252,125,288,125,C.a,.7)+Ar(512,125,548,125,C.b,1.2)+A(2,R(30,230,740,44,C.d,.1)+T(400,258,'Awareness Discovery: the longest thread, over a year of thinking'))+A(2.6,T(400,330,'each project answered the question the last one left open','s'))
+,()=>B(30,120,170,90,C.g,'Source system','one ERP, many clients',.2)+Ar(202,165,268,165,C.a,.6)+A(.6,T(235,152,'one way','s'))+B(270,100,260,130,C.a,'DataBridge','read-only · normalise · expose',1)+Ar(532,165,598,165,C.a,1.4)+B(600,120,170,90,C.b,'Agents','API · MCP · dashboards',1.8)+['Scoped','Audited','Revocable'].map((l,i)=>B(150+i*175,262,150,40,[C.a,C.b,C.c][i],l,'',2.2+i*.3)).join('')+A(3.2,T(400,345,'clean it once, reuse it for ~200 similar clients'))
+,()=>A(0,T(190,40,'Slaughterhouse: one vendor → many clients')+T(610,40,'Hospitality: many suppliers → one venue'))+B(40,115,110,70,C.a,'Vendor','one ERP',.2)+[0,1,2,3,4].map(i=>L(152,150,232,87+i*50,C.a,.4+i*.12)+A(.5+i*.12,R(232,70+i*50,100,34,C.a,.1)+T(282,92+i*50,'Client '+(i+1),'s'))).join('')+B(650,115,110,70,C.e,'Venue','one buyer',.2)+[0,1,2,3,4].map(i=>L(532,87+i*50,648,150,C.e,.4+i*.12)+A(.5+i*.12,R(432,70+i*50,100,34,C.e,.1)+T(482,92+i*50,'Supplier '+(i+1),'s'))).join('')+A(2,T(190,350,'one schema · needs vendor permission','s')+T(610,350,'many formats · venue owns its data','s'))
+,()=>flow([['Recording','screen video'],['State changes','visual diffs'],['OCR + vision','local first'],['EventMap','validated JSON'],['Search','timeline UI']],[C.v,C.a,C.c,C.d,C.b],60,.2)+A(2.2,R(40,200,330,110,C.c,.1)+T(205,228,'Built for today')+T(205,258,'code_edit · terminal_run','s')+T(205,278,'ai_prompt · error','s'))+A(2.6,R(430,200,330,110,C.v,.1)+T(595,228,'Needed for business work')+T(595,258,'reconcile invoice · check stock','s')+T(595,278,'prepare purchase order','s'))+Ar(372,255,428,255,C.v,3)+A(3,T(400,244,'⚠ not yet','s'))+A(3.4,T(400,350,'local-first, schema-validated, with a redaction gate'))
+,()=>flow([['A Collect','sources'],['B Interpret','patterns'],['C Reconstruct','workflows'],['D Assess','opportunities'],['E Measure','time and cost']],[C.v,C.a,C.b,C.c,C.d],40,.2)+A(2,T(400,162,'every number carries its evidence level'))+['Measured','Calculated','Hypothesis','Estimate'].map((l,i)=>B(40+i*185,178,170,44,[C.a,C.b,C.f,C.v][i],l,'',2.3+i*.3)).join('')+B(200,270,400,56,C.g,'“No change required” is a valid result','',3.8)+A(4.2,T(400,370,'observing the process, never monitoring the people','s'))
+,()=>[['Discover','Awareness Discovery + Atlas',C.f],['Implement','DataBridge-style bridge',C.a],['Persist','Modus-like context layer, later',C.d]].map((q,i)=>B(30+i*260,50,220,90,q[2],q[0],q[1],.2+i*.5)).join('')+Ar(252,95,288,95,C.f,.7)+Ar(512,95,548,95,C.a,1.2)+[['Modus','context · what to trust · enterprise',C.d],['DataBridge','data access · normalise · expose',C.a],['Atlas','capture · screen → structured events',C.b],['Awareness Discovery','decision · where AI fits',C.f]].map((r,i)=>A(2+i*.4,R(40,180+i*44,720,36,r[2],.1)+T(56,203+i*44,r[0],'t','start')+T(250,203+i*44,r[1],'s','start'))).join('')+A(4,T(400,382,'different layers of the same stack, not rivals'))
+,()=>[['Not proven','bridge, Atlas, method untested',C.v],['Funding ≠ proof','validates a problem only',C.c],['Not first','a similar diagnosis, reached independently',C.b]].map((q,i)=>B(30+i*255,60,235,110,q[2],q[0],q[1],.2+i*.4)).join('')+B(30,200,360,110,C.d,'Competition unmapped','task mining, workflow audits',1.6)+B(410,200,360,110,C.f,'Real risks','privacy law · off-screen work · small budgets',2)+A(2.8,T(400,360,'better to hear the weak points now than after building','s'))
+,()=>['Real problem first','Solve once, serve many','Measured vs guessed','System flags, people decide','Test small first','Check my own claims','“No change” is allowed'].map((l,i)=>{const x=i<4?40:420,y=40+(i<4?i:i-4)*80,c=[C.b,C.a,C.f,C.c,C.d,C.e,C.v][i];return A(.2+i*.3,R(x,y,340,62,c,.1)+`<circle cx="${x+30}" cy="${y+31}" r="15" fill="${c}"/><text x="${x+30}" y="${y+36}" text-anchor="middle" style="font:700 14px system-ui;fill:#fff">${i+1}</text>`+T(x+58,y+36,l,'t','start'))}).join('')+A(2.6,T(580,340,'judge the habits, not the projects','s'))
+,()=>[['1 One business','one real process'],['2 Observe briefly','transparent, consented'],['3 One-page report','measured vs guessed'],['4 Ask one thing','“did this show you something new?”'],['5 Test the bridge','from their own documents'],['6 Audit and verify','code and competitor landscape']].map((q,i)=>B(30+(i%3)*255,50+Math.floor(i/3)*110,240,88,[C.a,C.b,C.f,C.c,C.e,C.d][i],q[0],q[1],.2+i*.4)).join('')+A(3,T(400,310,'Then decide whether it deserves building'))+A(3.4,T(400,340,'Questions for you: weakest point · discover first or fix first · who to talk to','s'))
+];
+const M=[
+['Why','Note · The reason','Not a pitch: a way to see how I think','I’ve spent a long time on problems around AI and business data, mostly alone, with few people nearby who can argue with it. A recent funding round made me want to lay it all out in one place.',['Nothing to sell','Shows how the ideas connected','Hard objections welcome'],C.b,'Like thinking out loud with a friend, then asking where it breaks.'],
+['News','Note · What happened','Modus raised $10M for the same problem','On 29 July 2026 Modus came out of stealth with a seed round led by Insight Partners. Its “Context Warehouse” gives AI agents only the business context they need for each task. Israeli press says Soma Capital also took part.',['Founders: Daniel Shimoni (ex-Lusha), Tomer Mesika (ex-Cyera)','Tells me investors see the problem as real','Does not prove any approach works, mine included'],C.v,'A seed round is a bet on a problem, not proof of a solution.'],
+['Problem','Note · The problem','Two owners, one blocked AI plan','Shimoni’s post says AI roadmaps start with data cleanup that never gets headcount, so they wait. His answer: learn from how people already use the data. My comment added the other owner, who doesn’t know cleanup is needed at all.',['Leader who knows: no headcount','Owner who doesn’t: “can’t you just pull it?”','Agreed in the thread: flag conflicts to a person'],C.c,'Having data and having usable data are very different things.'],
+['Journey','Note · How it developed','Three projects, one direction','DataBridge came first, in spring 2026, from a stalled client project. Atlas turned screen recordings into structured timelines. Awareness Discovery is the longest thread: helping businesses see where AI fits before buying anything.',['They came one after another, not as a plan','Each started from a real problem','Together they form a sequence'],C.d,'Each project answered the question the last one left open.'],
+['DataBridge','Grounding · Spring 2026','Clean the data once, for many clients','Built around an ERP used by many meat processors, the bridge reads data read-only, normalises it into one model and exposes it to agents through API and MCP. Nothing changes for the vendor. Every read is scoped, audited and revocable.',['Read-only, one-way, full audit','200 similar clients means clean once','Stalled: the client left, and it relied on vendor goodwill'],C.a,'A translator that sits beside a system and never touches it.'],
+['Hospitality','Grounding · UK suppliers','The same idea, flipped','In hospitality a venue deals with many suppliers, each in its own format. The buyer-side version needs nobody’s permission, because the venue owns its purchasing data, but matching products across suppliers is the hard part.',['Suggested wedge: one multi-site operator','Three or four suppliers’ invoices and statements','Ask an agent: why did dairy costs rise?'],C.e,'One vendor with many clients becomes one venue with many suppliers.'],
+['Atlas','Grounding · The capture engine','Atlas turns screen time into a structured timeline','Atlas segments long recordings by visual change, fuses OCR and vision models, validates a JSON event map and indexes it for search. It is local-first with a redaction gate. Today its event types describe coding, not business work.',['Ten-stage pipeline, strict schema','Privacy gate: cloud off by default','Gap: no invoices, stock checks or orders yet'],C.b,'A patient observer that takes notes, but only in the vocabulary it was taught.'],
+['Discovery','Grounding · Operational Discovery','Observe the work before choosing the tech','Awareness Discovery helps people describe problems. The extension watches how work really happens, rebuilds workflows, checks them with staff and ranks opportunities, including “no change required”.',['Five parts: collect, interpret, reconstruct, assess, measure','Every number labelled measured or guessed','Consent, masking, local processing'],C.f,'Ask what people do, then compare it with what they say they do.'],
+['Fit','Grounding · The sequence','Discover, implement, persist','The pieces are stages of one journey. Discovery finds where the work is, a bridge delivers the integration, and a context layer like Modus’s could later hold the validated rules. Modus sells enterprise infrastructure; this starts smaller, with a decision.',['Modus = context','DataBridge = data access','Atlas = capture · Awareness = decision'],C.d,'Not rivals: different layers of the same stack.'],
+['Honest','Note + Grounding · Limits','What I am not claiming','Nothing here is proven: the bridge never reached production, Atlas isn’t ready for business work and the method hasn’t had a pilot. Modus’s funding validates a problem, not my solution, and I haven’t mapped competitors such as task mining.',['Not claiming I was first','Risks: privacy law, off-screen work, small budgets','Landscape still to verify'],C.v,'Better to hear the weak points now than after building.'],
+['Method','Note · How I work','Seven habits behind the ideas','This is what I most want you to see: start from the real problem, solve once for many, separate measured from guessed, let systems flag while people decide, test small, check my own claims, and allow “no change needed”.',['Real problem before technology','Evidence labels on every number','Audit the code before building more'],C.c,'The projects will change; the way of working is the part to judge.'],
+['Next','Note · What’s next','One business, one process, one honest test','Pick one real business and one process, observe it briefly and transparently, write a one-page report, and ask whether it showed them something new. Alongside, audit the code and verify the competition.',['Where does this sound weakest?','Discover first, or fix first?','Who should I talk to next?'],C.a,'Small test first. Then decide whether it deserves building.']];
+let cur=0,play=false,tm;const rail=$('#rail');
+rail.innerHTML=M.map((m,i)=>`<button style="--c:${m[5]}" data-i="${i}">${m[0]}</button>`).join('');
+function show(i){cur=(i+M.length)%M.length;const m=M[cur];document.documentElement.style.setProperty('--c',m[5]);
+ $('#st').innerHTML=V[cur]();
+ $('#tx').innerHTML=`<div><span class="k">${m[1]}</span><h2>${m[2]}</h2></div><div><p>${m[3]}</p><div class="pw"><b>In plain words</b>${m[6]}</div></div><ul>${m[4].map((f,j)=>`<li style="animation-delay:${.4+j*.2}s">${f}</li>`).join('')}</ul>`;
+ [...rail.children].forEach((b,j)=>{b.className=j==cur?'on':j<cur?'done':''});
+ rail.children[cur].scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});
+ $('#ct').textContent=(cur+1)+' / '+M.length;try{history.replaceState(null,'','#b'+(cur+1))}catch(e){}
+ document.querySelectorAll('[data-n]').forEach(e=>{const n=+e.dataset.n,t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1500);e.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)});
+ schedule()}
+function schedule(){const b=$('#bar i');b.className='';void b.offsetWidth;clearTimeout(tm);if(play){b.style.setProperty('--dur','13000ms');b.className='go';tm=setTimeout(()=>cur<M.length-1?show(cur+1):stop(),13000)}}
+function stop(){play=false;$('#pl').textContent='▶ Play story';$('#bar i').className='';clearTimeout(tm)}
+function setText(on){$('#cap').classList.toggle('off',!on);$('#tg').setAttribute('aria-pressed',String(on));$('#tg').textContent=on?'Text':'Text off'}
+const toggleText=()=>setText($('#cap').classList.contains('off'));
+$('#tg').onclick=toggleText;
+$('#pl').onclick=()=>{if(play)return stop();play=true;$('#pl').textContent='❚❚ Pause';show(cur===M.length-1?0:cur)};
+$('#nx').onclick=()=>show(cur+1);$('#pv').onclick=()=>show(cur-1);
+rail.onclick=e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)};
+addEventListener('keydown',e=>{const editing=e.target instanceof Element&&e.target.closest('input,textarea,select,[contenteditable="true"]');if(editing&&e.key!=='Escape')return;if(e.key=='ArrowRight')show(cur+1);else if(e.key=='ArrowLeft')show(cur-1);else if(e.key==' '){e.preventDefault();$('#pl').click()}else if(e.key=='t'||e.key=='T')toggleText()});
+const h=location.hash.match(/^#b(\d+)$/);show(h?Math.min(M.length,Math.max(1,+h[1]))-1:0);
+</script><script>const BASE='../../character/beards/',AUDIO_BASE=window.EXPLAINER_CONFIG?BASE+'audio/':'audio/awareness-ai-walkthrough/';</script><script src="awareness-guide.js"></script><script src="../narration-editor.js"></script></body></html>

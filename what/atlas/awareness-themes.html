@@ -592,7 +592,7 @@ function show(i){cur=(i+M.length)%M.length;const m=M[cur];
  document.querySelectorAll('[data-n]').forEach(e=>{const n=+e.dataset.n,t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1500);e.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)});
  schedule()}
 
-function schedule(){const b=$('#bar i');b.className='';void b.offsetWidth;clearTimeout(tm);if(play){b.style.setProperty('--dur','13000ms');b.className='go';tm=setTimeout(()=>cur<M.length-1?show(cur+1):stop(),13000)}}
+function schedule(){const b=$('#bar i');b.className='';void b.offsetWidth;clearTimeout(tm);if(play){const durationMs=window.NARRATION_TRACK_DURATION_MS?.(cur)||13000;b.style.setProperty('--dur',durationMs+'ms');b.className='go';tm=setTimeout(()=>cur<M.length-1?show(cur+1):stop(),durationMs)}}
 function stop(){play=false;$('#pl').textContent='▶ Play story';$('#bar i').className='';clearTimeout(tm)}
 function setText(on){$('#cap').classList.toggle('off',!on);$('#tg').setAttribute('aria-pressed',String(on));$('#tg').textContent=on?'Text':'Text off'}
 const toggleText=()=>setText($('#cap').classList.contains('off'));
@@ -651,4 +651,4 @@ try{ savedStyle=localStorage.getItem(STYLE_KEY)||THEME_IDS[0]; }catch(e){}
 applyStyle(savedStyle,false);
 const h=location.hash.match(/^#b(\d+)$/);
 show(h?Math.min(M.length,Math.max(1,+h[1]))-1:0);
-</script><script>const BASE='../../character/beards/';</script><script src="awareness-guide.js"></script></body></html>
+</script><script>const BASE='../../character/beards/';window.NARRATION_EDITOR_DEFER=true;window.NARRATION_EDITOR_MANAGED_TIMING=true;</script><script src="awareness-guide.js"></script><script src="../narration-editor.js"></script></body></html>

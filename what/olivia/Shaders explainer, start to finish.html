@@ -242,7 +242,7 @@ function say(x,e,done,key,ready){clearInterval(G.iv);clearTimeout(G.ht);stopAudi
  const paint=n=>{tyEl.textContent=x.slice(0,n);ghEl.textContent=x.slice(n)};
  const end=()=>{clearInterval(G.iv);paint(x.length);G.spk=0;setV(restV());G.skip=null;const a=G.aud,left=a&&!a.ended&&isFinite(a.duration)?(a.duration-a.currentTime)*1000+1500:0;hold(x,Math.max(left,3200,x.length*38));done&&done()};
  /* with a clip, the typing and the mouth are stretched to the clip's length so they stay in sync with the voice */
- const start=a=>{if(id!==G.sid)return;const dur=a?a.duration*1000:0,spd=a?Math.max(18,dur/st.length):SPD,t0=performance.now();ready&&dur&&ready(dur);G.skip=end;
+ const start=a=>{if(id!==G.sid)return;const dur=a?a.duration*1000:0,custom=key&&window.NARRATION_TRACK_DURATION_SECONDS?.(key)||0,animationMs=custom?custom*1000:dur,spd=animationMs?Math.max(18,animationMs/st.length):SPD,t0=performance.now();ready&&dur&&ready(dur);G.skip=end;
   G.iv=setInterval(()=>{const k=Math.floor((performance.now()-t0)/spd);if(k>=st.length)return end();paint(st[k][0]);setV(st[k][1])},30)};
  paint(0);openBub();placeBub();
  if(SND.on&&key){let fired=0;const go=a=>{if(fired||id!==G.sid)return;fired=1;if(!a)return start(null);
@@ -290,6 +290,7 @@ const TIMING={mode:'auto',beatSec:12,totalSec:180};
 try{const sv=JSON.parse(localStorage.getItem('olivia.timing')||'null');if(sv&&['auto','beat','total'].includes(sv.mode)){TIMING.mode=sv.mode;if(+sv.beatSec>=4)TIMING.beatSec=+sv.beatSec;if(+sv.totalSec>=30)TIMING.totalSec=+sv.totalSec}}catch(_){}
 function fmtSec(s){s=Math.round(s);const m=Math.floor(s/60),r=s%60;return m?`${m}m ${String(r).padStart(2,'0')}s`:`${r}s`}
 function beatDurMs(m,audioMs){
+ const i=M.indexOf(m),custom=i>=0?window.NARRATION_TRACK_DURATION_MS?.(i)||0:0;if(custom)return custom;
  if(TIMING.mode==='beat')return Math.max(2000,TIMING.beatSec*1000);
  if(TIMING.mode==='total')return Math.max(2000,Math.round(TIMING.totalSec*1000/M.length));
  return audioMs?Math.max(12000,audioMs+3000):Math.max(12000,sayDur(m[7])+3500)}
@@ -339,4 +340,4 @@ sd.onclick=()=>setSound(!SND.on);paintSound();
 addEventListener('keydown',e=>{if(e.key=='ArrowRight')show(cur+1);else if(e.key=='ArrowLeft')show(cur-1);else if(e.key==' '){e.preventDefault();$('#pl').click()}else if(e.key=='Escape'){if(document.body.classList.contains('cfg-open'))setCfgOpen(false);else closeAsk()}else if(e.key=='t'||e.key=='T')toggleText();});
 if(window.ResizeObserver)new ResizeObserver(()=>roam(true)).observe(pf);else addEventListener('resize',()=>roam(true));
 const h=location.hash.match(/^#b(\d+)$/);show(h?Math.min(M.length,Math.max(1,+h[1]))-1:0);
-</script></body></html>
+</script><script>window.M=M;window.QA=QA;window.NARRATION_EDITOR_CURRENT_INDEX=()=>cur;window.NARRATION_EDITOR_REFRESH=()=>show(cur);window.NARRATION_EDITOR_AUDIO_RELOAD=key=>{delete clips[key]};window.NARRATION_EDITOR_REPLAY=key=>{if(G.last&&G.last[2]===key&&SND.on)say(G.last[0],G.last[1],null,key,G.last[3])};</script><script src="../narration-editor.js"></script></body></html>
