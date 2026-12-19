@@ -18,3 +18,6 @@ file,text,characters
 "qa/proven.mp3","Very little of the proposed approach is proven in production. The funding round is evidence of investor interest in the problem, not validation of these projects.",162
 "qa/risks.mp3","Privacy and consent, work that happens off-screen, small budgets, and an unmapped competitor landscape all need testing before making stronger claims.",150
 "qa/next.mp3","Choose one real business and one process, observe it transparently, create a short report that separates measured facts from estimates, and ask whether it revealed anything useful.",180
+"system/ask-prompt.mp3","Do you have a question? Pick one below, or type your own.",57
+"system/not-found.mp3","I don't have a prepared answer for that yet. Try one of these. A smarter, AI-powered me is on the roadmap!",106
+"system/thinking.mp3","Let me think…",13
