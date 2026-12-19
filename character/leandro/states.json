@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "mode": "poses",
+  "aspect": 0.648854961832061,
+  "idle": [
+    "pose-16-idle.png"
+  ],
+  "idleAlt": [
+    "pose-18-listening.png"
+  ],
+  "talk": [
+    "pose-17-talking.png",
+    "pose-16-idle.png"
+  ],
+  "talkMs": 260,
+  "poses": [
+    {
+      "file": "pose-01-the-role.png",
+      "name": "the-role",
+      "expression": "happy"
+    },
+    {
+      "file": "pose-02-why-it-matters.png",
+      "name": "why-it-matters",
+      "expression": "neutral"
+    },
+    {
+      "file": "pose-03-big-picture.png",
+      "name": "big-picture",
+      "expression": "neutral"
+    },
+    {
+      "file": "pose-04-the-act.png",
+      "name": "the-act",
+      "expression": "neutral"
+    },
+    {
+      "file": "pose-05-dates.png",
+      "name": "dates",
+      "expression": "think"
+    },
+    {
+      "file": "pose-06-priorities.png",
+      "name": "priorities",
+      "expression": "think"
+    },
+    {
+      "file": "pose-07-alb.png",
+      "name": "alb",
+      "expression": "surprised"
+    },
+    {
+      "file": "pose-08-complaints.png",
+      "name": "complaints",
+      "expression": "neutral"
+    },
+    {
+      "file": "pose-09-requirements.png",
+      "name": "requirements",
+      "expression": "think"
+    },
+    {
+      "file": "pose-10-abs-llsp.png",
+      "name": "abs-llsp",
+      "expression": "sad"
+    },
+    {
+      "file": "pose-11-deliverables.png",
+      "name": "deliverables",
+      "expression": "happy"
+    },
+    {
+      "file": "pose-12-waves.png",
+      "name": "waves",
+      "expression": "neutral"
+    },
+    {
+      "file": "pose-13-zoom-in-2027.png",
+      "name": "zoom-in-2027",
+      "expression": "surprised"
+    },
+    {
+      "file": "pose-14-the-loop.png",
+      "name": "the-loop",
+      "expression": "happy"
+    },
+    {
+      "file": "pose-15-verdict.png",
+      "name": "verdict",
+      "expression": "happy"
+    },
+    {
+      "file": "pose-16-idle.png",
+      "name": "idle",
+      "expression": "neutral"
+    },
+    {
+      "file": "pose-17-talking.png",
+      "name": "talking",
+      "expression": "neutral"
+    },
+    {
+      "file": "pose-18-listening.png",
+      "name": "listening",
+      "expression": "neutral"
+    }
+  ],
+  "expressions": {
+    "happy": [
+      "pose-01-the-role.png",
+      "pose-11-deliverables.png",
+      "pose-14-the-loop.png",
+      "pose-15-verdict.png"
+    ],
+    "neutral": [
+      "pose-02-why-it-matters.png",
+      "pose-03-big-picture.png",
+      "pose-04-the-act.png",
+      "pose-08-complaints.png",
+      "pose-12-waves.png",
+      "pose-16-idle.png",
+      "pose-17-talking.png",
+      "pose-18-listening.png"
+    ],
+    "think": [
+      "pose-05-dates.png",
+      "pose-06-priorities.png",
+      "pose-09-requirements.png"
+    ],
+    "surprised": [
+      "pose-07-alb.png",
+      "pose-13-zoom-in-2027.png"
+    ],
+    "sad": [
+      "pose-10-abs-llsp.png"
+    ]
+  }
+}

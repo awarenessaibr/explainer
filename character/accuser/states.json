@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "mode": "poses",
+  "aspect": 0.6708860759493671,
+  "idle": [
+    "accuser-idle-01.png"
+  ],
+  "idleAlt": [
+    "accuser-idle-alt-01.png"
+  ],
+  "talk": [
+    "accuser-talk-01.png",
+    "accuser-talk-02.png"
+  ],
+  "talkMs": 220,
+  "poses": [
+    {
+      "file": "accuser-idle-01.png",
+      "name": "idle",
+      "expression": "neutral"
+    },
+    {
+      "file": "accuser-idle-alt-01.png",
+      "name": "idle-alt",
+      "expression": "neutral"
+    },
+    {
+      "file": "accuser-indicate-01.png",
+      "name": "indicate-1",
+      "expression": "think"
+    },
+    {
+      "file": "accuser-indicate-02.png",
+      "name": "indicate-2",
+      "expression": "surprised"
+    },
+    {
+      "file": "accuser-nod-01.png",
+      "name": "nod",
+      "expression": "happy"
+    },
+    {
+      "file": "accuser-no-01.png",
+      "name": "no",
+      "expression": "angry"
+    },
+    {
+      "file": "accuser-talk-01.png",
+      "name": "talk-1",
+      "expression": "neutral"
+    },
+    {
+      "file": "accuser-talk-02.png",
+      "name": "talk-2",
+      "expression": "neutral"
+    }
+  ],
+  "expressions": {
+    "neutral": [
+      "accuser-idle-01.png",
+      "accuser-idle-alt-01.png"
+    ],
+    "happy": [
+      "accuser-nod-01.png",
+      "accuser-idle-01.png"
+    ],
+    "think": [
+      "accuser-indicate-01.png"
+    ],
+    "surprised": [
+      "accuser-indicate-02.png"
+    ],
+    "sad": [
+      "accuser-no-01.png"
+    ],
+    "angry": [
+      "accuser-no-01.png"
+    ]
+  }
+}

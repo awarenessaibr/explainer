@@ -412,6 +412,114 @@ def add_pose_rig_entries(char, rig):
     return result
 
 
+def load_states(char: dict):
+    """Load character/<id>/states.json for pose/state-sprite characters. Returns (states, info) or (None, reason)."""
+    cdir = char["path"]
+    spath = os.path.join(cdir, "states.json")
+    if not os.path.isfile(spath):
+        return None, None
+    data = load_json(spath)
+    if not isinstance(data, dict):
+        return None, "states.json is not a valid JSON object"
+    poses_dir = char.get("poses_path")
+    if not poses_dir or not os.path.isdir(poses_dir):
+        return None, "states.json found, but poses/ folder is missing"
+    on_disk = {n.lower(): n for n in os.listdir(poses_dir) if n.lower().endswith(".png")}
+    if not on_disk:
+        return None, "poses/ folder contains no PNG files"
+
+    def keep_files(items):
+        out = []
+        missing = []
+        for fn in (items if isinstance(items, list) else []):
+            actual = on_disk.get(str(fn).lower())
+            if actual:
+                out.append(actual)
+            else:
+                missing.append(str(fn))
+        return out, missing
+
+    missing_all = []
+    idle, m = keep_files(data.get("idle", []))
+    missing_all.extend(m)
+    idle_alt, m = keep_files(data.get("idleAlt", []))
+    missing_all.extend(m)
+    talk, m = keep_files(data.get("talk", []))
+    missing_all.extend(m)
+    poses = []
+    for entry in (data.get("poses") if isinstance(data.get("poses"), list) else []):
+        if isinstance(entry, dict) and entry.get("file"):
+            actual = on_disk.get(str(entry["file"]).lower())
+            if actual:
+                poses.append({"file": actual, "name": str(entry.get("name", actual)), "expression": str(entry.get("expression", "neutral"))})
+            else:
+                missing_all.append(str(entry["file"]))
+    expressions = {}
+    if isinstance(data.get("expressions"), dict):
+        for expr, files in data["expressions"].items():
+            kept, m = keep_files(files)
+            missing_all.extend(m)
+            if kept:
+                expressions[str(expr)] = kept
+    if not idle and poses:
+        idle = [poses[0]["file"]]
+    if not idle and not talk and not poses:
+        return None, "states.json does not reference any existing PNG files in poses/"
+
+    used = set(idle) | set(idle_alt) | set(talk) | {p["file"] for p in poses}
+    aspect = data.get("aspect")
+    if not isinstance(aspect, (int, float)) or aspect <= 0:
+        first_png = os.path.join(poses_dir, idle[0] if idle else next(iter(used)))
+        sz = png_size(first_png)
+        aspect = (sz[0] / sz[1]) if sz and sz[1] else None
+
+    clean = {
+        "version": 1,
+        "mode": "poses",
+        "aspect": aspect,
+        "idle": idle,
+        "idleAlt": idle_alt,
+        "talk": talk or idle,
+        "talkMs": int(data.get("talkMs")) if isinstance(data.get("talkMs"), (int, float)) and data.get("talkMs") >= 80 else 220,
+        "poses": poses,
+        "expressions": expressions,
+    }
+    info = {
+        "status": "ready",
+        "mode": "poses",
+        "source": "states.json",
+        "layers": len(used),
+        "parts": {"poses": len(used)},
+        "missing_files": sorted(set(missing_all)),
+        "problems": [],
+    }
+    if aspect:
+        info["aspect"] = aspect
+    return clean, info
+
+
+def detect_unconfigured_pose_pack(char: dict) -> list[str]:
+    """Detect common pose-only folder layouts and return actionable setup hints."""
+    cdir = char["path"]
+    hints = []
+    if not char.get("reference_path"):
+        hints.append("Add reference.png for the dashboard thumbnail and fallback image")
+    root_pngs = [n for n in sorted(os.listdir(cdir)) if n.lower().endswith(".png") and n.lower() not in ("reference.png", "reference_states.png", "atlas.png", "contact-sheet.png")]
+    if root_pngs and not char.get("poses_path"):
+        hints.append(f"Detected {len(root_pngs)} flat PNG pose(s) at root: copy them into poses/ and add states.json (see character/README.md)")
+    for sub in sorted(os.listdir(cdir)):
+        sub_path = os.path.join(cdir, sub)
+        if not os.path.isdir(sub_path) or sub.startswith(".") or sub in ("assets", "parts", "poses", "preview", "tools"):
+            continue
+        uni_dir = os.path.join(sub_path, "uniform")
+        man_file = os.path.join(sub_path, "manifest.json")
+        if os.path.isdir(uni_dir) and os.path.isfile(man_file):
+            hints.append(f"Detected pose pack '{sub}/uniform/' with manifest.json: copy uniform/*.png into poses/ and generate states.json (see character/README.md)")
+    if char.get("poses_path") and not os.path.isfile(os.path.join(cdir, "states.json")):
+        hints.append("poses/ folder found without states.json: add states.json to enable pose/talk animation")
+    return hints
+
+
 def resolve_rig(char: dict, embedded: dict):
     """Pick the best rig for a character: rig.json > page-embedded > manifest/composition."""
     override = os.path.join(char["path"], "rig.json")
@@ -610,8 +718,25 @@ def scan_catalog() -> Catalog:
               "asset_folder": os.path.basename(assets) if assets else None, "reference_path": ref,
               "asset_count": len([n for n in os.listdir(assets) if n.lower().endswith(".png")]) if assets else 0}
         rig, rinfo = resolve_rig(ch, embedded)
-        ch["rig"], ch["rig_info"] = rig, rinfo
-        if rig:
+        ch["rig"], ch["rig_info"], ch["states"] = rig, rinfo, None
+        if not rig:
+            states, sinfo = load_states(ch)
+            if states:
+                ch["states"] = states
+                ch["rig_info"] = sinfo
+                if not ch["reference_path"] and poses and states.get("idle"):
+                    cand = os.path.join(poses, states["idle"][0])
+                    if os.path.isfile(cand):
+                        ch["reference_path"] = cand
+                ar = sinfo.get("aspect")
+                ch["aspect"] = ar if ar and abs(ar - DEFAULT_ASPECT) > 0.005 else None
+            else:
+                if sinfo:
+                    rinfo["problems"].append(sinfo)
+                for hint in detect_unconfigured_pose_pack(ch):
+                    if hint not in rinfo["problems"]:
+                        rinfo["problems"].append(hint)
+        else:
             ar = rinfo.get("aspect")
             ch["aspect"] = ar if ar and abs(ar - DEFAULT_ASPECT) > 0.005 else None
         cat.characters.append(ch)
@@ -890,6 +1015,21 @@ def js_safe_name(name: str) -> str:
     return re.sub(r"[\\'\"<>&`$\n\r]", "", name).strip() or "Guide"
 
 
+TRANSCRIPT_MAP = {
+    "what/z-LA8159-explainer/The_Latam_4_Explainer.html": "what/z-LA8159-events-scene-segments/The_Latam_4_ The contingency certificate.html",
+}
+
+
+def resolve_transcript_path(page_path: str) -> str | None:
+    rel = TRANSCRIPT_MAP.get(page_path)
+    if not rel:
+        return None
+    full = os.path.realpath(os.path.join(ROOT, rel))
+    if within(os.path.realpath(WHAT_DIR), full) and os.path.isfile(full):
+        return full
+    return None
+
+
 def render_page(page: dict, char: dict | None, eff: dict, embed: bool = False) -> str:
     src = read_text(page["full_path"])
     info = page["info"]
@@ -912,9 +1052,16 @@ def render_page(page: dict, char: dict | None, eff: dict, embed: bool = False) -
                 style = f"<style>#av{{aspect-ratio:{char['aspect']:.5f}}}</style>"
         else:
             src = src.replace(PROBE_LINE, PROBE_OFF)
+            if char.get("states") and char.get("aspect"):
+                style = f"<style>#av{{aspect-ratio:{char['aspect']:.5f}}}</style>"
     if eff["renameText"] and char["name"] != "Beards":
         src = re.sub(r"\bBeards\b", lambda m: js_safe_name(char["name"]), src)
     meta = {"page": page["path"], "character": char["id"], "audio": eff["audio"], "rig": char["rig_info"]["status"]}
+    if char.get("states") and not char.get("rig"):
+        meta["mode"] = "poses"
+        meta["states"] = char["states"]
+    if resolve_transcript_path(page["path"]):
+        meta["transcript"] = f"/play/{page['id']}/transcript.html"
     boot = "<script>window.EXPLAINER_CONFIG=" + json.dumps(meta).replace("<", "\\u003c") + ";</script>" + style
     head = re.search(r"<head[^>]*>", src, re.I)
     if head:
@@ -1356,7 +1503,8 @@ class Handler(BaseHTTPRequestHandler):
         ch = get_catalog().char_by_id.get(cid)
         if not ch:
             return self._error(404, "Unknown character")
-        self._send(200, {"id": cid, "info": ch["rig_info"], "rig": ch["rig"]})
+        mode = "rig" if ch.get("rig") else ("poses" if ch.get("states") else "still")
+        self._send(200, {"id": cid, "mode": mode, "info": ch["rig_info"], "rig": ch["rig"], "states": ch.get("states")})
 
     def _post(self, path):
         if not self._origin_ok():
@@ -1514,6 +1662,11 @@ class Handler(BaseHTTPRequestHandler):
         char = cat.char_by_id.get(eff["character"])
         if tail == "":
             return self._send(200, render_page(page, char, eff, "embed" in self.path))
+        if tail == "transcript.html":
+            tpath = resolve_transcript_path(page["path"])
+            if tpath:
+                return self._file(tpath)
+            return self._error(404, "No transcript configured for this explainer")
         if not char:
             return self._error(404, "No character configured")
         if tail == "reference.png":

@@ -87,7 +87,32 @@ body.cfg-open #cfg-side{transform:translateX(0)}
 .cfg-note-del{border:0;background:transparent;color:var(--mut);font:700 14px/1 system-ui;cursor:pointer;padding:2px 4px;border-radius:4px}
 .cfg-note-del:hover{color:#c62828;background:rgba(198,40,40,.1)}
 .cfg-note-body{font:12.5px/1.45 system-ui;color:var(--fg);white-space:pre-wrap;overflow-wrap:anywhere}
-.cfg-note-time{font:10.5px system-ui;color:var(--mut)}`;
+.cfg-note-time{font:10.5px system-ui;color:var(--mut)}
+#cfg-zone{flex-direction:column;align-items:flex-end;gap:8px;height:auto!important;width:auto!important;pointer-events:none}
+#cfg-zone button{pointer-events:auto}
+#tr-btn{width:44px;height:44px;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:99px;display:grid;place-items:center;cursor:pointer;padding:0;opacity:0;transform:scale(.92);transition:opacity .2s ease,transform .25s ease,color .2s ease,border-color .2s ease,background .2s ease;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+#cfg-zone:hover #tr-btn,#tr-btn:focus-visible,body.tr-open #tr-btn{opacity:1;transform:scale(1)}
+#tr-btn:hover{color:var(--c,var(--fg));border-color:var(--c,var(--fg))}
+#tr-btn svg{width:19px;height:19px;display:block}
+body.tr-open #tr-btn{background:#000;color:#fff;border-color:#000}
+#tr-side{position:fixed;top:0;right:0;bottom:0;z-index:68;width:var(--tr-w,min(540px,55vw));min-width:300px;max-width:88vw;background:var(--card);border-left:1px solid var(--line);box-shadow:-12px 0 36px rgba(0,0,0,.22);transform:translateX(100%);transition:transform .24s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column}
+body.tr-open #tr-side{transform:translateX(0)}
+body.tr-resizing #tr-side{transition:none}
+body.tr-resizing #tr-frame{pointer-events:none}
+#tr-resize{position:absolute;left:-4px;top:0;bottom:0;width:8px;cursor:col-resize;z-index:5;background:transparent}
+#tr-resize:hover,body.tr-resizing #tr-resize{background:color-mix(in srgb,var(--c,#1565c0) 35%,transparent)}
+.tr-hd{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line);background:var(--card);flex:none}
+.tr-hd h3{margin:0;font:700 14px system-ui;white-space:nowrap}
+.tr-range{font:600 11px ui-monospace,Menlo,monospace;color:var(--mut);background:color-mix(in srgb,var(--bg) 70%,var(--card));border:1px solid var(--line);border-radius:99px;padding:2px 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:200px}
+.tr-hd-btn{border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;padding:4px 8px;font:600 11.5px system-ui;cursor:pointer;white-space:nowrap;margin-left:auto}
+.tr-hd-btn:hover{border-color:var(--c,var(--fg))}
+#tr-x{border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;width:28px;height:28px;cursor:pointer;font:600 16px system-ui;line-height:1;flex:none}
+#tr-frame{flex:1;width:100%;border:0;background:var(--bg)}
+#tr-bub-refs{margin-top:8px;padding-top:8px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+#tr-bub-refs[hidden]{display:none}
+#tr-bub-refs .tr-lbl{font:700 10.5px system-ui;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);margin-right:2px}
+#tr-bub-refs button{border:1px solid var(--c,var(--fg));background:transparent;color:var(--fg);border-radius:99px;padding:2px 8px;font:600 11px ui-monospace,Menlo,monospace;cursor:pointer}
+#tr-bub-refs button:hover{background:var(--c,var(--fg));color:#fff}`;
     document.head.append(style);
   }
 
@@ -488,6 +513,8 @@ body.cfg-open #cfg-side{transform:translateX(0)}
   addDownloadCapabilities();
   wireManagedTiming();
   initNotesFeature();
+  initPoseSpriteMode();
+  initTranscriptPanel();
 
   window.NARRATION_TRACK_DURATION_SECONDS = key => trackDuration(key.startsWith('beats/')?'story':'qa',key);
   window.NARRATION_TRACK_DURATION_MS = index => {
@@ -908,5 +935,391 @@ body.cfg-open #cfg-side{transform:translateX(0)}
     ensureNotesSidebarSection();
     setupBubbleNotesUI();
     fetchNotes();
+  }
+
+  function initPoseSpriteMode() {
+    const cfg = window.EXPLAINER_CONFIG;
+    if (!cfg || cfg.mode !== 'poses' || !cfg.states) return;
+    const states = cfg.states;
+    const poseBase = 'poses/';
+    const allFiles = new Set([
+      ...(states.idle || []),
+      ...(states.idleAlt || []),
+      ...(states.talk || []),
+      ...((states.poses || []).map(p => p.file)),
+      ...Object.values(states.expressions || {}).flat()
+    ].filter(Boolean));
+    if (!allFiles.size) return;
+
+    allFiles.forEach(file => {
+      const img = new Image();
+      img.src = poseBase + file;
+    });
+
+    const talkFrames = Array.isArray(states.talk) && states.talk.length ? states.talk : (states.idle || []);
+    const idleFrames = Array.isArray(states.idle) && states.idle.length ? states.idle : talkFrames;
+    const idleAltFrames = Array.isArray(states.idleAlt) ? states.idleAlt : [];
+    const talkMs = Math.max(100, Number(states.talkMs) || 220);
+
+    let lastFile = '';
+    let talkIdx = 0;
+    let lastTalkSwitch = 0;
+    let lastBeatIdx = -1;
+    let beatPoseFile = idleFrames[0] || '';
+    let altUntil = 0;
+    let nextAltAt = performance.now() + 4500;
+
+    function getBeatIdx() {
+      if (typeof window.NARRATION_EDITOR_CURRENT_INDEX === 'function') {
+        const idx = window.NARRATION_EDITOR_CURRENT_INDEX();
+        if (Number.isInteger(idx) && idx >= 0 && idx < M.length) return idx;
+      }
+      const rail = Array.from(document.querySelectorAll('#rail button'));
+      const active = rail.findIndex(b => b.classList.contains('on'));
+      if (active >= 0) return active;
+      const parsed = parseInt(document.querySelector('#ct')?.textContent || '', 10);
+      return Number.isInteger(parsed) && parsed >= 1 ? parsed - 1 : 0;
+    }
+
+    function pickBeatPose(idx) {
+      const item = M[idx];
+      const expr = item && item.length > 8 ? String(item[8] || '').toLowerCase() : '';
+      const exprPool = expr && states.expressions && Array.isArray(states.expressions[expr]) ? states.expressions[expr] : null;
+      if (exprPool && exprPool.length) return exprPool[idx % exprPool.length];
+      if (Array.isArray(states.poses) && states.poses.length) return states.poses[idx % states.poses.length].file;
+      return idleFrames[0] || '';
+    }
+
+    function applyFrame(file) {
+      if (!file || file === lastFile) return;
+      const av = document.querySelector('#av');
+      if (!av) return;
+      let img = av.querySelector('img.fb');
+      if (!img) {
+        img = document.createElement('img');
+        img.className = 'fb';
+        img.alt = cfg.character || 'Guide';
+        av.appendChild(img);
+      }
+      img.style.objectFit = 'contain';
+      img.style.objectPosition = '50% 100%';
+      img.src = poseBase + file;
+      lastFile = file;
+    }
+
+    function tickPose(now) {
+      const idx = getBeatIdx();
+      if (idx !== lastBeatIdx) {
+        lastBeatIdx = idx;
+        beatPoseFile = pickBeatPose(idx);
+      }
+      const gd = document.querySelector('#gd');
+      const gh = document.querySelector('#gh');
+      const isTalking = Boolean(gd && gd.classList.contains('talk') && gh && gh.textContent && gh.textContent.length > 0);
+      if (isTalking && talkFrames.length) {
+        if (now - lastTalkSwitch >= talkMs) {
+          talkIdx = (talkIdx + 1) % talkFrames.length;
+          lastTalkSwitch = now;
+        }
+        applyFrame(talkFrames[talkIdx]);
+      } else if (idleAltFrames.length && now >= nextAltAt) {
+        altUntil = now + 900;
+        nextAltAt = now + 5000 + Math.random() * 4000;
+        applyFrame(idleAltFrames[Math.floor(Math.random() * idleAltFrames.length)]);
+      } else if (now < altUntil) {
+        // Hold idle-alt frame briefly
+      } else {
+        applyFrame(beatPoseFile || idleFrames[0]);
+      }
+      requestAnimationFrame(tickPose);
+    }
+
+    requestAnimationFrame(tickPose);
+  }
+
+  function initTranscriptPanel() {
+    const cfg = window.EXPLAINER_CONFIG;
+    const transcriptUrl = cfg && cfg.transcript;
+    if (!transcriptUrl) return;
+
+    const widthKey = 'explainer-transcript-width.v1';
+    const zone = document.querySelector('#cfg-zone');
+    if (!zone) return;
+
+    const btn = document.createElement('button');
+    btn.id = 'tr-btn';
+    btn.type = 'button';
+    btn.title = 'Audio transcript segments';
+    btn.setAttribute('aria-label', 'Toggle audio transcript panel');
+    btn.setAttribute('aria-expanded', 'false');
+    btn.setAttribute('aria-controls', 'tr-side');
+    btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16"/><path d="M4 10h12"/><path d="M4 14h16"/><path d="M4 18h10"/></svg>';
+    zone.appendChild(btn);
+
+    const side = document.createElement('aside');
+    side.id = 'tr-side';
+    side.setAttribute('aria-label', 'Audio transcript segments');
+    side.innerHTML = `
+      <div id="tr-resize" role="separator" aria-orientation="vertical" aria-label="Resize transcript panel" title="Drag to resize"></div>
+      <div class="tr-hd">
+        <h3>Transcript</h3>
+        <span class="tr-range" id="tr-range-label">Full recording</span>
+        <button type="button" class="tr-hd-btn" id="tr-sync-beat" title="Jump to the current beat's segment">Current beat</button>
+        <button type="button" id="tr-x" aria-label="Close transcript panel">×</button>
+      </div>
+      <iframe id="tr-frame" title="Audio transcript segments"></iframe>`;
+    document.body.appendChild(side);
+
+    try {
+      const savedW = parseInt(localStorage.getItem(widthKey) || '', 10);
+      if (Number.isFinite(savedW) && savedW >= 300 && savedW <= window.innerWidth * 0.88) {
+        side.style.setProperty('--tr-w', savedW + 'px');
+      }
+    } catch {}
+
+    const frame = side.querySelector('#tr-frame');
+    const rangeLabel = side.querySelector('#tr-range-label');
+    const syncBtn = side.querySelector('#tr-sync-beat');
+    const closeBtn = side.querySelector('#tr-x');
+    const handle = side.querySelector('#tr-resize');
+
+    let frameLoaded = false;
+    let frameStarted = false;
+    let pendingJump = null;
+
+    function parseTimeSec(tmText) {
+      const m = String(tmText || '').match(/(\d+):(\d{2})/);
+      return m ? (parseInt(m[1], 10) * 60 + parseInt(m[2], 10)) : null;
+    }
+
+    function parseRefsFromText(text) {
+      const s = String(text || '');
+      const refs = [];
+      const seen = new Set();
+      const timeRangeRe = /(\d+)\s*[–\-]\s*(\d+)\s*s\b/gi;
+      let m;
+      while ((m = timeRangeRe.exec(s))) {
+        const startSec = parseInt(m[1], 10);
+        const endSec = parseInt(m[2], 10);
+        const key = `t:${startSec}-${endSec}`;
+        if (!seen.has(key)) {
+          seen.add(key);
+          refs.push({kind: 'time', startSec, endSec, label: `${startSec}–${endSec} s`});
+        }
+      }
+      const segRe = /\bseg\.?\s*(\d+)(?:\s*[–\-]\s*(\d+))?\b/gi;
+      while ((m = segRe.exec(s))) {
+        const segStart = parseInt(m[1], 10);
+        const segEnd = m[2] ? parseInt(m[2], 10) : segStart;
+        const key = `s:${segStart}-${segEnd}`;
+        if (!seen.has(key)) {
+          seen.add(key);
+          refs.push({kind: 'seg', segStart, segEnd, label: segEnd > segStart ? `seg ${segStart}–${segEnd}` : `seg ${segStart}`});
+        }
+      }
+      return refs;
+    }
+
+    function getCurrentBeatRef() {
+      const kicker = document.querySelector('#tx .k')?.textContent || '';
+      const refs = parseRefsFromText(kicker);
+      const timeRef = refs.find(r => r.kind === 'time');
+      if (timeRef) return timeRef;
+      const segRef = refs.find(r => r.kind === 'seg');
+      if (segRef) return segRef;
+      const bullets = Array.from(document.querySelectorAll('#tx li')).map(li => li.textContent).join(' ');
+      const bRefs = parseRefsFromText(bullets);
+      return bRefs.find(r => r.kind === 'time') || bRefs.find(r => r.kind === 'seg') || null;
+    }
+
+    function ensureHighlightStyle(doc) {
+      if (!doc || doc.getElementById('tr-parent-hl')) return;
+      const st = doc.createElement('style');
+      st.id = 'tr-parent-hl';
+      st.textContent = `.line.tr-hl{outline:2.5px solid #ff155d;outline-offset:1px;background:rgba(255,21,93,.09)!important;box-shadow:0 4px 16px rgba(255,21,93,.18)}`;
+      doc.head.appendChild(st);
+    }
+
+    function applyJumpInFrame(ref) {
+      if (!frameLoaded || !ref) return;
+      let doc;
+      try {
+        doc = frame.contentDocument;
+      } catch {
+        return;
+      }
+      if (!doc) return;
+      ensureHighlightStyle(doc);
+      doc.querySelectorAll('.rv').forEach(el => el.classList.add('in'));
+      const lines = Array.from(doc.querySelectorAll('button.line'));
+      lines.forEach(el => el.classList.remove('tr-hl'));
+      let matches = [];
+      if (ref.kind === 'time') {
+        matches = lines.filter(el => {
+          const sec = parseTimeSec(el.querySelector('.tm')?.textContent);
+          return sec !== null && sec >= ref.startSec - 1 && sec <= ref.endSec + 1;
+        });
+        if (!matches.length) {
+          let best = null;
+          let bestDist = Infinity;
+          lines.forEach(el => {
+            const sec = parseTimeSec(el.querySelector('.tm')?.textContent);
+            if (sec === null) return;
+            const d = Math.abs(sec - ref.startSec);
+            if (d < bestDist) { bestDist = d; best = el; }
+          });
+          if (best) matches = [best];
+        }
+      } else if (ref.kind === 'seg') {
+        matches = lines.filter(el => {
+          const idx = parseInt(el.dataset.i || '', 10);
+          return Number.isInteger(idx) && idx >= ref.segStart && idx <= ref.segEnd;
+        });
+      }
+      if (matches.length) {
+        matches.forEach(el => el.classList.add('tr-hl'));
+        matches[0].scrollIntoView({behavior: 'smooth', block: 'center'});
+        rangeLabel.textContent = ref.label;
+      } else {
+        rangeLabel.textContent = ref.label + ' (no match)';
+      }
+    }
+
+    function ensureFrameLoaded() {
+      if (frameStarted) return;
+      frameStarted = true;
+      frame.addEventListener('load', () => {
+        frameLoaded = true;
+        if (pendingJump) {
+          const ref = pendingJump;
+          pendingJump = null;
+          setTimeout(() => applyJumpInFrame(ref), 80);
+        }
+      });
+      frame.src = transcriptUrl;
+    }
+
+    function setOpen(open) {
+      document.body.classList.toggle('tr-open', open);
+      btn.setAttribute('aria-expanded', String(open));
+      if (open) {
+        ensureFrameLoaded();
+        if (document.body.classList.contains('cfg-open')) {
+          document.body.classList.remove('cfg-open');
+          document.querySelector('#cfg-btn')?.setAttribute('aria-expanded', 'false');
+        }
+      }
+    }
+
+    function openAndJump(ref) {
+      const target = ref || getCurrentBeatRef();
+      setOpen(true);
+      if (target) {
+        rangeLabel.textContent = target.label;
+        if (frameLoaded) applyJumpInFrame(target);
+        else pendingJump = target;
+      }
+    }
+
+    btn.onclick = () => {
+      const opening = !document.body.classList.contains('tr-open');
+      if (opening) openAndJump(getCurrentBeatRef());
+      else setOpen(false);
+    };
+    closeBtn.onclick = () => setOpen(false);
+    syncBtn.onclick = () => {
+      const ref = getCurrentBeatRef();
+      if (ref) openAndJump(ref);
+    };
+
+    // Resizing via left drag handle
+    handle.addEventListener('pointerdown', e => {
+      e.preventDefault();
+      document.body.classList.add('tr-resizing');
+      const onMove = ev => {
+        const minW = 300;
+        const maxW = Math.floor(window.innerWidth * 0.88);
+        const nextW = Math.max(minW, Math.min(maxW, Math.round(window.innerWidth - ev.clientX)));
+        side.style.setProperty('--tr-w', nextW + 'px');
+        try { localStorage.setItem(widthKey, String(nextW)); } catch {}
+      };
+      const onUp = () => {
+        document.body.classList.remove('tr-resizing');
+        window.removeEventListener('pointermove', onMove);
+        window.removeEventListener('pointerup', onUp);
+      };
+      window.addEventListener('pointermove', onMove);
+      window.addEventListener('pointerup', onUp);
+    });
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && document.body.classList.contains('tr-open')) setOpen(false);
+    });
+
+    // Auto-sync when beat changes while panel is open
+    const txEl = document.querySelector('#tx');
+    if (txEl) {
+      const txObs = new MutationObserver(() => {
+        if (document.body.classList.contains('tr-open')) {
+          const ref = getCurrentBeatRef();
+          if (ref) applyJumpInFrame(ref);
+        }
+      });
+      txObs.observe(txEl, {childList: true});
+    }
+
+    // Character bubble integration: clickable transcript segment pills + "Transcript" button in #qm
+    const bq = document.querySelector('#bq');
+    const qm = document.querySelector('#qm');
+    if (bq && qm) {
+      const trQuickBtn = document.createElement('button');
+      trQuickBtn.type = 'button';
+      trQuickBtn.className = 'note-trigger';
+      trQuickBtn.textContent = 'Transcript';
+      trQuickBtn.onclick = () => openAndJump(getCurrentBeatRef());
+      const closeAskBtn = qm.querySelector('#qx');
+      if (closeAskBtn) qm.insertBefore(trQuickBtn, closeAskBtn);
+      else qm.appendChild(trQuickBtn);
+
+      const refsBar = document.createElement('div');
+      refsBar.id = 'tr-bub-refs';
+      refsBar.hidden = true;
+      bq.insertBefore(refsBar, document.querySelector('#note-panel') || qm);
+
+      let lastBubText = '';
+      function syncBubbleRefs() {
+        const ty = document.querySelector('#ty')?.textContent || '';
+        const gh = document.querySelector('#gh')?.textContent || '';
+        const full = (ty + gh).trim();
+        if (full === lastBubText) return;
+        lastBubText = full;
+        const refs = parseRefsFromText(full);
+        refsBar.replaceChildren();
+        if (!refs.length) {
+          refsBar.hidden = true;
+          return;
+        }
+        const lbl = document.createElement('span');
+        lbl.className = 'tr-lbl';
+        lbl.textContent = 'Transcript:';
+        refsBar.appendChild(lbl);
+        refs.forEach(ref => {
+          const chip = document.createElement('button');
+          chip.type = 'button';
+          chip.textContent = ref.label;
+          chip.title = `Open transcript at ${ref.label}`;
+          chip.onclick = () => openAndJump(ref);
+          refsBar.appendChild(chip);
+        });
+        refsBar.hidden = false;
+      }
+
+      const bt = document.querySelector('#bt');
+      if (bt) {
+        const btObs = new MutationObserver(syncBubbleRefs);
+        btObs.observe(bt, {childList: true, characterData: true, subtree: true});
+      }
+      syncBubbleRefs();
+    }
   }
 })();
