@@ -1,0 +1,604 @@
+{
+    "violation_id": "INT-001",
+    "title": "Anexo 9 da ICAO §§3.44-3.45 — Procedimentos de Remoção Inadequados e Falha em Fornecer Notificação por Escrito",
+    "record_key": "STG-5::improper-removal",
+    "severity": "CRÍTICO",
+    "status": "aberto",
+    "jurisdiction": "INT",
+    "incident_date": "2024-07-05",
+    "incident_timestamp": "2024-07-05T11:00:00-04:00",
+    "incident_timestamp_display": "5 de julho de 2024 — LA8159 — Aeroporto de Santiago (SCL)",
+    "confidence": 0.61,
+    "confidence_details": {
+        "formula": "round( Σ( applicability_weight × element_grid.weighted_score ) / Σ_weights × authorities_verification_factor )",
+        "components": {
+            "INT.CHICAGO.Art.37": {
+                "score": 0.743,
+                "weight": null
+            },
+            "INT.CHICAGO.Art.38": {
+                "score": 0.560,
+                "weight": null
+            },
+            "INT.VCLT.Art.26": {
+                "score": 0.743,
+                "weight": null
+            },
+            "INT.VCLT.Art.27": {
+                "score": 0.560,
+                "weight": null
+            }
+        },
+        "composite_article_score": 0.7176,
+        "authorities_verification_factor": 0.85,
+        "authorities_verified": 0,
+        "authorities_total": 12,
+        "derived_at": "2026-05-24",
+        "note": "Pesos não especificados; composto recalculado a partir da confiança 0,61 e fator de autoridades 0,85, implicando uma média ponderada de ~0,7176. Pesos reais desconhecidos."
+    },
+    "key_admissions": [
+        {
+            "timestamp": "2.87s",
+            "speaker": "Latam [[SPK-stewardess-accuser]]",
+            "text": "Tiene que salir del avion, tiene que bajar."
+        },
+        {
+            "timestamp": "43.64s",
+            "speaker": "Latam [[SPK-stewardess-accuser]]",
+            "text": "Ya activamos seguridad. Igual va a tener que bajar"
+        },
+        {
+            "timestamp": "45.00s",
+            "speaker": "[[SPK-passenger-leandro]]",
+            "text": "Yo salgo solo. Pero pruebame eso, por que es simplesmente alguien que no le gusto de la pr..."
+        },
+        {
+            "timestamp": null,
+            "speaker": "[[SPK-joaquin-barraza-latam-security]]",
+            "text": "podía embarcar."
+        }
+    ],
+    "completeness_score": 75,
+    "primary_agents": [
+        "INT.CHICAGO.Art.37",
+        "INT.CHICAGO.Art.38",
+        "INT.VCLT.Art.26",
+        "INT.VCLT.Art.27"
+    ],
+    "supporting_agents": [
+        "INT.AN9.C3.S44",
+        "INT.AN9.C3.S45",
+        "INT.AN9.C3.S42",
+        "INT.ACHR.Art.7"
+    ],
+    "law_review": {
+        "reviewed_at": null,
+        "reviewed_by": null
+    },
+    "incident_id": "I-002",
+    "framework_id": "INT.CHICAGO.Art.37",
+    "framework_name": "Convenção de Chicago + Convenção de Viena sobre o Direito dos Tratados + Anexo 9 da ICAO",
+    "allegation_summary": "A remoção forçada de um passageiro do voo LA8159 da LATAM no Aeroporto de Santiago violou os padrões de facilitação do Anexo 9 da ICAO e a Convenção de Chicago. O Anexo 9 da ICAO §§3.44-3.45 exige que os Estados contratantes assegurem que passageiros com embarque negado recebam notificação por escrito dos motivos e procedimentos. O Chile é parte contratante da Convenção de Chicago (Art. 37 — obrigação de uniformidade, Art. 38 — notificação de divergências) e da Convenção de Viena sobre o Direito dos Tratados (Art. 26 — pacta sunt servanda, Art. 27 — lei interna não constitui defesa). Nenhuma notificação por escrito foi fornecida; nenhuma divergência dos padrões da ICAO foi notificada ao Conselho. A remoção violou obrigações de tratados internacionais vinculantes para o Chile.",
+    "legal_theory": "Violação dos Artigos 37-38 da Convenção de Chicago e Artigos 26-27 da CVDT — Falha na Implementação dos Padrões de Facilitação do Anexo 9 da ICAO",
+    "evidentiary_strength": "8 segmentos de transcrição de STG-5 (ordem de remoção), STG-6 (contestação do passageiro, interação com segurança), STG-7 (exoneração pela PDI). A confiança de 61% atribuída pelo pipeline é a média ponderada das pontuações de 4 artigos de tratado (0,560–0,743) descontada pelo fator de autoridades de 0,85. ⚠️ 1 falha V06 devido a elementos ausentes/não_desenvolvidos na grade do Art. 38.",
+    "legal_basis": [
+        {
+            "article_id": "INT.CHICAGO.Art.37",
+            "article_name": "Convenção de Chicago, Art. 37 — Adoção de Padrões Internacionais",
+            "status": "estabelecido",
+            "applicability": "direta",
+            "subsections": [],
+            "verbatim_text": "",
+            "penalty": null,
+            "reclassification_note": null
+        },
+        {
+            "article_id": "INT.CHICAGO.Art.38",
+            "article_name": "Convenção de Chicago, Art. 38 — Afastamentos dos Padrões Internacionais",
+            "status": "estabelecido",
+            "applicability": "de suporte",
+            "subsections": [],
+            "verbatim_text": "",
+            "penalty": null,
+            "reclassification_note": null
+        },
+        {
+            "article_id": "INT.VCLT.Art.26",
+            "article_name": "CVDT, Art. 26 — Pacta Sunt Servanda",
+            "status": "estabelecido",
+            "applicability": "direta",
+            "subsections": [],
+            "verbatim_text": "",
+            "penalty": null,
+            "reclassification_note": null
+        },
+        {
+            "article_id": "INT.VCLT.Art.27",
+            "article_name": "CVDT, Art. 27 — Direito Interno e Observância dos Tratados",
+            "status": "estabelecido",
+            "applicability": "de suporte",
+            "subsections": [],
+            "verbatim_text": "",
+            "penalty": null,
+            "reclassification_note": null
+        }
+    ],
+    "element_grids": {
+        "INT.CHICAGO.Art.37": [
+            {
+                "element_id": "INT.CHICAGO.Art.37.elem.1",
+                "element_name": "Estado Contratante ou operador sob sua jurisdição",
+                "status": "contestado",
+                "evidence": [],
+                "argument": "O Chile é parte contratante; a imputação ao operador pode ser contestada.",
+                "weakness": "Responsabilidade estatal direta pela ação do operador não totalmente estabelecida.",
+                "open_question": null
+            },
+            {
+                "element_id": "INT.CHICAGO.Art.37.elem.2",
+                "element_name": "Obrigação de garantir uniformidade nos procedimentos",
+                "status": "forte",
+                "evidence": [],
+                "argument": "O Art. 37 obriga os Estados contratantes a colaborar para assegurar o mais alto grau possível de uniformidade.",
+                "weakness": null,
+                "open_question": null
+            },
+            {
+                "element_id": "INT.CHICAGO.Art.37.elem.3",
+                "element_name": "Matéria abrangida: procedimentos de pessoal e serviços auxiliares",
+                "status": "forte",
+                "evidence": [],
+                "argument": "Os padrões de facilitação do Anexo 9 estão no âmbito do Art. 37.",
+                "weakness": null,
+                "open_question": null
+            },
+            {
+                "element_id": "INT.CHICAGO.Art.37.elem.4",
+                "element_name": "Descumprimento: remoção sem notificação por escrito",
+                "status": "forte",
+                "evidence": [
+                    "STG-5.seg-1",
+                    "STG-5.seg-12"
+                ],
+                "argument": "Nenhuma notificação por escrito foi fornecida antes ou durante a remoção, contrariamente ao Anexo 9 §§3.44-3.45.",
+                "weakness": null,
+                "open_question": null
+            },
+            {
+                "element_id": "INT.CHICAGO.Art.37.elem.5",
+                "element_name": "Passageiro com autorização de embarque previamente concedida",
+                "status": "estabelecido",
+                "evidence": [
+                    "STG-5.seg-1"
+                ],
+                "argument": "O passageiro já estava a bordo, tendo passado por todas as verificações e recebido autorização para embarcar.",
+                "weakness": null,
+                "open_question": null
+            },
+            {
+                "element_id": "INT.CHICAGO.Art.37.elem.6",
+                "element_name": "Dano: perda do voo + tratamento humilhante",
+                "status": "forte",
+                "evidence": [
+                    "STG-5.seg-1",
+                    "STG-6"
+                ],
+                "argument": "O passageiro sofreu recusa de transporte, dano à reputação e remoção coercitiva.",
+                "weakness": null,
+                "open_question": null
+            },
+            {
+                "element_id": "INT.CHICAGO.Art.37.elem.7",
+                "element_name": "Elemento subjetivo: conhecimento dos procedimentos",
+                "status": "contestado",
+                "evidence": [],
+                "argument": "Se o operador conhecia ou deveria conhecer o padrão internacional é contestado.",
+                "weakness": "Não há prova direta do conhecimento, pelo operador, das obrigações do Anexo 9.",
+                "open_question": "OQ-INT001-LATAM-MANUAL"
+            }
+        ],
+        "INT.CHICAGO.Art.38": [
+            {
+                "element_id": "INT.CHICAGO.Art.38.elem.1",
+                "element_name": "Estado Contratante obrigado",
+                "status": "contestado",
+                "evidence": [],
+                "argument": "O Chile é parte contratante; a obrigação de notificar divergências é clara.",
+                "weakness": "Possível argumento de que a falha do operador não equivale a uma divergência estatal.",
+                "open_question": null
+            },
+            {
+                "element_id": "INT.CHICAGO.Art.38.elem.2",
+                "element_name": "Existência de padrão internacional aplicável (Anexo 9)",
+                "status": "não_desenvolvido",
+                "evidence": [],
+                "argument": "O Anexo 9 §§3.44-3.45 são os padrões relevantes; seu texto exato e aplicabilidade precisam ser confirmados.",
+                "weakness": "Redação exata e data de vigência ainda não verificadas.",
+                "open_question": "OQ-INT001-ANNEX9-TEXT"
+            },
+            {
+                "element_id": "INT.CHICAGO.Art.38.elem.3",
+                "element_name": "Divergência entre a prática nacional e o padrão",
+                "status": "forte",
+                "evidence": [
+                    "STG-5.seg-1"
+                ],
+                "argument": "Nenhuma notificação por escrito foi dada; a prática diverge do Anexo 9.",
+                "weakness": null,
+                "open_question": null
+            },
+            {
+                "element_id": "INT.CHICAGO.Art.38.elem.4",
+                "element_name": "Impraticabilidade ou necessidade de prática diferente",
+                "status": "ausente",
+                "evidence": [],
+                "argument": "Não há evidência de que o Chile ou o operador tenham considerado o cumprimento impraticável.",
+                "weakness": "Elemento completamente ausente dos registros.",
+                "open_question": null
+            },
+            {
+                "element_id": "INT.CHICAGO.Art.38.elem.5",
+                "element_name": "Falha em notificar imediatamente a ICAO sobre as diferenças",
+                "status": "não_desenvolvido",
+                "evidence": [],
+                "argument": "Nenhum registro de qualquer arquivamento EFOD foi localizado.",
+                "weakness": "Requer confirmação dos arquivamentos da DGAC.",
+                "open_question": "OQ-INT001-DGAC-CIRCULAR"
+            },
+            {
+                "element_id": "INT.CHICAGO.Art.38.elem.6",
+                "element_name": "Dano ao passageiro",
+                "status": "estabelecido",
+                "evidence": [
+                    "STG-5.seg-1",
+                    "STG-6"
+                ],
+                "argument": "O passageiro sofreu dano concreto com a remoção.",
+                "weakness": null,
+                "open_question": null
+            },
+            {
+                "element_id": "INT.CHICAGO.Art.38.elem.7",
+                "element_name": "Conhecimento institucional da divergência",
+                "status": "contestado",
+                "evidence": [],
+                "argument": "Não se sabe se as autoridades estatais estavam cientes da lacuna na prática.",
+                "weakness": "Documentos internos da DGAC não disponíveis.",
+                "open_question": "OQ-INT001-DGAC-CIRCULAR"
+            }
+        ],
+        "INT.VCLT.Art.26": [
+            {
+                "element_id": "INT.VCLT.Art.26.elem.1",
+                "element_name": "Tratado em vigor, vinculante para as partes",
+                "status": "forte",
+                "evidence": [],
+                "argument": "A Convenção de Chicago e a CVDT vinculam o Chile.",
+                "weakness": null,
+                "open_question": null
+            },
+            {
+                "element_id": "INT.VCLT.Art.26.elem.2",
+                "element_name": "Sujeito obrigado: Estado parte / operador imputável",
+                "status": "contestado",
+                "evidence": [],
+                "argument": "A suposta violação decorre de um operador privado; a atribuição ao Estado pode ser contestada.",
+                "weakness": "É necessário demonstrar falha do Estado em garantir o cumprimento.",
+                "open_question": null
+            },
+            {
+                "element_id": "INT.VCLT.Art.26.elem.3",
+                "element_name": "Obrigação convencional específica violada (Anexo 9)",
+                "status": "forte",
+                "evidence": [],
+                "argument": "A falta de notificação por escrito e o descumprimento dos procedimentos de remoção violam o Anexo 9.",
+                "weakness": null,
+                "open_question": null
+            },
+            {
+                "element_id": "INT.VCLT.Art.26.elem.4",
+                "element_name": "Violação contrária à boa-fé",
+                "status": "forte",
+                "evidence": [
+                    "STG-5.seg-1",
+                    "STG-5.seg-12"
+                ],
+                "argument": "A remoção sumária sem notificação por escrito indica ausência de cumprimento de boa-fé.",
+                "weakness": null,
+                "open_question": null
+            },
+            {
+                "element_id": "INT.VCLT.Art.26.elem.5",
+                "element_name": "Ato material: remoção sem notificação por escrito",
+                "status": "estabelecido",
+                "evidence": [
+                    "STG-5.seg-1"
+                ],
+                "argument": "A remoção em si está documentada e não é contestada.",
+                "weakness": null,
+                "open_question": null
+            },
+            {
+                "element_id": "INT.VCLT.Art.26.elem.6",
+                "element_name": "Dano ao passageiro",
+                "status": "forte",
+                "evidence": [
+                    "STG-5.seg-1",
+                    "STG-6"
+                ],
+                "argument": "O passageiro sofreu lesão direta.",
+                "weakness": null,
+                "open_question": null
+            },
+            {
+                "element_id": "INT.VCLT.Art.26.elem.7",
+                "element_name": "Elemento subjetivo: conhecimento prévio do operador",
+                "status": "contestado",
+                "evidence": [],
+                "argument": "É incerto se a LATAM conhecia a obrigação internacional.",
+                "weakness": "Não há evidência de treinamento interno ou manuais.",
+                "open_question": "OQ-INT001-LATAM-MANUAL"
+            }
+        ],
+        "INT.VCLT.Art.27": [
+            {
+                "element_id": "INT.VCLT.Art.27.elem.1",
+                "element_name": "Estado parte ou entidade imputável",
+                "status": "contestado",
+                "evidence": [],
+                "argument": "O Chile é um Estado parte; a conduta do operador pode ser imputada se o Estado falhou em regulamentar.",
+                "weakness": "Imputação ainda não comprovada.",
+                "open_question": null
+            },
+            {
+                "element_id": "INT.VCLT.Art.27.elem.2",
+                "element_name": "Obrigação convencional em vigor (Anexo 9)",
+                "status": "contestado",
+                "evidence": [],
+                "argument": "O alcance preciso e a aplicabilidade das disposições do Anexo 9 precisam de confirmação.",
+                "weakness": "Elemento contestado enquanto se aguarda verificação do texto exato do padrão.",
+                "open_question": "OQ-INT001-ANNEX9-TEXT"
+            },
+            {
+                "element_id": "INT.VCLT.Art.27.elem.3",
+                "element_name": "Violação da obrigação convencional",
+                "status": "forte",
+                "evidence": [
+                    "STG-5.seg-1"
+                ],
+                "argument": "A violação procedimental é bem sustentada pelos fatos.",
+                "weakness": null,
+                "open_question": null
+            },
+            {
+                "element_id": "INT.VCLT.Art.27.elem.4",
+                "element_name": "Invocação do direito interno como justificação",
+                "status": "fraco",
+                "evidence": [],
+                "argument": "Nenhuma invocação explícita do direito interno foi identificada, mas a conduta pode implicar dependência de procedimentos internos.",
+                "weakness": "Nenhuma declaração direta; elemento é fraco.",
+                "open_question": null
+            },
+            {
+                "element_id": "INT.VCLT.Art.27.elem.5",
+                "element_name": "Nexo causal: violação procedimental → dano",
+                "status": "forte",
+                "evidence": [
+                    "STG-5.seg-1",
+                    "STG-6"
+                ],
+                "argument": "A remoção causou diretamente o dano.",
+                "weakness": null,
+                "open_question": null
+            }
+        ]
+    },
+    "nexus_matrix": {
+        "total_connections": 29,
+        "type_counts": {},
+        "highest_strength_connections": []
+    },
+    "probative_chain": "STG-5 (~11:00 CLT): comissária da LATAM ordena remoção sem notificação por escrito; STG-6: passageiro contesta, interação com segurança; STG-7 (~15:16 CLT): exoneração pela PDI confirma ausência de agressão; nenhuma notificação por escrita fornecida.",
+    "transcripts": [
+        "[[I-002_03_NAR-05_STG_5_aircraft_removal]]",
+        "[[I-002_04_NAR-06_STG_6_jetbridge_standoff]]",
+        "[[I-002_05_NAR-07_STG_7_post_removal_investigation]]"
+    ],
+    "evidence": [
+        {
+            "id": "EVID-INT-001-01",
+            "source": "I-002_transcript_rendered_html_X-0013",
+            "type": "Transcript",
+            "relevance": "Interação de remoção de passageiro"
+        },
+        {
+            "id": "EVID-INT-001-02",
+            "source": "I-002_email_latam_communication_X-0059",
+            "type": "Email",
+            "relevance": "Comunicação da LATAM sobre o incidente"
+        },
+        {
+            "id": "EVID-INT-001-03",
+            "source": "I-002_email_latam_communication_X-0063",
+            "type": "Email",
+            "relevance": "Correspondência adicional da LATAM"
+        },
+        {
+            "id": "EVID-INT-001-04",
+            "source": "I-002_email_latam_communication_X-0064",
+            "type": "Email",
+            "relevance": "Acompanhamento da LATAM"
+        },
+        {
+            "id": "EVID-INT-001-05",
+            "source": "I-002_email_dgac_communication_X-0075",
+            "type": "Email",
+            "relevance": "Comunicação da DGAC"
+        },
+        {
+            "id": "EVID-INT-001-06",
+            "source": "I-002_email_dgac_communication_X-0076",
+            "type": "Email",
+            "relevance": "Acompanhamento da DGAC"
+        },
+        {
+            "id": "EVID-INT-001-07",
+            "source": "I-002_email_dgac_communication_X-0082",
+            "type": "Email",
+            "relevance": "Resposta final da DGAC"
+        }
+    ],
+    "evidence_links": [
+        "[[I-002_transcript_rendered_html_X-0035]]",
+        "[[I-002_transcript_rendered_html_X-0036]]",
+        "[[I-002_transcript_rendered_html_X-0041]]"
+    ],
+    "authorities": [
+        {
+            "id": "AUTH-ICAO-ANNEX9-STANDARD",
+            "type": "statute",
+            "supports_elements": [],
+            "research_query": "Pesquisa: Anexo 9 da ICAO §§3.44-3.45"
+        },
+        {
+            "id": "AUTH-ICAO-EFOD-DIFF",
+            "type": "statute",
+            "supports_elements": [],
+            "research_query": "Situação do arquivamento EFOD do Chile"
+        },
+        {
+            "id": "AUTH-CHICAGO-ART37-SCOPE",
+            "type": "doctrine",
+            "supports_elements": [],
+            "research_query": "Alcance da obrigação de uniformidade do Art. 37"
+        }
+    ],
+    "open_questions": [
+        {
+            "id": "OQ-INT001-DGAC-CIRCULAR",
+            "question": "Resolução/circular da DGAC implementando obrigações do Art. 37 da Convenção de Chicago",
+            "priority": "crítico",
+            "blocks_element": ""
+        },
+        {
+            "id": "OQ-INT001-LATAM-MANUAL",
+            "question": "Manuais internos da LATAM refletindo procedimentos de remoção do Anexo 9",
+            "priority": "crítico",
+            "blocks_element": ""
+        },
+        {
+            "id": "OQ-INT001-ANNEX9-TEXT",
+            "question": "Texto exato do Anexo 9 da ICAO §§3.44-3.45 aplicável na data dos fatos",
+            "priority": "crítico",
+            "blocks_element": ""
+        }
+    ],
+    "cross_references": [
+        "CL-001",
+        "CL-002",
+        "CL-009",
+        "CL-011"
+    ],
+    "tags": [
+        "violação",
+        "severidade/crítico",
+        "jurisdição/INT",
+        "incidente/I-002",
+        "status/aberto"
+    ],
+    "aliases": [
+        "VIOL_INT001"
+    ],
+    "classification": "Produto de Trabalho de Advogado — Privilegiado e Confidencial",
+    "provenance": {
+        "source_vault": "LatamChaos",
+        "source_path": "01-violations/INT/INT-001.md",
+        "source_sha256_16": null,
+        "ingested_utc": null,
+        "refined_utc": null,
+        "refinement_actor": null,
+        "refinement_sources": null,
+        "schema_version": "3.0"
+    },
+    "validation": {
+        "pack": "Relatório de Validação INT-001",
+        "results": [
+            {
+                "check": "V01",
+                "name": "segment_resolution",
+                "result": "pass",
+                "detail": "Todos os segmentos resolvidos"
+            },
+            {
+                "check": "V02",
+                "name": "verbatim_quote_match",
+                "result": "pass",
+                "detail": "Citações correspondem aos bytes da fonte"
+            },
+            {
+                "check": "V03",
+                "name": "article_text_hash",
+                "result": "warn",
+                "detail": "Problema de correspondência SHA do framework"
+            },
+            {
+                "check": "V04",
+                "name": "article_exists_in_framework_cache",
+                "result": "warn",
+                "detail": "Problema de cobertura de artigos no cache do framework"
+            },
+            {
+                "check": "V05",
+                "name": "cross_references_resolve",
+                "result": "pass",
+                "detail": "Todas as referências cruzadas resolvem"
+            },
+            {
+                "check": "V06",
+                "name": "element_coverage",
+                "result": "fail",
+                "detail": "Elementos ausentes/não_desenvolvidos na grade do Art. 38"
+            },
+            {
+                "check": "V07",
+                "name": "authorities_verification",
+                "result": "warn",
+                "detail": "12/12 autoridades não verificadas"
+            },
+            {
+                "check": "V08",
+                "name": "contract_consistency",
+                "result": "warn",
+                "detail": "derived=0.61 vs. contract=0.95"
+            },
+            {
+                "check": "V09",
+                "name": "language_consistency",
+                "result": "pass",
+                "detail": "Campos bilíngues presentes"
+            },
+            {
+                "check": "V10",
+                "name": "confidence_derivation",
+                "result": "pass",
+                "detail": "Confiança 0,61 corresponde à fórmula"
+            },
+            {
+                "check": "V11",
+                "name": "enrichment_integrity",
+                "result": "pass",
+                "detail": "Integridade do enriquecimento verificada"
+            }
+        ],
+        "summary": {
+            "pass": 6,
+            "warn": 4,
+            "fail": 1
+        },
+        "note": "⚠️ 1 FALHA DE VALIDAÇÃO (V06). 3 elementos estão ausentes/não_desenvolvidos na grade do Art. 38. O pacote requer anotações adicionais sobre a situação do EFOD e circulares da DGAC."
+    },
+    "note_type": "violação",
+    "confidence_note": "Validado pela verificação V10 do pipeline. Reduzido do valor contratual legado (0,95) para o valor derivado da fórmula (0,61). ⚠️ Este pacote possui 1 FALHA DE VALIDAÇÃO (V06).",
+    "has_broken_refs": false,
+    "required_elements_status": "ENRIQUECIDO"
+}

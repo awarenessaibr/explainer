@@ -1,0 +1,443 @@
+{
+    "violation_id": "BR-001",
+    "title": "Daño Continuo — Mala Conducta del Personal y Disputa en el Embarque en el Aeropuerto de Guarulhos",
+    "record_key": "GRU-BDM::staff-misconduct",
+    "severity": "CRÍTICO",
+    "status": "abierto",
+    "jurisdiction": "BR",
+    "incident_date": "2024-04-04",
+    "incident_timestamp": "2024-04-04T02:05:00-03:00",
+    "incident_timestamp_display": "4 de abril de 2024, 02:05 AM — Aeropuerto Internacional de Guarulhos (GRU), São Paulo, Brasil",
+    "confidence": 0.44,
+    "confidence_details": {
+        "formula": "redondear( Σ( peso_aplicabilidad × puntuación_ponderada_cuadrícula_elementos ) / Σ_pesos × factor_verificación_autoridades )",
+        "components": {
+            "BR.CDC.T4.C2.Art.14": {
+                "score": 0.417,
+                "weight": 0.333
+            },
+            "BR.CDC.T5.C4.Art.39.IV": {
+                "score": 0.650,
+                "weight": 0.333
+            },
+            "BR.CDC.T5.C4.Art.42": {
+                "score": 0.500,
+                "weight": 0.333
+            }
+        },
+        "composite_article_score": 0.52,
+        "authorities_verification_factor": 0.85,
+        "authorities_verified": 0,
+        "authorities_total": 0,
+        "derived_at": null,
+        "note": "Validado por la verificación del pipeline V10. Reducido del valor contractual heredado (0.95) al valor derivado de la fórmula (0.44)."
+    },
+    "key_admissions": [
+        {
+            "timestamp": "BDM.seg-1",
+            "speaker": "[[SPK-passenger-leandro]]",
+            "text": "por favor, seu nome?"
+        },
+        {
+            "timestamp": "BDM.seg-5",
+            "speaker": "Andre BD Marinho (Latam Staff)",
+            "text": "pode me procurar nas redes sociais."
+        },
+        {
+            "timestamp": "BDM.seg-12",
+            "speaker": "Andre BD Marinho (Latam Staff)",
+            "text": "o senhor começou a chamar de um?"
+        },
+        {
+            "timestamp": "BDM.seg-25",
+            "speaker": "[[SPK-passenger-leandro]]",
+            "text": "tá certo isso?"
+        }
+    ],
+    "completeness_score": 60,
+    "primary_agents": [
+        "BR.CDC.T4.C2.Art.14"
+    ],
+    "supporting_agents": [
+        "BR.CDC.T5.C4.Art.39.IV",
+        "BR.CDC.T5.C4.Art.42",
+        "BR.CF88.T2.C1.Art.5.X"
+    ],
+    "law_review": {
+        "reviewed_at": null,
+        "reviewed_by": null
+    },
+    "incident_id": "I-001",
+    "framework_id": "BR.CDC.T4.C2.Art.14",
+    "framework_name": "Codigo de Defesa do Consumidor — Responsabilidade pelo Fato do Serviço",
+    "allegation_summary": "El 4 de abril de 2024, en el Aeropuerto Internacional de Guarulhos (GRU), el personal del mostrador de LATAM incurrió en mala conducta contra un consumidor brasileño durante una disputa previa al embarque. El empleado Andre BD Marinho respondió a una solicitud rutinaria de nombre con 'pode me procurar nas redes sociais' ('puedes buscarme en las redes sociales') — una respuesta despectiva y poco profesional que intensificó la interacción. La conducta implica el Art. 14 del CDC (responsabilidad objetiva por defectos del servicio), Art. 39 IV (abuso de la debilidad del consumidor) y Art. 42 (prohibición de exponer al consumidor al ridículo). Este incidente de Guarulhos es un evento precursor que revela el patrón institucional de indiferencia de LATAM hacia los derechos del consumidor que luego se manifestó en el incidente SCL.",
+    "legal_theory": "Responsabilidade pelo Fato do Serviço — CDC Arts. 14, 39 IV, 42",
+    "evidentiary_strength": "10 segmentos de transcripción de la grabación BDM (corregido: 4 segmentos previamente no indexados añadidos) (Disputa de Embarque) en GRU. La confianza asignada por el pipeline del 44% es el promedio ponderado de 3 puntuaciones a nivel de artículo (0.417–0.650) descontado por el factor de autoridades de 0.85. La cuadrícula del Art. 14 es particularmente débil (faltan 2 de 6 elementos, 1 cuestionado, 1 débil) debido a lagunas en el análisis de daños y causalidad.",
+    "legal_basis": [
+        {
+            "article_id": "BR.CDC.T4.C2.Art.14",
+            "article_name": "CDC, Art. 14 — Responsabilidade pelo fato do serviço (strict liability)",
+            "status": "establecido",
+            "applicability": "de apoyo",
+            "subsections": [],
+            "verbatim_text": null,
+            "penalty": null,
+            "reclassification_note": null
+        },
+        {
+            "article_id": "BR.CDC.T5.C4.Art.39.IV",
+            "article_name": "CDC, Art. 39, IV — Abuso da fraqueza ou ignorância do consumidor",
+            "status": "establecido",
+            "applicability": "de apoyo",
+            "subsections": [],
+            "verbatim_text": null,
+            "penalty": null,
+            "reclassification_note": null
+        },
+        {
+            "article_id": "BR.CDC.T5.C4.Art.42",
+            "article_name": "CDC, Art. 42 — Proibição de expor o consumidor a ridículo ou constrangimento",
+            "status": "establecido",
+            "applicability": "de apoyo",
+            "subsections": [],
+            "verbatim_text": null,
+            "penalty": null,
+            "reclassification_note": null
+        }
+    ],
+    "element_grids": {
+        "BR.CDC.T4.C2.Art.14": [
+            {
+                "element_id": "BR.CDC.T4.C2.Art.14.elem.1",
+                "element_name": "Proveedor del servicio (LATAM)",
+                "status": "establecido",
+                "evidence": [],
+                "argument": null,
+                "weakness": null,
+                "open_question": null
+            },
+            {
+                "element_id": "BR.CDC.T4.C2.Art.14.elem.2",
+                "element_name": "Condición de consumidor",
+                "status": "fuerte",
+                "evidence": [],
+                "argument": null,
+                "weakness": null,
+                "open_question": null
+            },
+            {
+                "element_id": "BR.CDC.T4.C2.Art.14.elem.3",
+                "element_name": "Prestación del servicio",
+                "status": "débil",
+                "evidence": [],
+                "argument": null,
+                "weakness": null,
+                "open_question": null
+            },
+            {
+                "element_id": "BR.CDC.T4.C2.Art.14.elem.4",
+                "element_name": "Defecto del servicio",
+                "status": "cuestionado",
+                "evidence": [],
+                "argument": null,
+                "weakness": null,
+                "open_question": null
+            },
+            {
+                "element_id": "BR.CDC.T4.C2.Art.14.elem.5",
+                "element_name": "Daño",
+                "status": "faltante",
+                "evidence": [],
+                "argument": null,
+                "weakness": null,
+                "open_question": null
+            },
+            {
+                "element_id": "BR.CDC.T4.C2.Art.14.elem.6",
+                "element_name": "Nexo causal",
+                "status": "faltante",
+                "evidence": [],
+                "argument": null,
+                "weakness": null,
+                "open_question": null
+            }
+        ],
+        "BR.CDC.T5.C4.Art.39.IV": [
+            {
+                "element_id": "BR.CDC.T5.C4.Art.39.IV.elem.1",
+                "element_name": "Relación de consumo",
+                "status": "fuerte",
+                "evidence": [],
+                "argument": null,
+                "weakness": null,
+                "open_question": null
+            },
+            {
+                "element_id": "BR.CDC.T5.C4.Art.39.IV.elem.2",
+                "element_name": "Debilidad/Ignorancia del consumidor",
+                "status": "cuestionado",
+                "evidence": [],
+                "argument": null,
+                "weakness": null,
+                "open_question": null
+            },
+            {
+                "element_id": "BR.CDC.T5.C4.Art.39.IV.elem.3",
+                "element_name": "Conducta abusiva — Prevalecerse",
+                "status": "fuerte",
+                "evidence": [],
+                "argument": null,
+                "weakness": null,
+                "open_question": null
+            },
+            {
+                "element_id": "BR.CDC.T5.C4.Art.39.IV.elem.4",
+                "element_name": "Imposición del servicio",
+                "status": "fuerte",
+                "evidence": [],
+                "argument": null,
+                "weakness": null,
+                "open_question": null
+            },
+            {
+                "element_id": "BR.CDC.T5.C4.Art.39.IV.elem.5",
+                "element_name": "Causalidad",
+                "status": "débil",
+                "evidence": [],
+                "argument": null,
+                "weakness": null,
+                "open_question": null
+            },
+            {
+                "element_id": "BR.CDC.T5.C4.Art.39.IV.elem.6",
+                "element_name": "Intención (Dolo)",
+                "status": "fuerte",
+                "evidence": [],
+                "argument": null,
+                "weakness": null,
+                "open_question": null
+            }
+        ],
+        "BR.CDC.T5.C4.Art.42": [
+            {
+                "element_id": "BR.CDC.T5.C4.Art.42.elem.1",
+                "element_name": "Contexto de cobro de deuda",
+                "status": "no desarrollado",
+                "evidence": [],
+                "argument": null,
+                "weakness": null,
+                "open_question": null
+            },
+            {
+                "element_id": "BR.CDC.T5.C4.Art.42.elem.2",
+                "element_name": "Consumidor en mora",
+                "status": "no desarrollado",
+                "evidence": [],
+                "argument": null,
+                "weakness": null,
+                "open_question": null
+            },
+            {
+                "element_id": "BR.CDC.T5.C4.Art.42.elem.3",
+                "element_name": "Exposición al ridículo o constreñimiento",
+                "status": "cuestionado",
+                "evidence": [],
+                "argument": null,
+                "weakness": null,
+                "open_question": null
+            },
+            {
+                "element_id": "BR.CDC.T5.C4.Art.42.elem.4",
+                "element_name": "Causalidad",
+                "status": "no desarrollado",
+                "evidence": [],
+                "argument": null,
+                "weakness": null,
+                "open_question": null
+            },
+            {
+                "element_id": "BR.CDC.T5.C4.Art.42.elem.5",
+                "element_name": "Daños morales",
+                "status": "no desarrollado",
+                "evidence": [],
+                "argument": null,
+                "weakness": null,
+                "open_question": null
+            }
+        ]
+    },
+    "nexus_matrix": {
+        "total_connections": 0,
+        "type_counts": {},
+        "highest_strength_connections": []
+    },
+    "probative_chain": "Grabación BDM (~02:05 BRT): El pasajero Leandro pregunta 'por favor, seu nome?', Andre BD Marinho (LATAM) responde 'pode me procurar nas redes sociais' → pasajero: 'tá certo isso?' → la disputa se intensifica.",
+    "transcripts": [
+        "[[I-001-Brazil-Guarulhos]]"
+    ],
+    "evidence": [
+        {
+            "id": "EVID-BR-001-01",
+            "source": "[[I-001_transcript_json_X-0001]]",
+            "type": "Transcripción",
+            "relevance": "Segmento de grabación de disputa de embarque"
+        },
+        {
+            "id": "EVID-BR-001-02",
+            "source": "[[I-001_transcript_segment_X-0002]]",
+            "type": "Transcripción",
+            "relevance": "Segmento de grabación de disputa de embarque"
+        },
+        {
+            "id": "EVID-BR-001-03",
+            "source": "[[I-001_transcript_segment_X-0003]]",
+            "type": "Transcripción",
+            "relevance": "Segmento de grabación de disputa de embarque"
+        },
+        {
+            "id": "EVID-BR-001-04",
+            "source": "[[I-001_transcript_segment_X-0004]]",
+            "type": "Transcripción",
+            "relevance": "Segmento de grabación de disputa de embarque"
+        },
+        {
+            "id": "EVID-BR-001-05",
+            "source": "[[I-001_transcript_segment_X-0005]]",
+            "type": "Transcripción",
+            "relevance": "Segmento de grabación de disputa de embarque"
+        },
+        {
+            "id": "EVID-BR-001-06",
+            "source": "[[I-001_transcript_segment_X-0006]]",
+            "type": "Transcripción",
+            "relevance": "Segmento de grabación de disputa de embarque"
+        },
+        {
+            "id": "EVID-BR-001-07",
+            "source": "[[I-001_audio_segmented_X-0091]]",
+            "type": "Audio",
+            "relevance": "Segmento de audio de la grabación BDM"
+        },
+        {
+            "id": "EVID-BR-001-08",
+            "source": "[[I-001_audio_segmented_X-0092]]",
+            "type": "Audio",
+            "relevance": "Segmento de audio de la grabación BDM"
+        },
+        {
+            "id": "EVID-BR-001-09",
+            "source": "[[I-001_audio_segmented_X-0093]]",
+            "type": "Audio",
+            "relevance": "Segmento de audio de la grabación BDM"
+        }
+    ],
+    "evidence_links": [
+        "[[I-001_transcript_json_X-0001]]",
+        "[[I-001_transcript_segment_X-0002]]",
+        "[[I-001_transcript_segment_X-0003]]",
+        "[[I-001_transcript_segment_X-0004]]",
+        "[[I-001_transcript_segment_X-0005]]",
+        "[[I-001_transcript_segment_X-0006]]",
+        "[[I-001_audio_segmented_X-0091]]",
+        "[[I-001_audio_segmented_X-0092]]",
+        "[[I-001_audio_segmented_X-0093]]"
+    ],
+    "authorities": [],
+    "open_questions": [],
+    "cross_references": [
+        "BR-002",
+        "CL-001"
+    ],
+    "tags": [
+        "violación",
+        "gravedad/crítico",
+        "jurisdicción/BR",
+        "incidente/I-001",
+        "estado/abierto"
+    ],
+    "aliases": [],
+    "classification": "Producto de Trabajo del Abogado — Privilegiado y Confidencial",
+    "provenance": null,
+    "validation": {
+        "pack": "Informe de validación BR-001",
+        "results": [
+            {
+                "check": "V01",
+                "name": "segment_resolution",
+                "result": "pass",
+                "detail": ""
+            },
+            {
+                "check": "V02",
+                "name": "verbatim_quote_match",
+                "result": "pass",
+                "detail": ""
+            },
+            {
+                "check": "V03",
+                "name": "article_text_hash",
+                "result": "pass",
+                "detail": ""
+            },
+            {
+                "check": "V04",
+                "name": "article_exists_in_framework_cache",
+                "result": "warn",
+                "detail": ""
+            },
+            {
+                "check": "V05",
+                "name": "cross_references_resolve",
+                "result": "pass",
+                "detail": ""
+            },
+            {
+                "check": "V06",
+                "name": "element_coverage",
+                "result": "warn",
+                "detail": ""
+            },
+            {
+                "check": "V07",
+                "name": "authorities_verification",
+                "result": "warn",
+                "detail": ""
+            },
+            {
+                "check": "V08",
+                "name": "contract_consistency",
+                "result": "warn",
+                "detail": ""
+            },
+            {
+                "check": "V09",
+                "name": "language_consistency",
+                "result": "pass",
+                "detail": ""
+            },
+            {
+                "check": "V10",
+                "name": "confidence_derivation",
+                "result": "pass",
+                "detail": ""
+            },
+            {
+                "check": "V11",
+                "name": "enrichment_integrity",
+                "result": "pass",
+                "detail": ""
+            }
+        ],
+        "summary": {
+            "pass": 7,
+            "warn": 4,
+            "fail": 0
+        },
+        "note": ""
+    },
+    "recommendation_9_3_log": [],
+    "required_elements_status": "ENRIQUECIDO",
+    "has_broken_refs": false,
+    "note_type": "violación",
+    "confidence_note": "Validado por la verificación del pipeline V10. Reducido del valor contractual heredado (0.95) al valor derivado de la fórmula (0.44)."
+}

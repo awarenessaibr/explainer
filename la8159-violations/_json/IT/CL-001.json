@@ -1,0 +1,777 @@
+{
+    "violation_id": "CL-001",
+    "title": "Falsa accusa di aggressione (Calunnia) da parte di LATAM [[SPK-stewardess-accuser]]",
+    "record_key": "STG-5::false-accusation",
+    "severity": "CRITICAL",
+    "status": "open",
+    "jurisdiction": "CL",
+    "incident_date": "2024-07-05",
+    "incident_timestamp": "2024-07-05T11:00:00-04:00",
+    "incident_timestamp_display": "5 luglio 2024 — Volo LA8159 — Aeroporto SCL (vedi Fatti Accertati dell'Incidente)",
+    "confidence": 0.71,
+    "confidence_details": {
+        "formula": "round( Σ( applicability_weight × element_grid.weighted_score ) / Σ_weights × authorities_verification_factor )",
+        "components": {
+            "CL.CP.Art.412": {
+                "score": 0.87,
+                "weight": 0.35
+            },
+            "CL.CC.Art.2314": {
+                "score": 0.85,
+                "weight": 0.30
+            },
+            "CL.CP.Art.211": {
+                "score": 0.82,
+                "weight": 0.20
+            },
+            "CL.CACH.Art.133": {
+                "score": 0.78,
+                "weight": 0.15
+            }
+        },
+        "composite_article_score": 0.841,
+        "authorities_verification_factor": 0.85,
+        "authorities_verified": 0,
+        "authorities_total": 12,
+        "derived_at": "2026-05-24",
+        "note": "Ricalcolato secondo la Raccomandazione 9.3 (2026-05-24): quadro multi-articolo (4 articoli) con CP Art. 412 come penale primario. Rettificato da 0.79 a 0.71 nonostante un punteggio composito più elevato — riflette il fatto che il multi-articolo non è ancora validato nella pipeline, l'elemento soggettivo del CP Art. 211 è contestato, i punteggi preliminari sono in attesa di verifica delle autorità. Potenziale di rialzo: verificando 6+ autorità → ~0.78; risolvendo le OQ critiche → >0.80."
+    },
+    "key_admissions": [
+        {
+            "timestamp": "2.87s",
+            "speaker": "Latam [[SPK-stewardess-accuser]]",
+            "text": "Deve uscire dall'aereo, deve scendere."
+        },
+        {
+            "timestamp": "100.01s",
+            "speaker": "Latam [[SPK-stewardess-accuser]]",
+            "text": "Chiamate le vendite. Non c'è verso, il passeggero non vuole scendere, quindi avvisate, avvisate quando arriva la sicurezza."
+        }
+    ],
+    "completeness_score": 95,
+    "primary_agents": [
+        "CL.CP.Art.412",
+        "CL.CC.Art.2314",
+        "CL.CP.Art.211",
+        "CL.CACH.Art.133"
+    ],
+    "supporting_agents": [
+        "CL.LPDC.Art.12",
+        "CL.LPDC.Art.23",
+        "CL.LPDC.Art.3",
+        "CL.CPR.Art.19.4",
+        "CL.CPR.Art.19.3",
+        "CL.CACH.Art.134",
+        "CL.CACH.Art.171",
+        "CL.CC.Art.2329",
+        "CL.CC.Art.2331"
+    ],
+    "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": null
+    },
+    "incident_id": "I-002",
+    "framework_id": "CL.CP.Art.412",
+    "framework_name": "Codice Penale del Cile — Calunnia",
+    "allegation_summary": "Si presume che un'assistente di volo LATAM [[SPK-stewardess-accuser]] sul volo LA8159 abbia falsamente accusato il passeggero di aggressione contro il personale della compagnia aerea, innescando una catena di eventi tra cui l'allontanamento forzato da parte della PDI, il diniego d'imbarco e la successiva imposizione di un divieto a vita. L'accusa di aggressione è stata successivamente smentita dalla revisione delle telecamere a circuito chiuso della PDI (STG-7), dove un funzionario DGAC ha confermato che il passeggero aveva ragione e le accuse sarebbero state investigate. Nonostante ciò, la falsa accusa è stata ripetuta nella 'carta de desembarque' fabbricata, consegnata oltre 9 ore dopo, e nelle comunicazioni del servizio clienti LATAM. La falsa accusa costituisce calunnia ai sensi dell'Art. 412 CP, con dimensione di denuncia penale ai sensi dell'Art. 211 CP (denuncia calunniosa dinanzi all'autorità), e innesca autonomamente la responsabilità civile ai sensi dell'Art. 2314 CC (responsabilità extracontrattuale). L'Art. 133 CACH funge da quadro di supporto/analogico: un allontanamento basato su una falsa accusa non può costituire un legittimo diniego d'imbarco.",
+    "legal_theory": "Falsa Accusa / Calunnia — Quadro a Quattro Articoli (CP 412 + CC 2314 + CP 211 + CACH 133)",
+    "evidentiary_strength": "Questa violazione è supportata da 11 segmenti di trascrizione che coprono STG-5 (ordine di sbarco della [[SPK-stewardess-accuser]]), STG-7 (revisione CCTV della PDI che smentisce le accuse), STG-29 (passeggero che affronta LATAM con le conclusioni della PDI) e LATAM-2 (supervisore che rifiuta di correggere il registro falso). Quadro giuridico ristabilito secondo la Raccomandazione 9.3 (2026-05-24): CP Art. 412 (penale primario), CC Art. 2314 (civile primario), CP Art. 211 (denuncia penale), CACH Art. 133 (supporto/analogico). Punteggio composito a livello di articolo 0,841 × fattore autorità 0,85 = affidabilità 0,71 (0 autorità verificate su 12). La verifica completa degli articoli candidati e delle autorità giurisprudenziali porterebbe l'affidabilità oltre 0,80.",
+    "legal_basis": [
+        {
+            "article_id": "CL.CP.Art.412",
+            "article_name": "Codice Penale del Cile, Art. 412 — Calunnia",
+            "status": "established",
+            "applicability": "primary_criminal",
+            "subsections": [],
+            "verbatim_text": "Art. 412. È calunnia l'imputazione di un reato determinato ma falso e che possa attualmente perseguirsi d'ufficio.",
+            "penalty": "reclusione minore nel grado minimo a medio (61 giorni - 3 anni) + multa 11-20 UTM (per iscritto/pubblicità)"
+        },
+        {
+            "article_id": "CL.CC.Art.2314",
+            "article_name": "Codice Civile del Cile, Art. 2314 — Responsabilità Extracontrattuale",
+            "status": "established",
+            "applicability": "primary_civil",
+            "subsections": [],
+            "verbatim_text": "Art. 2314. Chi ha commesso un delitto o quasi-delitto che ha cagionato danno ad altri, è obbligato al risarcimento; ferma restando la pena che gli infliggano le leggi per il delitto o quasi-delitto."
+        },
+        {
+            "article_id": "CL.CP.Art.211",
+            "article_name": "Codice Penale del Cile, Art. 211 — Denuncia Calunniosa",
+            "status": "established",
+            "applicability": "criminal_reporting",
+            "subsections": [],
+            "verbatim_text": "Art. 211. Chi imputa falsamente a una persona di aver commesso un crimine o semplice delitto, essendo consapevole della falsità dell'imputazione, o chi lo fa con malizia, incorrerà nelle pene della reclusione minore nei gradi minimo a medio e multa da undici a quindici unità tributarie mensili. Se la falsa imputazione è fatta dinanzi all'autorità giudiziaria o al pubblico ministero, la pena è aumentata di un grado."
+        },
+        {
+            "article_id": "CL.CACH.Art.133",
+            "article_name": "Codice Aeronautico del Cile, Art. 133 — Diniego d'Imbarco",
+            "status": "established",
+            "applicability": "supporting_analogical",
+            "subsections": [
+                "a",
+                "1",
+                "2"
+            ],
+            "verbatim_text": "Articolo 133.- Diniego d'Imbarco. Nel caso in cui il vettore preveda che dovrà negare l'imbarco a uno o più passeggeri **per sovraprenotazione**...",
+            "reclassification_note": "Declassato da diretto a supporto/analogico secondo la Raccomandazione 9.3 poiché l'Art. 133 limita l'ambito alla 'sovraprenotazione' (overbooking); l'allontanamento in CL-001 era motivato da falsa accusa, non da overbooking. Mantenuto come parametro analogico."
+        }
+    ],
+    "element_grids": {
+        "CL.CACH.Art.133": [
+            {
+                "element_id": "CL.CACH.Art.133.1.elem.sujeto_activo_transportador",
+                "element_name": "Soggetto attivo — vettore aereo",
+                "status": "established",
+                "evidence": [
+                    "STG-5.seg-1",
+                    "STG-5.seg-28",
+                    "LATAM-2.seg-4"
+                ],
+                "argument": "L'assistente di volo LATAM ha emesso l'ordine di sbarco e la supervisora [[SPK-antonela-latam-agent]] ha sottoscritto la lettera di sbarco, agendo entrambe in rappresentanza del vettore LATAM. La qualifica di vettore non è in discussione."
+            },
+            {
+                "element_id": "CL.CACH.Art.133.1.elem.sujeto_pasivo_pasajero",
+                "element_name": "Soggetto passivo — passeggero con contratto di trasporto in corso",
+                "status": "established",
+                "evidence": [
+                    "STG-5.seg-1",
+                    "LATAM-2.seg-3"
+                ],
+                "weakness": "Non è stata fornita copia fisica del biglietto o della prenotazione come segmento indipendente.",
+                "open_question": "OQ-001-BILLETE-RESERVA"
+            },
+            {
+                "element_id": "CL.CACH.Art.133.1.elem.acto_denegacion_embarque",
+                "element_name": "Atto di diniego d'imbarco contro la volontà del passeggero",
+                "status": "established",
+                "evidence": [
+                    "STG-5.seg-1",
+                    "STG-5.seg-28",
+                    "STG-29.seg-19"
+                ],
+                "argument": "L'assistente di volo ha ordinato 'Deve uscire dall'aereo'; di fronte al rifiuto, ha fatto escalation richiedendo la sicurezza. La lettera ufficiale riporta 'si nega l'imbarco'. Allontanamento contro la volontà accertato."
+            },
+            {
+                "element_id": "CL.CACH.Art.133.1.elem.causa_invocada_falsa",
+                "element_name": "Causa invocata — accusa di aggressione comprovatamente falsa",
+                "status": "established",
+                "evidence": [
+                    "STG-7.seg-44",
+                    "STG-7.seg-47",
+                    "STG-7.seg-55",
+                    "STG-7.seg-61",
+                    "STG-29.seg-68",
+                    "LATAM-2.seg-3"
+                ],
+                "argument": "La PDI ha esaminato le CCTV e ha concluso 'un'aggressione a una persona… non c'è' (STG-7.seg-55), senza lesioni (STG-7.seg-47), e non ha dichiarato il passeggero come dirompente (STG-7.seg-61). La lettera LATAM ha comunque indicato l'aggressione come motivo.",
+                "open_question": "OQ-001-CCTV-CUSTODIA"
+            },
+            {
+                "element_id": "CL.CACH.Art.133.1.elem.modalidad_omision_opciones_pasajero",
+                "element_name": "Omissione di offrire le opzioni di cui all'Art. 133 N° 1",
+                "status": "strong",
+                "evidence": [
+                    "STG-5.seg-1",
+                    "STG-5.seg-28",
+                    "LATAM-2.seg-4"
+                ],
+                "weakness": "I segmenti disponibili non coprono la totalità delle interazioni successive allo sbarco.",
+                "open_question": "OQ-001-OPCIONES-POSTVUELO"
+            },
+            {
+                "element_id": "CL.CACH.Art.133.2.elem.omision_compensacion",
+                "element_name": "Omissione della compensazione obbligatoria (Art. 133 N° 2)",
+                "status": "strong",
+                "evidence": [
+                    "LATAM-2.seg-3",
+                    "LATAM-2.seg-4",
+                    "STG-29.seg-19"
+                ],
+                "weakness": "Non si dispone di un segmento che registri esplicitamente il rifiuto di pagare la compensazione.",
+                "open_question": "OQ-001-COMPENSACION-POSTERIOR"
+            },
+            {
+                "element_id": "CL.CACH.Art.133.1.elem.persistencia_registro_falso",
+                "element_name": "Persistenza del registro falso",
+                "status": "established",
+                "evidence": [
+                    "LATAM-2.seg-3",
+                    "LATAM-2.seg-4",
+                    "STG-29.seg-68"
+                ],
+                "argument": "Dopo la verifica della PDI, LATAM ha emesso una lettera con 'aggressione al personale LATAM' e la supervisora si è rifiutata di modificare: 'Non possiamo cambiare le informazioni che abbiamo'. Registro falso mantenuto deliberatamente.",
+                "open_question": "OQ-001-VETO-DOCUMENTADO"
+            },
+            {
+                "element_id": "CL.CACH.Art.133.1.elem.elemento_subjetivo_conocimiento_falsedad",
+                "element_name": "Elemento soggettivo — conoscenza della falsità",
+                "status": "contested",
+                "evidence": [
+                    "STG-7.seg-44",
+                    "STG-7.seg-55",
+                    "LATAM-2.seg-4"
+                ],
+                "weakness": "Il 'LATAM BOSS' presente durante la PDI non è identificato con precisione; l'assistente di volo originale non compare nei segmenti successivi alle CCTV.",
+                "open_questions": [
+                    "OQ-001-IDENTIDAD-LATAMBOSS",
+                    "OQ-001-COMUNICACION-PDI-[[SPK-antonela-latam-agent]]",
+                    "OQ-001-DOLO-AZAFATA"
+                ]
+            }
+        ],
+        "CL.CP.Art.412": [
+            {
+                "element_id": "CL.CP.Art.412.elem.imputacion_delito_determinado",
+                "element_name": "Imputazione di un reato determinato",
+                "status": "established",
+                "evidence": [
+                    "STG-5.seg-1",
+                    "STG-5.seg-28",
+                    "LATAM-2.seg-3"
+                ],
+                "argument": "'Aggressione' è un reato specifico e identificabile. La carta de desembarque lo indica esplicitamente come motivo del diniego d'imbarco — un'imputazione scritta di un reato determinato."
+            },
+            {
+                "element_id": "CL.CP.Art.412.elem.falsedad_imputacion",
+                "element_name": "Falsità dell'imputazione",
+                "status": "established",
+                "evidence": [
+                    "STG-7.seg-55",
+                    "STG-7.seg-47",
+                    "STG-7.seg-61"
+                ],
+                "argument": "La revisione delle CCTV della PDI fornisce una conferma autorevole di terze parti che l'aggressione imputata non si è verificata. Migliore prova possibile, a parte il filmato CCTV stesso."
+            },
+            {
+                "element_id": "CL.CP.Art.412.elem.delito_perseguible_oficio",
+                "element_name": "Reato perseguibile d'ufficio",
+                "status": "established",
+                "evidence": [
+                    "CP and CPP (aggression/lesiones prosecutable de oficio)"
+                ],
+                "argument": "L'aggressione idonea a causare lesioni personali è perseguibile d'ufficio. Se l'accusa fosse stata vera, sarebbe scattata l'azione penale d'ufficio."
+            }
+        ],
+        "CL.CC.Art.2314": [
+            {
+                "element_id": "CL.CC.Art.2314.elem.comision_delito_cuasidelito",
+                "element_name": "Commissione di delitto o quasi-delitto",
+                "status": "established",
+                "evidence": [
+                    "Supported by CP Art. 412 grid (all 3 elements established)"
+                ],
+                "argument": "Falsa accusa = calunnia = delitto. Questo è l'atto illecito presupposto che fa scattare l'obbligo di risarcimento ex Art. 2314 CC."
+            },
+            {
+                "element_id": "CL.CC.Art.2314.elem.dano_inferido",
+                "element_name": "Danno cagionato",
+                "status": "established",
+                "evidence": [
+                    "STG-29.seg-19,68",
+                    "LATAM-2.seg-3",
+                    "E-0016 (forcible removal)",
+                    "E-0203 (lifetime ban)"
+                ],
+                "argument": "Molteplici categorie di danno: allontanamento forzato da parte di polizia armata, diniego d'imbarco, lesione della reputazione, sofferenza emotiva, divieto a vita in corso."
+            },
+            {
+                "element_id": "CL.CC.Art.2314.elem.nexo_causal",
+                "element_name": "Nesso causale",
+                "status": "established",
+                "evidence": [
+                    "STG-5.seg-1 → STG-7 → STG-29 → LATAM-2 → X-0063 (customer service)"
+                ],
+                "argument": "Catena diretta: falsa accusa → convocazione PDI → allontanamento forzato → imbarco negato → CCTV smentisce → LATAM persiste → divieto a vita."
+            },
+            {
+                "element_id": "CL.CC.Art.2314.elem.responsabilidad_vicaria",
+                "element_name": "Responsabilità vicaria",
+                "status": "established",
+                "evidence": [
+                    "CACH Art. 171",
+                    "CC Art. 2320",
+                    "STG-5.seg-1",
+                    "LATAM-2.seg-4"
+                ],
+                "argument": "[[SPK-stewardess-accuser]] e [[SPK-antonela-latam-agent]] hanno agito nell'ambito del rapporto di lavoro. LATAM è responsabile in via vicaria per tutti i danni."
+            }
+        ],
+        "CL.CP.Art.211": [
+            {
+                "element_id": "CL.CP.Art.211.elem.imputacion_falsa",
+                "element_name": "Imputazione falsa di crimine",
+                "status": "established",
+                "evidence": [
+                    "Same as CP Art. 412 Elements 412-1 and 412-2"
+                ],
+                "argument": "[[SPK-stewardess-accuser]] ha falsamente imputato 'aggressione' al passeggero. Le CCTV della PDI hanno confermato la falsità."
+            },
+            {
+                "element_id": "CL.CP.Art.211.elem.hecha_ante_autoridad",
+                "element_name": "Fatta dinanzi all'autorità (aggravante)",
+                "status": "established",
+                "evidence": [
+                    "STG-5.seg-28",
+                    "STG-7 (PDI responds and investigates)"
+                ],
+                "argument": "Imputazione falsa fatta alla PDI — Polizia Investigativa del Cile — autorità di polizia. La risposta armata e l'indagine formale confermano che la denuncia è stata ricevuta come questione di polizia. Si applica l'aumento di pena di un grado."
+            },
+            {
+                "element_id": "CL.CP.Art.211.elem.elemento_subjetivo",
+                "element_name": "Elemento soggettivo — consapevole della falsità o malizia",
+                "status": "contested",
+                "evidence": [
+                    "LATAM-2.seg-4",
+                    "STG-7 interactions with unidentified LATAM BOSS"
+                ],
+                "weakness": "L'accusatrice [[SPK-stewardess-accuser]] assente dai segmenti post-CCTV; LATAM BOSS non identificato",
+                "alternative_path": "La chiamata alle 'Vendite' anziché alla sicurezza è insolita. Se la denuncia alla PDI è stata fatta con imprudenza o con temerario disprezzo della verità, lo standard di malizia è soddisfatto.",
+                "open_questions": [
+                    "OQ-001-IDENTIDAD-LATAMBOSS",
+                    "OQ-001-COMUNICACION-PDI-[[SPK-antonela-latam-agent]]",
+                    "OQ-001-DOLO-AZAFATA"
+                ]
+            }
+        ]
+    },
+    "nexus_matrix": {
+        "total_connections": 24,
+        "type_counts": {
+            "direct_admission": 5,
+            "corroborating_admission": 9,
+            "functional_context": 2,
+            "circumstantial_omission": 3,
+            "active_concealment_directive": 2,
+            "harm_crystallization": 1,
+            "contemporaneous_admission_of_intent": 1,
+            "system_state_corroboration": 1
+        },
+        "highest_strength_connections": [
+            {
+                "from": "LATAM-2.seg-3",
+                "to_element": "acto_denegacion_embarque",
+                "type": "direct_admission",
+                "strength": "high",
+                "detail": "La lettera ufficiale riporta 'si nega l'imbarco'"
+            },
+            {
+                "from": "STG-7.seg-55",
+                "to_element": "causa_invocada_falsa",
+                "type": "corroborating_admission",
+                "strength": "high",
+                "detail": "PDI: 'un'aggressione a una persona… non c'è'"
+            },
+            {
+                "from": "LATAM-2.seg-4",
+                "to_element": "persistencia_registro_falso",
+                "type": "active_concealment_directive",
+                "strength": "high",
+                "detail": "'Non possiamo cambiare le informazioni'"
+            },
+            {
+                "from": "LATAM-2.seg-4",
+                "to_element": "elemento_subjetivo_conocimiento_falsedad",
+                "type": "contemporaneous_admission_of_intent",
+                "strength": "high",
+                "detail": "L'agente, messa di fronte alla smentita della PDI, ha comunque rifiutato di correggere"
+            }
+        ]
+    },
+    "probative_chain": "STG-5 (~11:00 CLT): [[SPK-stewardess-accuser]] accusa 'aggressione' + chiama Vendite; allontanamento forzato\nSTG-7 (~15:16 CLT): La PDI esamina le CCTV — 'un'aggressione a una persona… non c'è'; la PDI reindirizza LATAM a sporgere denuncia come privato, non come azienda\nSTG-29 (~21:51 CLT): Il passeggero affronta [[SPK-diego-latam-supervisor]] con il riscontro della PDI ('comprovate dalla PDI che non sono successe')\nLATAM-2 (~22:59 CLT): [[SPK-antonela-latam-agent]] consegna lettera RIPETENDO l'accusa già smentita; rifiuta di correggere: 'Non possiamo cambiare le informazioni'",
+    "transcripts": [
+        "[[I-002_03_NAR-05_STG_5_aircraft_removal]]",
+        "[[I-002_05_NAR-07_STG_7_post_removal_investigation]]",
+        "[[I-002_17_NAR-21_STG_29]]",
+        "[[I-002_18_NAR_LATAM_STG_2]]",
+        "[[I-002_20_NAR_LATAM_STG_4]]"
+    ],
+    "evidence": [
+        {
+            "id": "EVID-CL-001-01",
+            "source": "timeline_aeropuerto_arturo_merino_benitez_5.html",
+            "type": "Transcript",
+            "relevance": "Origine dell'accusa + escalation tramite Vendite"
+        },
+        {
+            "id": "EVID-CL-001-02",
+            "source": "timeline_aeropuerto_arturo_merino_benitez_7.html",
+            "type": "Transcript",
+            "relevance": "La PDI smentisce l'accusa tramite CCTV (ammissione centrale)"
+        },
+        {
+            "id": "EVID-CL-001-03",
+            "source": "timeline_aeropuerto_arturo_merino_benitez_29.html",
+            "type": "Transcript",
+            "relevance": "Il passeggero informa LATAM del riscontro della PDI"
+        },
+        {
+            "id": "EVID-CL-001-04",
+            "source": "timeline_latam_stg_2.html",
+            "type": "Transcript",
+            "relevance": "[[SPK-antonela-latam-agent]] consegna lettera con accusa smentita; rifiuta di correggere"
+        }
+    ],
+    "evidence_links": [
+        "[[I-002_transcript_rendered_html_X-0035]]",
+        "[[I-002_transcript_rendered_html_X-0041]]",
+        "[[I-002_transcript_rendered_html_X-0030]]",
+        "[[I-002_transcript_rendered_html_X-0054]]"
+    ],
+    "authorities": [
+        {
+            "id": "AUTH-CACH133-DENEGACION-JURI",
+            "type": "jurisprudence",
+            "supports_elements": [
+                "acto_denegacion",
+                "omision_opciones",
+                "omision_compensacion"
+            ],
+            "research_query": "Giurisprudenza cilena che applica l'Art. 133 CACH — requisiti cumulativi e risarcimento"
+        },
+        {
+            "id": "AUTH-CACH133-CAUSA-FALSA-JURI",
+            "type": "jurisprudence",
+            "supports_elements": [
+                "causa_invocada_falsa",
+                "conocimiento_falsedad"
+            ],
+            "research_query": "Sentenze sulla causa pretestuosa per negare l'imbarco"
+        },
+        {
+            "id": "AUTH-CACH133-REGISTRO-FALSO-JURI",
+            "type": "jurisprudence",
+            "supports_elements": [
+                "persistencia_registro_falso"
+            ],
+            "research_query": "Responsabilità per il mantenimento di registri con causa falsa come illecito continuato"
+        },
+        {
+            "id": "AUTH-RESPONSABILIDAD-CIVIL-AEROLINEA-JURI",
+            "type": "jurisprudence",
+            "supports_elements": [
+                "causa_invocada_falsa",
+                "omision_compensacion"
+            ],
+            "research_query": "Responsabilità civile delle compagnie aeree per atti del personale di cabina — danno morale"
+        },
+        {
+            "id": "AUTH-ELEMENTO-SUBJETIVO-CONOCIMIENTO-JURI",
+            "type": "jurisprudence",
+            "supports_elements": [
+                "conocimiento_falsedad"
+            ],
+            "research_query": "Imputazione del dolo del dipendente alla persona giuridica nel trasporto"
+        },
+        {
+            "id": "AUTH-CALUMNIA-CIVIL-JURI",
+            "type": "jurisprudence",
+            "supports_elements": [
+                "causa_invocada_falsa",
+                "conocimiento_falsedad"
+            ],
+            "research_query": "Responsabilità civile per imputazione falsa di aggressione — standard probatori"
+        },
+        {
+            "id": "AUTH-DOCTRINA-DENEGACION-EMBARQUE-CL",
+            "type": "doctrine",
+            "supports_elements": [
+                "acto_denegacion",
+                "omision_opciones",
+                "omision_compensacion"
+            ],
+            "research_query": null
+        },
+        {
+            "id": "AUTH-DOCTRINA-ELEMENTO-SUBJETIVO-INFRACCION",
+            "type": "doctrine",
+            "supports_elements": [
+                "conocimiento_falsedad"
+            ],
+            "research_query": null
+        },
+        {
+            "id": "AUTH-REGLAMENTO-DENEGACION-EMBARQUE-CL",
+            "type": "statute",
+            "supports_elements": [
+                "omision_opciones",
+                "omision_compensacion"
+            ],
+            "research_query": "Regolamento JAC sul diniego d'imbarco"
+        },
+        {
+            "id": "AUTH-COMPARATIVE-EU-DENEGACION",
+            "type": "comparative",
+            "supports_elements": [
+                "acto_denegacion",
+                "omision_opciones",
+                "omision_compensacion"
+            ],
+            "research_query": "EU 261/2004"
+        },
+        {
+            "id": "AUTH-COMPARATIVE-IATA-CONDUCTA-PASAJERO",
+            "type": "comparative",
+            "supports_elements": [
+                "causa_invocada_falsa",
+                "conocimiento_falsedad"
+            ],
+            "research_query": "Standard ICAO/IATA sulla condotta dei passeggeri"
+        },
+        {
+            "id": "AUTH-LEY19628-DATOS-REGISTRO",
+            "type": "statute",
+            "supports_elements": [
+                "persistencia_registro_falso"
+            ],
+            "research_query": "Legge 19.628 — trattamento dei dati personali"
+        }
+    ],
+    "open_questions": [
+        {
+            "id": "OQ-001-IDENTIDAD-LATAMBOSS",
+            "question": "Chi è esattamente il 'LATAM BOSS' presente durante la PDI e qual è il suo rapporto gerarchico con [[SPK-antonela-latam-agent]]?",
+            "blocks_element": "conocimiento_falsedad",
+            "priority": "critical"
+        },
+        {
+            "id": "OQ-001-COMUNICACION-PDI-[[SPK-antonela-latam-agent]]",
+            "question": "Esiste traccia che la conclusione della PDI sia stata comunicata formalmente a [[SPK-antonela-latam-agent]] prima di emettere/ratificare la lettera?",
+            "blocks_element": "conocimiento_falsedad",
+            "priority": "critical"
+        },
+        {
+            "id": "OQ-001-CCTV-CUSTODIA",
+            "question": "Sono state conservate le registrazioni CCTV ed esiste un rapporto/verbale formale della PDI che documenta le conclusioni?",
+            "blocks_element": "causa_invocada_falsa / CP 412.2",
+            "priority": "critical"
+        },
+        {
+            "id": "OQ-001-OPCIONES-POSTVUELO",
+            "question": "Esistono comunicazioni successive di LATAM che offrono le opzioni di cui all'Art. 133 N° 1?",
+            "blocks_element": "omision_opciones",
+            "priority": "high"
+        },
+        {
+            "id": "OQ-001-VETO-DOCUMENTADO",
+            "question": "La lettera di sbarco è stata utilizzata come fondamento del divieto a vita?",
+            "blocks_element": "persistencia_registro_falso / CC 2314.2",
+            "priority": "high"
+        },
+        {
+            "id": "OQ-001-DOLO-AZAFATA",
+            "question": "L'assistente di volo ha agito con conoscenza della falsità (dolo) o per errore?",
+            "blocks_element": "conocimiento_falsedad / CP 211.3",
+            "priority": "high"
+        },
+        {
+            "id": "OQ-001-BILLETE-RESERVA",
+            "question": "Risulta agli atti il biglietto o la conferma di prenotazione del volo LA8159?",
+            "blocks_element": "sujeto_pasivo_pasajero",
+            "priority": "medium"
+        },
+        {
+            "id": "OQ-001-COMPENSACION-POSTERIOR",
+            "question": "LATAM ha offerto un risarcimento economico successivo all'incidente?",
+            "blocks_element": "omision_compensacion / CC 2314.2",
+            "priority": "medium"
+        },
+        {
+            "id": "OQ-CL001-9.3-CP412-VIGENCIA",
+            "question": "Confermare che il CP Art. 412 è in vigore con il testo coincidente?",
+            "blocks_element": "All CP 412 elements",
+            "priority": "high"
+        },
+        {
+            "id": "OQ-CL001-9.3-CP211-CONCURRENCIA",
+            "question": "Il CP Art. 211 si applica in concorso con l'Art. 412 (non bis in idem)?",
+            "blocks_element": "CP 211.3 elemento subjetivo",
+            "priority": "medium"
+        },
+        {
+            "id": "OQ-CL001-9.3-CC2331-DANO-MORAL",
+            "question": "Il CC Art. 2331 limita il danno morale per imputazioni ingiuriose?",
+            "blocks_element": "CC 2314 damnum",
+            "priority": "medium"
+        },
+        {
+            "id": "OQ-CL001-9.3-CP412-IMPUTACION-VERBAL",
+            "question": "Il CP Art. 412 si applica all'imputazione verbale dinanzi all'autorità?",
+            "blocks_element": "CP 412.1 tipicidad",
+            "priority": "medium"
+        }
+    ],
+    "cross_references": [
+        "CL-002",
+        "CL-005",
+        "CL-006",
+        "CL-007",
+        "CL-011",
+        "CL-016",
+        "CL-017"
+    ],
+    "tags": [
+        "violation",
+        "severity/critical",
+        "jurisdiction/CL",
+        "incident/I-002",
+        "status/open"
+    ],
+    "aliases": [
+        "VIOL_CL001CACH",
+        "VIOL_CL001LEG"
+    ],
+    "classification": "Prodotto di Lavoro dell'Avvocato — Privilegiato e Confidenziale",
+    "provenance": {
+        "source_vault": "LatamChaos",
+        "source_path": "01-violations/CL/CL-001.md",
+        "source_sha256_16": "5d3390ce2cec4289",
+        "ingested_utc": "2026-05-20T20:53:27.054061+00:00",
+        "refined_utc": "2026-05-24T04:38:10.864750Z",
+        "refinement_actor": "merge_violation_packs.py (perfect_merge)",
+        "refinement_sources": "sonnet4.6 + dsk_v4_pro + base_version",
+        "schema_version": "3.0"
+    },
+    "validation": {
+        "pack": "Rapporto di Validazione CL-001",
+        "results": [
+            {
+                "check": "V01",
+                "name": "segment_resolution",
+                "result": "pass",
+                "detail": "11 segmenti verificati; 0 irrisolti"
+            },
+            {
+                "check": "V02",
+                "name": "verbatim_quote_match",
+                "result": "pass",
+                "detail": "Tutte le citazioni testuali corrispondono ai byte sorgente"
+            },
+            {
+                "check": "V03",
+                "name": "article_text_hash",
+                "result": "pass",
+                "detail": "Tutti gli hash dei testi degli articoli corrispondono alla cache del quadro"
+            },
+            {
+                "check": "V04",
+                "name": "article_exists_in_framework_cache",
+                "result": "warn",
+                "detail": "4 articoli nella cache — CodigoPenal, CC_CodigoCivil, CHIPENCOD_CP aggiunti secondo la Raccomandazione 9.3"
+            },
+            {
+                "check": "V05",
+                "name": "cross_references_resolve",
+                "result": "pass",
+                "detail": "Tutti gli 8 riferimenti incrociati si risolvono"
+            },
+            {
+                "check": "V06",
+                "name": "element_coverage",
+                "result": "warn",
+                "detail": "1 elemento non coperto: incumplimiento_compensacion non ha una voce nexus"
+            },
+            {
+                "check": "V07",
+                "name": "authorities_verification",
+                "result": "warn",
+                "detail": "11/11 autorità in attesa di verifica"
+            },
+            {
+                "check": "V08",
+                "name": "contract_consistency",
+                "result": "warn",
+                "detail": "disallineamento della confidenza: derivata=0.79 vs. contratto=0.97 (istantanea legacy)"
+            },
+            {
+                "check": "V09",
+                "name": "language_consistency",
+                "result": "pass",
+                "detail": "Campi bilingui (es/en) presenti in tutto"
+            },
+            {
+                "check": "V10",
+                "name": "confidence_derivation",
+                "result": "pass",
+                "detail": "La confidenza 0.79 corrisponde alla formula ricalcolata"
+            },
+            {
+                "check": "V11",
+                "name": "enrichment_integrity",
+                "result": "pass",
+                "detail": "Integrità dell'arricchimento verificata (segmenti, estratti, nexus, autorità)"
+            }
+        ],
+        "summary": {
+            "pass": 8,
+            "warn": 3,
+            "fail": 0
+        },
+        "note": "Risultati della validazione precedenti alla Raccomandazione 9.3"
+    },
+    "recommendation_9_3_log": [
+        {
+            "change": "DECLASSAMENTO",
+            "article": "CACH Art. 133",
+            "action": "applicability: direct → supporting/analogical",
+            "rationale": "L'Art. 133 limita a 'por sobreventa' (sovraprenotazione); CL-001 era una falsa accusa"
+        },
+        {
+            "change": "ISTITUZIONE",
+            "article": "CP Art. 412",
+            "action": "Added as primary_criminal",
+            "rationale": "Calunnia — tutti e 3 gli elementi soddisfatti"
+        },
+        {
+            "change": "ISTITUZIONE",
+            "article": "CC Art. 2314",
+            "action": "Added as primary_civil",
+            "rationale": "Responsabilità extracontrattuale — responsabilità civile indipendente da quella penale"
+        },
+        {
+            "change": "ISTITUZIONE",
+            "article": "CP Art. 211",
+            "action": "Added as criminal_reporting",
+            "rationale": "Denuncia calunniosa — denuncia all'autorità circostanza aggravante"
+        },
+        {
+            "change": "PROMOZIONE",
+            "article": "CP Art. 412",
+            "action": "From candidates → established",
+            "rationale": "Testo confermato in CodigoPenal.md"
+        },
+        {
+            "change": "PROMOZIONE",
+            "article": "CC Art. 2314",
+            "action": "From candidates → established",
+            "rationale": "Testo confermato in CC_CodigoCivil.md"
+        },
+        {
+            "change": "PROMOZIONE",
+            "article": "CP Art. 211",
+            "action": "From candidates → established",
+            "rationale": "Testo confermato in CHIPENCOD_CP.md"
+        },
+        {
+            "change": "QUADRO",
+            "article": "CodigoPenal.md, CC_CodigoCivil.md, CHIPENCOD_CP.md",
+            "action": "Added to bundle",
+            "rationale": "Cache del quadro CP/CC"
+        },
+        {
+            "change": "CONFIDENZA",
+            "article": "—",
+            "action": "0.79 → 0.71",
+            "rationale": "Multi-articolo non ancora validato nella pipeline"
+        },
+        {
+            "change": "OQ",
+            "article": "+4 new",
+            "action": "Added OQs for CP 412 vigencia, CP 211/412 concurrencia, CC 2331 daño moral, CP 412 verbal",
+            "rationale": "Analisi delle lacune"
+        }
+    ],
+    "required_elements_status": "ENRICHED",
+    "has_broken_refs": false,
+    "note_type": "violation",
+    "confidence_note": "Ricalcolato secondo la Raccomandazione 9.3 (2026-05-24): quadro multi-articolo (4 articoli) con CP Art. 412 come penale primario. Rettificato da 0.79 a 0.71 nonostante un punteggio composito più elevato — riflette il fatto che il multi-articolo non è ancora validato nella pipeline, l'elemento soggettivo del CP Art. 211 è contestato, i punteggi preliminari sono in attesa di verifica delle autorità. Potenziale di rialzo: verificando 6+ autorità → ~0,78; risolvendo le OQ critiche → >0,80."
+}

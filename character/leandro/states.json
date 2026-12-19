@@ -1,138 +1,644 @@
 {
-  "version": 1,
+  "version": 2,
   "mode": "poses",
-  "aspect": 0.648854961832061,
+  "aspect": 0.5048543689320388,
+  "defaultAnimation": "story",
   "idle": [
-    "pose-16-idle.png"
+    "G1_idle-clasped.png"
   ],
   "idleAlt": [
-    "pose-18-listening.png"
+    "G4_thinking.png",
+    "G5_explaining.png"
   ],
   "talk": [
-    "pose-17-talking.png",
-    "pose-16-idle.png"
+    "G5_explaining.png",
+    "G2_index-up.png",
+    "G1_idle-clasped.png"
   ],
-  "talkMs": 260,
+  "talkMs": 320,
+  "transition": "G6_walk-right.png",
   "poses": [
     {
-      "file": "pose-01-the-role.png",
-      "name": "the-role",
+      "id": "A1",
+      "group": "story",
+      "file": "A1_welcome-wave.png",
+      "name": "A1 · welcome-wave",
       "expression": "happy"
     },
     {
-      "file": "pose-02-why-it-matters.png",
-      "name": "why-it-matters",
-      "expression": "neutral"
+      "id": "A2",
+      "group": "story",
+      "file": "A2_count-three.png",
+      "name": "A2 · count-three",
+      "expression": "happy"
     },
     {
-      "file": "pose-03-big-picture.png",
-      "name": "big-picture",
-      "expression": "neutral"
-    },
-    {
-      "file": "pose-04-the-act.png",
-      "name": "the-act",
-      "expression": "neutral"
-    },
-    {
-      "file": "pose-05-dates.png",
-      "name": "dates",
+      "id": "A3",
+      "group": "story",
+      "file": "A3_backstory.png",
+      "name": "A3 · backstory",
       "expression": "think"
     },
     {
-      "file": "pose-06-priorities.png",
-      "name": "priorities",
-      "expression": "think"
+      "id": "A4",
+      "group": "story",
+      "file": "A4_two-voices.png",
+      "name": "A4 · two-voices",
+      "expression": "neutral"
     },
     {
-      "file": "pose-07-alb.png",
-      "name": "alb",
+      "id": "A5",
+      "group": "story",
+      "file": "A5_sweep-map.png",
+      "name": "A5 · sweep-map",
+      "expression": "neutral"
+    },
+    {
+      "id": "A6",
+      "group": "story",
+      "file": "A6_blank-signature.png",
+      "name": "A6 · blank-signature",
       "expression": "surprised"
     },
     {
-      "file": "pose-08-complaints.png",
-      "name": "complaints",
-      "expression": "neutral"
+      "id": "B1",
+      "group": "story",
+      "file": "B1_who-wrote-that.png",
+      "name": "B1 · who-wrote-that",
+      "expression": "surprised"
     },
     {
-      "file": "pose-09-requirements.png",
-      "name": "requirements",
-      "expression": "think"
-    },
-    {
-      "file": "pose-10-abs-llsp.png",
-      "name": "abs-llsp",
+      "id": "B2",
+      "group": "story",
+      "file": "B2_stamp-press.png",
+      "name": "B2 · stamp-press",
       "expression": "sad"
     },
     {
-      "file": "pose-11-deliverables.png",
-      "name": "deliverables",
-      "expression": "happy"
+      "id": "B3",
+      "group": "story",
+      "file": "B3_weighing.png",
+      "name": "B3 · weighing",
+      "expression": "think"
     },
     {
-      "file": "pose-12-waves.png",
-      "name": "waves",
+      "id": "B4",
+      "group": "story",
+      "file": "B4_warning-palm.png",
+      "name": "B4 · warning-palm",
+      "expression": "angry"
+    },
+    {
+      "id": "B5",
+      "group": "story",
+      "file": "B5_play-recording.png",
+      "name": "B5 · play-recording",
       "expression": "neutral"
     },
     {
-      "file": "pose-13-zoom-in-2027.png",
-      "name": "zoom-in-2027",
+      "id": "B6",
+      "group": "story",
+      "file": "B6_send-away.png",
+      "name": "B6 · send-away",
+      "expression": "angry"
+    },
+    {
+      "id": "C1",
+      "group": "story",
+      "file": "C1_scorecard.png",
+      "name": "C1 · scorecard",
+      "expression": "think"
+    },
+    {
+      "id": "C2",
+      "group": "story",
+      "file": "C2_compare-six.png",
+      "name": "C2 · compare-six",
+      "expression": "think"
+    },
+    {
+      "id": "C3",
+      "group": "story",
+      "file": "C3_count-five.png",
+      "name": "C3 · count-five",
+      "expression": "neutral"
+    },
+    {
+      "id": "C4",
+      "group": "story",
+      "file": "C4_unsigned-paper.png",
+      "name": "C4 · unsigned-paper",
+      "expression": "sad"
+    },
+    {
+      "id": "C5",
+      "group": "story",
+      "file": "C5_chain-links.png",
+      "name": "C5 · chain-links",
+      "expression": "neutral"
+    },
+    {
+      "id": "C6",
+      "group": "story",
+      "file": "C6_shrug.png",
+      "name": "C6 · shrug",
+      "expression": "sad"
+    },
+    {
+      "id": "D1",
+      "group": "story",
+      "file": "D1_pull-together.png",
+      "name": "D1 · pull-together",
+      "expression": "happy"
+    },
+    {
+      "id": "D2",
+      "group": "story",
+      "file": "D2_said-read-unknown.png",
+      "name": "D2 · said-read-unknown",
+      "expression": "neutral"
+    },
+    {
+      "id": "D3",
+      "group": "story",
+      "file": "D3_thanks.png",
+      "name": "D3 · thanks",
+      "expression": "happy"
+    },
+    {
+      "id": "D4",
+      "group": "story",
+      "file": "D4_ask-below.png",
+      "name": "D4 · ask-below",
+      "expression": "happy"
+    },
+    {
+      "id": "D5",
+      "group": "story",
+      "file": "D5_not-in-file.png",
+      "name": "D5 · not-in-file",
+      "expression": "sad"
+    },
+    {
+      "id": "D6",
+      "group": "story",
+      "file": "D6_reading-file.png",
+      "name": "D6 · reading-file",
+      "expression": "think"
+    },
+    {
+      "id": "G1",
+      "group": "story",
+      "file": "G1_idle-clasped.png",
+      "name": "G1 · idle-clasped",
+      "expression": "neutral"
+    },
+    {
+      "id": "G2",
+      "group": "story",
+      "file": "G2_index-up.png",
+      "name": "G2 · index-up",
+      "expression": "happy"
+    },
+    {
+      "id": "G3",
+      "group": "story",
+      "file": "G3_point-left.png",
+      "name": "G3 · point-left",
+      "expression": "neutral"
+    },
+    {
+      "id": "G4",
+      "group": "story",
+      "file": "G4_thinking.png",
+      "name": "G4 · thinking",
+      "expression": "think"
+    },
+    {
+      "id": "G5",
+      "group": "story",
+      "file": "G5_explaining.png",
+      "name": "G5 · explaining",
+      "expression": "happy"
+    },
+    {
+      "id": "G6",
+      "group": "story",
+      "file": "G6_walk-right.png",
+      "name": "G6 · walk-right",
+      "expression": "neutral"
+    },
+    {
+      "id": "LS-01",
+      "group": "classic",
+      "file": "pose-01-the-role.png",
+      "name": "LS-01 · the-role",
+      "expression": "happy"
+    },
+    {
+      "id": "LS-02",
+      "group": "classic",
+      "file": "pose-02-why-it-matters.png",
+      "name": "LS-02 · why-it-matters",
+      "expression": "neutral"
+    },
+    {
+      "id": "LS-03",
+      "group": "classic",
+      "file": "pose-03-big-picture.png",
+      "name": "LS-03 · big-picture",
+      "expression": "neutral"
+    },
+    {
+      "id": "LS-04",
+      "group": "classic",
+      "file": "pose-04-the-act.png",
+      "name": "LS-04 · the-act",
+      "expression": "neutral"
+    },
+    {
+      "id": "LS-05",
+      "group": "classic",
+      "file": "pose-05-dates.png",
+      "name": "LS-05 · dates",
+      "expression": "think"
+    },
+    {
+      "id": "LS-06",
+      "group": "classic",
+      "file": "pose-06-priorities.png",
+      "name": "LS-06 · priorities",
+      "expression": "think"
+    },
+    {
+      "id": "LS-07",
+      "group": "classic",
+      "file": "pose-07-alb.png",
+      "name": "LS-07 · alb",
       "expression": "surprised"
     },
     {
+      "id": "LS-08",
+      "group": "classic",
+      "file": "pose-08-complaints.png",
+      "name": "LS-08 · complaints",
+      "expression": "neutral"
+    },
+    {
+      "id": "LS-09",
+      "group": "classic",
+      "file": "pose-09-requirements.png",
+      "name": "LS-09 · requirements",
+      "expression": "think"
+    },
+    {
+      "id": "LS-10",
+      "group": "classic",
+      "file": "pose-10-abs-llsp.png",
+      "name": "LS-10 · abs-llsp",
+      "expression": "sad"
+    },
+    {
+      "id": "LS-11",
+      "group": "classic",
+      "file": "pose-11-deliverables.png",
+      "name": "LS-11 · deliverables",
+      "expression": "happy"
+    },
+    {
+      "id": "LS-12",
+      "group": "classic",
+      "file": "pose-12-waves.png",
+      "name": "LS-12 · waves",
+      "expression": "neutral"
+    },
+    {
+      "id": "LS-13",
+      "group": "classic",
+      "file": "pose-13-zoom-in-2027.png",
+      "name": "LS-13 · zoom-in-2027",
+      "expression": "surprised"
+    },
+    {
+      "id": "LS-14",
+      "group": "classic",
       "file": "pose-14-the-loop.png",
-      "name": "the-loop",
+      "name": "LS-14 · the-loop",
       "expression": "happy"
     },
     {
+      "id": "LS-15",
+      "group": "classic",
       "file": "pose-15-verdict.png",
-      "name": "verdict",
+      "name": "LS-15 · verdict",
       "expression": "happy"
     },
     {
+      "id": "LS-16",
+      "group": "classic",
       "file": "pose-16-idle.png",
-      "name": "idle",
+      "name": "LS-16 · idle",
       "expression": "neutral"
     },
     {
+      "id": "LS-17",
+      "group": "classic",
       "file": "pose-17-talking.png",
-      "name": "talking",
+      "name": "LS-17 · talking",
       "expression": "neutral"
     },
     {
+      "id": "LS-18",
+      "group": "classic",
       "file": "pose-18-listening.png",
-      "name": "listening",
+      "name": "LS-18 · listening",
       "expression": "neutral"
     }
   ],
   "expressions": {
     "happy": [
-      "pose-01-the-role.png",
-      "pose-11-deliverables.png",
-      "pose-14-the-loop.png",
-      "pose-15-verdict.png"
-    ],
-    "neutral": [
-      "pose-02-why-it-matters.png",
-      "pose-03-big-picture.png",
-      "pose-04-the-act.png",
-      "pose-08-complaints.png",
-      "pose-12-waves.png",
-      "pose-16-idle.png",
-      "pose-17-talking.png",
-      "pose-18-listening.png"
+      "A1_welcome-wave.png",
+      "A2_count-three.png",
+      "D1_pull-together.png",
+      "D3_thanks.png",
+      "D4_ask-below.png",
+      "G2_index-up.png",
+      "G5_explaining.png"
     ],
     "think": [
-      "pose-05-dates.png",
-      "pose-06-priorities.png",
-      "pose-09-requirements.png"
+      "A3_backstory.png",
+      "B3_weighing.png",
+      "C1_scorecard.png",
+      "C2_compare-six.png",
+      "D6_reading-file.png",
+      "G4_thinking.png"
+    ],
+    "neutral": [
+      "A4_two-voices.png",
+      "A5_sweep-map.png",
+      "B5_play-recording.png",
+      "C3_count-five.png",
+      "C5_chain-links.png",
+      "D2_said-read-unknown.png",
+      "G1_idle-clasped.png",
+      "G3_point-left.png",
+      "G6_walk-right.png"
     ],
     "surprised": [
-      "pose-07-alb.png",
-      "pose-13-zoom-in-2027.png"
+      "A6_blank-signature.png",
+      "B1_who-wrote-that.png"
     ],
     "sad": [
-      "pose-10-abs-llsp.png"
+      "B2_stamp-press.png",
+      "C4_unsigned-paper.png",
+      "C6_shrug.png",
+      "D5_not-in-file.png"
+    ],
+    "angry": [
+      "B4_warning-palm.png",
+      "B6_send-away.png"
     ]
+  },
+  "beats": {
+    "01-start": {
+      "index": 0,
+      "slug": "01-start",
+      "primary": "A1_welcome-wave.png",
+      "primaryId": "A1",
+      "primaryCue": "Hi, I",
+      "swap": "G3_point-left.png",
+      "swapId": "G3",
+      "swapCue": "where they differ"
+    },
+    "02-sources": {
+      "index": 1,
+      "slug": "02-sources",
+      "primary": "A2_count-three.png",
+      "primaryId": "A2",
+      "primaryCue": "Three sources",
+      "swap": "C1_scorecard.png",
+      "swapId": "C1",
+      "swapCue": "checked every quote"
+    },
+    "03-background": {
+      "index": 2,
+      "slug": "03-background",
+      "primary": "A3_backstory.png",
+      "primaryId": "A3",
+      "primaryCue": "Some background",
+      "swap": "A6_blank-signature.png",
+      "swapId": "A6",
+      "swapCue": "unsigned"
+    },
+    "04-cast": {
+      "index": 3,
+      "slug": "04-cast",
+      "primary": "A4_two-voices.png",
+      "primaryId": "A4",
+      "primaryCue": "Two voices",
+      "swap": "G4_thinking.png",
+      "swapId": "G4",
+      "swapCue": "caveat"
+    },
+    "05-map": {
+      "index": 4,
+      "slug": "05-map",
+      "primary": "A5_sweep-map.png",
+      "primaryId": "A5",
+      "primaryCue": "shape of the six minutes",
+      "swap": "G2_index-up.png",
+      "swapId": "G2",
+      "swapCue": "One question"
+    },
+    "06-signature": {
+      "index": 5,
+      "slug": "06-signature",
+      "primary": "A6_blank-signature.png",
+      "primaryId": "A6",
+      "primaryCue": "has none",
+      "swap": "G4_thinking.png",
+      "swapId": "G4",
+      "swapCue": "test"
+    },
+    "07-author": {
+      "index": 6,
+      "slug": "07-author",
+      "primary": "B1_who-wrote-that.png",
+      "primaryId": "B1",
+      "primaryCue": "Who wrote that",
+      "swap": "G3_point-left.png",
+      "swapId": "G3",
+      "swapCue": "logo is offered"
+    },
+    "08-stamp": {
+      "index": 7,
+      "slug": "08-stamp",
+      "primary": "B2_stamp-press.png",
+      "primaryId": "B2",
+      "primaryCue": "asks for one",
+      "swap": "G5_explaining.png",
+      "swapId": "G5",
+      "swapCue": "eleven"
+    },
+    "09-template": {
+      "index": 8,
+      "slug": "09-template",
+      "primary": "B3_weighing.png",
+      "primaryId": "B3",
+      "primaryCue": "pivotal and slippery",
+      "swap": "G4_thinking.png",
+      "swapId": "G4",
+      "swapCue": "Which paper"
+    },
+    "10-warnings": {
+      "index": 9,
+      "slug": "10-warnings",
+      "primary": "B4_warning-palm.png",
+      "primaryId": "B4",
+      "primaryCue": "complicated",
+      "swap": "G3_point-left.png",
+      "swapId": "G3",
+      "swapCue": "cameras show"
+    },
+    "11-who-wrote-it": {
+      "index": 10,
+      "slug": "11-who-wrote-it",
+      "primary": "B5_play-recording.png",
+      "primaryId": "B5",
+      "primaryCue": "listen to your recording",
+      "swap": "G4_thinking.png",
+      "swapId": "G4",
+      "swapCue": "garbled"
+    },
+    "12-apsec": {
+      "index": 11,
+      "slug": "12-apsec",
+      "primary": "B6_send-away.png",
+      "primaryId": "B6",
+      "primaryCue": "sends him through PDI",
+      "swap": "G2_index-up.png",
+      "swapId": "G2",
+      "swapCue": "it matters"
+    },
+    "13-check": {
+      "index": 12,
+      "slug": "13-check",
+      "primary": "C1_scorecard.png",
+      "primaryId": "C1",
+      "primaryCue": "scorecard",
+      "swap": "G2_index-up.png",
+      "swapId": "G2",
+      "swapCue": "beyond this recording"
+    },
+    "14-files-differ": {
+      "index": 13,
+      "slug": "14-files-differ",
+      "primary": "C2_compare-six.png",
+      "primaryId": "C2",
+      "primaryCue": "six ways",
+      "swap": "G5_explaining.png",
+      "swapId": "G5",
+      "swapCue": "readings don"
+    },
+    "15-register": {
+      "index": 14,
+      "slug": "15-register",
+      "primary": "C3_count-five.png",
+      "primaryId": "C3",
+      "primaryCue": "Five entries",
+      "swap": "G5_explaining.png",
+      "swapId": "G5",
+      "swapCue": "legal theory"
+    },
+    "16-consequences": {
+      "index": 15,
+      "slug": "16-consequences",
+      "primary": "C4_unsigned-paper.png",
+      "primaryId": "C4",
+      "primaryCue": "unsigned, unstamped",
+      "swap": "G1_idle-clasped.png",
+      "swapId": "G1",
+      "swapCue": "drafter still"
+    },
+    "17-chain": {
+      "index": 16,
+      "slug": "17-chain",
+      "primary": "C5_chain-links.png",
+      "primaryId": "C5",
+      "primaryCue": "five angles",
+      "swap": "G6_walk-right.png",
+      "swapId": "G6",
+      "swapCue": "next morning"
+    },
+    "18-gaps": {
+      "index": 17,
+      "slug": "18-gaps",
+      "primary": "C6_shrug.png",
+      "primaryId": "C6",
+      "primaryCue": "missing",
+      "swap": "G4_thinking.png",
+      "swapId": "G4",
+      "swapCue": "reading of the gaps"
+    },
+    "19-takeaways": {
+      "index": 18,
+      "slug": "19-takeaways",
+      "primary": "D1_pull-together.png",
+      "primaryId": "D1",
+      "primaryCue": "pull it together",
+      "swap": "B6_send-away.png",
+      "swapId": "B6",
+      "swapCue": "PDI and APSEC"
+    },
+    "20-three-kinds": {
+      "index": 19,
+      "slug": "20-three-kinds",
+      "primary": "D2_said-read-unknown.png",
+      "primaryId": "D2",
+      "primaryCue": "Said, read, unknown",
+      "swap": "G1_idle-clasped.png",
+      "swapId": "G1",
+      "swapCue": "honest source"
+    },
+    "21-reference": {
+      "index": 20,
+      "slug": "21-reference",
+      "primary": "D3_thanks.png",
+      "primaryId": "D3",
+      "primaryCue": "Thanks for following along",
+      "swap": "D4_ask-below.png",
+      "swapId": "D4",
+      "swapCue": "Ask me anything"
+    }
+  },
+  "qaPoses": {
+    "what": "G5_explaining.png",
+    "background": "A3_backstory.png",
+    "who": "A4_two-voices.png",
+    "speakers": "A4_two-voices.png",
+    "map": "A5_sweep-map.png",
+    "signature": "A6_blank-signature.png",
+    "author": "B1_who-wrote-that.png",
+    "stamp": "B2_stamp-press.png",
+    "template": "B3_weighing.png",
+    "warnings": "B4_warning-palm.png",
+    "wrote": "B5_play-recording.png",
+    "recording": "B5_play-recording.png",
+    "apsec": "B6_send-away.png",
+    "check": "C1_scorecard.png",
+    "differ": "C2_compare-six.png",
+    "register": "C3_count-five.png",
+    "consequences": "C4_unsigned-paper.png",
+    "chain": "C5_chain-links.png",
+    "gaps": "C6_shrug.png",
+    "summary": "D1_pull-together.png",
+    "tape": "D2_said-read-unknown.png",
+    "files": "D6_reading-file.png",
+    "numbering": "D6_reading-file.png",
+    "glossary": "D6_reading-file.png"
+  },
+  "systemPoses": {
+    "ask-prompt": "D4_ask-below.png",
+    "not-found": "D5_not-in-file.png"
   }
 }

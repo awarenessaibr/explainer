@@ -41,7 +41,7 @@ import threading
 import time
 import unicodedata
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
-from urllib.parse import unquote, urlparse
+from urllib.parse import parse_qs, unquote, urlparse
 
 # --------------------------------------------------------------------------- #
 # Settings
@@ -451,7 +451,12 @@ def load_states(char: dict):
         if isinstance(entry, dict) and entry.get("file"):
             actual = on_disk.get(str(entry["file"]).lower())
             if actual:
-                poses.append({"file": actual, "name": str(entry.get("name", actual)), "expression": str(entry.get("expression", "neutral"))})
+                item = {"file": actual, "name": str(entry.get("name", actual)), "expression": str(entry.get("expression", "neutral"))}
+                if entry.get("id"):
+                    item["id"] = str(entry["id"])
+                if entry.get("group"):
+                    item["group"] = str(entry["group"])
+                poses.append(item)
             else:
                 missing_all.append(str(entry["file"]))
     expressions = {}
@@ -461,12 +466,59 @@ def load_states(char: dict):
             missing_all.extend(m)
             if kept:
                 expressions[str(expr)] = kept
+    transition = None
+    if data.get("transition"):
+        actual = on_disk.get(str(data["transition"]).lower())
+        if actual:
+            transition = actual
+        else:
+            missing_all.append(str(data["transition"]))
+    beats = {}
+    if isinstance(data.get("beats"), dict):
+        for key, b in data["beats"].items():
+            if not isinstance(b, dict):
+                continue
+            p_actual = on_disk.get(str(b.get("primary", "")).lower()) if b.get("primary") else None
+            s_actual = on_disk.get(str(b.get("swap", "")).lower()) if b.get("swap") else None
+            if b.get("primary") and not p_actual:
+                missing_all.append(str(b["primary"]))
+            if b.get("swap") and not s_actual:
+                missing_all.append(str(b["swap"]))
+            if p_actual or s_actual:
+                beats[str(key)] = {
+                    "index": int(b["index"]) if isinstance(b.get("index"), (int, float)) else None,
+                    "slug": str(b.get("slug") or key),
+                    "primary": p_actual,
+                    "primaryId": str(b.get("primaryId") or ""),
+                    "primaryCue": str(b.get("primaryCue") or ""),
+                    "swap": s_actual,
+                    "swapId": str(b.get("swapId") or ""),
+                    "swapCue": str(b.get("swapCue") or ""),
+                }
+    qa_poses = {}
+    if isinstance(data.get("qaPoses"), dict):
+        for qk, qf in data["qaPoses"].items():
+            actual = on_disk.get(str(qf).lower())
+            if actual:
+                qa_poses[str(qk)] = actual
+            else:
+                missing_all.append(str(qf))
+    system_poses = {}
+    if isinstance(data.get("systemPoses"), dict):
+        for sk, sf in data["systemPoses"].items():
+            actual = on_disk.get(str(sf).lower())
+            if actual:
+                system_poses[str(sk)] = actual
+            else:
+                missing_all.append(str(sf))
     if not idle and poses:
         idle = [poses[0]["file"]]
     if not idle and not talk and not poses:
         return None, "states.json does not reference any existing PNG files in poses/"
 
     used = set(idle) | set(idle_alt) | set(talk) | {p["file"] for p in poses}
+    if transition:
+        used.add(transition)
     aspect = data.get("aspect")
     if not isinstance(aspect, (int, float)) or aspect <= 0:
         first_png = os.path.join(poses_dir, idle[0] if idle else next(iter(used)))
@@ -474,15 +526,20 @@ def load_states(char: dict):
         aspect = (sz[0] / sz[1]) if sz and sz[1] else None
 
     clean = {
-        "version": 1,
+        "version": int(data.get("version") or 1),
         "mode": "poses",
         "aspect": aspect,
+        "defaultAnimation": str(data.get("defaultAnimation") or ("story" if beats else "auto")),
         "idle": idle,
         "idleAlt": idle_alt,
         "talk": talk or idle,
         "talkMs": int(data.get("talkMs")) if isinstance(data.get("talkMs"), (int, float)) and data.get("talkMs") >= 80 else 220,
+        "transition": transition,
         "poses": poses,
         "expressions": expressions,
+        "beats": beats,
+        "qaPoses": qa_poses,
+        "systemPoses": system_poses,
     }
     info = {
         "status": "ready",
@@ -985,6 +1042,75 @@ class NotesStore:
 
 
 NOTES = NotesStore(NOTES_PATH)
+POSES_PATH = os.path.join(os.path.dirname(CONFIG_PATH), "explainer_poses.json")
+
+
+class PosePrefsStore:
+    """explainer_poses.json: {version, pages:{<page_path>:{<character_id>:{<beat_index>:<pose_file>}}}}"""
+
+    def __init__(self, path: str):
+        self.path = path
+        self.lock = threading.RLock()
+        self.data = {"version": 1, "pages": {}}
+        self._load()
+
+    def _load(self):
+        if not os.path.exists(self.path):
+            return
+        try:
+            with open(self.path, "r", encoding="utf-8") as f:
+                data = json.load(f)
+            if not isinstance(data, dict) or not isinstance(data.get("pages", {}), dict):
+                raise ValueError("unexpected structure")
+            self.data["pages"] = data["pages"]
+        except (OSError, ValueError):
+            pass
+
+    def _save(self):
+        folder = os.path.dirname(self.path)
+        os.makedirs(folder, exist_ok=True)
+        fd, tmp = tempfile.mkstemp(prefix=".explainer_poses.", suffix=".tmp", dir=folder)
+        try:
+            with os.fdopen(fd, "w", encoding="utf-8") as f:
+                json.dump(self.data, f, indent=2, ensure_ascii=False)
+                f.write("\n")
+                f.flush()
+                os.fsync(f.fileno())
+            if os.path.exists(self.path):
+                shutil.copy2(self.path, self.path + ".bak")
+            os.replace(tmp, self.path)
+        except BaseException:
+            try:
+                os.unlink(tmp)
+            except OSError:
+                pass
+            raise
+
+    def get_poses(self, page_key: str, character_id: str) -> dict:
+        with self.lock:
+            return copy.deepcopy(self.data["pages"].get(page_key, {}).get(character_id, {}))
+
+    def set_pose(self, page_key: str, character_id: str, beat_index: int, pose: str | None):
+        if not page_key or not character_id:
+            raise ConfigError("Missing page or character identifier")
+        key = str(int(beat_index))
+        clean_pose = str(pose or "").strip()
+        with self.lock:
+            pentry = self.data["pages"].setdefault(page_key, {})
+            centry = pentry.setdefault(character_id, {})
+            if clean_pose:
+                centry[key] = clean_pose
+            else:
+                centry.pop(key, None)
+            if not centry:
+                pentry.pop(character_id, None)
+            if not pentry:
+                self.data["pages"].pop(page_key, None)
+            self._save()
+            return copy.deepcopy(self.data["pages"].get(page_key, {}).get(character_id, {}))
+
+
+POSE_PREFS = PosePrefsStore(POSES_PATH)
 
 
 def effective(page: dict, cfg: dict, cat: Catalog) -> dict:
@@ -1015,9 +1141,393 @@ def js_safe_name(name: str) -> str:
     return re.sub(r"[\\'\"<>&`$\n\r]", "", name).strip() or "Guide"
 
 
+VIOLATIONS_DIR = os.path.join(ROOT, "la8159-violations")
+
+
+def resolve_violations_index() -> str | None:
+    full = os.path.realpath(os.path.join(VIOLATIONS_DIR, "index.json"))
+    if within(os.path.realpath(VIOLATIONS_DIR), full) and os.path.isfile(full):
+        return full
+    return None
+
+
+def resolve_violation_detail(vid: str) -> str | None:
+    clean = str(vid or "").strip().upper()
+    if not re.fullmatch(r"(BR|CL|INT)-\d{3}", clean):
+        return None
+    en_dir = os.path.realpath(os.path.join(VIOLATIONS_DIR, "_json", "EN"))
+    full = os.path.realpath(os.path.join(en_dir, f"{clean}.json"))
+    if within(en_dir, full) and os.path.isfile(full):
+        return full
+    return None
+
+
+def resolve_violation_script() -> str | None:
+    full = os.path.realpath(os.path.join(VIOLATIONS_DIR, "script.csv"))
+    if within(os.path.realpath(VIOLATIONS_DIR), full) and os.path.isfile(full):
+        return full
+    return None
+
+
+def resolve_violation_audio(filename: str) -> str | None:
+    match = re.fullmatch(r"((?:BR|CL|INT)-\d{3})\.(mp3|wav)", str(filename or "").strip(), flags=re.I)
+    if not match:
+        return None
+    canonical = match.group(1).upper() + "." + match.group(2).lower()
+    audio_root = os.path.realpath(os.path.join(VIOLATIONS_DIR, "audio"))
+    for sub in ("violations", ""):
+        cand = os.path.realpath(os.path.join(audio_root, sub, canonical)) if sub else os.path.realpath(os.path.join(audio_root, canonical))
+        if within(audio_root, cand) and os.path.isfile(cand):
+            return cand
+    return None
+
+
+TRANSCRIPT_LIBRARY = {
+    "latam-2": {
+        "label": "LATAM STG-2 · Delivered letter",
+        "file": "what/z-LA8159-events-scene-segments/The_Latam_2_ The delivered letter.html",
+    },
+    "latam-3": {
+        "label": "LATAM STG-3 · Unsigned letter",
+        "file": "what/z-LA8159-events-scene-segments/The_Latam_3_ The unsigned letter.html",
+    },
+    "latam-4": {
+        "label": "LATAM STG-4 · Contingency certificate",
+        "file": "what/z-LA8159-events-scene-segments/The_Latam_4_ The contingency certificate.html",
+    },
+    "stg-29": {
+        "label": "STG-29 · Generic letter",
+        "file": "what/z-LA8159-events-scene-segments/The_STG_29_ The generic letter.html",
+    },
+}
 TRANSCRIPT_MAP = {
     "what/z-LA8159-explainer/The_Latam_4_Explainer.html": "what/z-LA8159-events-scene-segments/The_Latam_4_ The contingency certificate.html",
 }
+TRANSCRIPT_AUDIO_MAP = {
+    "what/z-LA8159-explainer/The_Latam_4_Explainer.html": "what/z-LA8159-events-scene-segments/audio/The_Latam_4",
+}
+
+
+def resolve_transcript_by_id(tid: str) -> str | None:
+    entry = TRANSCRIPT_LIBRARY.get(str(tid or "").strip().lower())
+    if not entry:
+        return None
+    full = os.path.realpath(os.path.join(ROOT, entry["file"]))
+    if within(os.path.realpath(WHAT_DIR), full) and os.path.isfile(full):
+        return full
+    return None
+
+
+# --------------------------------------------------------------------------- #
+# Law library (law/ markdown corpus  <->  law/_mapping/law_registry.json)
+# --------------------------------------------------------------------------- #
+def _find_law_dir() -> str:
+    for cand in (os.path.join(ROOT, "law"), os.path.join(ROOT, "data", "law")):
+        if os.path.isdir(cand):
+            return os.path.realpath(cand)
+    return os.path.realpath(os.path.join(ROOT, "law"))
+
+
+LAW_DIR = _find_law_dir()
+LAW_REGISTRY_PATH = os.path.join(LAW_DIR, "_mapping", "law_registry.json")
+
+
+def _fold(text: str) -> str:
+    """lower-case, accent-free copy used for all fuzzy matching."""
+    norm = unicodedata.normalize("NFKD", str(text or ""))
+    return "".join(c for c in norm if not unicodedata.combining(c)).lower()
+
+
+def _law_slug(rel: str) -> str:
+    base = re.sub(r"\.md$", "", rel.replace("\\", "/"), flags=re.I)
+    return re.sub(r"[^a-z0-9]+", "-", base.lower()).strip("-")
+
+
+def build_law_library() -> dict:
+    """id -> {label, file, jurisdiction, language, reference_only, stem}.
+
+    The id is the slug of the path under law/ (e.g. CL/CHIPENCOD_CP.md ->
+    "cl-chipencod-cp"). Titles/languages come from law_registry.json when present.
+    """
+    registry = {}
+    try:
+        with open(LAW_REGISTRY_PATH, "r", encoding="utf-8") as fh:
+            for f in (json.load(fh).get("files") or []):
+                if f.get("file"):
+                    registry[f["file"]] = f
+    except (OSError, ValueError):
+        pass
+    lib = {}
+    if not os.path.isdir(LAW_DIR):
+        return lib
+    for dirpath, dirnames, filenames in os.walk(LAW_DIR):
+        dirnames[:] = sorted(d for d in dirnames if d not in ("_mapping", "pdf") and not d.startswith("."))
+        for fn in sorted(filenames):
+            if not fn.lower().endswith(".md") or fn.lower() == "law.md":
+                continue
+            rel = os.path.relpath(os.path.join(dirpath, fn), LAW_DIR).replace(os.sep, "/")
+            meta = registry.get(rel, {})
+            stem = fn[:-3]
+            lib[_law_slug(rel)] = {
+                "label": meta.get("title") or stem,
+                "file": rel,
+                "jurisdiction": rel.split("/")[0],
+                "language": meta.get("language"),
+                "reference_only": bool(meta.get("reference_only")),
+                "stem": stem,
+            }
+    return lib
+
+
+LAW_LIBRARY = build_law_library()
+
+
+def resolve_law_by_id(lid: str) -> str | None:
+    entry = LAW_LIBRARY.get(str(lid or "").strip().lower())
+    if not entry:
+        return None
+    base = os.path.realpath(LAW_DIR)
+    full = os.path.realpath(os.path.join(base, entry["file"]))
+    if within(base, full) and os.path.isfile(full):
+        return full
+    return None
+
+
+_ART_SUFFIXES = "bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies"
+_LAW_PARSE_CACHE: dict = {}
+_LAW_META_RE = re.compile(r"^\s*[-|]\s*\*\*(.+?)\*\*:?\s*\|?\s*(.*?)\s*\|?\s*$")
+_LAW_FIELD_RE = re.compile(r"^\*\*(Theme|ELI ID|Hierarchy|Tags):\*\*\s*(.*?)\s*$")
+
+
+def _art_key(num: str, suffix: str | None = None, sub: str | None = None) -> str:
+    key = str(num)
+    if suffix:
+        key += "_" + suffix.lower()
+    if sub:
+        key += "." + str(sub)
+    return key
+
+
+def _key_from_label(label: str) -> str | None:
+    """'Art. 269 ter' / 'Art. 494 N 16' / 'Artigo 5' -> '269_ter' / '494.16' / '5'."""
+    m = re.search(
+        r"\d+(?:[\s_\-]*(?:" + _ART_SUFFIXES + r"))?(?:[\s,]*n(?:o|\u00b0|\u00ba)?\.?\s*\d+)?",
+        _fold(label),
+    )
+    if not m:
+        return None
+    seg = m.group(0)
+    num = re.match(r"\d+", seg).group(0)
+    suf = re.search(_ART_SUFFIXES, seg)
+    sub = re.search(r"n(?:o|\u00b0|\u00ba)?\.?\s*(\d+)\s*$", seg)
+    return _art_key(num, suf.group(0) if suf else None, sub.group(1) if sub else None)
+
+
+def parse_law_file(path: str) -> dict:
+    mtime = os.path.getmtime(path)
+    hit = _LAW_PARSE_CACHE.get(path)
+    if hit and hit[0] == mtime:
+        return hit[1]
+    text = read_text(path)
+    head, sep, body = text.partition("\n## Articles")
+    if not sep:
+        head, body = text, ""
+    title = ""
+    meta: dict = {}
+    for line in head.splitlines():
+        if not title and line.startswith("# "):
+            title = line[2:].strip()
+            continue
+        m = _LAW_META_RE.match(line)
+        if m:
+            meta[m.group(1).strip().rstrip(":")] = m.group(2).strip()
+    articles = []
+    blocks = re.split(r"(?m)^###\s+", body)
+    for block in blocks[1:]:
+        lines = block.splitlines()
+        heading = lines[0].strip() if lines else ""
+        fields: dict = {}
+        content = []
+        for ln in lines[1:]:
+            fm = _LAW_FIELD_RE.match(ln.strip())
+            if fm:
+                fields[fm.group(1)] = fm.group(2).strip().strip("`")
+            else:
+                content.append(ln.rstrip())
+        while content and not content[0].strip():
+            content.pop(0)
+        while content and (not content[-1].strip() or content[-1].strip() == "---"):
+            content.pop()
+        eli = fields.get("ELI ID", "")
+        em = re.search(r"\.Art\.(.+)$", eli)
+        key = None
+        if em:
+            raw = em.group(1)
+            key = raw if re.fullmatch(r"\d+(?:_[a-z]+)?(?:\.\d+)?", raw) else (_key_from_label(raw) or _fold(raw))
+        if not key:
+            key = _key_from_label(heading.split(" \u2014 ")[0]) or _law_slug(heading)
+        parts = heading.split(" \u2014 ", 1)
+        num_m = re.match(r"\d+", key)
+        articles.append({
+            "key": key,
+            "num": num_m.group(0) if num_m else key,
+            "anchor": "article-" + re.sub(r"[^a-z0-9_.\-]", "-", key.lower()),
+            "heading": parts[0].strip(),
+            "title": (parts[1] if len(parts) > 1 else parts[0]).strip(),
+            "eli": eli,
+            "theme": fields.get("Theme", ""),
+            "hierarchy": fields.get("Hierarchy", ""),
+            "tags": fields.get("Tags", ""),
+            "text": "\n".join(content).strip(),
+        })
+    framework = ""
+    for a in articles:
+        parts = a["eli"].split(".")
+        if len(parts) > 1:
+            framework = parts[1]
+            break
+    out = {"title": title, "meta": meta, "framework": framework, "articles": articles,
+           "raw": text[:400000] if not articles else ""}
+    _LAW_PARSE_CACHE[path] = (mtime, out)
+    return out
+
+
+def law_summary(lid: str, parsed: dict | None = None) -> dict | None:
+    entry = LAW_LIBRARY.get(lid)
+    full = resolve_law_by_id(lid)
+    if not entry or not full:
+        return None
+    parsed = parsed or parse_law_file(full)
+    return {
+        "id": lid,
+        "title": parsed["title"] or entry["label"],
+        "label": entry["label"],
+        "file": entry["file"],
+        "jurisdiction": entry["jurisdiction"],
+        "language": entry["language"],
+        "framework": parsed["framework"],
+        "reference_only": entry["reference_only"],
+        "article_count": len(parsed["articles"]),
+        "url": f"/api/laws/{lid}",
+    }
+
+
+_LAW_STOP = {"de", "del", "la", "las", "los", "el", "da", "do", "of", "the", "and", "republica", "republic",
+             "art", "arts", "artigo", "articulo", "article", "law", "ley", "lei", "no", "n"}
+_LAW_JUR_HINTS = (("CL", ("chile", "chileno", "chilena")), ("BR", ("brasil", "brazil", "brasileiro", "brasileira")))
+_ELI_RE = re.compile(r"\b([A-Z]{2,5}\.[A-Z0-9]+(?:\.[A-Za-z0-9_]+)*\.Art\.[A-Za-z0-9_.]+)")
+
+
+def parse_cite(cite: str) -> dict:
+    """Split a free-text citation into law-name words, article key and title."""
+    raw = str(cite or "")
+    f = _fold(raw)
+    m = re.search(
+        r"\b(?:arts?|artigos?|articulos?|articles?)\b\.?\s*(\d+)"
+        r"(?:[\s_\-]*(" + _ART_SUFFIXES + r"))?"
+        r"(?:[\s,]*n(?:o|\u00b0|\u00ba)?\.?\s*(\d+))?",
+        f,
+    )
+    out = {"article": None, "num": None, "has_detail": False, "name": f, "title": ""}
+    if m:
+        out["num"] = m.group(1)
+        out["article"] = _art_key(m.group(1), m.group(2), m.group(3))
+        out["has_detail"] = bool(m.group(2) or m.group(3))
+        out["name"] = f[:m.start()]
+        dm = re.match(r"^[\s,.;:]*[\u2014\u2013-]\s*(.+)$", f[m.end():])
+        out["title"] = dm.group(1).strip() if dm else ""
+    return out
+
+
+def _law_tokens(text: str) -> list:
+    return [w for w in re.findall(r"[a-z0-9]{3,}", _fold(text)) if w not in _LAW_STOP]
+
+
+def resolve_law_cite(cite: str = "", eli: str = "", lang: str = "", strict: bool = False) -> dict | None:
+    """Resolve a citation ('Codigo Penal de Chile, Art. 211 \u2014 Calumnia') or an ELI id
+    to the best (law id, article key) plus ranked alternates.
+
+    strict=True only accepts hits where the law name / code / jurisdiction in the citation
+    (or an exact ELI id) backs the match, so a bare "Art. 5" never guesses a law."""
+    want_lang = (lang or "en").lower()
+    parsed_cite = parse_cite(cite)
+    eli_text = str(eli or "").strip() or ((_ELI_RE.search(str(cite or "")) or [None, ""])[1])
+    eli_fold = _fold(eli_text)
+    jur_hint = next((j for j, words in _LAW_JUR_HINTS if any(w in parsed_cite["name"] for w in words)), None)
+    name_tokens = _law_tokens(parsed_cite["name"])
+    title_tokens = [t for t in _law_tokens(parsed_cite["title"]) if len(t) >= 4]
+    scored = []
+    for order, lid in enumerate(LAW_LIBRARY):
+        full = resolve_law_by_id(lid)
+        if not full:
+            continue
+        info = parse_law_file(full)
+        if not info["articles"]:
+            continue
+        entry = LAW_LIBRARY[lid]
+        bag = _law_tokens(" ".join([entry["label"], info["title"], entry["stem"], info["framework"]]))
+        stem_fold = _fold(entry["stem"])
+        fw_fold = _fold(info["framework"])
+        law_score = 0
+        law_pos = 0
+        for t in name_tokens:
+            if any(w.startswith(t[:5]) or t.startswith(w[:5]) for w in bag):
+                law_score += 8
+                law_pos += 8
+        if jur_hint:
+            law_score += 15 if entry["jurisdiction"] == jur_hint else -15
+            if entry["jurisdiction"] == jur_hint:
+                law_pos += 15
+        name_flat = re.sub(r"[^a-z0-9]", "", parsed_cite["name"])
+        for code in (stem_fold, fw_fold):
+            if code and len(code) >= 4 and re.sub(r"[^a-z0-9]", "", code) in name_flat:
+                law_score += 30
+                law_pos += 30
+        lang_bonus = 1 if (entry["language"] or "").lower() == want_lang else 0
+        for art in info["articles"]:
+            score = None
+            if eli_fold and _fold(art["eli"]) == eli_fold:
+                score = 1000
+            elif parsed_cite["article"] and art["key"] == parsed_cite["article"]:
+                score = 100
+            elif parsed_cite["article"] and parsed_cite["has_detail"] and art["num"] == parsed_cite["num"]:
+                score = 40
+            if score is None:
+                continue
+            if score < 1000:
+                bag_t = _fold(art["title"] + " " + art["theme"].replace("_", " "))
+                score += law_score + min(30, 10 * sum(1 for t in title_tokens if t in bag_t))
+            scored.append((score + lang_bonus, -order, lid, art, score >= 1000 or law_pos > 0))
+    if strict:
+        scored = [x for x in scored if x[4]]
+    if not scored:
+        return None
+    scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    best = scored[0]
+
+    def row(item):
+        sc, _o, lid, art, _m = item
+        return {"law_id": lid, "article_key": art["key"], "label": LAW_LIBRARY[lid]["label"],
+                "heading": art["heading"], "article_title": art["title"], "eli": art["eli"], "score": sc,
+                "url": f"/api/laws/{lid}/article/{art['key']}"}
+
+    out = row(best)
+    seen_eli = {best[3]["eli"]}
+    seen_pair = {(best[2], best[3]["key"])}
+    cands = []
+    for item in scored[1:]:
+        pair = (item[2], item[3]["key"])
+        if pair in seen_pair or (item[3]["eli"] and item[3]["eli"] in seen_eli):
+            continue
+        seen_pair.add(pair)
+        if item[3]["eli"]:
+            seen_eli.add(item[3]["eli"])
+        cands.append(row(item))
+        if len(cands) >= 5:
+            break
+    out["candidates"] = cands
+    return out
+
 
 
 def resolve_transcript_path(page_path: str) -> str | None:
@@ -1026,6 +1536,30 @@ def resolve_transcript_path(page_path: str) -> str | None:
         return None
     full = os.path.realpath(os.path.join(ROOT, rel))
     if within(os.path.realpath(WHAT_DIR), full) and os.path.isfile(full):
+        return full
+    return None
+
+
+def resolve_transcript_script(page_path: str) -> str | None:
+    rel = TRANSCRIPT_AUDIO_MAP.get(page_path)
+    if not rel:
+        return None
+    full = os.path.realpath(os.path.join(ROOT, rel, "script.csv"))
+    if within(os.path.realpath(WHAT_DIR), full) and os.path.isfile(full):
+        return full
+    return None
+
+
+def resolve_transcript_section_audio(page_path: str, filename: str) -> str | None:
+    rel = TRANSCRIPT_AUDIO_MAP.get(page_path)
+    if not rel:
+        return None
+    match = re.fullmatch(r"([a-z0-9]+(?:-[a-z0-9]+)*)\.(mp3|wav)", str(filename or "").strip(), flags=re.I)
+    if not match:
+        return None
+    base_dir = os.path.realpath(os.path.join(ROOT, rel, "sections"))
+    full = os.path.realpath(os.path.join(base_dir, match.group(1).lower() + "." + match.group(2).lower()))
+    if within(base_dir, full) and os.path.isfile(full):
         return full
     return None
 
@@ -1062,6 +1596,11 @@ def render_page(page: dict, char: dict | None, eff: dict, embed: bool = False) -
         meta["states"] = char["states"]
     if resolve_transcript_path(page["path"]):
         meta["transcript"] = f"/play/{page['id']}/transcript.html"
+        if resolve_transcript_script(page["path"]):
+            meta["transcriptAudio"] = f"/play/{page['id']}/transcript-audio"
+            meta["transcriptScript"] = f"/play/{page['id']}/transcript-script.csv"
+    if resolve_violations_index():
+        meta["violations"] = "/api/violations"
     boot = "<script>window.EXPLAINER_CONFIG=" + json.dumps(meta).replace("<", "\\u003c") + ";</script>" + style
     head = re.search(r"<head[^>]*>", src, re.I)
     if head:
@@ -1478,6 +2017,79 @@ class Handler(BaseHTTPRequestHandler):
                 page = next((p for p in cat.pages if p["path"] == pid or p["id"] == pid), None) if pid else None
                 page_key = page["path"] if page else (pid or None)
                 return self._send(200, {"notes": NOTES.list_notes(page_key)})
+            if path == "/api/poses":
+                pid = unquote(query.get("page", "")).strip()
+                cid = unquote(query.get("character", "")).strip()
+                cat = get_catalog()
+                page = next((p for p in cat.pages if p["path"] == pid or p["id"] == pid), None) if pid else None
+                page_key = page["path"] if page else pid
+                return self._send(200, {"poses": POSE_PREFS.get_poses(page_key, cid)})
+            if path == "/api/transcripts":
+                out = {}
+                for tid, info in TRANSCRIPT_LIBRARY.items():
+                    if resolve_transcript_by_id(tid):
+                        out[tid] = {"label": info["label"], "url": f"/api/transcripts/{tid}"}
+                return self._send(200, {"transcripts": out})
+            if path.startswith("/api/transcripts/"):
+                tid = path[len("/api/transcripts/"):].strip()
+                tpath = resolve_transcript_by_id(tid)
+                if not tpath:
+                    return self._error(404, "Transcript not found")
+                return self._file(tpath)
+            if path == "/api/laws":
+                laws = [x for x in (law_summary(lid) for lid in LAW_LIBRARY) if x]
+                return self._send(200, {"laws": laws})
+            if path == "/api/laws/resolve":
+                qs = parse_qs(u.query, keep_blank_values=True)
+                cite = (qs.get("cite") or [""])[0]
+                eli = (qs.get("eli") or [""])[0]
+                if not (cite.strip() or eli.strip()):
+                    return self._error(400, "Missing cite or eli")
+                hit = resolve_law_cite(cite, eli, (qs.get("lang") or [""])[0],
+                                       (qs.get("strict") or [""])[0].lower() in ("1", "true", "yes"))
+                if not hit:
+                    return self._error(404, "Citation not found in law library")
+                return self._send(200, hit)
+            if path.startswith("/api/laws/"):
+                parts = [x for x in path[len("/api/laws/"):].split("/") if x != ""]
+                lpath = resolve_law_by_id(parts[0]) if parts else None
+                if not lpath:
+                    return self._error(404, "Law not found")
+                lid = parts[0].strip().lower()
+                info = parse_law_file(lpath)
+                if len(parts) == 1:
+                    payload = law_summary(lid, info)
+                    payload.update({"meta": info["meta"], "articles": info["articles"], "raw": info["raw"]})
+                    return self._send(200, payload)
+                if len(parts) == 3 and parts[1] == "article":
+                    want = _key_from_label("Art. " + parts[2]) or parts[2].strip().lower()
+                    art = next((a for a in info["articles"] if a["key"] == want or a["key"] == parts[2]), None)
+                    if not art:
+                        return self._error(404, "Article not found")
+                    return self._send(200, {"law": law_summary(lid, info), "article": art})
+                return self._error(404, "Not found")
+            if path == "/api/violations":
+                vpath = resolve_violations_index()
+                if not vpath:
+                    return self._error(404, "Violations index not found")
+                return self._file(vpath)
+            if path == "/api/violations/script.csv":
+                spath = resolve_violation_script()
+                if not spath:
+                    return self._error(404, "Violations script.csv not found")
+                return self._file(spath)
+            if path.startswith("/api/violations/audio/"):
+                afname = path[len("/api/violations/audio/"):].strip()
+                apath = resolve_violation_audio(afname)
+                if not apath:
+                    return self._error(404, "Violation audio not found")
+                return self._file(apath)
+            if path.startswith("/api/violations/"):
+                vid = path[len("/api/violations/"):].strip()
+                dpath = resolve_violation_detail(vid)
+                if not dpath:
+                    return self._error(404, "Violation not found")
+                return self._file(dpath)
             if path == "/api/health":
                 return self._send(200, {"ok": True, "root": ROOT})
             if path.startswith("/api/rig/"):
@@ -1571,6 +2183,17 @@ class Handler(BaseHTTPRequestHandler):
                 page_key = page["path"] if page else (pid or None)
                 NOTES.delete_note(body.get("id"), page_key)
                 return self._send(200, {"ok": True, "notes": NOTES.list_notes(page_key)})
+            elif path == "/api/poses":
+                pid = str(body.get("page") or "").strip()
+                cid = str(body.get("character") or "").strip()
+                page = next((p for p in cat.pages if p["path"] == pid or p["id"] == pid), None) if pid else None
+                page_key = page["path"] if page else pid
+                try:
+                    beat_index = int(body.get("beatIndex"))
+                except (TypeError, ValueError):
+                    raise ConfigError("Invalid beatIndex")
+                poses = POSE_PREFS.set_pose(page_key, cid, beat_index, body.get("pose"))
+                return self._send(200, {"ok": True, "poses": poses})
             else:
                 return self._error(404, "Not found")
         except ConfigError as e:
@@ -1667,6 +2290,17 @@ class Handler(BaseHTTPRequestHandler):
             if tpath:
                 return self._file(tpath)
             return self._error(404, "No transcript configured for this explainer")
+        if tail == "transcript-script.csv":
+            spath = resolve_transcript_script(page["path"])
+            if spath:
+                return self._file(spath)
+            return self._error(404, "No transcript script configured for this explainer")
+        if tail.startswith("transcript-audio/sections/"):
+            fname = tail[len("transcript-audio/sections/"):].strip()
+            apath = resolve_transcript_section_audio(page["path"], fname)
+            if apath:
+                return self._file(apath)
+            return self._error(404, "Transcript section audio not found")
         if not char:
             return self._error(404, "No character configured")
         if tail == "reference.png":

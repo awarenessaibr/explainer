@@ -1,0 +1,48 @@
+﻿file,type,pose_id,pose_name,cue_phrase,swap_pose_id,swap_pose_name,swap_cue_phrase
+beats/01-start.mp3,beat,A1,Welcome wave,"Hi, I’m Beards.",G3,Point left,I’ll show you where they differ
+beats/02-sources.mp3,beat,A2,Count to three,Three sources.,C1,Scorecard,I checked every quote against the transcript
+beats/03-background.mp3,beat,A3,Backstory thumb-back,Some background.,A6,Blank signature line,spotting it’s unsigned
+beats/04-cast.mp3,beat,A4,Two voices,"Two voices, mostly.",G4,"Thinking, stroking beard",keep that caveat in mind
+beats/05-map.mp3,beat,A5,Sweep the map,Here’s the shape of the six minutes.,G2,Index finger up,One question runs through it all
+beats/06-signature.mp3,beat,A6,Blank signature line,the letter has none,G4,"Thinking, stroking beard",this recording doesn’t test
+beats/07-author.mp3,beat,B1,Who wrote that?,Who wrote that?,G3,Point left,A logo is offered where a name was asked for
+beats/08-stamp.mp3,beat,B2,Stamp press,He asks for one.,G5,"Explaining, open hands",losing time since eleven that morning
+beats/09-template.mp3,beat,B3,Weighing the template,pivotal and slippery bit,G4,"Thinking, stroking beard",Which paper is this?
+beats/10-warnings.mp3,beat,B4,Warning palm,this will get complicated,G3,Point left,cameras show it
+beats/11-who-wrote-it.mp3,beat,B5,Play the recording,listen to your recording,G4,"Thinking, stroking beard",Her reply is garbled
+beats/12-apsec.mp3,beat,B6,Send him away (point right),sends him through PDI,G2,Index finger up,it matters
+beats/13-check.mp3,beat,C1,Scorecard,Here’s the scorecard.,G2,Index finger up,goes beyond this recording
+beats/14-files-differ.mp3,beat,C2,Compare six ways,differ in six ways,G5,"Explaining, open hands",the readings don’t
+beats/15-register.mp3,beat,C3,Count five,Five entries,G5,"Explaining, open hands",That’s the files’ legal theory
+beats/16-consequences.mp3,beat,C4,Unsigned paper,"He leaves with an unsigned, unstamped paper",G1,"Idle, hands clasped",the drafter still isn’t
+beats/17-chain.mp3,beat,C5,Chain links,questioned from five angles,G6,Walk right,The next morning
+beats/18-gaps.mp3,beat,C6,Open-hand shrug,What’s missing.,G4,"Thinking, stroking beard",my reading of the gaps
+beats/19-takeaways.mp3,beat,D1,Pull it together,Let’s pull it together.,B6,Send him away (point right),She sent him to PDI and APSEC
+beats/20-three-kinds.mp3,beat,D2,Said / read / unknown,"Said, read, unknown.",G1,"Idle, hands clasped","a solid, honest source"
+beats/21-reference.mp3,beat,D3,Thanks,Thanks for following along.,D4,Ask below,"Ask me anything, or jump to any beat"
+qa/what.mp3,qa,G5,"Explaining, open hands",(topic match),,,
+qa/files.mp3,qa,D6,Reading the file,(topic match),,,
+qa/numbering.mp3,qa,D6,Reading the file,(topic match),,,
+qa/background.mp3,qa,A3,Backstory thumb-back,(topic match),,,
+qa/who.mp3,qa,A4,Two voices,(topic match),,,
+qa/speakers.mp3,qa,A4,Two voices,(topic match),,,
+qa/map.mp3,qa,A5,Sweep the map,(topic match),,,
+qa/signature.mp3,qa,A6,Blank signature line,(topic match),,,
+qa/author.mp3,qa,B1,Who wrote that?,(topic match),,,
+qa/stamp.mp3,qa,B2,Stamp press,(topic match),,,
+qa/template.mp3,qa,B3,Weighing the template,(topic match),,,
+qa/warnings.mp3,qa,B4,Warning palm,(topic match),,,
+qa/wrote.mp3,qa,B5,Play the recording,(topic match),,,
+qa/recording.mp3,qa,B5,Play the recording,(topic match),,,
+qa/apsec.mp3,qa,B6,Send him away (point right),(topic match),,,
+qa/check.mp3,qa,C1,Scorecard,(topic match),,,
+qa/differ.mp3,qa,C2,Compare six ways,(topic match),,,
+qa/register.mp3,qa,C3,Count five,(topic match),,,
+qa/consequences.mp3,qa,C4,Unsigned paper,(topic match),,,
+qa/chain.mp3,qa,C5,Chain links,(topic match),,,
+qa/gaps.mp3,qa,C6,Open-hand shrug,(topic match),,,
+qa/summary.mp3,qa,D1,Pull it together,(topic match),,,
+qa/tape.mp3,qa,D2,Said / read / unknown,(topic match),,,
+qa/glossary.mp3,qa,D6,Reading the file,(topic match),,,
+system/ask-prompt.mp3,system,D4,Ask below,Pick one below,,,
+system/not-found.mp3,system,D5,Not in the file,I don’t have that in the file,,,

@@ -64,6 +64,10 @@ character/<id>/
 | `aspect` | Optional | Width / height ratio for `#av`. Auto-computed from the first PNG if omitted. |
 | `poses` | Optional | Ordered list of `{file, name, expression}` entries. |
 | `expressions` | Optional | Maps explainer beat expressions (`neutral`, `happy`, `think`, `surprised`, `sad`, `angry`) to pose filenames. |
+| `transition` | Optional | Pose filename shown during `.walk` transitions between beats (e.g., `G6_walk-right.png`, mirrored automatically when walking left). |
+| `beats` | Optional | Map of beat slug (e.g., `"01-start"`) to `{index, slug, primary, primaryCue, swap, swapCue}` for narration-cued mid-beat pose swaps (`Full story animation`). |
+| `qaPoses` | Optional | Map of Q&A `id` to pose filename shown when answering that specific question. |
+| `systemPoses` | Optional | Map of system lines (`"ask-prompt"`, `"not-found"`) to pose filenames. |
 
 ---
 

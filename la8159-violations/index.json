@@ -1,0 +1,2326 @@
+{
+  "meta": {
+    "generated_at": "2026-12-19T05:14:05.566-03:00",
+    "total_violations": 80,
+    "jurisdictions": {
+      "BR": 20,
+      "CL": 41,
+      "INT": 19
+    },
+    "severity_distribution": {
+      "CRITICAL": 44,
+      "HIGH": 35,
+      "MEDIUM": 1
+    },
+    "framework_distribution": {
+      "CDC": 15,
+      "ANAC": 6,
+      "CC": 6,
+      "CBA": 5,
+      "CF88": 5,
+      "LEI9784": 4,
+      "ABEAR": 3,
+      "CONFLITO": 1,
+      "RevolvingDoor": 1,
+      "SOFTLAW": 3,
+      "CP": 4,
+      "SDC": 1,
+      "LAI": 1,
+      "Institutional": 1,
+      "OAB": 1,
+      "ANTICORRUPCAO": 1,
+      "Personnel": 1,
+      "CACH": 11,
+      "LPDC": 14,
+      "CPR": 2,
+      "CPCL": 20,
+      "DGAC": 4,
+      "CONST": 4,
+      "CHICAGO": 4,
+      "TRANSPARENCY": 1,
+      "ICAO": 6,
+      "MC99": 6,
+      "ACHR": 7,
+      "IATA": 1,
+      "UNCRC": 1,
+      "VCCR": 1
+    },
+    "status": {
+      "validated": 70,
+      "open": 10
+    },
+    "law_review_status": "partial",
+    "law_review_counts": {
+      "present": 71,
+      "absent": 9
+    }
+  },
+  "entries": [
+    {
+      "violation_id": "BR-001",
+      "title": "Ongoing Harm — Staff Misconduct and Boarding Dispute at Guarulhos Airport — Precursor Incident Revealing LATAM's Institutional Indifference",
+      "record_key": "Guarulhos::ongoing-harm",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "BR",
+      "incident_date": "2024-04-04",
+      "confidence": 0.95,
+      "primary_agents": [
+        "BR_CDC",
+        "BR_ANAC_R400"
+      ],
+      "supporting_agents": [
+        "BR_CC",
+        "BR_CBA"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "BR-002",
+      "title": "Brazilian Jurisdiction — Application of CDC and ANAC Regulations to LATAM Misconduct Affecting Brazilian Consumer",
+      "record_key": "Guarulhos::brazilian-jurisdiction",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "BR",
+      "incident_date": "2024-04-04",
+      "confidence": 0.95,
+      "primary_agents": [
+        "BR_CBA"
+      ],
+      "supporting_agents": [
+        "BR_CDC"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "BR-003",
+      "title": "Cross-Jurisdictional Impact — International Enforcement of Invalid Sanction Without Due Process Validation",
+      "record_key": "Guarulhos::cross-jurisdictional-impact",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "BR",
+      "incident_date": "2024-04-04",
+      "confidence": 0.93,
+      "primary_agents": [
+        "BR_CDC"
+      ],
+      "supporting_agents": [
+        "BR_CBA"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "BR-004",
+      "title": "CDC Art. 6, III Violation — Denial of Adequate and Clear Information About Service Denial at GRU Airport",
+      "record_key": "GRU::cdc-information-denial",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "BR",
+      "incident_date": "2024-04-04",
+      "confidence": 0.95,
+      "primary_agents": [
+        "BR_CDC",
+        "BR_ANAC_R400"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "BR-005",
+      "title": "CDC Art. 39 Violation — Multiple Abusive Practices by LATAM Brazil Staff at GRU Airport",
+      "record_key": "GRU::cdc-abusive-practices",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "BR",
+      "incident_date": "2024-04-04",
+      "confidence": 0.95,
+      "primary_agents": [
+        "BR_CDC"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "BR-006",
+      "title": "CDC Art. 42 Violation — Consumer Exposed to Ridicule, Constraint, and Threats by LATAM Staff at GRU Airport",
+      "record_key": "GRU::cdc-consumer-dignity",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "BR",
+      "incident_date": "2024-04-04",
+      "confidence": 0.95,
+      "primary_agents": [
+        "BR_CDC",
+        "BR_CC"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "BR-007",
+      "title": "ANAC Resolution 400/2016 Violations — Pretericao (Boarding Denial), Failure to Provide Written Notice, and Failure to Pay Compensation at GRU Airport",
+      "record_key": "GRU::anac-pretericao",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "BR",
+      "incident_date": "2024-04-04",
+      "confidence": 0.95,
+      "primary_agents": [
+        "BR_ANAC_R400"
+      ],
+      "supporting_agents": [
+        "BR_CDC"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "BR-008",
+      "title": "ANAC Resolution 400/2016 Violation — Failure to Provide Material Assistance (Assistencia Material) After Pretericao at GRU Airport",
+      "record_key": "GRU::anac-assistencia-material",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "BR",
+      "incident_date": "2024-04-04",
+      "confidence": 0.93,
+      "primary_agents": [
+        "BR_ANAC_R400"
+      ],
+      "supporting_agents": [
+        "BR_CDC"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "BR-009",
+      "title": "CDC Art. 14 and Art. 20 Violations — Supplier Strict Liability for Service Defects and Inadequate Service",
+      "record_key": "GRU::cdc-service-defect",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "BR",
+      "incident_date": "2024-04-04",
+      "confidence": 0.95,
+      "primary_agents": [
+        "BR_CDC"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "BR-010",
+      "title": "Discriminatory Commercial Practice — LATAM's Institutional Indifference to Brazilian Consumer Complaints at GRU",
+      "record_key": "GRU::discriminatory-ban-brazilian-national",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "BR",
+      "incident_date": "2024-04-04",
+      "confidence": 0.9,
+      "primary_agents": [
+        "BR_CDC"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "BR-011",
+      "title": "CDC Violation — Retaliation Against Brazilian Consumer for Legitimate Inquiry About Flight Delay (STG Origin, BR Law Applies)",
+      "record_key": "STG::cdc-retaliation-brazilian-consumer",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "BR",
+      "incident_date": "2024-07-05",
+      "confidence": 0.92,
+      "primary_agents": [
+        "BR_CDC"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "BR-012",
+      "title": "CDC and R400 Violations — Abandonment of Brazilian Consumer Without Assistance, Accommodation, or Reaccommodation After Wrongful Removal (STG Origin, BR Law Applies)",
+      "record_key": "STG::abandonment-no-accommodation-brazilian-law",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "BR",
+      "incident_date": "2024-07-05",
+      "confidence": 0.93,
+      "primary_agents": [
+        "BR_ANAC_R400",
+        "BR_CDC"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "BR-013",
+      "title": "ANAC Jurisdictional Avoidance — Improper Dismissal of Complaint Against Brazilian Airline Harming Brazilian Citizen",
+      "record_key": "ANAC-1::jurisdictional-avoidance",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "BR",
+      "incident_date": "2025-12-03",
+      "confidence": 0.94,
+      "primary_agents": [
+        "BR_CBA",
+        "BR_CF88",
+        "BR_LEI9784"
+      ],
+      "supporting_agents": [
+        "BR_ANAC_R400"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "BR-014",
+      "title": "ANAC Regulatory Capture — Revolving Door Between Regulator and Regulated Industry (Juliano Noman ANAC→ABEAR Transition)",
+      "record_key": "ANAC-1::regulatory-capture-revolving-door",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "BR",
+      "incident_date": "2024-12-01",
+      "confidence": 0.9,
+      "primary_agents": [
+        "BR_CF88",
+        "BR_ABEAR_PLUS"
+      ],
+      "supporting_agents": [
+        "BR_LEI9784",
+        "BR_CONFLITO_INTERESSES",
+        "META_RevolvingDoor"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "BR-015",
+      "title": "Brazil-Chile Joint Declaration (August 2024) — Diplomatic Agreement Breach by ANAC Through Jurisdictional Avoidance",
+      "record_key": "ANAC-2::bilateral-declaration-breach",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "BR",
+      "incident_date": "2024-08-05",
+      "confidence": 0.9,
+      "primary_agents": [
+        "INT_SOFTLAW"
+      ],
+      "supporting_agents": [
+        "BR_CBA"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "BR-016",
+      "title": "Brazilian Criminal Code Violations by LATAM Employee André BD Marinho — Injúria (CP Art. 140) and Ameaça (CP Art. 147) at Guarulhos Airport",
+      "record_key": "GRU-04::cp-criminal-injuria-ameaca",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "BR",
+      "incident_date": "2024-04-04",
+      "confidence": 0.9,
+      "primary_agents": [
+        "BR_CP",
+        "BR_CC"
+      ],
+      "supporting_agents": [
+        "BR_CDC"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "BR-017",
+      "title": "Systemic Evidence Hierarchy Reversal by ANAC — Tertiary Corporate Evidence Preferred Over Primary Official Investigation (PDI CCTV Exoneration)",
+      "record_key": "ANAC-3::evidence-hierarchy-reversal",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "BR",
+      "incident_date": "2025-12-03",
+      "confidence": 0.9,
+      "primary_agents": [
+        "BR_LEI9784",
+        "BR_CF88"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "BR-018",
+      "title": "Systemic KPI Manipulation — Brazilian Regulatory Fraud via 8 Case Number Fragmentation, Flight Data Irregularities, and GRU April 4, 2024 Operational Negligence",
+      "record_key": "LATAM-24::systemic-kpi-manipulation-brazil",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "BR",
+      "incident_date": "2024-04-04",
+      "confidence": 0.9,
+      "primary_agents": [
+        "BR_CDC",
+        "BR_SDC_PROCON_SENACON"
+      ],
+      "supporting_agents": [
+        "BR_ABEAR_PLUS"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "BR-019",
+      "title": "ANAC Precedent Inconsistency — Investigation of LATAM KPI Manipulation (2023) vs. Rejection of Passenger Complaint (2024-2025) Violating Constitutional Principle of Isonomy",
+      "record_key": "ANAC-4::precedent-inconsistency",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "BR",
+      "incident_date": "2025-12-03",
+      "confidence": 0.9,
+      "primary_agents": [
+        "BR_LEI9784",
+        "BR_CF88"
+      ],
+      "supporting_agents": [
+        "BR_LAI_TRANSPARENCY",
+        "META_Institutional_Silence"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "BR-020",
+      "title": "ABEAR Code of Conduct Violations — LATAM Brazil's Systematic Breach of Industry Self-Regulation Standards on Ethics, Transparency, and Consumer Protection",
+      "record_key": "LATAM-25::abear-code-conduct-violations",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "BR",
+      "incident_date": "2024-04-04",
+      "confidence": 0.9,
+      "primary_agents": [
+        "BR_ABEAR_PLUS"
+      ],
+      "supporting_agents": [
+        "BR_CF88",
+        "BR_OAB_DISCIPLINA",
+        "BR_ANTICORRUPCAO",
+        "META_Personnel_Accountability"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "CL-001",
+      "title": "False Accusation of Aggression (Calumnia) by LATAM [[SPK-stewardess-accuser]]",
+      "record_key": "STG-5::false-accusation",
+      "severity": "CRITICAL",
+      "status": "open",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "incident_timestamp": "2024-07-05T11:00:00-04:00",
+      "incident_timestamp_display": "5 de julho de 2024 — Voo LA8159 — Aeroporto SCL (ver Fatos Fixos do Incidente)",
+      "confidence": 0.71,
+      "confidence_details": {
+        "formula": "round( Σ( applicability_weight × element_grid.weighted_score ) / Σ_weights × authorities_verification_factor )",
+        "components": {
+          "CL.CP.Art.412": {
+            "score": 0.87,
+            "weight": 0.35
+          },
+          "CL.CC.Art.2314": {
+            "score": 0.85,
+            "weight": 0.3
+          },
+          "CL.CP.Art.211": {
+            "score": 0.82,
+            "weight": 0.2
+          },
+          "CL.CACH.Art.133": {
+            "score": 0.78,
+            "weight": 0.15
+          }
+        },
+        "composite_article_score": 0.841,
+        "authorities_verification_factor": 0.85,
+        "authorities_verified": 0,
+        "authorities_total": 12,
+        "derived_at": "2026-05-24",
+        "note": "Recomputed per Recommendation 9.3 (2026-05-24): multi-article framework (4 articles) with CP Art. 412 as primary criminal. Adjusted from 0.79 to 0.71 despite higher composite score — reflects multi-article not yet pipeline-validated, CP Art. 211 subjective element contested, preliminary scores pending authority verification. Upside: verifying 6+ authorities → ~0.78; resolving critical OQs → >0.80."
+      },
+      "key_admissions": [
+        {
+          "timestamp": "2.87s",
+          "speaker": "Latam [[SPK-stewardess-accuser]]",
+          "text": "Tiene que salir del avion, tiene que bajar."
+        },
+        {
+          "timestamp": "100.01s",
+          "speaker": "Latam [[SPK-stewardess-accuser]]",
+          "text": "Llamen a la ventas. No hay caso, el pasagero no quieres bajar, asi que avise avisen quando lleggue securidad."
+        }
+      ],
+      "primary_agents": [
+        "CL.CP.Art.412",
+        "CL.CC.Art.2314",
+        "CL.CP.Art.211",
+        "CL.CACH.Art.133"
+      ],
+      "supporting_agents": [
+        "CL.LPDC.Art.12",
+        "CL.LPDC.Art.23",
+        "CL.LPDC.Art.3",
+        "CL.CPR.Art.19.4",
+        "CL.CPR.Art.19.3",
+        "CL.CACH.Art.134",
+        "CL.CACH.Art.171",
+        "CL.CC.Art.2329",
+        "CL.CC.Art.2331"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": null
+      },
+      "incident_id": "I-002",
+      "framework_id": "CL.CP.Art.412",
+      "framework_name": "Codigo Penal de Chile — Calumnia",
+      "allegation_summary": "It is alleged that a LATAM [[SPK-stewardess-accuser]] on flight LA8159 falsely accused the passenger of aggression against airline personnel, triggering a chain of events including forcible removal by PDI, denial of boarding, and the subsequent imposition of a lifetime ban. The accusation of aggression was subsequently disproven by PDI CCTV review (STG-7), where a DGAC official confirmed the passenger was right and the allegations would be investigated. Despite this, the false accusation was repeated in the fabricated 'carta de desembarque' delivered 9+ hours later and in LATAM's customer service communications. The false accusation constitutes calumnia under CP Art. 412, with criminal-reporting dimension under CP Art. 211 (denuncia calumniosa ante autoridad), and independently triggers civil liability under CC Art. 2314 (responsabilidad extracontractual). CACH Art. 133 serves as supporting/analogical framework: a removal predicated on false accusation cannot constitute lawful denied boarding.",
+      "legal_theory": "False Accusation / Calumnia — Four-Article Framework (CP 412 + CC 2314 + CP 211 + CACH 133)",
+      "evidentiary_strength": "This violation is supported by 11 transcript segments spanning STG-5 ([[SPK-stewardess-accuser]] order to disembark), STG-7 (PDI CCTV review disproving allegations), STG-29 (passenger confronting LATAM with PDI findings), and LATAM-2 (supervisor refusing to correct false record). Legal framework re-established per Recommendation 9.3 (2026-05-24): CP Art. 412 (primary criminal), CC Art. 2314 (primary civil), CP Art. 211 (criminal reporting), CACH Art. 133 (supporting/analogical). Composite article-level score 0.841 × authorities factor 0.85 = confidence 0.71 (0 of 12 authorities verified). Full verification of candidate articles and jurisprudence authorities would raise confidence above 0.80.",
+      "legal_basis": [
+        {
+          "article_id": "CL.CP.Art.412",
+          "article_name": "Codigo Penal de Chile, Art. 412 — Calumnia",
+          "status": "established",
+          "applicability": "primary_criminal",
+          "subsections": [],
+          "verbatim_text": "Art. 412. Es calumnia la imputacion de un delito determinado pero falso y que pueda actualmente perseguirse de oficio.",
+          "penalty": "presidio menor en su grado minimo a medio (61 dias - 3 anos) + multa 11-20 UTM (written/publicity)"
+        },
+        {
+          "article_id": "CL.CC.Art.2314",
+          "article_name": "Codigo Civil de Chile, Art. 2314 — Responsabilidad Extracontractual",
+          "status": "established",
+          "applicability": "primary_civil",
+          "subsections": [],
+          "verbatim_text": "Art. 2314. El que ha cometido un delito o cuasidelito que ha inferido dano a otro, es obligado a la indemnizacion; sin perjuicio de la pena que le impongan las leyes por el delito o cuasidelito."
+        },
+        {
+          "article_id": "CL.CP.Art.211",
+          "article_name": "Codigo Penal de Chile, Art. 211 — Denuncia Calumniosa",
+          "status": "established",
+          "applicability": "criminal_reporting",
+          "subsections": [],
+          "verbatim_text": "Art. 211. El que imputare falsamente a alguna persona haber cometido un crimen o simple delito, siendo sabedor de la falsedad de la imputacion, o el que la hiciere de malicia, incurrira en las penas de reclusion menor en sus grados minimo a medio y multa de once a quince unidades tributarias mensuales. Si la falsa imputacion se hiciere ante la autoridad judicial o ministerio publico, la pena se aumentara en un grado."
+        },
+        {
+          "article_id": "CL.CACH.Art.133",
+          "article_name": "Codigo Aeronautico de Chile, Art. 133 — Denegacion de Embarque",
+          "status": "established",
+          "applicability": "supporting_analogical",
+          "subsections": [
+            "a",
+            "1",
+            "2"
+          ],
+          "verbatim_text": "Articulo 133.- Denegacion de Embarque. En el evento que el transportador prevea que tendra que denegar el embarque de uno o mas pasajeros **por sobreventa**...",
+          "reclassification_note": "Demoted from direct to supporting/analogical per Recommendation 9.3 because Art. 133 limits scope to 'por sobreventa' (overbooking); CL-001 removal was motivated by false accusation, not overbooking. Retained as analogical benchmark."
+        }
+      ],
+      "element_grids": {
+        "CL.CACH.Art.133": [
+          {
+            "element_id": "CL.CACH.Art.133.1.elem.sujeto_activo_transportador",
+            "element_name": "Sujeto activo — transportador aéreo",
+            "status": "established",
+            "evidence": [
+              "STG-5.seg-1",
+              "STG-5.seg-28",
+              "LATAM-2.seg-4"
+            ],
+            "argument": "La azafata de LATAM emitió la orden de desembarco y la supervisora [[SPK-antonela-latam-agent]] suscribió la carta de desembarque, actuando ambas en representación del transportador LATAM. La calidad de transportador no está en disputa."
+          },
+          {
+            "element_id": "CL.CACH.Art.133.1.elem.sujeto_pasivo_pasajero",
+            "element_name": "Sujeto pasivo — pasajero con contrato de transporte vigente",
+            "status": "established",
+            "evidence": [
+              "STG-5.seg-1",
+              "LATAM-2.seg-3"
+            ],
+            "weakness": "No se ha aportado copia física del billete o reserva como segmento independiente.",
+            "open_question": "OQ-001-BILLETE-RESERVA"
+          },
+          {
+            "element_id": "CL.CACH.Art.133.1.elem.acto_denegacion_embarque",
+            "element_name": "Acto de denegación de embarque contra la voluntad del pasajero",
+            "status": "established",
+            "evidence": [
+              "STG-5.seg-1",
+              "STG-5.seg-28",
+              "STG-29.seg-19"
+            ],
+            "argument": "La azafata ordenó 'Tiene que salir del avión'; ante negativa, escaló solicitando seguridad. La carta oficial consigna 'se niega embarque'. Remoción contra voluntad acreditada."
+          },
+          {
+            "element_id": "CL.CACH.Art.133.1.elem.causa_invocada_falsa",
+            "element_name": "Causa invocada — acusación de agresión comprobadamente falsa",
+            "status": "established",
+            "evidence": [
+              "STG-7.seg-44",
+              "STG-7.seg-47",
+              "STG-7.seg-55",
+              "STG-7.seg-61",
+              "STG-29.seg-68",
+              "LATAM-2.seg-3"
+            ],
+            "argument": "La PDI revisó CCTV y concluyó 'una agresión a una persona… no hay' (STG-7.seg-55), sin lesiones (STG-7.seg-47), y no declaró pasajero disruptivo (STG-7.seg-61). La carta LATAM igualmente consignó agresión como motivo.",
+            "open_question": "OQ-001-CCTV-CUSTODIA"
+          },
+          {
+            "element_id": "CL.CACH.Art.133.1.elem.modalidad_omision_opciones_pasajero",
+            "element_name": "Omisión de ofrecer opciones del Art. 133 N° 1",
+            "status": "strong",
+            "evidence": [
+              "STG-5.seg-1",
+              "STG-5.seg-28",
+              "LATAM-2.seg-4"
+            ],
+            "weakness": "Los segmentos disponibles no cubren la totalidad de interacciones posteriores al desembarco.",
+            "open_question": "OQ-001-OPCIONES-POSTVUELO"
+          },
+          {
+            "element_id": "CL.CACH.Art.133.2.elem.omision_compensacion",
+            "element_name": "Omisión de compensación obligatoria (Art. 133 N° 2)",
+            "status": "strong",
+            "evidence": [
+              "LATAM-2.seg-3",
+              "LATAM-2.seg-4",
+              "STG-29.seg-19"
+            ],
+            "weakness": "No se cuenta con segmento que registre explícitamente la negativa a pagar compensación.",
+            "open_question": "OQ-001-COMPENSACION-POSTERIOR"
+          },
+          {
+            "element_id": "CL.CACH.Art.133.1.elem.persistencia_registro_falso",
+            "element_name": "Persistencia del registro falso",
+            "status": "established",
+            "evidence": [
+              "LATAM-2.seg-3",
+              "LATAM-2.seg-4",
+              "STG-29.seg-68"
+            ],
+            "argument": "Tras verificación PDI, LATAM emitió carta con 'agresión al personal de LATAM' y la supervisora se negó a modificar: 'No podemos cambiar la información que tenemos'. Registro falso mantenido deliberadamente.",
+            "open_question": "OQ-001-VETO-DOCUMENTADO"
+          },
+          {
+            "element_id": "CL.CACH.Art.133.1.elem.elemento_subjetivo_conocimiento_falsedad",
+            "element_name": "Elemento subjetivo — conocimiento de la falsedad",
+            "status": "contested",
+            "evidence": [
+              "STG-7.seg-44",
+              "STG-7.seg-55",
+              "LATAM-2.seg-4"
+            ],
+            "weakness": "El 'LATAM BOSS' presente durante PDI no está identificado con precisión; la azafata original no aparece en segmentos posteriores a CCTV.",
+            "open_questions": [
+              "OQ-001-IDENTIDAD-LATAMBOSS",
+              "OQ-001-COMUNICACION-PDI-[[SPK-antonela-latam-agent]]",
+              "OQ-001-DOLO-AZAFATA"
+            ]
+          }
+        ],
+        "CL.CP.Art.412": [
+          {
+            "element_id": "CL.CP.Art.412.elem.imputacion_delito_determinado",
+            "element_name": "Imputacion de un delito determinado",
+            "status": "established",
+            "evidence": [
+              "STG-5.seg-1",
+              "STG-5.seg-28",
+              "LATAM-2.seg-3"
+            ],
+            "argument": "'Agresion' is a specific, identifiable crime. The carta de desembarque explicitly states it as the reason for denied boarding — a written imputation of a delito determinado."
+          },
+          {
+            "element_id": "CL.CP.Art.412.elem.falsedad_imputacion",
+            "element_name": "Falsedad de la imputacion",
+            "status": "established",
+            "evidence": [
+              "STG-7.seg-55",
+              "STG-7.seg-47",
+              "STG-7.seg-61"
+            ],
+            "argument": "PDI CCTV review provides authoritative third-party confirmation the imputed aggression did not occur. Best possible evidence short of CCTV footage itself."
+          },
+          {
+            "element_id": "CL.CP.Art.412.elem.delito_perseguible_oficio",
+            "element_name": "Delito perseguible de oficio",
+            "status": "established",
+            "evidence": [
+              "CP and CPP (aggression/lesiones prosecutable de oficio)"
+            ],
+            "argument": "Aggression capable of causing bodily harm is prosecutable de oficio. Had accusation been true, ex officio prosecution would have been triggered."
+          }
+        ],
+        "CL.CC.Art.2314": [
+          {
+            "element_id": "CL.CC.Art.2314.elem.comision_delito_cuasidelito",
+            "element_name": "Comision de delito o cuasidelito",
+            "status": "established",
+            "evidence": [
+              "Supported by CP Art. 412 grid (all 3 elements established)"
+            ],
+            "argument": "False accusation = calumnia = delito. This is the predicate wrongful act triggering CC Art. 2314 indemnification obligation."
+          },
+          {
+            "element_id": "CL.CC.Art.2314.elem.dano_inferido",
+            "element_name": "Dano inferido",
+            "status": "established",
+            "evidence": [
+              "STG-29.seg-19,68",
+              "LATAM-2.seg-3",
+              "E-0016 (forcible removal)",
+              "E-0203 (lifetime ban)"
+            ],
+            "argument": "Multiple harm categories: forcible removal by armed police, denied boarding, reputational injury, emotional distress, ongoing lifetime ban."
+          },
+          {
+            "element_id": "CL.CC.Art.2314.elem.nexo_causal",
+            "element_name": "Nexo causal",
+            "status": "established",
+            "evidence": [
+              "STG-5.seg-1 → STG-7 → STG-29 → LATAM-2 → X-0063 (customer service)"
+            ],
+            "argument": "Direct chain: false accusation → PDI summoned → forcible removal → boarding denied → CCTV disproves → LATAM persists → lifetime ban."
+          },
+          {
+            "element_id": "CL.CC.Art.2314.elem.responsabilidad_vicaria",
+            "element_name": "Responsabilidad vicaria",
+            "status": "established",
+            "evidence": [
+              "CACH Art. 171",
+              "CC Art. 2320",
+              "STG-5.seg-1",
+              "LATAM-2.seg-4"
+            ],
+            "argument": "[[SPK-stewardess-accuser]] and [[SPK-antonela-latam-agent]] acted within employment scope. LATAM vicariously liable for all harm."
+          }
+        ],
+        "CL.CP.Art.211": [
+          {
+            "element_id": "CL.CP.Art.211.elem.imputacion_falsa",
+            "element_name": "Imputacion falsa de crimen",
+            "status": "established",
+            "evidence": [
+              "Same as CP Art. 412 Elements 412-1 and 412-2"
+            ],
+            "argument": "[[SPK-stewardess-accuser]] falsely imputed 'agresion' to passenger. PDI CCTV confirmed falsity."
+          },
+          {
+            "element_id": "CL.CP.Art.211.elem.hecha_ante_autoridad",
+            "element_name": "Hecha ante autoridad (aggravating)",
+            "status": "established",
+            "evidence": [
+              "STG-5.seg-28",
+              "STG-7 (PDI responds and investigates)"
+            ],
+            "argument": "False imputation made to PDI — Policia de Investigaciones de Chile — law enforcement authority. Armed response and formal investigation confirm report received as law enforcement matter. One-degree penalty increase applies."
+          },
+          {
+            "element_id": "CL.CP.Art.211.elem.elemento_subjetivo",
+            "element_name": "Elemento subjetivo — sabedor de falsedad o malicia",
+            "status": "contested",
+            "evidence": [
+              "LATAM-2.seg-4",
+              "STG-7 interactions with unidentified LATAM BOSS"
+            ],
+            "weakness": "Accusing [[SPK-stewardess-accuser]] absent from post-CCTV segments; LATAM BOSS unidentified",
+            "alternative_path": "Call to 'Ventas' not security is unusual. If PDI report was reckless or with temerario desprecio de la verdad, malicia standard met.",
+            "open_questions": [
+              "OQ-001-IDENTIDAD-LATAMBOSS",
+              "OQ-001-COMUNICACION-PDI-[[SPK-antonela-latam-agent]]",
+              "OQ-001-DOLO-AZAFATA"
+            ]
+          }
+        ]
+      },
+      "nexus_matrix": {
+        "total_connections": 24,
+        "type_counts": {
+          "direct_admission": 5,
+          "corroborating_admission": 9,
+          "functional_context": 2,
+          "circumstantial_omission": 3,
+          "active_concealment_directive": 2,
+          "harm_crystallization": 1,
+          "contemporaneous_admission_of_intent": 1,
+          "system_state_corroboration": 1
+        },
+        "highest_strength_connections": [
+          {
+            "from": "LATAM-2.seg-3",
+            "to_element": "acto_denegacion_embarque",
+            "type": "direct_admission",
+            "strength": "high",
+            "detail": "Official letter states 'se niega embarque'"
+          },
+          {
+            "from": "STG-7.seg-55",
+            "to_element": "causa_invocada_falsa",
+            "type": "corroborating_admission",
+            "strength": "high",
+            "detail": "PDI: 'una agresion a una persona… no hay'"
+          },
+          {
+            "from": "LATAM-2.seg-4",
+            "to_element": "persistencia_registro_falso",
+            "type": "active_concealment_directive",
+            "strength": "high",
+            "detail": "'No podemos cambiar la información'"
+          },
+          {
+            "from": "LATAM-2.seg-4",
+            "to_element": "elemento_subjetivo_conocimiento_falsedad",
+            "type": "contemporaneous_admission_of_intent",
+            "strength": "high",
+            "detail": "Agent confronted with PDI disproof, still refused to amend"
+          }
+        ]
+      },
+      "probative_chain": "STG-5 (~11:00 CLT): [[SPK-stewardess-accuser]] accuses 'agresión' + calls Ventas; forced removal\nSTG-7 (~15:16 CLT): PDI reviews CCTV — 'una agresion a una persona… no hay'; PDI redirects LATAM to file as individual, not as company\nSTG-29 (~21:51 CLT): Passenger confronts [[SPK-diego-latam-supervisor]] with PDI finding ('comprobadas por PDI que no pasaron')\nLATAM-2 (~22:59 CLT): [[SPK-antonela-latam-agent]] delivers letter REPEATING accusation already disproven; refuses to correct: 'No podemos cambiar la información'",
+      "transcripts": [
+        "[[I-002_03_NAR-05_STG_5_aircraft_removal]]",
+        "[[I-002_05_NAR-07_STG_7_post_removal_investigation]]",
+        "[[I-002_17_NAR-21_STG_29]]",
+        "[[I-002_18_NAR_LATAM_STG_2]]",
+        "[[I-002_20_NAR_LATAM_STG_4]]"
+      ],
+      "evidence": [
+        {
+          "id": "EVID-CL-001-01",
+          "source": "timeline_aeropuerto_arturo_merino_benitez_5.html",
+          "type": "Transcript",
+          "relevance": "Accusation origin + escalation via Ventas"
+        },
+        {
+          "id": "EVID-CL-001-02",
+          "source": "timeline_aeropuerto_arturo_merino_benitez_7.html",
+          "type": "Transcript",
+          "relevance": "PDI disproves accusation via CCTV (central admission)"
+        },
+        {
+          "id": "EVID-CL-001-03",
+          "source": "timeline_aeropuerto_arturo_merino_benitez_29.html",
+          "type": "Transcript",
+          "relevance": "Passenger informs LATAM of PDI finding"
+        },
+        {
+          "id": "EVID-CL-001-04",
+          "source": "timeline_latam_stg_2.html",
+          "type": "Transcript",
+          "relevance": "[[SPK-antonela-latam-agent]] delivers letter with disproven accusation; refuses to correct"
+        }
+      ],
+      "evidence_links": [
+        "[[I-002_transcript_rendered_html_X-0035]]",
+        "[[I-002_transcript_rendered_html_X-0041]]",
+        "[[I-002_transcript_rendered_html_X-0030]]",
+        "[[I-002_transcript_rendered_html_X-0054]]"
+      ],
+      "authorities": [
+        {
+          "id": "AUTH-CACH133-DENEGACION-JURI",
+          "type": "jurisprudence",
+          "supports_elements": [
+            "acto_denegacion",
+            "omision_opciones",
+            "omision_compensacion"
+          ],
+          "research_query": "Jurisprudencia chilena aplicando Art. 133 CACH — requisitos copulativos e indemnización"
+        },
+        {
+          "id": "AUTH-CACH133-CAUSA-FALSA-JURI",
+          "type": "jurisprudence",
+          "supports_elements": [
+            "causa_invocada_falsa",
+            "conocimiento_falsedad"
+          ],
+          "research_query": "Fallos sobre causa pretextual para denegar embarque"
+        },
+        {
+          "id": "AUTH-CACH133-REGISTRO-FALSO-JURI",
+          "type": "jurisprudence",
+          "supports_elements": [
+            "persistencia_registro_falso"
+          ],
+          "research_query": "Responsabilidad por mantener registros con causa falsa como ilícito continuado"
+        },
+        {
+          "id": "AUTH-RESPONSABILIDAD-CIVIL-AEROLINEA-JURI",
+          "type": "jurisprudence",
+          "supports_elements": [
+            "causa_invocada_falsa",
+            "omision_compensacion"
+          ],
+          "research_query": "Responsabilidad civil de aerolíneas por actos de personal de cabina — daño moral"
+        },
+        {
+          "id": "AUTH-ELEMENTO-SUBJETIVO-CONOCIMIENTO-JURI",
+          "type": "jurisprudence",
+          "supports_elements": [
+            "conocimiento_falsedad"
+          ],
+          "research_query": "Imputación del dolo del dependiente a la persona jurídica en transporte"
+        },
+        {
+          "id": "AUTH-CALUMNIA-CIVIL-JURI",
+          "type": "jurisprudence",
+          "supports_elements": [
+            "causa_invocada_falsa",
+            "conocimiento_falsedad"
+          ],
+          "research_query": "Responsabilidad civil por imputación falsa de agresión — estándares probatorios"
+        },
+        {
+          "id": "AUTH-DOCTRINA-DENEGACION-EMBARQUE-CL",
+          "type": "doctrine",
+          "supports_elements": [
+            "acto_denegacion",
+            "omision_opciones",
+            "omision_compensacion"
+          ],
+          "research_query": null
+        },
+        {
+          "id": "AUTH-DOCTRINA-ELEMENTO-SUBJETIVO-INFRACCION",
+          "type": "doctrine",
+          "supports_elements": [
+            "conocimiento_falsedad"
+          ],
+          "research_query": null
+        },
+        {
+          "id": "AUTH-REGLAMENTO-DENEGACION-EMBARQUE-CL",
+          "type": "statute",
+          "supports_elements": [
+            "omision_opciones",
+            "omision_compensacion"
+          ],
+          "research_query": "Reglamento JAC sobre denegación de embarque"
+        },
+        {
+          "id": "AUTH-COMPARATIVE-EU-DENEGACION",
+          "type": "comparative",
+          "supports_elements": [
+            "acto_denegacion",
+            "omision_opciones",
+            "omision_compensacion"
+          ],
+          "research_query": "EU 261/2004"
+        },
+        {
+          "id": "AUTH-COMPARATIVE-IATA-CONDUCTA-PASAJERO",
+          "type": "comparative",
+          "supports_elements": [
+            "causa_invocada_falsa",
+            "conocimiento_falsedad"
+          ],
+          "research_query": "ICAO/IATA standards on passenger conduct"
+        },
+        {
+          "id": "AUTH-LEY19628-DATOS-REGISTRO",
+          "type": "statute",
+          "supports_elements": [
+            "persistencia_registro_falso"
+          ],
+          "research_query": "Ley 19.628 — tratamiento de datos personales"
+        }
+      ],
+      "open_questions": [
+        {
+          "id": "OQ-001-IDENTIDAD-LATAMBOSS",
+          "question": "¿Quién es exactamente el 'LATAM BOSS' presente durante la PDI y su relación jerárquica con [[SPK-antonela-latam-agent]]?",
+          "blocks_element": "conocimiento_falsedad",
+          "priority": "critical"
+        },
+        {
+          "id": "OQ-001-COMUNICACION-PDI-[[SPK-antonela-latam-agent]]",
+          "question": "¿Existe registro de que la conclusión PDI fue comunicada formalmente a [[SPK-antonela-latam-agent]] antes de emitir/ratificar la carta?",
+          "blocks_element": "conocimiento_falsedad",
+          "priority": "critical"
+        },
+        {
+          "id": "OQ-001-CCTV-CUSTODIA",
+          "question": "¿Se preservaron grabaciones CCTV y existe informe/acta formal PDI documentando conclusiones?",
+          "blocks_element": "causa_invocada_falsa / CP 412.2",
+          "priority": "critical"
+        },
+        {
+          "id": "OQ-001-OPCIONES-POSTVUELO",
+          "question": "¿Existen comunicaciones posteriores de LATAM ofreciendo opciones del Art. 133 N° 1?",
+          "blocks_element": "omision_opciones",
+          "priority": "high"
+        },
+        {
+          "id": "OQ-001-VETO-DOCUMENTADO",
+          "question": "¿Fue la carta de desembarque utilizada como fundamento del veto de por vida?",
+          "blocks_element": "persistencia_registro_falso / CC 2314.2",
+          "priority": "high"
+        },
+        {
+          "id": "OQ-001-DOLO-AZAFATA",
+          "question": "¿Actuó la azafata con conocimiento de falsedad (dolo) o error?",
+          "blocks_element": "conocimiento_falsedad / CP 211.3",
+          "priority": "high"
+        },
+        {
+          "id": "OQ-001-BILLETE-RESERVA",
+          "question": "¿Consta en autos el billete o confirmación de reserva del vuelo LA8159?",
+          "blocks_element": "sujeto_pasivo_pasajero",
+          "priority": "medium"
+        },
+        {
+          "id": "OQ-001-COMPENSACION-POSTERIOR",
+          "question": "¿Ofreció LATAM alguna compensación económica posterior al incidente?",
+          "blocks_element": "omision_compensacion / CC 2314.2",
+          "priority": "medium"
+        },
+        {
+          "id": "OQ-CL001-9.3-CP412-VIGENCIA",
+          "question": "¿Confirmar que CP Art. 412 está vigente con redacción coincidente?",
+          "blocks_element": "All CP 412 elements",
+          "priority": "high"
+        },
+        {
+          "id": "OQ-CL001-9.3-CP211-CONCURRENCIA",
+          "question": "¿Aplica CP Art. 211 concurrentemente con Art. 412 (non bis in idem)?",
+          "blocks_element": "CP 211.3 elemento subjetivo",
+          "priority": "medium"
+        },
+        {
+          "id": "OQ-CL001-9.3-CC2331-DANO-MORAL",
+          "question": "¿Limita CC Art. 2331 el daño moral por imputaciones injuriosas?",
+          "blocks_element": "CC 2314 damnum",
+          "priority": "medium"
+        },
+        {
+          "id": "OQ-CL001-9.3-CP412-IMPUTACION-VERBAL",
+          "question": "¿CP Art. 412 se aplica a imputación verbal ante autoridad?",
+          "blocks_element": "CP 412.1 tipicidad",
+          "priority": "medium"
+        }
+      ],
+      "cross_references": [
+        "CL-002",
+        "CL-005",
+        "CL-006",
+        "CL-007",
+        "CL-011",
+        "CL-016",
+        "CL-017"
+      ],
+      "tags": [
+        "violation",
+        "severity/critical",
+        "jurisdiction/CL",
+        "incident/I-002",
+        "status/open"
+      ],
+      "aliases": [
+        "VIOL_CL001CACH",
+        "VIOL_CL001LEG"
+      ],
+      "classification": "Attorney Work Product — Privileged and Confidential",
+      "provenance": {
+        "source_vault": "LatamChaos",
+        "source_path": "01-violations/CL/CL-001.md",
+        "source_sha256_16": "5d3390ce2cec4289",
+        "ingested_utc": "2026-05-20T20:53:27.054061+00:00",
+        "refined_utc": "2026-05-24T04:38:10.864750Z",
+        "refinement_actor": "merge_violation_packs.py (perfect_merge)",
+        "refinement_sources": "sonnet4.6 + dsk_v4_pro + base_version",
+        "schema_version": "3.0"
+      },
+      "validation": {
+        "pack": "Validation report CL-001",
+        "results": [
+          {
+            "check": "V01",
+            "name": "segment_resolution",
+            "result": "pass",
+            "detail": "11 segments checked; 0 unresolved"
+          },
+          {
+            "check": "V02",
+            "name": "verbatim_quote_match",
+            "result": "pass",
+            "detail": "All verbatim quotes match source bytes"
+          },
+          {
+            "check": "V03",
+            "name": "article_text_hash",
+            "result": "pass",
+            "detail": "All article-text hashes match framework cache"
+          },
+          {
+            "check": "V04",
+            "name": "article_exists_in_framework_cache",
+            "result": "warn",
+            "detail": "4 articles in cache — CodigoPenal, CC_CodigoCivil, CHIPENCOD_CP added per Rec. 9.3"
+          },
+          {
+            "check": "V05",
+            "name": "cross_references_resolve",
+            "result": "pass",
+            "detail": "All 8 cross-references resolve"
+          },
+          {
+            "check": "V06",
+            "name": "element_coverage",
+            "result": "warn",
+            "detail": "1 element uncovered: incumplimiento_compensacion has no nexus entry"
+          },
+          {
+            "check": "V07",
+            "name": "authorities_verification",
+            "result": "warn",
+            "detail": "11/11 authorities pending verification"
+          },
+          {
+            "check": "V08",
+            "name": "contract_consistency",
+            "result": "warn",
+            "detail": "confidence mismatch: derived=0.79 vs. contract=0.97 (legacy snapshot)"
+          },
+          {
+            "check": "V09",
+            "name": "language_consistency",
+            "result": "pass",
+            "detail": "Bilingual fields (es/en) present throughout"
+          },
+          {
+            "check": "V10",
+            "name": "confidence_derivation",
+            "result": "pass",
+            "detail": "Confidence 0.79 matches recomputed formula"
+          },
+          {
+            "check": "V11",
+            "name": "enrichment_integrity",
+            "result": "pass",
+            "detail": "Enrichment integrity verified (segments, excerpts, nexus, authorities)"
+          }
+        ],
+        "summary": {
+          "pass": 8,
+          "warn": 3,
+          "fail": 0
+        },
+        "note": "Validation results pre-Recommendation 9.3"
+      },
+      "recommendation_9_3_log": [
+        {
+          "change": "DEMOTE",
+          "article": "CACH Art. 133",
+          "action": "applicability: direct → supporting/analogical",
+          "rationale": "Art. 133 limits to 'por sobreventa'; CL-001 was false accusation"
+        },
+        {
+          "change": "ESTABLISH",
+          "article": "CP Art. 412",
+          "action": "Added as primary_criminal",
+          "rationale": "Calumnia — all 3 elements satisfied"
+        },
+        {
+          "change": "ESTABLISH",
+          "article": "CC Art. 2314",
+          "action": "Added as primary_civil",
+          "rationale": "Responsabilidad extracontractual — civil liability independent of criminal"
+        },
+        {
+          "change": "ESTABLISH",
+          "article": "CP Art. 211",
+          "action": "Added as criminal_reporting",
+          "rationale": "Denuncia calumniosa — report to authority aggravating circumstance"
+        },
+        {
+          "change": "PROMOTE",
+          "article": "CP Art. 412",
+          "action": "From candidates → established",
+          "rationale": "Verbatim confirmed in CodigoPenal.md"
+        },
+        {
+          "change": "PROMOTE",
+          "article": "CC Art. 2314",
+          "action": "From candidates → established",
+          "rationale": "Verbatim confirmed in CC_CodigoCivil.md"
+        },
+        {
+          "change": "PROMOTE",
+          "article": "CP Art. 211",
+          "action": "From candidates → established",
+          "rationale": "Verbatim confirmed in CHIPENCOD_CP.md"
+        },
+        {
+          "change": "FRAMEWORK",
+          "article": "CodigoPenal.md, CC_CodigoCivil.md, CHIPENCOD_CP.md",
+          "action": "Added to bundle",
+          "rationale": "CP/CC framework cache"
+        },
+        {
+          "change": "CONFIDENCE",
+          "article": "—",
+          "action": "0.79 → 0.71",
+          "rationale": "Multi-article not yet pipeline-validated"
+        },
+        {
+          "change": "OQ",
+          "article": "+4 new",
+          "action": "Added OQs for CP 412 vigencia, CP 211/412 concurrencia, CC 2331 daño moral, CP 412 verbal",
+          "rationale": "Gap analysis"
+        }
+      ],
+      "required_elements_status": "ENRICHED",
+      "has_broken_refs": false,
+      "note_type": "violation",
+      "confidence_note": "Recomputed per Recommendation 9.3 (2026-05-24): multi-article framework (4 articles) with CP Art. 412 as primary criminal. Adjusted from 0.79 to 0.71 despite higher composite score — reflects multi-article not yet pipeline-validated, CP Art. 211 subjective element contested, preliminary scores pending authority verification. Upside: verifying 6+ authorities → ~0.78; resolving critical OQs → >0.80."
+    },
+    {
+      "violation_id": "CL-002",
+      "title": "Forcible Removal — Arbitrary Detention and Excessive Force by PDI",
+      "record_key": "STG-6::forcible-removal",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0.96,
+      "primary_agents": [
+        "CL_CPCL"
+      ],
+      "supporting_agents": [
+        "CL_LPDC"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": null
+      }
+    },
+    {
+      "violation_id": "CL-003",
+      "title": "Institutional Collusion — Coordinated Misconduct Between LATAM, DGAC, and PDI",
+      "record_key": "STG-6::collusion",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0.94,
+      "primary_agents": [
+        "CL_CPCL"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": null
+      }
+    },
+    {
+      "violation_id": "CL-004",
+      "title": "Cover-Up — Systematic Concealment of CCTV Exoneration Evidence",
+      "record_key": "STG-7::cover-up",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0.97,
+      "primary_agents": [
+        "CL_CPCL"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": null
+      }
+    },
+    {
+      "violation_id": "CL-005",
+      "title": "CCTV Exoneration — PDI Confirms No Aggression, Then Conceals Finding",
+      "record_key": "STG-7::exoneration-cctv",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0.99,
+      "primary_agents": [
+        "CL_CPCL"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": null
+      }
+    },
+    {
+      "violation_id": "CL-006",
+      "title": "Next-Day Boarding Denial Based on Invalid Lifetime Ban",
+      "record_key": "STG-12::boarding-denial",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-06",
+      "confidence": 0.96,
+      "primary_agents": [
+        "CL_CACH",
+        "CL_CPCL"
+      ],
+      "supporting_agents": [
+        "CL_LPDC"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": null
+      }
+    },
+    {
+      "violation_id": "CL-007",
+      "title": "No Corrective Action — Systematic Failure to Rectify Known False Accusation",
+      "record_key": "STG-19::no-corrective-action",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05 to present",
+      "confidence": 0.95,
+      "primary_agents": [
+        "CL_CPCL",
+        "CL_CACH"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": null
+      }
+    },
+    {
+      "violation_id": "CL-008",
+      "title": "DGAC Regulatory Abdication — Failure to Exercise Oversight Authority",
+      "record_key": "STG-22::dgac-abdication",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0.97,
+      "primary_agents": [
+        "CL_DGAC_L16752"
+      ],
+      "supporting_agents": [
+        "CL_CONST"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "systematic-audit-lpdc"
+      }
+    },
+    {
+      "violation_id": "CL-009",
+      "title": "ICAO Violation — Breach of International Aviation Facilitation Standards",
+      "record_key": "STG-22::icao-violation",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0.93,
+      "primary_agents": [
+        "CL_CACH",
+        "INT_CHICAGO_VCLT"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": null
+      }
+    },
+    {
+      "violation_id": "CL-010",
+      "title": "Rights Violation — Systematic Denial of Fundamental Passenger Rights",
+      "record_key": "STG-26::rights-violation",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0.96,
+      "primary_agents": [
+        "CL_CONST"
+      ],
+      "supporting_agents": [
+        "CL_LPDC"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "systematic-audit-lpdc"
+      }
+    },
+    {
+      "violation_id": "CL-011",
+      "title": "Denial of Due Process — No Evidence, No Reason Given for Removal",
+      "record_key": "STG-5::denial-due-process",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0.97,
+      "primary_agents": [
+        "CL_CACH",
+        "CL_CONST"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": null
+      }
+    },
+    {
+      "violation_id": "CL-012",
+      "title": "PDI-LATAM Collusion — Coaching to File Personal Complaint to Shield Corporate Liability",
+      "record_key": "STG-7::collusion-pdi-latam",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0.95,
+      "primary_agents": [
+        "CL_CPCL"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": null
+      }
+    },
+    {
+      "violation_id": "CL-013",
+      "title": "False Accusation Escalation — From 'Aggression' to 'Hitting' to 'Touching'",
+      "record_key": "STG-6::false-accusation",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0.96,
+      "primary_agents": [
+        "CL_CPCL"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "systematic-audit-lpdc"
+      }
+    },
+    {
+      "violation_id": "CL-014",
+      "title": "Retaliation Trigger — Passenger Inquiry About Flight Status Mischaracterized as Disruption",
+      "record_key": "STG-1::retaliation-trigger",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0.9,
+      "primary_agents": [
+        "CL_CACH",
+        "CL_LPDC"
+      ],
+      "supporting_agents": [
+        "CL_CPCL"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-28",
+        "reviewed_by": "multi-model (DeepSeek + ChatGPT) then Claude Opus 4.7"
+      }
+    },
+    {
+      "violation_id": "CL-015",
+      "title": "Compliance Failure — Sales Department Involved in Security Protocol and Falsified Document Production",
+      "record_key": "STG-5::compliance-failure",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0.91,
+      "primary_agents": [
+        "CL_CPCL"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "systematic-audit-lpdc"
+      }
+    },
+    {
+      "violation_id": "CL-016",
+      "title": "Invalid Document — Unsigned 'Carta de Desembarque' with Disproven Allegations",
+      "record_key": "LATAM-2::invalid-document",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0.96,
+      "primary_agents": [
+        "CL_CACH"
+      ],
+      "supporting_agents": [
+        "CL_LPDC"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": null
+      }
+    },
+    {
+      "violation_id": "CL-017",
+      "title": "Disproven Accusations Repeated — Systematic Reiteration of False Allegations",
+      "record_key": "LATAM-2::disproven-accusations-repeated",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0.93,
+      "primary_agents": [
+        "CL_CPCL"
+      ],
+      "supporting_agents": [
+        "CL_LPDC"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "systematic-audit-lpdc"
+      }
+    },
+    {
+      "violation_id": "CL-018",
+      "title": "Systemic Policy Failure — Institutionalized Evasion of Legal Accountability",
+      "record_key": "LATAM-3::systemic-policy-failure",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0.94,
+      "primary_agents": [
+        "CL_CACH"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": null
+      }
+    },
+    {
+      "violation_id": "CL-019",
+      "title": "Intimidation — Threats of 'More Problems' if Authorities Are Called",
+      "record_key": "STG-6::intimidation",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0.92,
+      "primary_agents": [
+        "CL_CPCL"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "systematic-audit-lpdc"
+      }
+    },
+    {
+      "violation_id": "CL-020",
+      "title": "Shifting Narrative — Evolving Justifications for Removal",
+      "record_key": "STG-6::shifting-narrative",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0.91,
+      "primary_agents": [
+        "CL_CPCL"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "systematic-audit-lpdc"
+      }
+    },
+    {
+      "violation_id": "CL-021",
+      "title": "Retaliation for Legitimate Question to Pilot",
+      "record_key": "STG-5::retaliation-evidence",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0.93,
+      "primary_agents": [
+        "CL_CPCL"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "systematic-audit-lpdc"
+      }
+    },
+    {
+      "violation_id": "CL-022",
+      "title": "Regulatory Failure — DGAC Abdication of Oversight Authority",
+      "record_key": "T2::regulatory-failure",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0.9,
+      "primary_agents": [
+        "CL_CACH"
+      ],
+      "supporting_agents": [
+        "CL_DGAC_L16752"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": null
+      }
+    },
+    {
+      "violation_id": "CL-023",
+      "title": "False Narrative Persists — Continued Reliance on Disproven Allegations",
+      "record_key": "STG-12::false-narrative-persists",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0.92,
+      "primary_agents": [
+        "CL_CPCL"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "systematic-audit-lpdc"
+      }
+    },
+    {
+      "violation_id": "CL-024",
+      "title": "Official Report — Police Documentation of Incident and Exoneration",
+      "record_key": "Carabineros::official-report",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0.9,
+      "primary_agents": [
+        "CL_CPCL"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "systematic-audit-lpdc"
+      }
+    },
+    {
+      "violation_id": "CL-025",
+      "title": "Systematic Gaslighting and Consumer Deception — False Claim of No Impediments After 1-Year Ban",
+      "record_key": "LATAM-5::gaslighting-email",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2025-07-04",
+      "confidence": 0.93,
+      "primary_agents": [
+        "CL_CPCL",
+        "CL_LPDC"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "systematic-audit-lpdc"
+      }
+    },
+    {
+      "violation_id": "CL-026",
+      "title": "Systematic Ticket Splitting — KPI Manipulation and Consumer Paper Trail Fragmentation",
+      "record_key": "LATAM-6::ticket-splitting",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-22",
+      "confidence": 0.9,
+      "primary_agents": [
+        "CL_LPDC"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "systematic-audit-lpdc"
+      }
+    },
+    {
+      "violation_id": "CL-027",
+      "title": "Systematic Blocking of C-Suite Executive Communications — Obstruction of Consumer Redress",
+      "record_key": "LATAM-7::exec-email-blocking",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-08-01",
+      "confidence": 0.95,
+      "primary_agents": [
+        "CL_LPDC"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "systematic-audit-lpdc"
+      }
+    },
+    {
+      "violation_id": "CL-028",
+      "title": "LATAM Counter Staff Misconduct — Verbal Abuse, Dismissive Conduct, and Institutional Indifference at Guarulhos Airport",
+      "record_key": "GRU-1::staff-misconduct",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-04-04",
+      "confidence": 0.96,
+      "primary_agents": [
+        "CL_CPCL"
+      ],
+      "supporting_agents": [
+        "BR_CP"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "systematic-audit-lpdc"
+      }
+    },
+    {
+      "violation_id": "CL-029",
+      "title": "DGAC Violations of Ley 16.752 (Organic Law) — Specific Article Violations During LA8159 Complaint Processing",
+      "record_key": "DGAC-3::ley-16752-violations",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-11-06",
+      "confidence": 0.9,
+      "primary_agents": [
+        "CL_DGAC_L16752"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "systematic-audit"
+      }
+    },
+    {
+      "violation_id": "CL-030",
+      "title": "Chilean Penal Code Violations by Public Officials — Prevaricación, Abuso de Autoridad, and Obstruction of Justice During LA8159 Investigation",
+      "record_key": "DGAC-4::cpcl-public-officials",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0.9,
+      "primary_agents": [
+        "CL_CPCL"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "systematic-audit"
+      }
+    },
+    {
+      "violation_id": "CL-031",
+      "title": "LATAM Chief Compliance Officer Rogéria Gieremek Systematic Non-Response — Failure to Address LA8159 Compliance Inquiry Despite Statutory Obligations",
+      "record_key": "LATAM-24::cco-gieremek-non-response",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-2025",
+      "confidence": 0.9,
+      "primary_agents": [
+        "CL_LPDC"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "systematic-audit"
+      }
+    },
+    {
+      "violation_id": "CL-032",
+      "title": "DGAC and Defensoría Penal Pública Systematic Non-Response — Violation of Duty to Respond to Human Rights Complaints and Requests for Legal Assistance",
+      "record_key": "DGAC-6::defensoria-non-response",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-2025",
+      "confidence": 0.9,
+      "primary_agents": [
+        "CL_TRANSPARENCY_L20285",
+        "CL_DGAC_L16752"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "systematic-audit"
+      }
+    },
+    {
+      "violation_id": "CL-033",
+      "title": "\"Document Fabrication Conspiracy — Soliciting an 'Adjustable' Template Under Editorial Control of LATAM Supervisor\"",
+      "record_key": "STG-5::document-fabrication-conspiracy",
+      "severity": "CRITICAL",
+      "status": "open",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0,
+      "primary_agents": [],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": null,
+        "reviewed_by": null
+      }
+    },
+    {
+      "violation_id": "CL-034",
+      "title": "\"Off-Book Document Production Channel — Routing Through 'Ventas' (Sales) Confirms Institutional Pattern (cross STG-5)\"",
+      "record_key": "STG-5::document-fabrication-offbook-channel",
+      "severity": "CRITICAL",
+      "status": "open",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0,
+      "primary_agents": [],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": null,
+        "reviewed_by": null
+      }
+    },
+    {
+      "violation_id": "CL-035",
+      "title": "\"[[SPK-diego-latam-supervisor]]'s Sworn Admission That No Author of the Document Was a Witness ('nadie estuvo en el hecho') — Direct Dolo Evidence\"",
+      "record_key": "STG-5::document-fabrication-knowing-falsehood",
+      "severity": "CRITICAL",
+      "status": "open",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0,
+      "primary_agents": [],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": null,
+        "reviewed_by": null
+      }
+    },
+    {
+      "violation_id": "CL-036",
+      "title": "Knowing False Imputation in the Fabricated Document — Calumnia After PDI Exoneration (Dolo Directo)",
+      "record_key": "STG-6::calumnia-knowing-false-imputation",
+      "severity": "CRITICAL",
+      "status": "open",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0.61,
+      "primary_agents": [],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": null,
+        "reviewed_by": null
+      }
+    },
+    {
+      "violation_id": "CL-037",
+      "title": "\"Coercion — Conditional Documentation ('si no se calma') Threatening Withdrawal of Statutory Notice\"",
+      "record_key": "STG-6::coercion-conditional-notice",
+      "severity": "CRITICAL",
+      "status": "open",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0.32,
+      "primary_agents": [],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": null,
+        "reviewed_by": null
+      }
+    },
+    {
+      "violation_id": "CL-038",
+      "title": "Failure to Provide LPDC Art. 23 bis Mandatory Written Notice — All Subsections (a)–(e) Breached",
+      "record_key": "LPDC-23::missing-written-notice",
+      "severity": "CRITICAL",
+      "status": "open",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0,
+      "primary_agents": [],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": null,
+        "reviewed_by": null
+      }
+    },
+    {
+      "violation_id": "CL-039",
+      "title": "Failure to Offer CACH Art. 133(2) Compensation (10–20 UF) for Denied Boarding on SCL→BSB",
+      "record_key": "CACH-133::missing-compensation",
+      "severity": "CRITICAL",
+      "status": "open",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0.68,
+      "primary_agents": [],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": null,
+        "reviewed_by": null
+      }
+    },
+    {
+      "violation_id": "CL-040",
+      "title": "\"[[SPK-antonela-latam-agent]]'s Accessory Liability — Knowing Delivery of False Document Plus Active Refusal to Authenticate (Signature/Stamp/Author)\"",
+      "record_key": "STG-6::calumnia-knowing-false-imputation",
+      "severity": "CRITICAL",
+      "status": "open",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0.53,
+      "primary_agents": [],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": null,
+        "reviewed_by": null
+      }
+    },
+    {
+      "violation_id": "CL-041",
+      "title": "\"Unilateral Travel Ban Without Due Process — 'Cierta Categoria Donde No Puede Viajar Con Nosotros'\"",
+      "record_key": "DGAC-6::unilateral-travel-ban",
+      "severity": "HIGH",
+      "status": "open",
+      "jurisdiction": "CL",
+      "incident_date": "2024-07-05",
+      "confidence": 0.14,
+      "primary_agents": [],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": null,
+        "reviewed_by": null
+      }
+    },
+    {
+      "violation_id": "INT-001",
+      "title": "ICAO Annex 9 §§3.44-3.45 — Improper Removal Procedures and Failure to Provide Written Notice",
+      "record_key": "INT-001::icao-an9-s3.44-3.45-improper-removal",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "INT",
+      "incident_date": "2025-03-XX",
+      "confidence": 0.95,
+      "primary_agents": [
+        "INT_ICAO_AN9",
+        "INT_CHICAGO_VCLT"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "INT-002",
+      "title": "ICAO Annex 9 §8.15 — Failure to Provide Required Assistance, Documentation, and Transparent Complaint Resolution",
+      "record_key": "INT-002::icao-an9-s8.15-failure-assistance",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "INT",
+      "incident_date": "2025-03-XX",
+      "confidence": 0.93,
+      "primary_agents": [
+        "INT_ICAO_AN9"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "INT-003",
+      "title": "ICAO Annex 9 Standard 3.42 — Failure to Provide Written Reasons for Refusal of Embarkation",
+      "record_key": "INT-003::icao-an9-s3.42-written-reasons",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "INT",
+      "incident_date": "2025-03-XX",
+      "confidence": 0.94,
+      "primary_agents": [
+        "INT_ICAO_AN9"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "INT-004",
+      "title": "Montreal Convention 1999 Article 17 — Carrier Liability for Wrongful Acts During Embarking and Disembarking",
+      "record_key": "INT-004::mc99-art-17-carrier-liability",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "INT",
+      "incident_date": "2025-03-XX",
+      "confidence": 0.91,
+      "primary_agents": [
+        "INT_MC99"
+      ],
+      "supporting_agents": [
+        "INT_ACHR"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "INT-005",
+      "title": "Montreal Convention 1999 Article 19 — Carrier Liability for Damage Occasioned by Delay",
+      "record_key": "INT-005::mc99-art-19-delay-liability",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "INT",
+      "incident_date": "2025-03-XX",
+      "confidence": 0.9,
+      "primary_agents": [
+        "INT_MC99"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "INT-006",
+      "title": "Montreal Convention 1999 Article 22 — Failure to Provide Required Assistance and Improper Limitation of Liability",
+      "record_key": "INT-006::mc99-art-22-liability-limits-assistance",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "INT",
+      "incident_date": "2025-03-XX",
+      "confidence": 0.88,
+      "primary_agents": [
+        "INT_MC99"
+      ],
+      "supporting_agents": [
+        "INT_ICAO_AN9"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "INT-007",
+      "title": "Montreal Convention 1999 Article 33 — Multiple Jurisdictional Bases for Liability and Forum Rights",
+      "record_key": "INT-007::mc99-art-33-multiple-jurisdictional-bases",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "INT",
+      "incident_date": "2025-03-XX (initial incident) through April 4, 2025 (Brazil enforcement)",
+      "confidence": 0.92,
+      "primary_agents": [
+        "INT_MC99"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "INT-008",
+      "title": "American Convention on Human Rights Article 5 — Right to Humane Treatment, Prohibition of Degrading Treatment via Public Confrontation",
+      "record_key": "INT-008::achr-art-5-degrading-treatment",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "INT",
+      "incident_date": "2025-03-XX",
+      "confidence": 0.91,
+      "primary_agents": [
+        "INT_ACHR"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "INT-009",
+      "title": "American Convention on Human Rights Article 7 — Right to Personal Liberty, Arbitrary Detention and Removal",
+      "record_key": "INT-009::achr-art-7-personal-liberty",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "INT",
+      "incident_date": "2025-03-XX",
+      "confidence": 0.93,
+      "primary_agents": [
+        "INT_ACHR"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "INT-010",
+      "title": "American Convention on Human Rights Article 8 — Right to a Fair Trial and Due Process Guarantees",
+      "record_key": "INT-010::achr-art-8-fair-trial-due-process",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "INT",
+      "incident_date": "2025-03-XX (initial incident) through ongoing",
+      "confidence": 0.94,
+      "primary_agents": [
+        "INT_ACHR"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "INT-011",
+      "title": "IATA General Conditions of Carriage Articles 8 and 12 — Wrongful Refusal of Carriage and Breach of Carriage Conditions",
+      "record_key": "INT-011::iata-gc-art-8-art-12-breach-carriage",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "INT",
+      "incident_date": "2025-03-XX",
+      "confidence": 0.9,
+      "primary_agents": [
+        "INT_IATA_GC"
+      ],
+      "supporting_agents": [
+        "INT_MC99"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "INT-012",
+      "title": "ICAO Annex 17 — Aviation Security: Misuse of Security Procedures and Failure to Protect Passengers",
+      "record_key": "INT-012::icao-an17-misuse-security",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "INT",
+      "incident_date": "2025-03-XX",
+      "confidence": 0.89,
+      "primary_agents": [
+        "INT_ICAO_AN17",
+        "INT_CHICAGO_VCLT"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "INT-013",
+      "title": "Cross-Jurisdictional Enforcement of Invalid Sanctions — International Corporate Enforcement Without Validation",
+      "record_key": "INT-013::cross-jurisdictional-enforcement-invalid-sanctions",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "INT",
+      "incident_date": "2025-03-XX (Chilean imposition) through April 4, 2025 (Brazilian enforcement)",
+      "confidence": 0.91,
+      "primary_agents": [
+        "INT_SOFTLAW",
+        "INT_MC99"
+      ],
+      "supporting_agents": [
+        "BR_CDC",
+        "CL_LPDC"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "INT-014",
+      "title": "American Convention on Human Rights Article 1 — State Obligation to Respect and Ensure Convention Rights Without Discrimination",
+      "record_key": "INT-014::achr-art-1-state-obligation",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "INT",
+      "incident_date": "2025-03-XX",
+      "confidence": 0.93,
+      "primary_agents": [
+        "INT_ACHR"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "INT-015",
+      "title": "Lifetime Ban Imposed — Disproportionate Sanction Based on Disproven Allegations",
+      "record_key": "LATAM-2::lifetime-ban-imposed",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "INT",
+      "incident_date": "2024-07-05",
+      "confidence": 0.95,
+      "primary_agents": [
+        "CL_CPCL",
+        "CL_CONST"
+      ],
+      "supporting_agents": [
+        "INT_ACHR"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "INT-016",
+      "title": "Family Rights Violations — Parental Alienation, Hague Convention 1980, and UN Convention on the Rights of the Child Violations Resulting from Aviation Incidents",
+      "record_key": "INT-16::family-rights-hague-crc",
+      "severity": "CRITICAL",
+      "status": "validated",
+      "jurisdiction": "INT",
+      "incident_date": "2024-07-05",
+      "confidence": 0.9,
+      "primary_agents": [
+        "INT_UNCRC_HAGUE"
+      ],
+      "supporting_agents": [
+        "INT_ACHR"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "INT-017",
+      "title": "Vienna Convention on Consular Relations (1963) Article 36 Violation — Failure of Consular Notification During De Facto Detention at Santiago Airport",
+      "record_key": "INT-17::vccr-art36-consular-notification",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "INT",
+      "incident_date": "2024-07-05",
+      "confidence": 0.9,
+      "primary_agents": [
+        "INT_VCCR"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "INT-018",
+      "title": "Brazil-Chile Bilateral Joint Declaration Violations — State Failure to Implement Diplomatic Human Rights Commitments from August 5-6, 2024 Presidential Summit",
+      "record_key": "INT-18::brazil-chile-joint-declaration",
+      "severity": "HIGH",
+      "status": "validated",
+      "jurisdiction": "INT",
+      "incident_date": "2024-08-05",
+      "confidence": 0.9,
+      "primary_agents": [
+        "INT_SOFTLAW"
+      ],
+      "supporting_agents": [],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    },
+    {
+      "violation_id": "INT-019",
+      "title": "ICAO Annex 6 (Aircraft Operations) and Annex 13 (Aircraft Accident and Incident Investigation) Violations — Operational Irregularities in Flight LA8159 Boarding Denial",
+      "record_key": "INT-19::icao-annex6-annex13",
+      "severity": "MEDIUM",
+      "status": "validated",
+      "jurisdiction": "INT",
+      "incident_date": "2024-07-05",
+      "confidence": 0.9,
+      "primary_agents": [
+        "INT_ICAO_AN6_AN13"
+      ],
+      "supporting_agents": [
+        "INT_CHICAGO_VCLT"
+      ],
+      "law_review": {
+        "reviewed_at": "2026-04-27",
+        "reviewed_by": "legal_audit"
+      }
+    }
+  ]
+}
