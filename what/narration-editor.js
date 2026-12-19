@@ -58,7 +58,36 @@ body.cfg-open #cfg-side{transform:translateX(0)}
 .cfg-track-status.err{color:#c62828}
 .cfg-track-hint{margin:0;padding:7px 10px;font:11px/1.4 system-ui;color:var(--mut);border-bottom:1px solid var(--line)}
 .cfg-foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding-top:10px;border-top:1px solid var(--line)}
-.cfg-rst{border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:10px;padding:7px 12px;font:600 12.5px system-ui;cursor:pointer}`;
+.cfg-rst{border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:10px;padding:7px 12px;font:600 12.5px system-ui;cursor:pointer}
+#qm{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-top:8px}
+#qm button.note-trigger{border:0;background:none;color:var(--c,var(--fg));font:700 12px system-ui;cursor:pointer;padding:2px 0;text-decoration:underline;text-underline-offset:2px}
+#qm button.note-trigger:hover{opacity:.8}
+#note-panel{margin-top:10px;padding-top:10px;border-top:1px solid var(--line);display:grid;gap:8px}
+#note-panel[hidden]{display:none}
+.note-scopes{display:flex;flex-wrap:wrap;gap:6px}
+.note-scopes button{border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:99px;padding:4px 10px;font:600 11.5px system-ui;cursor:pointer}
+.note-scopes button.on{background:var(--c,var(--fg));border-color:var(--c,var(--fg));color:#fff}
+.note-beat-sel{width:100%;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;padding:5px 8px;font:12px system-ui}
+.note-qa-ref{font:600 11.5px/1.35 system-ui;color:var(--mut);background:color-mix(in srgb,var(--bg) 70%,var(--card));border:1px solid var(--line);border-radius:8px;padding:6px 8px}
+#note-text{width:100%;min-height:64px;resize:vertical;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;padding:7px 9px;font:12.5px/1.4 system-ui}
+.note-actions{display:flex;align-items:center;gap:8px}
+.note-save-btn{border:0;background:var(--c,var(--fg));color:#fff;border-radius:8px;padding:6px 12px;font:700 12px system-ui;cursor:pointer}
+.note-cancel-btn{border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;padding:5px 10px;font:600 12px system-ui;cursor:pointer}
+.note-status{font:11.5px/1.3 system-ui;color:var(--mut);margin-left:auto}
+.note-status.err{color:#c62828}
+.cfg-notes-list{display:grid;gap:8px;padding:8px 10px;max-height:min(52vh,460px);overflow-y:auto;overscroll-behavior:contain}
+.cfg-notes-empty{margin:0;font:12px/1.4 system-ui;color:var(--mut)}
+.cfg-note-card{border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:8px 9px;display:grid;gap:5px}
+.cfg-note-hd{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.cfg-note-badge{font:700 10px system-ui;letter-spacing:.05em;text-transform:uppercase;padding:2px 7px;border-radius:99px;background:var(--c,var(--fg));color:#fff}
+.cfg-note-badge.global{background:#475569}
+.cfg-note-badge.qa{background:#7c3aed}
+.cfg-note-target{font:600 11.5px/1.3 system-ui;color:var(--fg);flex:1;min-width:0;overflow-wrap:anywhere}
+.cfg-note-target.jump{cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+.cfg-note-del{border:0;background:transparent;color:var(--mut);font:700 14px/1 system-ui;cursor:pointer;padding:2px 4px;border-radius:4px}
+.cfg-note-del:hover{color:#c62828;background:rgba(198,40,40,.1)}
+.cfg-note-body{font:12.5px/1.45 system-ui;color:var(--fg);white-space:pre-wrap;overflow-wrap:anywhere}
+.cfg-note-time{font:10.5px system-ui;color:var(--mut)}`;
     document.head.append(style);
   }
 
@@ -458,6 +487,7 @@ body.cfg-open #cfg-side{transform:translateX(0)}
   if (!hasFullEditor) buildEditors();
   addDownloadCapabilities();
   wireManagedTiming();
+  initNotesFeature();
 
   window.NARRATION_TRACK_DURATION_SECONDS = key => trackDuration(key.startsWith('beats/')?'story':'qa',key);
   window.NARRATION_TRACK_DURATION_MS = index => {
@@ -506,5 +536,377 @@ body.cfg-open #cfg-side{transform:translateX(0)}
     cfgBtn.onclick = () => setOpen(!document.body.classList.contains('cfg-open'));
     cfgBg.onclick = () => setOpen(false);
     cfgX.onclick = () => setOpen(false);
+  }
+
+  function initNotesFeature() {
+    const hasServer = Boolean(window.EXPLAINER_CONFIG && window.EXPLAINER_CONFIG.page);
+    const localNotesKey = 'explainer-notes.v1:' + pagePath;
+    let savedNotes = [];
+    let activeQa = null;
+    let noteScope = 'beat';
+
+    function currentBeatIndex() {
+      if (typeof window.NARRATION_EDITOR_CURRENT_INDEX === 'function') {
+        const idx = window.NARRATION_EDITOR_CURRENT_INDEX();
+        if (Number.isInteger(idx) && idx >= 0 && idx < M.length) return idx;
+      }
+      const railButtons = Array.from(document.querySelectorAll('#rail button'));
+      const activeIdx = railButtons.findIndex(btn => btn.classList.contains('on'));
+      if (activeIdx >= 0 && activeIdx < M.length) return activeIdx;
+      const ct = document.querySelector('#ct')?.textContent || '';
+      const parsed = parseInt(ct, 10);
+      if (Number.isInteger(parsed) && parsed >= 1 && parsed <= M.length) return parsed - 1;
+      return 0;
+    }
+
+    function beatLabel(index) {
+      const item = M[index];
+      return `${String(index + 1).padStart(2, '0')} · ${item ? item[0] : 'Beat ' + (index + 1)}`;
+    }
+
+    function loadLocalNotes() {
+      try {
+        const raw = JSON.parse(localStorage.getItem(localNotesKey) || '[]');
+        return Array.isArray(raw) ? raw : [];
+      } catch {
+        return [];
+      }
+    }
+
+    function saveLocalNotes(list) {
+      try {
+        localStorage.setItem(localNotesKey, JSON.stringify(list));
+      } catch {}
+    }
+
+    async function fetchNotes() {
+      if (!hasServer) {
+        savedNotes = loadLocalNotes();
+        renderSidebarNotes();
+        return;
+      }
+      try {
+        const res = await fetch(`/api/notes?page=${encodeURIComponent(pagePath)}`);
+        if (!res.ok) throw new Error('Failed to load notes');
+        const data = await res.json();
+        savedNotes = Array.isArray(data.notes) ? data.notes : [];
+      } catch (err) {
+        console.error('Could not load saved notes:', err);
+        savedNotes = loadLocalNotes();
+      }
+      renderSidebarNotes();
+    }
+
+    async function createNote(payload) {
+      if (!hasServer) {
+        const note = {
+          id: Math.random().toString(36).slice(2, 10),
+          page: pagePath,
+          scope: payload.scope,
+          beatIndex: payload.scope === 'beat' ? payload.beatIndex : null,
+          beatLabel: payload.scope === 'beat' ? payload.beatLabel : null,
+          qaId: payload.scope === 'qa' ? payload.qaId : null,
+          qaQuestion: payload.scope === 'qa' ? payload.qaQuestion : null,
+          qaAnswer: payload.scope === 'qa' ? payload.qaAnswer : null,
+          text: payload.text,
+          createdAt: new Date().toISOString()
+        };
+        savedNotes = [note, ...savedNotes];
+        saveLocalNotes(savedNotes);
+        renderSidebarNotes();
+        return note;
+      }
+      const res = await fetch('/api/notes', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({page: pagePath, ...payload})
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || `Save failed (${res.status})`);
+      savedNotes = Array.isArray(data.notes) ? data.notes : [data.note, ...savedNotes];
+      renderSidebarNotes();
+      return data.note;
+    }
+
+    async function removeNote(id) {
+      if (!hasServer) {
+        savedNotes = savedNotes.filter(n => n.id !== id);
+        saveLocalNotes(savedNotes);
+        renderSidebarNotes();
+        return;
+      }
+      const res = await fetch('/api/notes/delete', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({page: pagePath, id})
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || `Delete failed (${res.status})`);
+      savedNotes = Array.isArray(data.notes) ? data.notes : savedNotes.filter(n => n.id !== id);
+      renderSidebarNotes();
+    }
+
+    function ensureNotesSidebarSection() {
+      const side = document.querySelector('#cfg-side');
+      if (!side) return null;
+      let section = document.querySelector('#cfg-notes-tracks');
+      if (!section) {
+        section = document.createElement('details');
+        section.className = 'cfg-track-group';
+        section.id = 'cfg-notes-tracks';
+        section.innerHTML = '<summary>Saved notes (0)</summary><div class="cfg-notes-list" id="cfg-notes-list"></div>';
+        const foot = side.querySelector('.cfg-foot');
+        if (foot) side.insertBefore(section, foot);
+        else side.appendChild(section);
+      }
+      return section;
+    }
+
+    function formatNoteTime(iso) {
+      if (!iso) return '';
+      const d = new Date(iso);
+      if (Number.isNaN(d.getTime())) return '';
+      return d.toLocaleString(undefined, {dateStyle: 'medium', timeStyle: 'short'});
+    }
+
+    function renderSidebarNotes() {
+      const section = ensureNotesSidebarSection();
+      if (!section) return;
+      const summary = section.querySelector('summary');
+      const list = section.querySelector('#cfg-notes-list');
+      if (summary) summary.textContent = `Saved notes (${savedNotes.length})`;
+      if (!list) return;
+      list.replaceChildren();
+      if (!savedNotes.length) {
+        const empty = document.createElement('p');
+        empty.className = 'cfg-notes-empty';
+        empty.textContent = 'No saved notes yet. Click Beards and choose “Want to save a note?” to add one.';
+        list.appendChild(empty);
+        return;
+      }
+      savedNotes.forEach(note => {
+        const card = document.createElement('div');
+        card.className = 'cfg-note-card';
+        const hd = document.createElement('div');
+        hd.className = 'cfg-note-hd';
+
+        const badge = document.createElement('span');
+        badge.className = 'cfg-note-badge ' + (note.scope || 'global');
+        badge.textContent = note.scope === 'beat' ? 'Beat' : note.scope === 'qa' ? 'Q&A' : 'Global';
+
+        const target = document.createElement('span');
+        target.className = 'cfg-note-target';
+        if (note.scope === 'beat') {
+          target.textContent = note.beatLabel || beatLabel(note.beatIndex || 0);
+          const railButtons = document.querySelectorAll('#rail button');
+          if (Number.isInteger(note.beatIndex) && railButtons[note.beatIndex]) {
+            target.classList.add('jump');
+            target.title = 'Jump to this beat';
+            target.onclick = () => railButtons[note.beatIndex].click();
+          }
+        } else if (note.scope === 'qa') {
+          target.textContent = note.qaQuestion || note.qaId || 'Q&A note';
+        } else {
+          target.textContent = 'General information';
+        }
+
+        const del = document.createElement('button');
+        del.type = 'button';
+        del.className = 'cfg-note-del';
+        del.title = 'Delete note';
+        del.setAttribute('aria-label', 'Delete note');
+        del.textContent = '×';
+        del.onclick = () => { removeNote(note.id).catch(err => console.error('Delete note failed:', err)); };
+
+        hd.append(badge, target, del);
+        const body = document.createElement('div');
+        body.className = 'cfg-note-body';
+        body.textContent = note.text;
+
+        card.append(hd, body);
+        const timeStr = formatNoteTime(note.createdAt);
+        if (timeStr) {
+          const time = document.createElement('div');
+          time.className = 'cfg-note-time';
+          time.textContent = timeStr;
+          card.appendChild(time);
+        }
+        list.appendChild(card);
+      });
+    }
+
+    function setupBubbleNotesUI() {
+      const bq = document.querySelector('#bq');
+      const qm = document.querySelector('#qm');
+      if (!bq || !qm || document.querySelector('#note-panel')) return;
+
+      const noteBtn = document.createElement('button');
+      noteBtn.type = 'button';
+      noteBtn.id = 'note-toggle-btn';
+      noteBtn.className = 'note-trigger';
+      noteBtn.textContent = 'Want to save a note?';
+
+      const qaNoteBtn = document.createElement('button');
+      qaNoteBtn.type = 'button';
+      qaNoteBtn.id = 'note-qa-btn';
+      qaNoteBtn.className = 'note-trigger';
+      qaNoteBtn.textContent = 'Save note for this Q&A';
+      qaNoteBtn.hidden = true;
+
+      const closeBtn = qm.querySelector('#qx');
+      if (closeBtn) qm.insertBefore(noteBtn, closeBtn);
+      else qm.appendChild(noteBtn);
+      if (closeBtn) qm.insertBefore(qaNoteBtn, closeBtn);
+      else qm.appendChild(qaNoteBtn);
+
+      const panel = document.createElement('div');
+      panel.id = 'note-panel';
+      panel.hidden = true;
+      panel.innerHTML = `
+        <div class="note-scopes" role="group" aria-label="Note target">
+          <button type="button" data-scope="beat" class="on">Current / choose beat</button>
+          <button type="button" data-scope="global">Global</button>
+          <button type="button" data-scope="qa" hidden>This Q&amp;A</button>
+        </div>
+        <select id="note-beat-sel" class="note-beat-sel" aria-label="Choose beat"></select>
+        <div id="note-qa-ref" class="note-qa-ref" hidden></div>
+        <textarea id="note-text" rows="3" maxlength="5000" placeholder="Write your note…" aria-label="Note text"></textarea>
+        <div class="note-actions">
+          <button type="button" id="note-save" class="note-save-btn">Save note</button>
+          <button type="button" id="note-cancel" class="note-cancel-btn">Cancel</button>
+          <span id="note-status" class="note-status" role="status"></span>
+        </div>`;
+      bq.insertBefore(panel, qm);
+
+      const beatSelect = panel.querySelector('#note-beat-sel');
+      M.forEach((_, idx) => {
+        const opt = document.createElement('option');
+        opt.value = String(idx);
+        opt.textContent = beatLabel(idx);
+        beatSelect.appendChild(opt);
+      });
+
+      const scopeBtns = Array.from(panel.querySelectorAll('.note-scopes button'));
+      const qaScopeBtn = panel.querySelector('.note-scopes button[data-scope="qa"]');
+      const qaRef = panel.querySelector('#note-qa-ref');
+      const textarea = panel.querySelector('#note-text');
+      const saveBtn = panel.querySelector('#note-save');
+      const cancelBtn = panel.querySelector('#note-cancel');
+      const statusEl = panel.querySelector('#note-status');
+
+      function setScope(nextScope) {
+        if (nextScope === 'qa' && !activeQa) nextScope = 'beat';
+        noteScope = nextScope;
+        scopeBtns.forEach(btn => btn.classList.toggle('on', btn.dataset.scope === noteScope));
+        beatSelect.hidden = noteScope !== 'beat';
+        qaRef.hidden = noteScope !== 'qa';
+        if (noteScope === 'qa' && activeQa) qaRef.textContent = `Q&A: ${activeQa.q}`;
+      }
+
+      function openNotePanel(preferredScope) {
+        const curIdx = currentBeatIndex();
+        beatSelect.value = String(curIdx);
+        qaScopeBtn.hidden = !activeQa;
+        panel.hidden = false;
+        statusEl.textContent = '';
+        statusEl.classList.remove('err');
+        setScope(preferredScope || (activeQa ? 'qa' : 'beat'));
+        textarea.focus({preventScroll: true});
+      }
+
+      function closeNotePanel() {
+        panel.hidden = true;
+        statusEl.textContent = '';
+        statusEl.classList.remove('err');
+      }
+
+      function syncActiveQaFromBubble() {
+        const ty = document.querySelector('#ty')?.textContent || '';
+        const gh = document.querySelector('#gh')?.textContent || '';
+        const full = (ty + gh).trim();
+        if (!full) return;
+        const matched = QA.find(item => item.a && item.a.trim() === full);
+        if (matched) {
+          activeQa = matched;
+          qaNoteBtn.hidden = false;
+          qaScopeBtn.hidden = false;
+          if (!panel.hidden && noteScope === 'qa') qaRef.textContent = `Q&A: ${activeQa.q}`;
+        } else if (full.includes('Do you have a question?') || full.includes('Try one of these')) {
+          activeQa = null;
+          qaNoteBtn.hidden = true;
+          qaScopeBtn.hidden = true;
+          if (!panel.hidden && noteScope === 'qa') setScope('beat');
+        }
+      }
+
+      const bt = document.querySelector('#bt');
+      if (bt) {
+        const obs = new MutationObserver(syncActiveQaFromBubble);
+        obs.observe(bt, {childList: true, characterData: true, subtree: true});
+      }
+      document.querySelector('#qc')?.addEventListener('click', e => {
+        const btn = e.target instanceof Element ? e.target.closest('button') : null;
+        if (!btn || btn.classList.contains('more')) return;
+        const matched = QA.find(item => item.q === btn.textContent);
+        if (matched) {
+          activeQa = matched;
+          qaNoteBtn.hidden = false;
+          qaScopeBtn.hidden = false;
+        }
+      });
+
+      scopeBtns.forEach(btn => {
+        btn.onclick = () => setScope(btn.dataset.scope);
+      });
+
+      noteBtn.onclick = () => {
+        if (panel.hidden) openNotePanel('beat');
+        else closeNotePanel();
+      };
+      qaNoteBtn.onclick = () => openNotePanel('qa');
+      cancelBtn.onclick = closeNotePanel;
+
+      textarea.addEventListener('keydown', e => {
+        e.stopPropagation();
+        if (e.key === 'Escape') closeNotePanel();
+      });
+      beatSelect.addEventListener('keydown', e => e.stopPropagation());
+
+      saveBtn.onclick = async () => {
+        const text = textarea.value.trim();
+        if (!text) {
+          statusEl.textContent = 'Write a note first.';
+          statusEl.classList.add('err');
+          textarea.focus();
+          return;
+        }
+        statusEl.classList.remove('err');
+        statusEl.textContent = 'Saving…';
+        saveBtn.disabled = true;
+        try {
+          const idx = parseInt(beatSelect.value, 10) || 0;
+          await createNote({
+            scope: noteScope,
+            beatIndex: noteScope === 'beat' ? idx : null,
+            beatLabel: noteScope === 'beat' ? beatLabel(idx) : null,
+            qaId: noteScope === 'qa' && activeQa ? activeQa.id : null,
+            qaQuestion: noteScope === 'qa' && activeQa ? activeQa.q : null,
+            qaAnswer: noteScope === 'qa' && activeQa ? activeQa.a : null,
+            text
+          });
+          textarea.value = '';
+          statusEl.textContent = 'Note saved.';
+        } catch (err) {
+          statusEl.textContent = err.message || 'Could not save note.';
+          statusEl.classList.add('err');
+        } finally {
+          saveBtn.disabled = false;
+        }
+      };
+    }
+
+    ensureNotesSidebarSection();
+    setupBubbleNotesUI();
+    fetchNotes();
   }
 })();

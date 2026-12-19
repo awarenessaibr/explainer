@@ -33,6 +33,7 @@ import mimetypes
 import os
 import re
 import shutil
+import uuid
 import struct
 import sys
 import tempfile
@@ -766,6 +767,99 @@ class ConfigStore:
 
 
 CONFIG = ConfigStore(CONFIG_PATH)
+NOTES_PATH = os.path.join(os.path.dirname(CONFIG_PATH), "explainer_notes.json")
+
+
+class NotesStore:
+    """explainer_notes.json: {version, notes:[{id, page, scope, beatIndex, beatLabel, qaId, qaQuestion, qaAnswer, text, createdAt}]}"""
+
+    SCOPES = {"global", "beat", "qa"}
+
+    def __init__(self, path: str):
+        self.path = path
+        self.lock = threading.RLock()
+        self.data = {"version": 1, "notes": []}
+        self._load()
+
+    def _load(self):
+        if not os.path.exists(self.path):
+            return
+        try:
+            with open(self.path, "r", encoding="utf-8") as f:
+                data = json.load(f)
+            if not isinstance(data, dict) or not isinstance(data.get("notes", []), list):
+                raise ValueError("unexpected structure")
+            self.data["notes"] = [n for n in data.get("notes", []) if isinstance(n, dict) and n.get("id") and n.get("text")]
+        except (OSError, ValueError):
+            pass
+
+    def _save(self):
+        folder = os.path.dirname(self.path)
+        os.makedirs(folder, exist_ok=True)
+        fd, tmp = tempfile.mkstemp(prefix=".explainer_notes.", suffix=".tmp", dir=folder)
+        try:
+            with os.fdopen(fd, "w", encoding="utf-8") as f:
+                json.dump(self.data, f, indent=2, ensure_ascii=False)
+                f.write("\n")
+                f.flush()
+                os.fsync(f.fileno())
+            if os.path.exists(self.path):
+                shutil.copy2(self.path, self.path + ".bak")
+            os.replace(tmp, self.path)
+        except BaseException:
+            try:
+                os.unlink(tmp)
+            except OSError:
+                pass
+            raise
+
+    def list_notes(self, page_key: str | None = None):
+        with self.lock:
+            notes = self.data["notes"]
+            if page_key:
+                notes = [n for n in notes if n.get("page") == page_key]
+            return copy.deepcopy(list(reversed(notes)))
+
+    def add_note(self, page_key: str, scope: str, text: str, beat_index=None, beat_label=None, qa_id=None, qa_question=None, qa_answer=None):
+        if scope not in self.SCOPES:
+            raise ConfigError("Invalid note scope")
+        clean_text = str(text or "").strip()
+        if not clean_text:
+            raise ConfigError("Note text cannot be empty")
+        if len(clean_text) > 5000:
+            raise ConfigError("Note text is too long")
+        note = {
+            "id": uuid.uuid4().hex[:12],
+            "page": page_key,
+            "scope": scope,
+            "beatIndex": int(beat_index) if scope == "beat" and beat_index is not None else None,
+            "beatLabel": str(beat_label).strip()[:120] if scope == "beat" and beat_label else None,
+            "qaId": str(qa_id).strip()[:120] if scope == "qa" and qa_id else None,
+            "qaQuestion": str(qa_question).strip()[:300] if scope == "qa" and qa_question else None,
+            "qaAnswer": str(qa_answer).strip()[:1000] if scope == "qa" and qa_answer else None,
+            "text": clean_text,
+            "createdAt": now_iso(),
+        }
+        with self.lock:
+            self.data["notes"].append(note)
+            self._save()
+        return copy.deepcopy(note)
+
+    def delete_note(self, note_id: str, page_key: str | None = None):
+        clean_id = str(note_id or "").strip()
+        if not clean_id:
+            raise ConfigError("Missing note id")
+        with self.lock:
+            before = len(self.data["notes"])
+            self.data["notes"] = [
+                n for n in self.data["notes"]
+                if not (n.get("id") == clean_id and (not page_key or n.get("page") == page_key))
+            ]
+            if len(self.data["notes"]) != before:
+                self._save()
+
+
+NOTES = NotesStore(NOTES_PATH)
 
 
 def effective(page: dict, cfg: dict, cat: Catalog) -> dict:
@@ -1231,6 +1325,12 @@ class Handler(BaseHTTPRequestHandler):
                 return self._send(200, DASHBOARD_HTML)
             if path == "/api/state":
                 return self._send(200, build_state())
+            if path == "/api/notes":
+                pid = unquote(query.get("page", "")).strip()
+                cat = get_catalog()
+                page = next((p for p in cat.pages if p["path"] == pid or p["id"] == pid), None) if pid else None
+                page_key = page["path"] if page else (pid or None)
+                return self._send(200, {"notes": NOTES.list_notes(page_key)})
             if path == "/api/health":
                 return self._send(200, {"ok": True, "root": ROOT})
             if path.startswith("/api/rig/"):
@@ -1300,6 +1400,29 @@ class Handler(BaseHTTPRequestHandler):
             elif path == "/api/reset":
                 page = next((p for p in cat.pages if p["path"] == body.get("page") or p["id"] == body.get("page")), None)
                 CONFIG.reset_page(page["path"] if page else str(body.get("page", "")))
+            elif path == "/api/notes":
+                pid = str(body.get("page") or "").strip()
+                page = next((p for p in cat.pages if p["path"] == pid or p["id"] == pid), None) if pid else None
+                page_key = page["path"] if page else pid
+                if not page_key:
+                    raise ConfigError("Missing page identifier")
+                note = NOTES.add_note(
+                    page_key=page_key,
+                    scope=str(body.get("scope") or "").strip(),
+                    text=body.get("text"),
+                    beat_index=body.get("beatIndex"),
+                    beat_label=body.get("beatLabel"),
+                    qa_id=body.get("qaId"),
+                    qa_question=body.get("qaQuestion"),
+                    qa_answer=body.get("qaAnswer"),
+                )
+                return self._send(200, {"ok": True, "note": note, "notes": NOTES.list_notes(page_key)})
+            elif path == "/api/notes/delete":
+                pid = str(body.get("page") or "").strip()
+                page = next((p for p in cat.pages if p["path"] == pid or p["id"] == pid), None) if pid else None
+                page_key = page["path"] if page else (pid or None)
+                NOTES.delete_note(body.get("id"), page_key)
+                return self._send(200, {"ok": True, "notes": NOTES.list_notes(page_key)})
             else:
                 return self._error(404, "Not found")
         except ConfigError as e:

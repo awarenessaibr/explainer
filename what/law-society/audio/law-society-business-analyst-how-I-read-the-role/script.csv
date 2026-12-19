@@ -28,3 +28,6 @@ qa/oversight.mp3,"The Lord President can review, censure or direct the regulator
 qa/ask.mp3,"How much ABS work lands in year one, which dates apply to complaints reform, which systems are in scope, who signs off requirements and which workstream starts first.",166
 qa/src.mp3,"The job advert, the Act on legislation.gov.uk with its explanatory notes, and Law Society pages and news (September and December 2026). Check them for the latest.",162
 qa/who.mp3,"I’m Beards, a cut-out puppet guide who blinks, lip-syncs and emotes. Today I read prepared answers on Leandro’s behalf.",119
+system/ask-prompt.mp3,"Do you have a question? Pick one below, or type your own.",57
+system/not-found.mp3,"I don't have a prepared answer for that yet. Try one of these. A smarter, AI-powered me is on the roadmap!",106
+system/thinking.mp3,"Let me think…",13
