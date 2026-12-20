@@ -12,8 +12,7 @@
   const clipCache = new Map();
   const trackEditors = [];
   const styleId = 'narration-editor-styles';
-
-  function addStyles() {
+function addStyles() {
     if (document.getElementById(styleId)) return;
     const style = document.createElement('style');
     style.id = styleId;
@@ -36,7 +35,7 @@ body.cfg-open #cfg-side{transform:translateX(0)}
 .cfg-num{width:70px;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;padding:5px 8px;font:600 13px system-ui;text-align:right}
 .cfg-info{background:color-mix(in srgb,var(--bg) 70%,var(--card));border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:13px/1.45 system-ui;color:var(--mut);display:grid;gap:4px}
 .cfg-info strong{color:var(--fg)}
-.cfg-track-group{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.cfg-track-group{position:relative;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .cfg-track-group>summary{position:relative;list-style:none;cursor:pointer;padding:9px 42px 9px 11px;font:700 13px system-ui;color:var(--fg);background:color-mix(in srgb,var(--bg) 55%,var(--card))}
 .cfg-track-group>summary::-webkit-details-marker,.cfg-track>summary::-webkit-details-marker{display:none}
 .cfg-track-group[open]>summary{border-bottom:1px solid var(--line)}
@@ -170,6 +169,33 @@ body.vl-resizing #vl-side{transition:none}
 #vl-bub-refs .vl-lbl{font:700 10.5px system-ui;text-transform:uppercase;letter-spacing:.05em;color:#c0281f;margin-right:2px}
 #vl-bub-refs button{border:1px solid #c0281f;background:transparent;color:#c0281f;border-radius:99px;padding:2px 8px;font:700 11px ui-monospace,Menlo,monospace;cursor:pointer}
 #vl-bub-refs button:hover{background:#c0281f;color:#fff}
+.actor-inline-link{display:inline-flex;align-items:center;border:1px solid #0f766e;background:rgba(15,118,110,.09);color:#0f766e;border-radius:6px;padding:0 5px;margin:0 1px;font:700 11px/1.45 system-ui;cursor:pointer;vertical-align:baseline}
+.actor-inline-link:hover{background:#0f766e;color:#fff}
+#actor-side{position:fixed;top:0;right:var(--actor-right,0px);bottom:0;z-index:66;width:var(--actor-w,min(440px,48vw));min-width:300px;max-width:max(300px,calc(100vw - var(--actor-right,0px) - 12px));background:var(--card);border-left:1px solid var(--line);box-shadow:-12px 0 36px rgba(0,0,0,.22);transform:translateX(calc(100% + var(--actor-right,0px) + 24px));visibility:hidden;transition:transform .24s cubic-bezier(.4,0,.2,1),right .24s cubic-bezier(.4,0,.2,1),visibility 0s linear .24s;display:flex;flex-direction:column}
+body.actor-open #actor-side{transform:translateX(0);visibility:visible;transition:transform .24s cubic-bezier(.4,0,.2,1),right .24s cubic-bezier(.4,0,.2,1),visibility 0s}
+body.actor-resizing #actor-side{transition:none}
+#actor-resize{position:absolute;left:-4px;top:0;bottom:0;width:8px;cursor:col-resize;z-index:5;background:transparent}
+#actor-resize:hover,body.actor-resizing #actor-resize{background:rgba(15,118,110,.35)}
+.actor-hd{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line);background:var(--card);flex:none}
+.actor-hd h3{margin:0;font:700 14px system-ui;white-space:nowrap}
+.actor-id{font:700 10px ui-monospace,Menlo,monospace;color:#fff;background:#0f766e;border-radius:6px;padding:2px 7px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:210px}
+#actor-x{margin-left:auto;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;width:28px;height:28px;cursor:pointer;font:600 16px system-ui;line-height:1;flex:none}
+#actor-body{flex:1;overflow:auto;padding:14px;display:grid;gap:12px;align-content:start;font:13px/1.5 system-ui;color:var(--fg)}
+.actor-name{font:750 20px/1.25 system-ui;margin:0}
+.actor-role{font:600 13px/1.45 system-ui;color:var(--mut)}
+.actor-section{display:grid;gap:5px;padding-top:10px;border-top:1px solid var(--line)}
+.actor-section h4{margin:0;font:800 10.5px system-ui;text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}
+.actor-section div,.actor-section li{overflow-wrap:anywhere}
+.actor-list{margin:0;padding-left:18px}
+.actor-statement{display:grid;gap:5px;padding:9px 10px;border:1px solid var(--line);border-radius:9px;background:var(--bg)}
+.actor-statement blockquote{margin:0;font:600 12.5px/1.45 Georgia,serif;white-space:pre-wrap}
+.actor-statement-meta{font:600 10.5px ui-monospace,Menlo,monospace;color:var(--mut)}
+.actor-statement-context{font:12px/1.4 system-ui;color:var(--mut)}
+.actor-appearance{display:grid;gap:4px;padding:9px 10px;border:1px solid var(--line);border-radius:9px;background:var(--bg)}
+.actor-appearance strong{font:700 11px ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+.actor-appearance span{font:11.5px/1.4 system-ui;color:var(--mut)}
+.actor-msg{font:12.5px/1.45 system-ui;color:var(--mut)}
+.actor-msg.err{color:#c0281f}
 #law-btn{width:44px;height:44px;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:99px;display:grid;place-items:center;cursor:pointer;padding:0;opacity:0;transform:scale(.92);transition:opacity .2s ease,transform .25s ease,color .2s ease,border-color .2s ease,background .2s ease;box-shadow:0 2px 8px rgba(0,0,0,.15)}
 #cfg-zone:hover #law-btn,#law-btn:focus-visible,body.law-open #law-btn{opacity:1;transform:scale(1)}
 #law-btn:hover{color:#6a3fb5;border-color:#6a3fb5}
@@ -228,6 +254,13 @@ body.law-resizing #law-side{transition:none}
 .law-raw{white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.5 ui-monospace,Menlo,monospace;margin:0}
 .law-inline-link{display:inline;border:1px solid #6a3fb5;background:rgba(106,63,181,.09);color:#6a3fb5;border-radius:6px;padding:0 4px;margin:0 1px;font:inherit;font-weight:600;line-height:inherit;text-align:left;cursor:pointer}
 .law-inline-link:hover{background:#6a3fb5;color:#fff}
+.law-listen-row{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-top:6px;font:11.5px system-ui;color:var(--mut)}
+.law-listen{border:1px solid #6a3fb5;background:#6a3fb5;color:#fff;border-radius:99px;padding:4px 12px;font:700 12px system-ui;cursor:pointer}
+.law-listen[aria-pressed="true"]{background:transparent;color:#6a3fb5}
+.law-play{margin-left:auto;border:1px solid #6a3fb5;background:transparent;color:#6a3fb5;border-radius:99px;width:26px;height:26px;font:700 11px system-ui;cursor:pointer;line-height:1;flex:none}
+.law-play:hover,.law-play[aria-pressed="true"]{background:#6a3fb5;color:#fff}
+.law-art.playing{border-color:#6a3fb5;box-shadow:0 0 0 2px rgba(106,63,181,.35)}
+.law-art-notes{margin-top:6px;font:10.5px/1.4 system-ui;color:var(--mut)}
 #law-bub-refs{margin-top:6px;padding-top:6px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:5px;align-items:center}
 #law-bub-refs[hidden]{display:none}
 #law-bub-refs .law-lbl{font:700 10.5px system-ui;text-transform:uppercase;letter-spacing:.05em;color:#6a3fb5;margin-right:2px}
@@ -254,7 +287,7 @@ body.th-open #th-side{transform:translateX(0)}
 .th-swatches{display:flex;gap:4px}
 .th-swatches i{display:block;width:18px;height:10px;border-radius:3px;border:1px solid rgba(128,128,128,.25)}
 
-/* ---------- Global Themes (extracted from awareness-themes.html + 2 new) ---------- */
+/* ---------- Global themes: blueprint, editorial, swiss, mate, botanical, amber, fog, riso, receipt, chalk, dmg + 7 caption-aware variants ---------- */
 :root[data-style="blueprint"]{--bg:#07111a!important;--fg:#eaf6ff!important;--mut:#8ba9bd!important;--card:#0b1722!important;--line:#1b3448!important;--brand:#39c6ff;--brand-fg:#041018;color-scheme:dark}
 :root[data-style="blueprint"] body{background:linear-gradient(180deg,#07111a,#08131d)!important;color:#eaf6ff!important}
 :root[data-style="blueprint"] header{background:#07111a!important;border-bottom:1px solid #122636!important}
@@ -375,7 +408,7 @@ body.th-open #th-side{transform:translateX(0)}
 :root[data-style="fog"] #av{filter:grayscale(.9) contrast(.96)}
 :root[data-style="fog"] ::selection{background:#2b3fb5;color:#fff}
 
-:root[data-style="riso"]{--bg:#f1f1ee!important;--fg:#18202b!important;--mut:#505b68!important;--card:#fbfbf9!important;--line:#c9cdd1!important;--brand:#e5238a;--brand-fg:#fff;color-scheme:light}
+:root[data-style="riso"]{--bg:#f1f1ee!important;--fg:#18202b!important;--mut:#505b68!important;--card:#fbfbf9!important;--line:#c9cdd1!important;--brand:#d71f7f;--brand-fg:#fff;color-scheme:light}
 :root[data-style="riso"] body{background:#f1f1ee!important;color:#18202b!important}
 :root[data-style="riso"] header{background:#f1f1ee!important;border-bottom:3px solid #0b5cab!important;box-shadow:0 5px 0 #ff6bb566!important}
 :root[data-style="riso"] .brand{color:#0b5cab!important;text-shadow:1.5px 1.5px 0 #ff6bb5aa!important}
@@ -385,26 +418,26 @@ body.th-open #th-side{transform:translateX(0)}
 :root[data-style="riso"] #tx h2{color:#0b5cab!important;text-shadow:3px 3px 0 #ff6bb5aa!important;font-weight:900!important}
 :root[data-style="riso"] #tx p{color:#2a3441!important}
 :root[data-style="riso"] #tx .pw{background:#fbfbf9!important;color:#18202b!important;border:2px solid #0b5cab!important;border-radius:4px!important;box-shadow:3px 3px 0 #ff6bb5!important}
-:root[data-style="riso"] #tx .pw b{color:#e5238a!important}
-:root[data-style="riso"] #tx ul{background:#ffe9f4!important;color:#18202b!important;border:2px solid #e5238a!important;border-radius:4px!important}
+:root[data-style="riso"] #tx .pw b{color:#d71f7f!important}
+:root[data-style="riso"] #tx ul{background:#ffe9f4!important;color:#18202b!important;border:2px solid #d71f7f!important;border-radius:4px!important}
 :root[data-style="riso"] footer{background:#f1f1ee!important;border-top:3px solid #0b5cab!important}
 :root[data-style="riso"] footer button{border-radius:4px!important;background:#fbfbf9!important;border:2px solid #0b5cab!important;color:#0b5cab!important;font-weight:800!important;box-shadow:2px 2px 0 #ff6bb5!important}
 :root[data-style="riso"] #rail button{border-radius:4px!important;background:#fbfbf9!important;border:2px solid #0b5cab!important;color:#0b5cab!important;box-shadow:none!important}
-:root[data-style="riso"] #rail button.on{background:#e5238a!important;border-color:#e5238a!important;color:#fff!important;box-shadow:3px 3px 0 #0b5cab!important}
+:root[data-style="riso"] #rail button.on{background:#d71f7f!important;border-color:#d71f7f!important;color:#fff!important;box-shadow:3px 3px 0 #0b5cab!important}
 :root[data-style="riso"] #bub{background:#fbfbf9!important;border:2px solid #0b5cab!important;border-radius:4px!important;color:#18202b!important;box-shadow:4px 4px 0 #ff6bb5!important}
 :root[data-style="riso"] #bub:after{background:#fbfbf9!important;border-color:#0b5cab!important}
 :root[data-style="riso"] #bar{background:#dfe3e7!important}
-:root[data-style="riso"] #bar i{background:#e5238a!important}
+:root[data-style="riso"] #bar i{background:#d71f7f!important}
 :root[data-style="riso"] #av{filter:contrast(1.1) saturate(1.3)}
 :root[data-style="riso"] ::selection{background:#ff6bb5;color:#fff}
 
-:root[data-style="receipt"]{--bg:#cfd3d0!important;--fg:#17191a!important;--mut:#5d6361!important;--card:#f8f8f5!important;--line:#b2b8b4!important;--brand:#17191a;--brand-fg:#f8f8f5;color-scheme:light}
+:root[data-style="receipt"]{--bg:#cfd3d0!important;--fg:#17191a!important;--mut:#4f5553!important;--card:#f8f8f5!important;--line:#b2b8b4!important;--brand:#17191a;--brand-fg:#f8f8f5;color-scheme:light}
 :root[data-style="receipt"] body{background:#cfd3d0!important;color:#17191a!important;font-family:ui-monospace,"SF Mono","Courier New",Menlo,monospace!important}
 :root[data-style="receipt"] header{background:#f8f8f5!important;border-bottom:2px dashed #17191a!important}
 :root[data-style="receipt"] .brand{color:#17191a!important;letter-spacing:.1em!important;font-family:ui-monospace,"SF Mono","Courier New",Menlo,monospace!important}
 :root[data-style="receipt"] .brand:before{content:"*** "}
 :root[data-style="receipt"] .brand:after{content:" ***"}
-:root[data-style="receipt"] .brand span{color:#5d6361!important;letter-spacing:0!important}
+:root[data-style="receipt"] .brand span{color:#4f5553!important;letter-spacing:0!important}
 :root[data-style="receipt"] .stage{border-radius:0!important;border:1px dashed #17191a!important;background-color:#f8f8f5!important;background-image:repeating-linear-gradient(180deg,transparent 0,transparent 23px,#17191a0f 23px,#17191a0f 24px)!important}
 :root[data-style="receipt"] #cap{background:#f8f8f5!important;border-top:2px dashed #17191a!important}
 :root[data-style="receipt"] #tx h2{font-family:ui-monospace,"SF Mono","Courier New",Menlo,monospace!important;font-weight:700!important;letter-spacing:-.03em!important;color:#17191a!important}
@@ -447,11 +480,11 @@ body.th-open #th-side{transform:translateX(0)}
 :root[data-style="chalk"] #av{filter:grayscale(1) contrast(1.1) drop-shadow(0 0 1.5px #f1efe6)}
 :root[data-style="chalk"] ::selection{background:#f2d16b;color:#26302c}
 
-:root[data-style="dmg"]{--bg:#9bbc0f!important;--fg:#0f380f!important;--mut:#245024!important;--card:#8bac0f!important;--line:#306230!important;--brand:#0f380f;--brand-fg:#9bbc0f;color-scheme:light}
+:root[data-style="dmg"]{--bg:#9bbc0f!important;--fg:#0f380f!important;--mut:#173a17!important;--card:#8bac0f!important;--line:#306230!important;--brand:#0f380f;--brand-fg:#9bbc0f;color-scheme:light}
 :root[data-style="dmg"] body{background:#9bbc0f!important;color:#0f380f!important;font-family:"Courier New",ui-monospace,Menlo,monospace!important}
 :root[data-style="dmg"] header{background:#9bbc0f!important;border-bottom:4px solid #0f380f!important}
 :root[data-style="dmg"] .brand{color:#0f380f!important;letter-spacing:.06em!important;font-family:"Courier New",ui-monospace,Menlo,monospace!important}
-:root[data-style="dmg"] .brand span{color:#245024!important;font-weight:700!important}
+:root[data-style="dmg"] .brand span{color:#173a17!important;font-weight:700!important}
 :root[data-style="dmg"] .stage{border-radius:0!important;border:4px solid #0f380f!important;background-color:#8bac0f!important;background-image:linear-gradient(#30623022 1px,transparent 1px),linear-gradient(90deg,#30623022 1px,transparent 1px)!important;background-size:3px 3px!important;box-shadow:6px 6px 0 #306230!important}
 :root[data-style="dmg"] #cap{background:#9bbc0f!important;border-top:4px solid #0f380f!important}
 :root[data-style="dmg"] #tx h2{font-family:"Courier New",ui-monospace,Menlo,monospace!important;font-weight:700!important;letter-spacing:-.02em!important;color:#0f380f!important}
@@ -470,9 +503,367 @@ body.th-open #th-side{transform:translateX(0)}
 :root[data-style="dmg"] #bar{background:#8bac0f!important;border:2px solid #0f380f!important;height:10px!important}
 :root[data-style="dmg"] #bar i{background:repeating-linear-gradient(90deg,#0f380f 0,#0f380f 6px,transparent 6px,transparent 8px)!important}
 :root[data-style="dmg"] #av{filter:grayscale(1) contrast(1.5) sepia(1) hue-rotate(35deg) saturate(2) brightness(.85)}
-:root[data-style="dmg"] ::selection{background:#0f380f;color:#9bbc0f}`;
-  document.head.append(style);
-    }
+:root[data-style="dmg"] ::selection{background:#0f380f;color:#9bbc0f}
+
+:root[data-style="archive-classic"]{
+  --bg:#f7f8fa!important; --fg:#171a1f!important; --mut:#5a6270!important;
+  --card:#ffffff!important; --line:#e3c6c6!important; --brand:#c93c3c!important; --brand-fg:#ffffff!important;
+  --callout-bg:#e85d5d!important; --callout-fg:#1a1111!important; --callout-border:#c94444!important;
+  color-scheme:light;
+}
+:root[data-style="archive-classic"] body{background:#f7f8fa!important;color:#171a1f!important}
+:root[data-style="archive-classic"] header{background:#ffffff!important;border-bottom:1px solid #e5e7eb!important}
+:root[data-style="archive-classic"] .brand{color:#111827!important}
+:root[data-style="archive-classic"] .brand span{color:#6b7280!important}
+:root[data-style="archive-classic"] .stage{
+  border-radius:12px!important;border-color:#e3c6c6!important;background-color:#ffffff!important;
+  background-image:radial-gradient(#e5e7eb 1px,transparent 1px)!important;background-size:22px 22px!important;
+  color:#171a1f!important;
+}
+:root[data-style="archive-classic"] .stage :is(.card,.panel,.hero,.stat,.stat-card){
+  background-color:#fff5f5!important;border-color:#e05252!important;color:#171a1f!important;
+}
+:root[data-style="archive-classic"] .stage :is(h1,h2,h3,h4,strong,b,.stat-num,.stat-value){color:#111318!important}
+:root[data-style="archive-classic"] .stage :is(p,small,.muted,.sub,.stat-sub,.meta){color:#4b5563!important}
+:root[data-style="archive-classic"] #cap{background:#fafafa!important;border-top-color:#e5e7eb!important;color:#171a1f!important}
+:root[data-style="archive-classic"] #tx h2{color:#111318!important}
+:root[data-style="archive-classic"] #tx p{color:#4b5563!important}
+:root[data-style="archive-classic"] footer{background:#ffffff!important;border-top-color:#e5e7eb!important}
+:root[data-style="archive-classic"] footer button{border-radius:999px!important;background:#fff!important;border-color:#d1d5db!important;color:#111827!important}
+:root[data-style="archive-classic"] #rail button{border-radius:999px!important;background:#fff!important;border-color:#d1d5db!important;color:#374151!important}
+:root[data-style="archive-classic"] #rail button.on{background:#111827!important;border-color:#111827!important;color:#fff!important}
+:root[data-style="archive-classic"] #bub{background:#fff!important;border-color:#e05252!important;color:#171a1f!important}
+:root[data-style="archive-classic"] #bub:after{background:#fff!important;border-color:#e05252!important}
+
+:root[data-style="schematic-cyan"]{
+  --bg:#07111a!important; --fg:#eef8ff!important; --mut:#9fc2d6!important;
+  --card:#0b1722!important; --line:#23455f!important; --brand:#39c6ff!important; --brand-fg:#041018!important;
+  --callout-bg:#0d2638!important; --callout-fg:#eaf6ff!important; --callout-border:#39c6ff!important;
+  color-scheme:dark;
+}
+:root[data-style="schematic-cyan"] body{
+  background:linear-gradient(180deg,#07111a,#08131d)!important;color:#eef8ff!important;
+}
+:root[data-style="schematic-cyan"] header{background:#07111a!important;border-bottom:1px solid #163044!important}
+:root[data-style="schematic-cyan"] .brand{
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace!important;
+  letter-spacing:.08em;color:#e6f7ff!important;
+}
+:root[data-style="schematic-cyan"] .brand span{color:#7fa6bc!important}
+:root[data-style="schematic-cyan"] .stage{
+  border-radius:10px!important;border-color:#1b3448!important;background-color:#0b1722!important;
+  background-image:
+    linear-gradient(#1b344838 1px,transparent 1px),
+    linear-gradient(90deg,#1b344838 1px,transparent 1px),
+    radial-gradient(#23455f 1px,transparent 1px)!important;
+  background-size:22px 22px!important;color:#eef8ff!important;
+}
+:root[data-style="schematic-cyan"] .stage :is(.card,.panel,.hero,.stat,.stat-card){
+  background-color:#0e1e2d!important;border-color:#28506e!important;color:#eef8ff!important;
+  box-shadow:0 0 0 1px #39c6ff18 inset!important;
+}
+:root[data-style="schematic-cyan"] .stage :is(h1,h2,h3,h4,strong,b,.stat-num,.stat-value){color:#ffffff!important}
+:root[data-style="schematic-cyan"] .stage :is(p,small,.muted,.sub,.stat-sub,.meta){color:#9fc2d6!important}
+:root[data-style="schematic-cyan"] #cap{background:#08121b!important;border-top-color:#1b3448!important;color:#eef8ff!important}
+:root[data-style="schematic-cyan"] #tx h2{
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace!important;
+  text-transform:uppercase;letter-spacing:.04em;color:#eef8ff!important;
+}
+:root[data-style="schematic-cyan"] #tx p{color:#9fc2d6!important}
+:root[data-style="schematic-cyan"] footer{background:#07111a!important;border-top-color:#1b3448!important}
+:root[data-style="schematic-cyan"] footer button{
+  border-radius:6px!important;background:#0a1621!important;border-color:#23455f!important;color:#eef8ff!important;
+}
+:root[data-style="schematic-cyan"] #rail button{
+  border-radius:6px!important;background:#0a1621!important;border-color:#1b3448!important;color:#8fb3c7!important;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace!important;
+}
+:root[data-style="schematic-cyan"] #rail button.on{
+  background:#39c6ff!important;border-color:#39c6ff!important;color:#041018!important;box-shadow:0 0 14px #39c6ff44!important;
+}
+:root[data-style="schematic-cyan"] #bub{background:#0b1722!important;border-color:#39c6ff!important;color:#eef8ff!important}
+:root[data-style="schematic-cyan"] #bub:after{background:#0b1722!important;border-color:#39c6ff!important}
+:root[data-style="schematic-cyan"] #bub :is(p,small,label,select,span){color:#b7d7e8!important}
+:root[data-style="schematic-cyan"] #bub :is(input,select){
+  background:#07111a!important;border-color:#23455f!important;color:#eef8ff!important;
+}
+
+:root[data-style="parchment-ledger"]{
+  --bg:#f2e8d5!important; --fg:#2b2118!important; --mut:#6e5d4b!important;
+  --card:#fffaf0!important; --line:#d5c1a1!important; --brand:#b4532a!important; --brand-fg:#ffffff!important;
+  --callout-bg:#f4d8c8!important; --callout-fg:#3a1f12!important; --callout-border:#b4532a!important;
+  color-scheme:light;
+}
+:root[data-style="parchment-ledger"] body{
+  background:#f2e8d5!important;color:#2b2118!important;
+  font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif!important;
+}
+:root[data-style="parchment-ledger"] header{background:#f2e8d5!important;border-bottom:1px solid #d5c1a1!important}
+:root[data-style="parchment-ledger"] .brand{
+  color:#2b2118!important;font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif!important;
+}
+:root[data-style="parchment-ledger"] .brand span{color:#6e5d4b!important;font-style:italic}
+:root[data-style="parchment-ledger"] .stage{
+  border-radius:20px!important;border-color:#d5c1a1!important;background-color:#fffaf0!important;
+  background-image:radial-gradient(#d5c1a1 1px,transparent 1px)!important;background-size:24px 24px!important;
+  color:#2b2118!important;
+}
+:root[data-style="parchment-ledger"] .stage :is(.card,.panel,.hero,.stat,.stat-card){
+  background-color:#fff5e6!important;border-color:#c9a87c!important;color:#2b2118!important;
+}
+:root[data-style="parchment-ledger"] .stage :is(h1,h2,h3,h4,strong,b,.stat-num,.stat-value){color:#2b2118!important}
+:root[data-style="parchment-ledger"] .stage :is(p,small,.muted,.sub,.stat-sub,.meta){color:#6e5d4b!important}
+:root[data-style="parchment-ledger"] #cap{background:#f8eedc!important;border-top-color:#d5c1a1!important;color:#2b2118!important}
+:root[data-style="parchment-ledger"] #tx h2{
+  font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif!important;color:#2b2118!important;
+}
+:root[data-style="parchment-ledger"] #tx p{color:#6e5d4b!important}
+:root[data-style="parchment-ledger"] footer{background:#f2e8d5!important;border-top-color:#d5c1a1!important}
+:root[data-style="parchment-ledger"] footer button{
+  border-radius:999px!important;background:#fffaf0!important;border-color:#d5c1a1!important;color:#2b2118!important;
+}
+:root[data-style="parchment-ledger"] #rail button{
+  border-radius:999px!important;background:#fffaf0!important;border-color:#d5c1a1!important;color:#6e5d4b!important;
+}
+:root[data-style="parchment-ledger"] #rail button.on{background:#b4532a!important;border-color:#b4532a!important;color:#fff!important}
+:root[data-style="parchment-ledger"] #bub{background:#fffaf0!important;border-color:#b4532a!important;color:#2b2118!important}
+:root[data-style="parchment-ledger"] #bub:after{background:#fffaf0!important;border-color:#b4532a!important}
+:root[data-style="parchment-ledger"] #bub :is(p,small,label,span){color:#5c4b3b!important}
+:root[data-style="parchment-ledger"] #bub :is(input,select){
+  background:#f8eedc!important;border-color:#d5c1a1!important;color:#2b2118!important;
+}
+
+:root[data-style="helvetica-dossier"]{
+  --bg:#f8f6f1!important; --fg:#111111!important; --mut:#524e46!important;
+  --card:#ffffff!important; --line:#cfc8ba!important; --brand:#c81e1e!important; --brand-fg:#ffffff!important;
+  --callout-bg:#c81e1e!important; --callout-fg:#ffffff!important; --callout-border:#111111!important;
+  color-scheme:light;
+}
+:root[data-style="helvetica-dossier"] body{
+  background:#f8f6f1!important;color:#111!important;
+  font-family:"Helvetica Neue",Helvetica,Arial,sans-serif!important;
+}
+:root[data-style="helvetica-dossier"] header{background:#f8f6f1!important;border-bottom:2px solid #111!important}
+:root[data-style="helvetica-dossier"] .brand{
+  font-family:"Helvetica Neue",Helvetica,Arial,sans-serif!important;font-weight:900;text-transform:uppercase;color:#111!important;
+}
+:root[data-style="helvetica-dossier"] .brand span{color:#524e46!important}
+:root[data-style="helvetica-dossier"] .stage{
+  border-radius:0!important;border:1px solid #cfc8ba!important;border-top:8px solid #111!important;
+  background-color:#f8f6f1!important;background-image:none!important;color:#111!important;
+}
+:root[data-style="helvetica-dossier"] .stage :is(.card,.panel,.hero,.stat,.stat-card){
+  background-color:#ffffff!important;border:1px solid #111!important;border-radius:0!important;color:#111!important;
+}
+:root[data-style="helvetica-dossier"] .stage :is(h1,h2,h3,h4,strong,b,.stat-num,.stat-value){
+  font-family:"Helvetica Neue",Helvetica,Arial,sans-serif!important;font-weight:900;color:#111!important;
+}
+:root[data-style="helvetica-dossier"] .stage :is(p,small,.muted,.sub,.stat-sub,.meta){
+  font-family:Georgia,"Times New Roman",serif!important;color:#3c3831!important;
+}
+:root[data-style="helvetica-dossier"] #cap{background:#f3efe6!important;border-top:2px solid #111!important;color:#111!important}
+:root[data-style="helvetica-dossier"] #tx h2{
+  font-family:"Helvetica Neue",Helvetica,Arial,sans-serif!important;font-weight:900;color:#111!important;
+}
+:root[data-style="helvetica-dossier"] #tx p{font-family:Georgia,"Times New Roman",serif!important;color:#3c3831!important}
+:root[data-style="helvetica-dossier"] footer{background:#f8f6f1!important;border-top:4px solid #c81e1e!important}
+:root[data-style="helvetica-dossier"] footer button{
+  border-radius:0!important;background:#fff!important;border:1px solid #111!important;color:#111!important;
+}
+:root[data-style="helvetica-dossier"] #rail button{
+  border-radius:0!important;background:#fff!important;border:1px solid #111!important;color:#111!important;
+  text-transform:uppercase;font-weight:700;
+}
+:root[data-style="helvetica-dossier"] #rail button.on{background:#c81e1e!important;border-color:#c81e1e!important;color:#fff!important}
+:root[data-style="helvetica-dossier"] #bub{
+  border-radius:0!important;background:#fff!important;border:2px solid #111!important;border-left:8px solid #c81e1e!important;color:#111!important;
+}
+:root[data-style="helvetica-dossier"] #bub:after{background:#fff!important;border-color:#111!important}
+:root[data-style="helvetica-dossier"] #bub :is(p,small,label,span){color:#3c3831!important}
+:root[data-style="helvetica-dossier"] #bub :is(input,select){
+  border-radius:0!important;background:#f8f6f1!important;border:1px solid #111!important;color:#111!important;
+}
+
+:root[data-style="obsidian-slate"]{
+  --bg:#070a0c!important; --fg:#f2fbff!important; --mut:#a3b8c2!important;
+  --card:#10161a!important; --line:#223039!important; --brand:#ff6b2b!important; --brand-fg:#070a0c!important;
+  --callout-bg:#16242b!important; --callout-fg:#eef8fc!important; --callout-border:#ff6b2b!important;
+  color-scheme:dark;
+}
+:root[data-style="obsidian-slate"] body{
+  background:radial-gradient(circle at 18% 0%,#12313a 0%,transparent 38%),linear-gradient(180deg,#070a0c,#050709)!important;
+  color:#f2fbff!important;
+}
+:root[data-style="obsidian-slate"] header{background:#070a0c!important;border-bottom:1px solid #1d2a32!important}
+:root[data-style="obsidian-slate"] .brand{color:#f2fbff!important}
+:root[data-style="obsidian-slate"] .brand span{color:#93a8b2!important}
+:root[data-style="obsidian-slate"] .stage{
+  border-radius:12px!important;border-color:#1f2e37!important;border-top-color:#eaf5f955!important;
+  background-color:#10161a!important;background-image:radial-gradient(#223039 1px,transparent 1px)!important;
+  background-size:22px 22px!important;color:#f2fbff!important;
+}
+:root[data-style="obsidian-slate"] .stage :is(.card,.panel,.hero,.stat,.stat-card){
+  background-color:#131b20!important;border-color:#29404c!important;color:#f2fbff!important;
+}
+:root[data-style="obsidian-slate"] .stage :is(h1,h2,h3,h4,strong,b,.stat-num,.stat-value){color:#ffffff!important}
+:root[data-style="obsidian-slate"] .stage :is(p,small,.muted,.sub,.stat-sub,.meta){color:#a3b8c2!important}
+:root[data-style="obsidian-slate"] #cap{background:#0a1013!important;border-top-color:#223039!important;color:#f2fbff!important}
+:root[data-style="obsidian-slate"] #tx h2{color:#f2fbff!important}
+:root[data-style="obsidian-slate"] #tx p{color:#a3b8c2!important}
+:root[data-style="obsidian-slate"] footer{background:#070a0c!important;border-top-color:#223039!important}
+:root[data-style="obsidian-slate"] footer button{
+  border-radius:8px!important;background:#0b1114!important;border-color:#223039!important;color:#f2fbff!important;
+}
+:root[data-style="obsidian-slate"] #rail button{
+  border-radius:8px!important;background:#0b1114!important;border-color:#223039!important;color:#93a8b2!important;
+}
+:root[data-style="obsidian-slate"] #rail button.on{background:#ff6b2b!important;border-color:#ff6b2b!important;color:#080b0d!important}
+:root[data-style="obsidian-slate"] #bub{background:#10161a!important;border-color:#ff6b2b!important;color:#f2fbff!important}
+:root[data-style="obsidian-slate"] #bub:after{background:#10161a!important;border-color:#ff6b2b!important}
+:root[data-style="obsidian-slate"] #bub :is(p,small,label,span){color:#a3b8c2!important}
+:root[data-style="obsidian-slate"] #bub :is(input,select){
+  background:#070a0c!important;border-color:#223039!important;color:#f2fbff!important;
+}
+
+:root[data-style="sage-conservatory"]{
+  --bg:#edf2ec!important; --fg:#182b20!important; --mut:#496153!important;
+  --card:#f8fbf7!important; --line:#bfd1be!important; --brand:#2d6a4f!important; --brand-fg:#ffffff!important;
+  --callout-bg:#dcebdc!important; --callout-fg:#143324!important; --callout-border:#2d6a4f!important;
+  color-scheme:light;
+}
+:root[data-style="sage-conservatory"] body{background:#edf2ec!important;color:#182b20!important}
+:root[data-style="sage-conservatory"] header{background:#edf2ec!important;border-bottom:1px solid #bfd1be!important}
+:root[data-style="sage-conservatory"] .brand{color:#1b4332!important}
+:root[data-style="sage-conservatory"] .brand span{color:#496153!important}
+:root[data-style="sage-conservatory"] .stage{
+  border-radius:18px!important;border-color:#bfd1be!important;background-color:#f8fbf7!important;
+  background-image:radial-gradient(#bfd1be 1px,transparent 1px)!important;background-size:24px 24px!important;
+  color:#182b20!important;
+}
+:root[data-style="sage-conservatory"] .stage :is(.card,.panel,.hero,.stat,.stat-card){
+  background-color:#f2f8f1!important;border-color:#a9c4a8!important;color:#182b20!important;
+}
+:root[data-style="sage-conservatory"] .stage :is(h1,h2,h3,h4,strong,b,.stat-num,.stat-value){
+  font-family:Georgia,"Iowan Old Style",serif!important;color:#1b4332!important;
+}
+:root[data-style="sage-conservatory"] .stage :is(p,small,.muted,.sub,.stat-sub,.meta){color:#496153!important}
+:root[data-style="sage-conservatory"] #cap{background:#e6efe5!important;border-top-color:#bfd1be!important;color:#182b20!important}
+:root[data-style="sage-conservatory"] #tx h2{font-family:Georgia,"Iowan Old Style",serif!important;color:#1b4332!important}
+:root[data-style="sage-conservatory"] #tx p{color:#41594b!important}
+:root[data-style="sage-conservatory"] footer{background:#edf2ec!important;border-top-color:#bfd1be!important}
+:root[data-style="sage-conservatory"] footer button{
+  border-radius:12px!important;background:#f8fbf7!important;border-color:#bfd1be!important;color:#182b20!important;
+}
+:root[data-style="sage-conservatory"] #rail button{
+  border-radius:99px!important;background:#f8fbf7!important;border-color:#bfd1be!important;color:#41594b!important;
+}
+:root[data-style="sage-conservatory"] #rail button.on{background:#2d6a4f!important;border-color:#2d6a4f!important;color:#fff!important}
+:root[data-style="sage-conservatory"] #bub{background:#f8fbf7!important;border-color:#2d6a4f!important;color:#182b20!important}
+:root[data-style="sage-conservatory"] #bub:after{background:#f8fbf7!important;border-color:#2d6a4f!important}
+:root[data-style="sage-conservatory"] #bub :is(p,small,label,span){color:#41594b!important}
+:root[data-style="sage-conservatory"] #bub :is(input,select){
+  background:#edf2ec!important;border-color:#bfd1be!important;color:#182b20!important;
+}
+
+:root[data-style="nocturne-amber"]{
+  --bg:#12100d!important; --fg:#fbf4e6!important; --mut:#cbbba0!important;
+  --card:#1c1711!important; --line:#403421!important; --brand:#f59e0b!important; --brand-fg:#12100d!important;
+  --callout-bg:#2a1f0f!important; --callout-fg:#fdf3df!important; --callout-border:#f59e0b!important;
+  color-scheme:dark;
+}
+:root[data-style="nocturne-amber"] body{
+  background:radial-gradient(circle at 80% 0%,#2b200d 0%,transparent 42%),#12100d!important;color:#fbf4e6!important;
+}
+:root[data-style="nocturne-amber"] header{background:#12100d!important;border-bottom:1px solid #403421!important}
+:root[data-style="nocturne-amber"] .brand{color:#f7d99e!important}
+:root[data-style="nocturne-amber"] .brand span{color:#cbbba0!important}
+:root[data-style="nocturne-amber"] .stage{
+  border-radius:14px!important;border-color:#403421!important;background-color:#1c1711!important;
+  background-image:radial-gradient(#403421 1px,transparent 1px)!important;background-size:22px 22px!important;
+  color:#fbf4e6!important;
+}
+:root[data-style="nocturne-amber"] .stage :is(.card,.panel,.hero,.stat,.stat-card){
+  background-color:#231c14!important;border-color:#594728!important;color:#fbf4e6!important;
+}
+:root[data-style="nocturne-amber"] .stage :is(h1,h2,h3,h4,strong,b,.stat-num,.stat-value){color:#fff8eb!important}
+:root[data-style="nocturne-amber"] .stage :is(p,small,.muted,.sub,.stat-sub,.meta){color:#cbbba0!important}
+:root[data-style="nocturne-amber"] #cap{background:#16130f!important;border-top-color:#403421!important;color:#fbf4e6!important}
+:root[data-style="nocturne-amber"] #tx h2{color:#fbf4e6!important}
+:root[data-style="nocturne-amber"] #tx p{color:#cbbba0!important}
+:root[data-style="nocturne-amber"] footer{background:#12100d!important;border-top-color:#403421!important}
+:root[data-style="nocturne-amber"] footer button{
+  border-radius:10px!important;background:#1c1711!important;border-color:#403421!important;color:#fbf4e6!important;
+}
+:root[data-style="nocturne-amber"] #rail button{
+  border-radius:8px!important;background:#1c1711!important;border-color:#403421!important;color:#cbbba0!important;
+}
+:root[data-style="nocturne-amber"] #rail button.on{background:#f59e0b!important;border-color:#f59e0b!important;color:#12100d!important}
+:root[data-style="nocturne-amber"] #bub{background:#1c1711!important;border-color:#f59e0b!important;color:#fbf4e6!important}
+:root[data-style="nocturne-amber"] #bub:after{background:#1c1711!important;border-color:#f59e0b!important}
+:root[data-style="nocturne-amber"] #bub :is(p,small,label,span){color:#cbbba0!important}
+:root[data-style="nocturne-amber"] #bub :is(input,select){
+  background:#12100d!important;border-color:#403421!important;color:#fbf4e6!important;
+}
+
+/* Caption panel (#tx): the real markup is div.pw ("In plain words"), ul>li bullets and span.k, all inside #cap, not .stage. */
+:root[data-style="archive-classic"] #tx .pw{background:var(--callout-bg)!important;color:var(--callout-fg)!important;border:1px solid var(--callout-border)!important;border-radius:12px!important}
+:root[data-style="archive-classic"] #tx .pw b{color:var(--callout-fg)!important;opacity:.75}
+:root[data-style="archive-classic"] #tx .pw.hi{background:var(--brand)!important;color:var(--brand-fg)!important;border-color:var(--brand)!important}
+:root[data-style="archive-classic"] #tx .pw.hi b{color:var(--brand-fg)!important}
+:root[data-style="archive-classic"] #tx ul{background:var(--card)!important;color:var(--fg)!important;border:1px solid var(--line)!important;border-radius:12px!important}
+:root[data-style="schematic-cyan"] #tx .pw{background:var(--callout-bg)!important;color:var(--callout-fg)!important;border:1px solid var(--callout-border)!important;border-radius:6px!important}
+:root[data-style="schematic-cyan"] #tx .pw b{color:var(--callout-fg)!important;opacity:.75}
+:root[data-style="schematic-cyan"] #tx .pw.hi{background:var(--brand)!important;color:var(--brand-fg)!important;border-color:var(--brand)!important}
+:root[data-style="schematic-cyan"] #tx .pw.hi b{color:var(--brand-fg)!important}
+:root[data-style="schematic-cyan"] #tx ul{background:var(--card)!important;color:var(--fg)!important;border:1px solid var(--line)!important;border-radius:6px!important}
+:root[data-style="parchment-ledger"] #tx .pw{background:var(--callout-bg)!important;color:var(--callout-fg)!important;border:0!important;border-left:4px solid var(--callout-border)!important;border-radius:12px!important}
+:root[data-style="parchment-ledger"] #tx .pw b{color:var(--callout-fg)!important;opacity:.75}
+:root[data-style="parchment-ledger"] #tx .pw.hi{background:var(--brand)!important;color:var(--brand-fg)!important;border-color:var(--brand)!important}
+:root[data-style="parchment-ledger"] #tx .pw.hi b{color:var(--brand-fg)!important}
+:root[data-style="parchment-ledger"] #tx ul{background:var(--card)!important;color:var(--fg)!important;border:1px solid var(--line)!important;border-radius:12px!important}
+:root[data-style="helvetica-dossier"] #tx .pw{background:var(--callout-bg)!important;color:var(--callout-fg)!important;border:2px solid #111!important;border-radius:0!important}
+:root[data-style="helvetica-dossier"] #tx .pw b{color:var(--callout-fg)!important;opacity:.75}
+:root[data-style="helvetica-dossier"] #tx .pw.hi{background:var(--brand)!important;color:var(--brand-fg)!important;border-color:var(--brand)!important}
+:root[data-style="helvetica-dossier"] #tx .pw.hi b{color:var(--brand-fg)!important}
+:root[data-style="helvetica-dossier"] #tx ul{background:var(--card)!important;color:var(--fg)!important;border:1px solid var(--line)!important;border-radius:0!important}
+:root[data-style="obsidian-slate"] #tx .pw{background:var(--callout-bg)!important;color:var(--callout-fg)!important;border:0!important;border-left:4px solid var(--callout-border)!important;border-radius:8px!important}
+:root[data-style="obsidian-slate"] #tx .pw b{color:var(--callout-fg)!important;opacity:.75}
+:root[data-style="obsidian-slate"] #tx .pw.hi{background:var(--brand)!important;color:var(--brand-fg)!important;border-color:var(--brand)!important}
+:root[data-style="obsidian-slate"] #tx .pw.hi b{color:var(--brand-fg)!important}
+:root[data-style="obsidian-slate"] #tx ul{background:var(--card)!important;color:var(--fg)!important;border:1px solid var(--line)!important;border-radius:8px!important}
+:root[data-style="sage-conservatory"] #tx .pw{background:var(--callout-bg)!important;color:var(--callout-fg)!important;border:0!important;border-left:4px solid var(--callout-border)!important;border-radius:12px!important}
+:root[data-style="sage-conservatory"] #tx .pw b{color:var(--callout-fg)!important;opacity:.75}
+:root[data-style="sage-conservatory"] #tx .pw.hi{background:var(--brand)!important;color:var(--brand-fg)!important;border-color:var(--brand)!important}
+:root[data-style="sage-conservatory"] #tx .pw.hi b{color:var(--brand-fg)!important}
+:root[data-style="sage-conservatory"] #tx ul{background:var(--card)!important;color:var(--fg)!important;border:1px solid var(--line)!important;border-radius:12px!important}
+:root[data-style="nocturne-amber"] #tx .pw{background:var(--callout-bg)!important;color:var(--callout-fg)!important;border:0!important;border-left:4px solid var(--callout-border)!important;border-radius:10px!important}
+:root[data-style="nocturne-amber"] #tx .pw b{color:var(--callout-fg)!important;opacity:.75}
+:root[data-style="nocturne-amber"] #tx .pw.hi{background:var(--brand)!important;color:var(--brand-fg)!important;border-color:var(--brand)!important}
+:root[data-style="nocturne-amber"] #tx .pw.hi b{color:var(--brand-fg)!important}
+:root[data-style="nocturne-amber"] #tx ul{background:var(--card)!important;color:var(--fg)!important;border:1px solid var(--line)!important;border-radius:10px!important}
+/* Kicker pill follows the theme text colour (the page skin hard-codes black) */
+:root[data-style="blueprint"] #tx .k{color:var(--fg)!important;border-color:var(--fg)!important}
+:root[data-style="editorial"] #tx .k{color:var(--fg)!important;border-color:var(--fg)!important}
+:root[data-style="swiss"] #tx .k{color:var(--fg)!important;border-color:var(--fg)!important}
+:root[data-style="mate"] #tx .k{color:var(--fg)!important;border-color:var(--fg)!important}
+:root[data-style="botanical"] #tx .k{color:var(--fg)!important;border-color:var(--fg)!important}
+:root[data-style="amber"] #tx .k{color:var(--fg)!important;border-color:var(--fg)!important}
+:root[data-style="fog"] #tx .k{color:var(--fg)!important;border-color:var(--fg)!important}
+:root[data-style="riso"] #tx .k{color:var(--fg)!important;border-color:var(--fg)!important}
+:root[data-style="receipt"] #tx .k{color:var(--fg)!important;border-color:var(--fg)!important}
+:root[data-style="chalk"] #tx .k{color:var(--fg)!important;border-color:var(--fg)!important}
+:root[data-style="dmg"] #tx .k{color:var(--fg)!important;border-color:var(--fg)!important}
+:root[data-style="archive-classic"] #tx .k{color:var(--fg)!important;border-color:var(--fg)!important}
+:root[data-style="schematic-cyan"] #tx .k{color:var(--fg)!important;border-color:var(--fg)!important}
+:root[data-style="parchment-ledger"] #tx .k{color:var(--fg)!important;border-color:var(--fg)!important}
+:root[data-style="helvetica-dossier"] #tx .k{color:var(--fg)!important;border-color:var(--fg)!important}
+:root[data-style="obsidian-slate"] #tx .k{color:var(--fg)!important;border-color:var(--fg)!important}
+:root[data-style="sage-conservatory"] #tx .k{color:var(--fg)!important;border-color:var(--fg)!important}
+:root[data-style="nocturne-amber"] #tx .k{color:var(--fg)!important;border-color:var(--fg)!important}
+`;
+
+    document.head.append(style);
+  }
 
   function loadPrefs() {
     try {
@@ -550,7 +941,8 @@ body.th-open #th-side{transform:translateX(0)}
 
   function setSectionDownload(id,label,fileName,getItems) {
     const summary = document.querySelector(`#${id} summary`);
-    if (!summary || summary.querySelector('.cfg-download')) return;
+    const group = summary?.parentElement;
+    if (!summary || !group || group.querySelector('.cfg-download')) return;
     summary.replaceChildren();
     const text = document.createElement('span');
     text.textContent = label;
@@ -564,7 +956,8 @@ body.th-open #th-side{transform:translateX(0)}
       event.stopPropagation();
       downloadMarkdown(fileName,manuscriptMarkdown(document.title,getItems()));
     });
-    summary.append(text,download);
+    summary.append(text);
+    group.insertBefore(download, summary.nextSibling);
   }
 
   function addDownloadCapabilities() {
@@ -687,6 +1080,9 @@ body.th-open #th-side{transform:translateX(0)}
     const durationLabel = document.createElement('label');
     durationLabel.textContent = 'Narration duration (seconds)';
     const duration = document.createElement('input');
+    const fieldKey = `${kind}-${key}`.replace(/[^a-z0-9_-]+/gi,'-').toLowerCase();
+    duration.id = `cfg-duration-${fieldKey}`;
+    duration.name = duration.id;
     duration.className = 'cfg-track-seconds';
     duration.type = 'number';
     duration.min = '1';
@@ -719,6 +1115,8 @@ body.th-open #th-side{transform:translateX(0)}
     const textLabel = document.createElement('label');
     textLabel.textContent = 'Narration text (replace audio below if it no longer matches)';
     const textarea = document.createElement('textarea');
+    textarea.id = `cfg-text-${fieldKey}`;
+    textarea.name = textarea.id;
     textarea.className = 'cfg-track-text';
     textarea.rows = 4;
     textarea.maxLength = 5000;
@@ -749,6 +1147,8 @@ body.th-open #th-side{transform:translateX(0)}
     const fileLabel = document.createElement('label');
     fileLabel.textContent = 'Import or replace audio (MP3 or WAV)';
     const file = document.createElement('input');
+    file.id = `cfg-file-${fieldKey}`;
+    file.name = file.id;
     file.className = 'cfg-track-file';
     file.type = 'file';
     file.accept = '.mp3,.wav,audio/mpeg,audio/wav';
@@ -873,6 +1273,7 @@ body.th-open #th-side{transform:translateX(0)}
   initNotesFeature();
   initPoseSpriteMode();
   initTranscriptPanel();
+  initActorPanel();
   initViolationsPanel();
   initLawPanel();
   initThemePanel();
@@ -1636,42 +2037,107 @@ body.th-open #th-side{transform:translateX(0)}
     const closeBtn = side.querySelector('#tr-x');
     const handle = side.querySelector('#tr-resize');
 
+    const pageSourceMatch = String(cfg.page || '').match(/The_(STG(?:_[A-Za-z0-9]+)+)_/i);
+    const pageSourceId = pageSourceMatch
+      ? pageSourceMatch[1].replace(/_/g, '-').toLowerCase()
+      : null;
+    const transcriptSource = pageSourceId || cfg.transcriptSource || 'latam-4';
+    const transcriptLabel = pageSourceId
+      ? pageSourceId.toUpperCase()
+      : (cfg.transcriptLabel || 'Transcript');
     const TRANSCRIPT_SOURCES = {
+      'stg-1': {short: 'STG-1', label: 'STG-1 · Fifty-nine seconds', url: '/play/what-z-la8159-01-a-story-told-in-fifty-nine-seconds/transcript.html'},
+      'stg-2': {short: 'STG-2', label: 'STG-2 · Boarding gate', url: '/play/what-z-la8159-02-the-boarding-gate/transcript.html'},
+      'stg-5': {short: 'STG-5', label: 'STG-5 · Removal order', url: '/play/what-z-la8159-03-the-removal-order/transcript.html'},
+      'stg-6': {short: 'STG-6', label: 'STG-6 · Jetbridge standoff', url: '/play/what-z-la8159-04-the-jetbridge-standoff/transcript.html'},
+      'stg-7': {short: 'STG-7', label: 'STG-7 · Post-removal investigation', url: '/api/transcripts/stg-7'},
+      'stg-8': {short: 'STG-8', label: 'STG-8 · Identity control', url: '/api/transcripts/stg-8'},
+      'stg-12': {short: 'STG-12', label: 'STG-12 · Transcript', url: '/api/transcript-json/stg-12'},
+      'stg-13': {short: 'STG-13', label: 'STG-13 · Transcript', url: '/api/transcript-json/stg-13'},
+      'stg-15': {short: 'STG-15', label: 'STG-15 · Luggage counter', url: '/api/transcripts/stg-15'},
+      'stg-16': {short: 'STG-16', label: 'STG-16 · Counter confrontation', url: '/api/transcripts/stg-16'},
+      'stg-18': {short: 'STG-18', label: 'STG-18 · Transcript', url: '/api/transcript-json/stg-18'},
+      'stg-19': {short: 'STG-19', label: 'STG-19 · Transcript', url: '/api/transcript-json/stg-19'},
+      'stg-20': {short: 'STG-20', label: 'STG-20 · Barraza counter', url: '/api/transcripts/stg-20'},
+      'stg-22': {short: 'STG-22', label: 'STG-22 · Transcript', url: '/api/transcript-json/stg-22'},
+      'stg-23': {short: 'STG-23', label: 'STG-23 · Don Nicolás at DGAC', url: '/api/transcripts/stg-23'},
+      'stg-26': {short: 'STG-26', label: 'STG-26 · Transcript', url: '/api/transcript-json/stg-26'},
+      'stg-27': {short: 'STG-27', label: 'STG-27 · Transcript', url: '/api/transcript-json/stg-27'},
+      'stg-28': {short: 'STG-28', label: 'STG-28 · Supervisor encounter', url: '/api/transcripts/stg-28'},
+      'stg-t2': {short: 'STG-T2', label: 'STG-T2 · Terminal confrontation', url: '/api/transcripts/stg-t2'},
+      'dartnel-1': {short: 'DARTNEL-1', label: 'DARTNEL-1 · Carabineros recording', url: '/api/transcript-json/dartnel-1'},
+      'dartnel-2': {short: 'DARTNEL-2', label: 'DARTNEL-2 · Carabineros recording', url: '/api/transcripts/dartnel-2'},
+      'dartnel-3': {short: 'DARTNEL-3', label: 'DARTNEL-3 · Carabineros recording', url: '/api/transcript-json/dartnel-3'},
       'latam-2': {short: 'LATAM-2', label: 'LATAM STG-2 · Delivered letter', url: '/api/transcripts/latam-2'},
       'latam-3': {short: 'LATAM-3', label: 'LATAM STG-3 · Unsigned letter', url: '/api/transcripts/latam-3'},
       'latam-4': {short: 'LATAM-4', label: 'LATAM STG-4 · Contingency certificate', url: transcriptUrl},
       'stg-29':  {short: 'STG-29',  label: 'STG-29 · Generic letter', url: '/api/transcripts/stg-29'},
     };
-    const DEFAULT_SOURCE = 'latam-4';
+    TRANSCRIPT_SOURCES[transcriptSource] = {short: transcriptLabel, label: transcriptLabel, url: transcriptUrl};
+    const DEFAULT_SOURCE = transcriptSource;
     let currentSourceId = DEFAULT_SOURCE;
     let currentUrl = transcriptUrl;
     let frameLoaded = false;
     let frameStarted = false;
     let pendingJump = null;
 
+    srcLabel.textContent = transcriptLabel;
+    if (document.body.classList.contains('tr-open')) {
+      ensureFrameLoaded(transcriptUrl, transcriptSource);
+    }
+
     function detectSourceId(token) {
-      const t = String(token || '').toLowerCase();
-      if (/stg[_-]?29\b/.test(t)) return 'stg-29';
-      const lm = t.match(/latam[_-]?(?:stg[_-]?)?([234])\b/);
-      if (lm) return 'latam-' + lm[1];
-      const sm = t.match(/stg[_-]?([234])\b/);
-      if (sm) return 'latam-' + sm[1];
+      let t = String(token || '').toLowerCase().replace(/^json[_-]+/, '');
+      t = t.replace(/latam[_-]+stg[_-]+/, 'latam-');
+      t = t.replace(/carabineros[_-]+/, 'dartnel-');
+      t = t.replace(/[_\s]+/g, '-');
+      if (/^stg-t2$/.test(t)) return 'stg-t2';
+      let m = t.match(/^(stg|latam|dartnel)-(\d+)$/);
+      if (m) return m[1] + '-' + m[2];
+      m = t.match(/^(stg|latam|dartnel)-(\d+)-seg-/);
+      if (m) return m[1] + '-' + m[2];
       return null;
+    }
+
+    function parseSegmentRefMatches(text, fallbackSource = DEFAULT_SOURCE) {
+      const s = String(text || '');
+      const explicitRe = /((?:json[_-])?(?:latam(?:[_-]stg)?|stg|dartnel|carabineros)[-_ ]?(?:t2|\d+))(?:(?:\s+|[._-])seg(?:ment)?[-_ ]?(\d+)(?:\s*(?:\.\.|–|-|to)\s*(\d+))?)/gi;
+      const bareRe = /\bseg(?:ment)?[\s._-]*(\d+)(?:\s*(?:\.\.|–|-|to)\s*(\d+))?/gi;
+      const explicit = [];
+      const explicitSpans = [];
+      let m;
+      while ((m = explicitRe.exec(s))) {
+        const source = detectSourceId(m[1]);
+        if (!source) continue;
+        const segStart = parseInt(m[2], 10);
+        const segEnd = m[3] ? parseInt(m[3], 10) : segStart;
+        explicit.push({start: m.index, end: explicitRe.lastIndex, source, segStart, segEnd, explicit: true});
+        explicitSpans.push([m.index, explicitRe.lastIndex]);
+      }
+      const bare = [];
+      while ((m = bareRe.exec(s))) {
+        if (explicitSpans.some(([a, b]) => m.index >= a && m.index < b)) continue;
+        const segStart = parseInt(m[1], 10);
+        const segEnd = m[2] ? parseInt(m[2], 10) : segStart;
+        bare.push({start: m.index, end: bareRe.lastIndex, segStart, segEnd, explicit: false});
+      }
+      const matches = explicit.concat(bare).sort((a, b) => a.start - b.start);
+      let lastSource = fallbackSource;
+      for (const match of matches) {
+        if (match.explicit) lastSource = match.source;
+        else match.source = lastSource;
+      }
+      return matches;
     }
 
     function parseCrossEventRefs(text, fallbackSource = DEFAULT_SOURCE) {
       const s = String(text || '');
       const refs = [];
       const seen = new Set();
-      let lastSrc = fallbackSource;
-      const re = /((?:json_)?(?:latam[_-]?(?:stg[_-]?)?[234]|stg[_-]?(?:29|[234]))\s+)?\bseg\.?\s*(\d+)(?:\s*[–\-]\s*(\d+))?\b/gi;
-      let m;
-      while ((m = re.exec(s))) {
-        const explicitSrc = m[1] ? detectSourceId(m[1]) : null;
-        if (explicitSrc) lastSrc = explicitSrc;
-        const src = explicitSrc || lastSrc;
-        const segStart = parseInt(m[2], 10);
-        const segEnd = m[3] ? parseInt(m[3], 10) : segStart;
+      for (const match of parseSegmentRefMatches(s, fallbackSource)) {
+        const src = match.source;
+        const segStart = match.segStart;
+        const segEnd = match.segEnd;
         const key = `${src}:s:${segStart}-${segEnd}`;
         if (!seen.has(key)) {
           seen.add(key);
@@ -1684,6 +2150,7 @@ body.th-open #th-side{transform:translateX(0)}
     }
 
     window.PARSE_TRANSCRIPT_REFS = parseCrossEventRefs;
+    window.PARSE_TRANSCRIPT_REF_MATCHES = parseSegmentRefMatches;
     window.TRANSCRIPT_SOURCES = TRANSCRIPT_SOURCES;
 
     function parseTimeSec(tmText) {
@@ -1751,6 +2218,7 @@ body.th-open #th-side{transform:translateX(0)}
     let activeSecIdx = null;
     let activeSecAudio = null;
     let activeSecTimer = null;
+    let activeSecSegmentTimer = null;
 
     function parseSimpleCsv(csvText) {
       const rows = [];
@@ -1799,6 +2267,14 @@ body.th-open #th-side{transform:translateX(0)}
 
     function stopSectionFlow() {
       if (activeSecTimer) { clearInterval(activeSecTimer); activeSecTimer = null; }
+      if (activeSecSegmentTimer) {
+        clearTimeout(activeSecSegmentTimer);
+        activeSecSegmentTimer = null;
+        try {
+          const doc = frame.contentDocument;
+          if (doc?.querySelector('button.line.on')) doc.querySelector('#all')?.click();
+        } catch {}
+      }
       if (activeSecAudio) {
         try { activeSecAudio.pause(); activeSecAudio.currentTime = 0; } catch {}
         activeSecAudio = null;
@@ -1815,6 +2291,45 @@ body.th-open #th-side{transform:translateX(0)}
           });
         }
       } catch {}
+    }
+
+    function sectionLineDuration(btn) {
+      if (!btn || btn.classList.contains('na')) return 0;
+      const tm = btn.querySelector('.tm')?.textContent || '';
+      if (/text only/i.test(tm)) return 0;
+      const match = tm.match(/(\d+):(\d+(?:\.\d+)?)\s*(?:→|->)\s*(\d+):(\d+(?:\.\d+)?)/);
+      if (!match) return 0;
+      const start = (Number(match[1]) * 60) + Number(match[2]);
+      const end = (Number(match[3]) * 60) + Number(match[4]);
+      return Math.max(0, end - start);
+    }
+
+    function playSectionSegments(secEl, secIndex, lbl) {
+      const lines = Array.from(secEl.querySelectorAll('button.line[data-i]'))
+        .map(btn => ({btn, duration: sectionLineDuration(btn)}))
+        .filter(item => item.duration > 0);
+      if (!lines.length) {
+        stopSectionFlow();
+        return;
+      }
+
+      let lineIndex = 0;
+      const playNext = () => {
+        if (activeSecIdx !== secIndex) return;
+        const item = lines[lineIndex];
+        if (!item) {
+          activeSecSegmentTimer = setTimeout(() => {
+            if (activeSecIdx === secIndex) stopSectionFlow();
+          }, 120);
+          return;
+        }
+        if (lbl) lbl.textContent = 'Playing section…';
+        item.btn.scrollIntoView({behavior: 'smooth', block: 'center'});
+        item.btn.click();
+        lineIndex++;
+        activeSecSegmentTimer = setTimeout(playNext, Math.max(250, (item.duration + .12) * 1000));
+      };
+      playNext();
     }
 
     function tryPlaySectionAudio(slugName) {
@@ -1888,15 +2403,7 @@ body.th-open #th-side{transform:translateX(0)}
 
       const flowToSegments = () => {
         if (activeSecIdx !== secIndex) return;
-        const firstLine = secEl.querySelector('button.line');
-        if (firstLine) {
-          if (lbl) lbl.textContent = 'Playing audio…';
-          firstLine.scrollIntoView({behavior: 'smooth', block: 'center'});
-          firstLine.click();
-        }
-        setTimeout(() => {
-          if (activeSecIdx === secIndex) stopSectionFlow();
-        }, 600);
+        playSectionSegments(secEl, secIndex, lbl);
       };
 
       const started = performance.now();
@@ -1993,6 +2500,28 @@ body.th-open #th-side{transform:translateX(0)}
       }
     }
 
+    function transcriptJsonToHtml(data) {
+      const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      const time = v => {
+        const n = Number(v);
+        if (!Number.isFinite(n)) return '—';
+        const sec = Math.max(0, Math.floor(n));
+        return `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, '0')}`;
+      };
+      const rows = (Array.isArray(data && data.segments) ? data.segments : []).map(s => {
+        const idx = Number.isInteger(s.index) ? s.index : 0;
+        return `<button type="button" class="line" data-i="${idx}"><span class="tm">${time(s.start)}</span><span class="tx">${esc(s.text)}</span></button>`;
+      }).join('');
+      return `<!doctype html><html><head><meta charset="utf-8"><style>
+        body{margin:0;background:#f6f7f9;color:#172033;font:14px/1.45 system-ui}
+        .hd{position:sticky;top:0;background:#fff;border-bottom:1px solid #d9dee8;padding:10px 14px;font-weight:700}
+        .line{display:grid;grid-template-columns:58px 1fr;width:100%;text-align:left;border:0;border-bottom:1px solid #e5e9f0;background:#fff;padding:9px 12px;color:inherit;cursor:pointer}
+        .line:hover,.line.tr-hl{background:#fff4bf}
+        .tm{font:700 11px ui-monospace,Menlo,monospace;color:#64748b}
+        .tx{white-space:pre-wrap}
+      </style></head><body><div class="hd">${esc(data && data.transcript_id || 'Transcript')}</div>${rows}</body></html>`;
+    }
+
     function ensureFrameLoaded(targetUrl, sourceId) {
       const nextUrl = targetUrl || currentUrl;
       const nextSrc = sourceId || currentSourceId;
@@ -2013,7 +2542,23 @@ body.th-open #th-side{transform:translateX(0)}
           }
         });
       }
-      frame.src = nextUrl;
+      if (nextUrl.startsWith('/api/transcript-json/')) {
+        frame.removeAttribute('src');
+        fetch(nextUrl)
+          .then(r => {
+            if (!r.ok) throw new Error('HTTP ' + r.status);
+            return r.json();
+          })
+          .then(data => {
+            frame.srcdoc = transcriptJsonToHtml(data);
+          })
+          .catch(err => {
+            frame.srcdoc = `<!doctype html><html><body style="font:13px system-ui;padding:16px;color:#b42318">Could not load transcript: ${err.message}</body></html>`;
+          });
+      } else {
+        frame.removeAttribute('srcdoc');
+        frame.src = nextUrl;
+      }
     }
 
     function setOpen(open, opts = {}) {
@@ -2149,6 +2694,352 @@ body.th-open #th-side{transform:translateX(0)}
       }
       syncBubbleRefs();
     }
+  }
+
+  function initActorPanel() {
+    const cfg = window.EXPLAINER_CONFIG;
+    const actorsUrl = cfg && cfg.actors;
+    if (!actorsUrl) return;
+
+    const widthKey = 'explainer-actors-width.v1';
+    const zone = document.querySelector('#cfg-zone');
+    if (!zone) return;
+
+    const side = document.createElement('aside');
+    side.id = 'actor-side';
+    side.setAttribute('aria-label', 'Actor details');
+    side.innerHTML = `
+      <div id="actor-resize" role="separator" aria-orientation="vertical" aria-label="Resize actor panel" title="Drag to resize"></div>
+      <div class="actor-hd">
+        <h3>Actor</h3>
+        <span class="actor-id" id="actor-id-label">—</span>
+        <button type="button" id="actor-x" aria-label="Close actor panel">×</button>
+      </div>
+      <div id="actor-body"><p class="actor-msg">Open an actor link to load details…</p></div>`;
+    document.body.appendChild(side);
+
+    try {
+      const savedW = parseInt(localStorage.getItem(widthKey) || '', 10);
+      if (Number.isFinite(savedW) && savedW >= 300 && savedW <= window.innerWidth * 0.88) {
+        side.style.setProperty('--actor-w', savedW + 'px');
+      }
+    } catch {}
+
+    const body = side.querySelector('#actor-body');
+    const idLabel = side.querySelector('#actor-id-label');
+    const closeBtn = side.querySelector('#actor-x');
+    const handle = side.querySelector('#actor-resize');
+    let actors = {};
+    let aliases = {};
+    let loadPromise = null;
+
+    function fetchJson(url) {
+      return fetch(url).then(r => {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
+      });
+    }
+
+    function ensureLoaded() {
+      if (loadPromise) return loadPromise;
+      loadPromise = Promise.all([
+        fetchJson(actorsUrl),
+        cfg.actorAliases ? fetchJson(cfg.actorAliases) : Promise.resolve({})
+      ]).then(([actorData, aliasData]) => {
+        actors = actorData && typeof actorData === 'object' ? actorData : {};
+        aliases = aliasData && typeof aliasData === 'object' ? aliasData : {};
+        return {actors, aliases};
+      }).catch(err => {
+        loadPromise = null;
+        throw err;
+      });
+      return loadPromise;
+    }
+
+    function canonicalId(id) {
+      const raw = String(id || '').trim();
+      if (actors[raw]) return raw;
+      for (const [canonical, data] of Object.entries(aliases)) {
+        if (raw === canonical || (Array.isArray(data.aliases) && data.aliases.includes(raw))) return canonical;
+      }
+      return raw;
+    }
+
+    function mergedActor(id) {
+      const canonical = canonicalId(id);
+      const base = actors[canonical];
+      if (!base) return null;
+      const aliasData = aliases[canonical] || {};
+      const sourceIds = [canonical, ...(Array.isArray(aliasData.aliases) ? aliasData.aliases : [])];
+      const merged = {...base};
+      const union = key => {
+        const values = [];
+        sourceIds.forEach(sid => {
+          const source = actors[sid];
+          if (!source || !Array.isArray(source[key])) return;
+          source[key].forEach(v => {
+            if (!values.includes(v)) values.push(v);
+          });
+        });
+        merged[key] = values;
+      };
+      union('aliases');
+      union('incidents');
+      union('transcripts');
+      union('segment_labels');
+      union('tags');
+      const appearances = [];
+      const keyStatements = [];
+      sourceIds.forEach(sid => {
+        const source = actors[sid];
+        if (!source) return;
+        (source.appearances || []).forEach(a => {
+          const existing = appearances.find(x => x.transcript_id === a.transcript_id);
+          if (existing) {
+            existing.segment_indices = Array.from(new Set([...existing.segment_indices, ...a.segment_indices])).sort((a, b) => a - b);
+            existing.segment_labels = Array.from(new Set([...existing.segment_labels, ...a.segment_labels])).sort();
+            existing.segment_count = existing.segment_indices.length;
+          } else {
+            appearances.push({...a, segment_indices: [...a.segment_indices], segment_labels: [...a.segment_labels]});
+          }
+        });
+        (source.key_statements || []).forEach(k => {
+          if (!keyStatements.some(x => x.quote === k.quote && x.transcript === k.transcript && x.segment === k.segment)) {
+            keyStatements.push(k);
+          }
+        });
+      });
+      merged.appearances = appearances;
+      merged.key_statements = keyStatements;
+      merged.appearance_count = appearances.length;
+      merged.segment_count = appearances.reduce((n, a) => n + (a.segment_count || a.segment_indices.length), 0);
+      return {id: canonical, actor: merged};
+    }
+
+    function resolveActor(id) {
+      return mergedActor(id);
+    }
+
+    function openWidth(id, cls) {
+      if (!document.body.classList.contains(cls)) return 0;
+      const el = document.getElementById(id);
+      return el ? Math.round(el.getBoundingClientRect().width) : 0;
+    }
+
+    function layout() {
+      let off = openWidth('vl-side', 'vl-open') + openWidth('tr-side', 'tr-open') + openWidth('law-side', 'law-open');
+      if (window.innerWidth - off < 320) off = 0;
+      side.style.setProperty('--actor-right', off + 'px');
+    }
+
+    new MutationObserver(layout).observe(document.body, {attributes: true, attributeFilter: ['class']});
+    if (typeof ResizeObserver === 'function') {
+      const ro = new ResizeObserver(layout);
+      ['vl-side', 'tr-side', 'law-side'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) ro.observe(el);
+      });
+    }
+    window.addEventListener('resize', layout);
+    layout();
+
+    function setOpen(open) {
+      document.body.classList.toggle('actor-open', open);
+      if (open) {
+        document.body.classList.remove('cfg-open', 'th-open');
+        document.querySelector('#cfg-btn')?.setAttribute('aria-expanded', 'false');
+        document.querySelector('#th-btn')?.setAttribute('aria-expanded', 'false');
+      }
+      layout();
+    }
+
+    function appendSection(title, values) {
+      const list = Array.isArray(values) ? values : [values];
+      const clean = list.filter(v => v !== null && v !== undefined && String(v).trim());
+      if (!clean.length) return;
+      const sec = document.createElement('section');
+      sec.className = 'actor-section';
+      const h = document.createElement('h4');
+      h.textContent = title;
+      sec.appendChild(h);
+      if (clean.length === 1) {
+        const d = document.createElement('div');
+        d.textContent = String(clean[0]);
+        sec.appendChild(d);
+      } else {
+        const ul = document.createElement('ul');
+        ul.className = 'actor-list';
+        clean.forEach(v => {
+          const li = document.createElement('li');
+          li.textContent = String(v);
+          ul.appendChild(li);
+        });
+        sec.appendChild(ul);
+      }
+      body.appendChild(sec);
+    }
+
+    function appendKeyStatements(statements) {
+      if (!Array.isArray(statements) || !statements.length) return;
+      const sec = document.createElement('section');
+      sec.className = 'actor-section';
+      const h = document.createElement('h4');
+      h.textContent = 'Key statements';
+      sec.appendChild(h);
+      statements.forEach(k => {
+        const card = document.createElement('article');
+        card.className = 'actor-statement';
+        const quote = document.createElement('blockquote');
+        quote.textContent = k.quote || '';
+        const meta = document.createElement('div');
+        meta.className = 'actor-statement-meta';
+        meta.textContent = `${k.transcript || 'Transcript unavailable'}${k.segment !== null && k.segment !== undefined && k.segment !== '' ? ` · segment ${k.segment}` : ''}`;
+        card.append(quote, meta);
+        if (k.context) {
+          const context = document.createElement('div');
+          context.className = 'actor-statement-context';
+          context.textContent = k.context;
+          card.appendChild(context);
+        }
+        sec.appendChild(card);
+      });
+      body.appendChild(sec);
+    }
+
+    function appendAppearances(appearances) {
+      if (!Array.isArray(appearances) || !appearances.length) return;
+      const sec = document.createElement('section');
+      sec.className = 'actor-section';
+      const h = document.createElement('h4');
+      h.textContent = 'Transcript appearances';
+      sec.appendChild(h);
+      appearances.forEach(a => {
+        const card = document.createElement('article');
+        card.className = 'actor-appearance';
+        const title = document.createElement('strong');
+        title.textContent = a.transcript_id || 'Transcript';
+        const count = document.createElement('span');
+        count.textContent = `${a.segment_count || a.segment_indices.length} mapped segment${(a.segment_count || a.segment_indices.length) === 1 ? '' : 's'}`;
+        card.append(title, count);
+        if (a.segment_labels.length) {
+          const labels = document.createElement('span');
+          labels.textContent = `Labels: ${a.segment_labels.join(', ')}`;
+          card.appendChild(labels);
+        }
+        if (a.segment_indices.length) {
+          const indices = document.createElement('span');
+          indices.textContent = `Segments: ${a.segment_indices.join(', ')}`;
+          card.appendChild(indices);
+        }
+        sec.appendChild(card);
+      });
+      body.appendChild(sec);
+    }
+
+    async function openActorRef(id) {
+      const raw = String(id || '').trim();
+      setOpen(true);
+      idLabel.textContent = raw || 'Actor';
+      body.innerHTML = '<p class="actor-msg">Loading actor…</p>';
+      try {
+        await ensureLoaded();
+        const resolved = resolveActor(raw);
+        body.replaceChildren();
+        if (!resolved) {
+          const p = document.createElement('p');
+          p.className = 'actor-msg err';
+          p.textContent = `No actor registry entry for ${raw}.`;
+          body.appendChild(p);
+          return;
+        }
+        const {id: canonical, actor} = resolved;
+        idLabel.textContent = canonical;
+        const name = document.createElement('h4');
+        name.className = 'actor-name';
+        name.textContent = actor.name || canonical;
+        body.appendChild(name);
+        if (actor.role) {
+          const role = document.createElement('div');
+          role.className = 'actor-role';
+          role.textContent = actor.role;
+          body.appendChild(role);
+        }
+        appendSection('Organization', actor.organization);
+        appendSection('Identification confidence', actor.identification_confidence);
+        appendSection('Incidents', actor.incidents);
+        appendSection('Aliases', actor.aliases);
+        appendKeyStatements(actor.key_statements);
+        appendAppearances(actor.appearances);
+        appendSection('Segment labels', actor.segment_labels);
+        appendSection('Tags', actor.tags);
+        const aliasData = aliases[canonical];
+        if (aliasData && Array.isArray(aliasData.aliases) && aliasData.aliases.length) {
+          appendSection('Legacy actor IDs', aliasData.aliases);
+        }
+        if (aliasData && aliasData.reason) appendSection('Alias decision', aliasData.reason);
+      } catch (err) {
+        body.innerHTML = `<p class="actor-msg err">Could not load actor: ${err.message}</p>`;
+      }
+    }
+
+    function appendTextWithActorLinks(container, text, opts = {}) {
+      const s = String(text || '');
+      const re = /\[\[(SPK-[^\]]+)\]\]/g;
+      let last = 0;
+      let m;
+      const appendPlain = t => {
+        if (typeof window.APPEND_TEXT_WITH_LAW_LINKS === 'function') {
+          window.APPEND_TEXT_WITH_LAW_LINKS(container, t, {hint: opts.hint || ''});
+        } else {
+          container.appendChild(document.createTextNode(t));
+        }
+      };
+      while ((m = re.exec(s))) {
+        if (m.index > last) appendPlain(s.slice(last, m.index));
+        const id = m[1];
+        const actor = resolveActor(id);
+        const label = actor ? actor.actor.name || id : id;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'actor-inline-link';
+        btn.textContent = label;
+        btn.title = `Open actor: ${label}`;
+        btn.onclick = ev => {
+          ev.stopPropagation();
+          openActorRef(id);
+        };
+        container.appendChild(btn);
+        last = re.lastIndex;
+      }
+      if (last < s.length) appendPlain(s.slice(last));
+    }
+
+    window.OPEN_ACTOR_REF = openActorRef;
+    window.APPEND_TEXT_WITH_ACTOR_LINKS = appendTextWithActorLinks;
+    ensureLoaded().catch(() => {});
+
+    closeBtn.onclick = () => setOpen(false);
+    handle.addEventListener('pointerdown', e => {
+      e.preventDefault();
+      document.body.classList.add('actor-resizing');
+      const onMove = ev => {
+        const minW = 300;
+        const maxW = Math.floor(window.innerWidth * 0.88);
+        const w = Math.max(minW, Math.min(maxW, window.innerWidth - ev.clientX - openWidth('vl-side', 'vl-open') - openWidth('tr-side', 'tr-open') - openWidth('law-side', 'law-open')));
+        side.style.setProperty('--actor-w', w + 'px');
+      };
+      const onUp = () => {
+        document.body.classList.remove('actor-resizing');
+        window.removeEventListener('pointermove', onMove);
+        window.removeEventListener('pointerup', onUp);
+        try { localStorage.setItem(widthKey, String(parseInt(side.style.getPropertyValue('--actor-w'), 10))); } catch {}
+      };
+      window.addEventListener('pointermove', onMove);
+      window.addEventListener('pointerup', onUp);
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && document.body.classList.contains('actor-open')) setOpen(false);
+    });
   }
 
   function initViolationsPanel() {
@@ -2438,39 +3329,31 @@ body.th-open #th-side{transform:translateX(0)}
 
     function appendTextWithSegmentLinks(container, text) {
       const s = String(text || '');
-      const re = /((?:json_)?(?:latam[_-]?(?:stg[_-]?)?[234]|stg[_-]?(?:29|[234]))\s+)?\bseg\.?\s*(\d+)(?:\s*[–\-]\s*(\d+))?\b/gi;
       const lawHint = (container && container.dataset && container.dataset.lawHint) || '';
       const appendPlain = (c, t) => {
-        if (typeof window.APPEND_TEXT_WITH_LAW_LINKS === 'function') window.APPEND_TEXT_WITH_LAW_LINKS(c, t, {hint: lawHint});
-        else c.appendChild(document.createTextNode(t));
+        if (typeof window.APPEND_TEXT_WITH_ACTOR_LINKS === 'function') {
+          window.APPEND_TEXT_WITH_ACTOR_LINKS(c, t, {hint: lawHint});
+        } else if (typeof window.APPEND_TEXT_WITH_LAW_LINKS === 'function') {
+          window.APPEND_TEXT_WITH_LAW_LINKS(c, t, {hint: lawHint});
+        } else {
+          c.appendChild(document.createTextNode(t));
+        }
       };
       let lastIndex = 0;
-      let lastSrc = 'latam-4';
-      const detect = tok => {
-        const t = String(tok || '').toLowerCase();
-        if (/stg[_-]?29\b/.test(t)) return 'stg-29';
-        const lm = t.match(/latam[_-]?(?:stg[_-]?)?([234])\b/);
-        if (lm) return 'latam-' + lm[1];
-        const sm = t.match(/stg[_-]?([234])\b/);
-        if (sm) return 'latam-' + sm[1];
-        return null;
-      };
-      let m;
-      while ((m = re.exec(s))) {
-        if (m.index > lastIndex) {
-          appendPlain(container, s.slice(lastIndex, m.index));
-        }
-        const explicitSrc = m[1] ? detect(m[1]) : null;
-        if (explicitSrc) lastSrc = explicitSrc;
-        const src = explicitSrc || lastSrc;
-        const segStart = parseInt(m[2], 10);
-        const segEnd = m[3] ? parseInt(m[3], 10) : segStart;
+      const matches = typeof window.PARSE_TRANSCRIPT_REF_MATCHES === 'function'
+        ? window.PARSE_TRANSCRIPT_REF_MATCHES(s, 'latam-4')
+        : [];
+      for (const match of matches) {
+        if (match.start > lastIndex) appendPlain(container, s.slice(lastIndex, match.start));
+        const src = match.source;
+        const segStart = match.segStart;
+        const segEnd = match.segEnd;
         const short = (window.TRANSCRIPT_SOURCES && window.TRANSCRIPT_SOURCES[src] && window.TRANSCRIPT_SOURCES[src].short) || src.toUpperCase();
         const segTxt = segEnd > segStart ? `seg ${segStart}–${segEnd}` : `seg ${segStart}`;
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.className = 'tr-inline-link';
-        btn.textContent = m[0].trim();
+        btn.textContent = s.slice(match.start, match.end).trim();
         btn.title = `Open ${short} transcript at ${segTxt} (side-by-side)`;
         btn.onclick = ev => {
           ev.stopPropagation();
@@ -2482,7 +3365,7 @@ body.th-open #th-side{transform:translateX(0)}
           }
         };
         container.appendChild(btn);
-        lastIndex = re.lastIndex;
+        lastIndex = match.end;
       }
       if (lastIndex < s.length) {
         appendPlain(container, s.slice(lastIndex));
@@ -2874,6 +3757,7 @@ body.th-open #th-side{transform:translateX(0)}
     function setOpen(open) {
       document.body.classList.toggle('law-open', open);
       btn.setAttribute('aria-expanded', String(open));
+      if (!open) stopAudio();
       if (open) {
         // Never closes #vl-side / #tr-side: the law panel stacks beside them.
         document.body.classList.remove('cfg-open', 'th-open');
@@ -2925,13 +3809,14 @@ body.th-open #th-side{transform:translateX(0)}
     }
 
     // ---- Citation parsing ----
-    const WORD = "[A-ZÀ-ÖØ-Þ][A-Za-zÀ-ÿ0-9_'’.\\-]*";
+    const WORD = "[A-ZÀ-ÖØ-Þ][A-Za-zÀ-ÿ0-9_'’\\-]*";
     const CONN = '(?:de|del|la|las|los|do|da|dos|das|of|the|y|e|and|no)';
-    const NAME = `${WORD}(?:[\\s,]+(?:${CONN}[\\s,]+)*${WORD}){0,7}`;
-    const ART = '(?:Arts?|Artigos?|Art[ií]culos?|Articles?)\\.?\\s*(\\d+(?:[\\s-]*(?:bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies))?(?:\\s*[Nn][°º.o]*\\s*\\d+)?)';
+    const NAMEHEAD = `(?:(?:Ley|Lei|Law|Decreto|DFL|DL)\\s+(?:N[\u00b0\u00ba.o]*\\s*)?\\d+(?:\\.\\d{3})*(?:/\\d+)?|${WORD})`;
+    const NAME = `${NAMEHEAD}(?:[\\s,]+(?:${CONN}[\\s,]+)*${WORD}){0,7}`;
+    const ART = '(?:Arts?|Artigos?|Art[ií]culos?|Articles?)\\.?\\s*(\\d+(?:[\\s-]*(?:bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies))?(?:\\s*[Nn][°º.o]*\\s*\\d+)?)(?:\\s*,?\\s*(?:letra|inciso|numeral|let\\.)\\s*\\(?[a-z0-9]+\\)?)?';
     const TITLE = `[A-ZÁÉÍÓÚÑ][A-Za-zÀ-ÿ'’]*(?:\\s+(?:${CONN}\\s+)*[A-ZÁÉÍÓÚÑ][A-Za-zÀ-ÿ'’]*){0,4}`;
-    const CITE_SRC = `(?:(${NAME}),?\\s+)?(${ART})(?:\\s+(?:(?:of|do|da|de)\\s+)?([A-Z][A-Z0-9_]{3,}))?(?:\\s+(?:of|de|do|da|del)\\s+(${NAME}))?(?:\\s*—\\s*(${TITLE})(?=\\s*(?:[.;:,)\\]|\\n]|$)))?`;
-    const ELI_SRC = '\\b[A-Z]{2,5}\\.[A-Z0-9]+(?:\\.[A-Za-z0-9_]+)*\\.Art\\.[A-Za-z0-9_]+(?:\\.(?:\\d+|[a-z])(?![A-Za-z0-9_]))?';
+    const CITE_SRC = `(?:(${NAME}),?\\s+)?(${ART})(?:\\s+(?:(?:of|do|da|de)\\s+)?([A-Z][A-Z0-9_]{3,}))?(?:\\s+(?:of|de|do|da|del)\\s+(?:(?:la|el|the)\\s+)?(${NAME}))?(?:\\s*—\\s*(${TITLE})(?=\\s*(?:[.;:,)\\]|\\n]|$)))?`;
+    const ELI_SRC = '\\b[A-Z]{2,5}\\.[A-Z0-9]+(?:\\.[A-Za-z0-9_]+)*\\.Art\\.[A-Za-z0-9_]+(?:\\.\\d+)?';
 
     function hintNameOf(hint) {
       return String(hint || '').replace(/,?\s*\b(?:Arts?|Artigos?|Art[ií]culos?|Articles?)\b[\s\S]*$/i, '').trim();
@@ -2961,7 +3846,9 @@ body.th-open #th-side{transform:translateX(0)}
         if (!nameParts.length && hintName) nameParts.push(hintName);
         if (!nameParts.length) continue; // bare article number with no law context
         const cite = `${nameParts.join(' ')} ${m[2].trim()}${title ? ' — ' + title : ''}`;
-        refs.push({start: m.index, end: m.index + m[0].length, raw: m[0], cite, eli: ''});
+        let raw = m[0];
+        while (/[.,;:]$/.test(raw)) raw = raw.slice(0, -1);
+        refs.push({start: m.index, end: m.index + raw.length, raw, cite: cite.replace(/[.,;:]+(?= Art)/, ''), eli: ''});
       }
       return refs.sort((a, b) => a.start - b.start);
     }
@@ -2980,236 +3867,115 @@ body.th-open #th-side{transform:translateX(0)}
       return resolveCache.get(k);
     }
 
-    // ---- Law text parsing ----
-    // The library stores article text as light markdown ("**Key:** value | **Key:** value",
-    // "> quoted statute", "**bold**", "[label](url)", `code`). Turn it into structured DOM
-    // (never innerHTML) instead of showing the raw markers.
-    function FOLD(s) {
-      return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-    }
-    function stripMd(s) {
-      return String(s || '')
-        .replace(/\[([^\]]+)\]\(https?:\/\/[^)]*\)/g, '$1')
-        .replace(/\*\*|`/g, '')
-        .replace(/^\s*>\s?/gm, '');
-    }
-    function inlineMd(parent, text) {
-      const s = String(text || '');
-      const re = /(\*\*([^*]+?)\*\*)|(`([^`]+?)`)|(\[([^\]]+?)\]\((https?:\/\/[^)\s]+)\))/g;
-      let last = 0, m;
-      while ((m = re.exec(s))) {
-        if (m.index > last) parent.appendChild(document.createTextNode(s.slice(last, m.index)));
-        if (m[1]) {
-          const el = document.createElement('strong');
-          el.textContent = m[2];
-          parent.appendChild(el);
-        } else if (m[3]) {
-          const el = document.createElement('code');
-          el.textContent = m[4];
-          parent.appendChild(el);
-        } else {
-          const el = document.createElement('a');
-          el.href = m[7]; el.target = '_blank'; el.rel = 'noopener noreferrer';
-          el.textContent = m[6];
-          parent.appendChild(el);
-        }
-        last = m.index + m[0].length;
+    // ---- Listening: recorded audio (law/_audio) first, browser voice as fallback ----
+    const player = {token: 0, audio: null};
+    const articleByEl = new WeakMap();
+    let lawLang = 'es';
+    let listenBtn = null;
+
+    function setPlayingUi(el) {
+      body.querySelectorAll('.law-art.playing').forEach(x => x.classList.remove('playing'));
+      body.querySelectorAll('.law-play[aria-pressed="true"]').forEach(b => {
+        b.setAttribute('aria-pressed', 'false');
+        b.textContent = '\u25B6';
+      });
+      if (el) {
+        el.classList.add('playing');
+        const b = el.querySelector('.law-play');
+        if (b) { b.setAttribute('aria-pressed', 'true'); b.textContent = '\u25A0'; }
       }
-      if (last < s.length) parent.appendChild(document.createTextNode(s.slice(last)));
-      return parent;
     }
-
-    const ITEM_RE = /^((?:[a-zñ]\)|\d+[.)°]|\([a-z0-9]+\)))\s+([\s\S]*)$/i;
-    const HEAD_RE = /^((?:Art[ií]culo|Artigo|Article|Arts?\.)\s+\d+[°º]?(?:\s+(?:[Bb]is|[Tt]er|[Qq]uater|[A-Z]))?\s*\.?-?)\s+([\s\S]*)$/;
-    const FIELD_RE = /^\*\*([^*]+?):\*\*\s*([\s\S]*)$/;
-
-    // text -> {fields:[{key,value}], quote:[paragraph], paras:[paragraph]}
-    function parseLawText(text) {
-      const out = {fields: [], quote: [], paras: []};
-      let para = null, quote = null;
-      const flushPara = () => { if (para && para.length) out.paras.push(para.join('\n')); para = null; };
-      const flushQuote = () => { if (quote && quote.length) out.quote.push(quote.join(' ')); quote = null; };
-      String(text || '').replace(/\r\n?/g, '\n').split('\n').forEach(raw => {
-        const line = raw.trim();
-        if (line.startsWith('>')) {
-          flushPara();
-          const q = line.replace(/^>+\s?/, '').trim();
-          if (!q) { flushQuote(); return; }
-          if (quote && ITEM_RE.test(q)) flushQuote(); // each lettered item is its own paragraph
-          (quote = quote || []).push(q);
-          return;
-        }
-        flushQuote();
-        if (!line) { flushPara(); return; }
-        if (/^\*\*[^*]+?:\*\*/.test(line)) {
-          flushPara();
-          line.split(/\s+\|\s+(?=\*\*)/).forEach(part => {
-            const m = FIELD_RE.exec(part.trim());
-            if (m) out.fields.push({key: m[1].trim(), value: m[2].trim()});
-            else out.paras.push(part.trim());
-          });
-          return;
-        }
-        (para = para || []).push(line);
-      });
-      flushPara();
-      flushQuote();
-      return out;
+    function updateListenBtn(playing) {
+      if (!listenBtn) return;
+      listenBtn.textContent = playing ? '\u25A0 Stop' : '\u25B6 Listen to this law';
+      listenBtn.setAttribute('aria-pressed', String(playing));
     }
-
-    const PILL_KEYS = ['norm type', 'direction', 'scope'];
-    const CHIP_KEYS = ['duty bearers', 'right holders', 'regulated subject'];
-    const CLAMP_AT = 1100;
-
-    function renderLawText(container, text, expanded) {
-      const p = parseLawText(text);
-      const pills = [], facts = [], callouts = [];
-      p.fields.forEach(f => {
-        const k = FOLD(f.key);
-        if (PILL_KEYS.includes(k)) pills.push(f);
-        else if (/^relevance/.test(k) || /note|warning/.test(k) || f.key.includes('⚠')) callouts.push(f);
-        else facts.push(f);
+    function stopAudio() {
+      player.token++;
+      if (player.audio) { try { player.audio.pause(); } catch {} player.audio = null; }
+      try { if ('speechSynthesis' in window) window.speechSynthesis.cancel(); } catch {}
+      setPlayingUi(null);
+      updateListenBtn(false);
+    }
+    function playFile(url) {
+      return new Promise(resolve => {
+        const au = new Audio();
+        player.audio = au;
+        au.preload = 'auto';
+        au.onended = () => resolve(true);
+        au.onerror = () => resolve(false);
+        au.src = url;
+        const p = au.play();
+        if (p && p.catch) p.catch(() => resolve(false));
       });
-
-      if (pills.length) {
-        const row = document.createElement('div');
-        row.className = 'law-pills';
-        pills.forEach(f => {
-          const el = document.createElement('span');
-          el.className = 'law-pill';
-          el.title = f.key;
-          el.textContent = f.value;
-          row.appendChild(el);
+    }
+    function speak(text, lang, token) {
+      return new Promise(resolve => {
+        if (!text || !('speechSynthesis' in window)) return resolve(false);
+        const bcp = {es: 'es-CL', pt: 'pt-BR', en: 'en-US'}[lang] || lang || 'es-CL';
+        const voices = window.speechSynthesis.getVoices();
+        const voice = voices.find(v => v.lang === bcp) || voices.find(v => v.lang.slice(0, 2) === bcp.slice(0, 2));
+        // Browsers cut long utterances: speak sentence-sized chunks back to back.
+        const chunks = text.match(/[^.;:!?]+[.;:!?]*\s*/g) || [text];
+        const parts = [];
+        let cur = '';
+        chunks.forEach(c => {
+          if ((cur + c).length > 220 && cur) { parts.push(cur); cur = c; } else cur += c;
         });
-        container.appendChild(row);
-      }
-
-      if (p.quote.length) {
-        const q = document.createElement('blockquote');
-        q.className = 'law-quote';
-        p.quote.forEach(par => {
-          const d = document.createElement('p');
-          const item = ITEM_RE.exec(par);
-          const head = item ? null : HEAD_RE.exec(par);
-          if (item) {
-            d.className = 'law-item';
-            const l = document.createElement('span');
-            l.className = 'law-item-l';
-            l.textContent = item[1];
-            d.appendChild(l);
-            inlineMd(d, item[2]);
-          } else if (head) {
-            const n = document.createElement('span');
-            n.className = 'law-art-no';
-            n.textContent = head[1];
-            d.appendChild(n);
-            d.appendChild(document.createTextNode(' '));
-            inlineMd(d, head[2]);
-          } else {
-            inlineMd(d, par);
-          }
-          q.appendChild(d);
-        });
-        container.appendChild(q);
-        if (!expanded && p.quote.join('').length > CLAMP_AT) {
-          q.classList.add('law-clamp');
-          const more = document.createElement('button');
-          more.type = 'button';
-          more.className = 'law-more';
-          more.textContent = 'Show full article';
-          more.onclick = () => {
-            const open = q.classList.toggle('law-clamp');
-            more.textContent = open ? 'Show full article' : 'Show less';
-          };
-          container.appendChild(more);
-        }
-      }
-
-      p.paras.forEach(par => {
-        const d = document.createElement('p');
-        d.className = 'law-p';
-        inlineMd(d, par);
-        container.appendChild(d);
+        if (cur.trim()) parts.push(cur);
+        let i = 0;
+        const next = () => {
+          if (token !== player.token) return resolve(false);
+          if (i >= parts.length) return resolve(true);
+          const u = new SpeechSynthesisUtterance(parts[i++]);
+          u.lang = bcp;
+          if (voice) u.voice = voice;
+          u.onend = next;
+          u.onerror = () => resolve(false);
+          window.speechSynthesis.speak(u);
+        };
+        next();
       });
-
-      if (facts.length) {
-        const dl = document.createElement('dl');
-        dl.className = 'law-facts';
-        facts.forEach(f => {
-          const dt = document.createElement('dt');
-          dt.textContent = f.key;
-          const dd = document.createElement('dd');
-          if (CHIP_KEYS.includes(FOLD(f.key))) {
-            f.value.split(/\s*,\s*/).filter(Boolean).forEach(v => {
-              const c = document.createElement('span');
-              c.className = 'law-chip';
-              c.textContent = v.replace(/_/g, ' ');
-              dd.appendChild(c);
-            });
-          } else inlineMd(dd, f.value);
-          dl.append(dt, dd);
-        });
-        container.appendChild(dl);
+    }
+    async function narrate(a, el, token) {
+      setPlayingUi(el);
+      el.scrollIntoView({block: 'nearest', behavior: 'smooth'});
+      let done = false;
+      if (a.audio && a.audio.available) done = await playFile(a.audio.url);
+      if (token !== player.token) return false;
+      if (!done) done = await speak(a.narration, (a.audio && a.audio.lang) || lawLang, token);
+      return token === player.token && done;
+    }
+    function toggleArticle(a, el) {
+      if (el.classList.contains('playing')) { stopAudio(); return; }
+      stopAudio();
+      const t = player.token;
+      narrate(a, el, t).then(() => { if (t === player.token) setPlayingUi(null); });
+    }
+    async function playAll(startEl) {
+      stopAudio();
+      const t = player.token;
+      updateListenBtn(true);
+      let started = !startEl;
+      for (const el of Array.from(body.querySelectorAll('.law-art'))) {
+        if (el.hidden) continue;
+        if (!started) { if (el === startEl) started = true; else continue; }
+        const a = articleByEl.get(el);
+        if (!a || !(a.narration || (a.audio && a.audio.available))) continue;
+        await narrate(a, el, t);
+        if (t !== player.token) return;
       }
-
-      callouts.forEach(f => {
-        const d = document.createElement('div');
-        d.className = 'law-callout ' + (/^relevance/.test(FOLD(f.key)) ? 'rel' : 'warn');
-        const t = document.createElement('strong');
-        t.textContent = f.key.replace(/^[\s⚠️]+/, '');
-        d.appendChild(t);
-        inlineMd(d, f.value);
-        container.appendChild(d);
-      });
-      return container;
+      if (t === player.token) { setPlayingUi(null); updateListenBtn(false); }
     }
 
-    // Several articles can share one key (e.g. Art. 3 letra b and letra e, or Art. 50 and Art. 50 A).
-    // Pick the one the citation actually names, using the ELI or the "letra x" / "Art. 50 A" suffix.
-    function suffixOf(s) {
-      const f = FOLD(s);
-      const m = /(?:letra|inciso|inc\.?|lit\.?)\s*\(?([a-z])\)?(?![a-z])/.exec(f)
-        || /\bart(?:iculo|igo|icle)?s?\.?\s*\d+\s*(?:bis|ter|quater)?\s*[-.]?\s*([a-z])\b(?![a-z0-9])/.exec(f)
-        || /\bart\.[0-9a-z_]+\.([a-z])$/.exec(f);
-      return m && !'yoeu'.includes(m[1]) ? m[1] : '';
-    }
-    function chooseArticle(articles, key, hint) {
-      if (!key || !articles || !articles.length) return -1;
-      const idxs = [];
-      articles.forEach((x, i) => { if (x.key === key) idxs.push(i); });
-      if (idxs.length <= 1) return idxs.length ? idxs[0] : -1;
-      const h = FOLD(hint);
-      if (!h) return idxs[0];
-      const hs = suffixOf(hint);
-      let best = idxs[0], bs = -Infinity;
-      idxs.forEach(i => {
-        const x = articles[i];
-        let sc = 0;
-        const as = suffixOf(x.heading) || suffixOf(x.eli);
-        if (x.eli && h.includes(FOLD(x.eli))) sc += 10;
-        if (hs && hs === as) sc += 5;
-        else if (!hs && !as) sc += 2;
-        else if (hs !== as) sc -= 1;
-        const hd = FOLD(x.heading);
-        if (hd && h.includes(hd)) sc += 3;
-        if (sc > bs) { bs = sc; best = i; }
-      });
-      return best;
-    }
-
-    function articleBlock(a, isTarget, usedIds) {
+    function articleBlock(a, isTarget) {
       const el = document.createElement('article');
       el.className = 'law-art' + (isTarget ? ' hl' : '');
-      let id = 'law-' + a.anchor;
-      if (usedIds) {
-        const base = id;
-        let n = 2;
-        while (usedIds.has(id)) id = base + '-' + n++;
-        usedIds.add(id);
-      }
-      el.id = id;
+      el.id = 'law-' + a.anchor;
       el.dataset.key = a.key;
-      el.dataset.hay = FOLD([a.heading, a.title, a.eli, a.theme, a.tags, stripMd(a.text)].join(' ')).replace(/\s+/g, ' ');
+      el.dataset.eli = a.eli_canonical || a.eli || '';
+      el.dataset.hay = [a.heading, a.title, a.eli, a.eli_canonical, a.theme, a.tags, a.text].join(' ').toLowerCase();
+      articleByEl.set(el, a);
       const hd = document.createElement('div');
       hd.className = 'law-art-hd';
       const strong = document.createElement('strong');
@@ -3220,14 +3986,26 @@ body.th-open #th-side{transform:translateX(0)}
         t.textContent = a.title;
         hd.appendChild(t);
       }
+      if (a.narration || (a.audio && a.audio.available)) {
+        const pb = document.createElement('button');
+        pb.type = 'button';
+        pb.className = 'law-play';
+        pb.textContent = '\u25B6';
+        pb.setAttribute('aria-pressed', 'false');
+        pb.setAttribute('aria-label', 'Listen to ' + a.heading);
+        pb.title = a.audio && a.audio.available ? 'Listen (recorded audio)' : 'Read aloud (browser voice; no recording yet)';
+        pb.onclick = ev => { ev.stopPropagation(); toggleArticle(a, el); };
+        hd.appendChild(pb);
+      }
       el.appendChild(hd);
-      if (a.eli) {
+      const eliTxt = a.eli_canonical || a.eli;
+      if (eliTxt) {
         const e = document.createElement('div');
         e.className = 'law-art-eli';
-        e.textContent = a.eli;
+        e.textContent = eliTxt + (a.eli && a.eli !== eliTxt ? '  (source: ' + a.eli + ')' : '');
         el.appendChild(e);
       }
-      const chips = [a.theme ? 'theme: ' + a.theme.replace(/_/g, ' ') : '', ...String(a.tags || '').split('·')].map(x => x.trim()).filter(Boolean);
+      const chips = [a.theme ? 'theme: ' + a.theme.replace(/_/g, ' ') : '', ...String(a.tags || '').split('\u00b7')].map(x => x.trim()).filter(Boolean);
       if (chips.length) {
         const tg = document.createElement('div');
         tg.className = 'law-tags';
@@ -3242,23 +4020,22 @@ body.th-open #th-side{transform:translateX(0)}
       if (a.text) {
         const tx = document.createElement('div');
         tx.className = 'law-art-text';
-        renderLawText(tx, a.text, isTarget);
+        tx.textContent = a.text;
         el.appendChild(tx);
+      }
+      if (a.notes && a.notes.length) {
+        const nt = document.createElement('div');
+        nt.className = 'law-art-notes';
+        nt.textContent = a.notes.join(' \u00b7 ');
+        el.appendChild(nt);
       }
       return el;
     }
 
-    function shortLawName(label) {
-      const s = String(label || '').split(' — ')[0].trim();
-      return s.length > 34 ? s.slice(0, 33).trimEnd() + '…' : s;
-    }
-    function shortHeading(h) {
-      return String(h || '').split(/\s+[-–—]\s+/)[0].trim();
-    }
-
-    function renderLaw(law, key, candidates, hint) {
+    function renderLaw(law, key, eli, candidates) {
       body.replaceChildren();
       searchEl.value = '';
+      listenBtn = null;
       const meta = document.createElement('div');
       meta.className = 'law-meta';
       const ttl = document.createElement('strong');
@@ -3273,60 +4050,58 @@ body.th-open #th-side{transform:translateX(0)}
           a.href = srcUrl; a.target = '_blank'; a.rel = 'noopener noreferrer';
           a.textContent = srcUrl;
           row.appendChild(a);
-        } else inlineMd(row, srcUrl);
+        } else row.textContent = srcUrl;
         meta.appendChild(row);
       }
       const fetched = m['Fetched'] || m['Fetched date'];
       if (fetched) {
         const row = document.createElement('div');
-        inlineMd(row, 'Fetched ' + fetched);
+        row.textContent = 'Fetched ' + fetched;
         meta.appendChild(row);
+      }
+      const narrated = (law.articles || []).filter(a => a.narration || (a.audio && a.audio.available)).length;
+      if (narrated) {
+        const row = document.createElement('div');
+        row.className = 'law-listen-row';
+        listenBtn = document.createElement('button');
+        listenBtn.type = 'button';
+        listenBtn.className = 'law-listen';
+        listenBtn.onclick = () => {
+          if (listenBtn.getAttribute('aria-pressed') === 'true') stopAudio();
+          else playAll(null);
+        };
+        row.appendChild(listenBtn);
+        const info = document.createElement('span');
+        const rec = law.audio_available || 0;
+        info.textContent = rec ? `${rec} of ${law.script_rows} articles recorded; the rest use your browser voice.`
+          : 'No recordings yet \u2014 read aloud with your browser voice.';
+        row.appendChild(info);
+        meta.appendChild(row);
+        updateListenBtn(false);
       }
       body.appendChild(meta);
 
-      // Other laws that also have an article with this number: de-duplicated, skip the law already open.
-      const seen = new Set();
-      const others = (candidates || []).filter(c => {
-        const k = c.law_id + '|' + c.article_key + '|' + c.heading;
-        if (seen.has(k) || c.law_id === current.lawId) return false;
-        seen.add(k);
-        return true;
-      });
-      if (others.length) {
+      if (candidates && candidates.length) {
         const alt = document.createElement('div');
         alt.className = 'law-alt';
         alt.append(document.createTextNode('Also matches:'));
-        const LIMIT = 5;
-        const mk = c => {
+        candidates.forEach(c => {
           const b = document.createElement('button');
           b.type = 'button';
-          b.textContent = `${shortLawName(c.label)} · ${shortHeading(c.heading)}`;
-          b.title = `${c.label} — ${c.heading}`;
-          b.onclick = () => showLaw(c.law_id, c.article_key, [], c.heading);
-          return b;
-        };
-        others.slice(0, LIMIT).forEach(c => alt.appendChild(mk(c)));
-        if (others.length > LIMIT) {
-          const more = document.createElement('button');
-          more.type = 'button';
-          more.className = 'law-more';
-          more.textContent = `+${others.length - LIMIT} more`;
-          more.onclick = () => {
-            more.remove();
-            others.slice(LIMIT).forEach(c => alt.appendChild(mk(c)));
-          };
-          alt.appendChild(more);
-        }
+          b.textContent = `${c.label.split(' \u2014 ')[0]} \u00b7 ${c.heading}`;
+          b.title = `${c.label} \u00b7 ${c.eli || ''}`;
+          b.onclick = () => showLaw(c.law_id, c.article_key, c.eli, []);
+          alt.appendChild(b);
+        });
         body.appendChild(alt);
       }
 
       let target = null;
       if (law.articles && law.articles.length) {
-        const ti = chooseArticle(law.articles, key, hint);
-        const usedIds = new Set();
-        law.articles.forEach((a, i) => {
-          const el = articleBlock(a, i === ti, usedIds);
-          if (i === ti) target = el;
+        law.articles.forEach(a => {
+          const isTarget = eli ? (a.eli_canonical === eli || a.eli === eli) : Boolean(key && a.key === key);
+          const el = articleBlock(a, isTarget && !target);
+          if (isTarget && !target) target = el;
           body.appendChild(el);
         });
       } else if (law.raw) {
@@ -3342,9 +4117,10 @@ body.th-open #th-side{transform:translateX(0)}
       else body.scrollTop = 0;
     }
 
-    async function showLaw(id, key, candidates, hint) {
+    async function showLaw(id, key, eli, candidates) {
       const my = ++reqId;
-      body.replaceChildren(msg('Loading law text…'));
+      stopAudio();
+      body.replaceChildren(msg('Loading law text\u2026'));
       let law;
       try {
         law = await getLaw(id);
@@ -3355,19 +4131,20 @@ body.th-open #th-side{transform:translateX(0)}
       if (my !== reqId) return;
       current.lawId = id;
       current.articleKey = key || null;
-      srcLabel.textContent = [law.jurisdiction, law.framework].filter(Boolean).join(' · ') || id;
-      const ai = key ? chooseArticle(law.articles || [], key, hint) : -1;
-      const art = ai >= 0 ? law.articles[ai] : null;
+      lawLang = law.language || 'es';
+      srcLabel.textContent = [law.jurisdiction, law.framework].filter(Boolean).join(' \u00b7 ') || id;
+      const art = (law.articles || []).find(a => (eli ? (a.eli_canonical === eli || a.eli === eli) : a.key === key));
       rangeLabel.textContent = art ? art.heading : 'Full text';
-      renderLaw(law, key, candidates, hint);
+      renderLaw(law, key, eli, candidates);
       loadIndex().then(() => { select.value = id; }).catch(() => {});
     }
 
     function showLibrary(message) {
       reqId++;
+      stopAudio();
       current.lawId = null;
       current.articleKey = null;
-      srcLabel.textContent = '—';
+      srcLabel.textContent = '\u2014';
       rangeLabel.textContent = 'Library';
       body.replaceChildren(msg(message || 'Choose a law above, or click a legal reference in the violations or character display.'));
       loadIndex().then(() => { select.value = ''; }).catch(() => {});
@@ -3377,15 +4154,15 @@ body.th-open #th-side{transform:translateX(0)}
       const t = target || {};
       setOpen(true);
       const my = reqId + 1;
-      body.replaceChildren(msg('Looking up citation…'));
+      body.replaceChildren(msg('Looking up citation\u2026'));
       reqId = my;
       const res = await resolveLaw(t);
       if (my !== reqId) return;
       if (!res) {
-        showLibrary(`No local text found for “${t.cite || t.eli || 'this citation'}”. Pick a law from the list.`);
+        showLibrary(`No local text found for \u201c${t.cite || t.eli || 'this citation'}\u201d. Pick a law from the list.`);
         return;
       }
-      await showLaw(res.law_id, res.article_key, res.candidates || [], [t.cite, t.eli].filter(Boolean).join(' '));
+      await showLaw(res.law_id, res.article_key, res.eli || '', res.candidates || []);
     }
 
     function makeLawLink(label, target, opts) {
@@ -3446,22 +4223,11 @@ body.th-open #th-side{transform:translateX(0)}
     };
     closeBtn.onclick = () => setOpen(false);
     select.onchange = () => {
-      if (select.value) showLaw(select.value, null, []);
+      if (select.value) showLaw(select.value, null, '', []);
     };
     searchEl.addEventListener('input', () => {
-      // accent-insensitive, every word must match (so "informacion veraz" finds "información veraz")
-      const toks = FOLD(searchEl.value).split(/\s+/).filter(Boolean);
-      let total = 0, shown = 0;
-      body.querySelectorAll('.law-art').forEach(el => {
-        total++;
-        const ok = !toks.length || toks.every(t => el.dataset.hay.includes(t));
-        el.hidden = !ok;
-        if (ok) shown++;
-      });
-      let nm = body.querySelector('.law-nomatch');
-      if (toks.length && total && !shown) {
-        if (!nm) { nm = msg('No article matches this filter.'); nm.classList.add('law-nomatch'); body.appendChild(nm); }
-      } else if (nm) nm.remove();
+      const q = searchEl.value.trim().toLowerCase();
+      body.querySelectorAll('.law-art').forEach(el => { el.hidden = Boolean(q) && !el.dataset.hay.includes(q); });
     });
     select.addEventListener('focus', () => { loadIndex().catch(() => {}); });
 
@@ -3602,40 +4368,59 @@ body.th-open #th-side{transform:translateX(0)}
         desc: 'Warm darkroom charcoal lit by amber gold accents.',
         swatches: ['#12100d', '#1b1712', '#f59e0b', '#f6efe2']
       },
+
+      /* Add these entries to the THEMES array in initThemePanel(), after the 'dmg' entry
+   (or after 'amber' if your list does not have the five extra themes).
+   applyTheme() ignores any id that is not in this list, so a theme whose CSS exists but whose
+   id is missing here never appears in the panel and never applies. */
       {
-        id: 'fog',
-        label: 'Fog',
-        tag: 'New · Light',
-        desc: 'Cool grey mist with hairlines, light type and one ultramarine dot.',
-        swatches: ['#eceff1', '#f6f8f9', '#2b3fb5', '#5a656f']
+        id: 'archive-classic',
+        label: 'Archive Classic',
+        tag: 'Light · Archive',
+        desc: 'Clean white page with coral callouts and rounded controls.',
+        swatches: ['#f7f8fa', '#ffffff', '#c93c3c', '#171a1f']
       },
       {
-        id: 'riso',
-        label: 'Riso Duo',
-        tag: 'New · Print',
-        desc: 'Two-ink risograph in blue and pink, printed slightly out of register.',
-        swatches: ['#f1f1ee', '#0b5cab', '#e5238a', '#ff6bb5']
+        id: 'schematic-cyan',
+        label: 'Schematic Cyan',
+        tag: 'Dark · Technical',
+        desc: 'Blueprint grid, monospace headings and a cyan accent.',
+        swatches: ['#07111a', '#0b1722', '#39c6ff', '#eef8ff']
       },
       {
-        id: 'receipt',
-        label: 'Thermal Receipt',
-        tag: 'New · Mono',
-        desc: 'Dashed rules on thermal paper; finished chapters get crossed off.',
-        swatches: ['#cfd3d0', '#f8f8f5', '#17191a', '#5d6361']
+        id: 'parchment-ledger',
+        label: 'Parchment Ledger',
+        tag: 'Light · Serif',
+        desc: 'Warm paper, serif type and a terracotta accent.',
+        swatches: ['#f2e8d5', '#fffaf0', '#b4532a', '#2b2118']
       },
       {
-        id: 'chalk',
-        label: 'Chalkboard',
-        tag: 'New · Dark',
-        desc: 'Slate board, chalk-yellow headings and wobbly hand-drawn borders.',
-        swatches: ['#26302c', '#2c3733', '#f2d16b', '#6b5640']
+        id: 'helvetica-dossier',
+        label: 'Helvetica Dossier',
+        tag: 'Light · Swiss',
+        desc: 'Square corners, heavy rules and a red signal colour.',
+        swatches: ['#f8f6f1', '#ffffff', '#c81e1e', '#111111']
       },
       {
-        id: 'dmg',
-        label: 'Handheld LCD',
-        tag: 'New · Pixel',
-        desc: 'Four olive shades, hard pixel shadows and buttons that press down.',
-        swatches: ['#9bbc0f', '#8bac0f', '#306230', '#0f380f']
+        id: 'obsidian-slate',
+        label: 'Obsidian Slate',
+        tag: 'Dark · Mono',
+        desc: 'Near-black slate with an orange accent.',
+        swatches: ['#070a0c', '#10161a', '#ff6b2b', '#f2fbff']
+      },
+      {
+        id: 'sage-conservatory',
+        label: 'Sage Conservatory',
+        tag: 'Light · Botanical',
+        desc: 'Soft sage greens, serif headings and rounded shapes.',
+        swatches: ['#edf2ec', '#f8fbf7', '#2d6a4f', '#182b20']
+      },
+      {
+        id: 'nocturne-amber',
+        label: 'Nocturne Amber',
+        tag: 'Dark · Warm',
+        desc: 'Dark brown-black with amber highlights.',
+        swatches: ['#12100d', '#1c1711', '#f59e0b', '#fbf4e6']
       }
     ];
     const THEME_IDS = THEMES.map(t => t.id);

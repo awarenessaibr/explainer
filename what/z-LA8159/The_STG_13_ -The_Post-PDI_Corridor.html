@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>13-The Post-PDI Corridor</title>
+<meta name="claude:search" content="An animated, beat-by-beat walkthrough of recording STG 13 in Disconzi v. LATAM: the airside corridor after the PDI check, the passenger’s repeated request for a written reason, the camera claim, the 24-hour travel statement and the luggage-desk referral. Every quote is tied to a transcript time and flagged as heard, read or theory. Step through or press play; resembles an evidence timeline or case explainer.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f3ec;--fg:#1d1b18;--mut:#5f594f;--card:#fffdf8;--line:#ddd5c6;--c:#1565c0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1116;--fg:#ecebe6;--mut:#a0a7af;--card:#161a21;--line:#29303a}}
+:root[data-theme=dark]{--bg:#0e1116;--fg:#ecebe6;--mut:#a0a7af;--card:#161a21;--line:#29303a}
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;display:grid;grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden;padding-top:env(safe-area-inset-top,0)}
+header{display:flex;align-items:center;gap:16px;padding:8px 60px 4px 16px}
+.brand{font-weight:800;letter-spacing:.12em;font-size:14px;white-space:nowrap}.brand span{font-weight:500;letter-spacing:0;color:var(--mut);margin-left:8px}
+#rail{flex:1;min-width:0;display:flex;gap:6px;overflow-x:auto;padding:4px 0;scrollbar-width:none}
+#rail button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:99px;padding:5px 11px;font:600 12px system-ui;cursor:pointer}
+#rail button.on{background:var(--c);border-color:var(--c);color:#fff}#rail button.done{color:var(--fg);border-color:var(--c)}
+@media(max-width:760px){header{flex-direction:column;align-items:stretch;gap:2px}}
+main{position:relative;min-height:0}
+.stage{position:absolute;inset:0 8px 8px;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:22px 22px}
+#pf{flex:1;min-height:0;position:relative}#sv{position:absolute;inset:8px 14px 4px;width:calc(100% - 28px);height:calc(100% - 12px)}
+#cap{flex:none;max-height:46%;overflow:auto;border-top:1px solid var(--line);background:color-mix(in srgb,var(--bg) 60%,var(--card));padding:14px 22px 16px}
+#tx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1fr);gap:10px 32px;max-width:1800px;margin:auto}
+@media(max-width:900px){#tx{grid-template-columns:1fr}#cap{max-height:50%}}
+#tx>*{animation:in .5s both}@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.k{display:inline-block;font:700 11px system-ui;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--c);padding:3px 10px;border-radius:99px}
+h2{font-size:clamp(20px,2.3vw,30px);line-height:1.15;margin:10px 0 0;letter-spacing:-.01em}
+#tx p{color:var(--mut);margin:0 0 10px;font-size:15px}
+.pw{border:1px dashed var(--c);border-radius:10px;padding:8px 12px;font-size:14px}.pw b{display:block;font:700 11px system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--c)}
+.ob{margin-top:10px;border-radius:10px;padding:8px 12px;font-size:14px;background:color-mix(in srgb,var(--f) 12%,transparent);border-left:4px solid var(--f)}
+.ob b{display:block;font:700 11px system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--f)}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+li{border-left:3px solid var(--c);background:color-mix(in srgb,var(--c) 8%,transparent);border-radius:0 10px 10px 0;padding:6px 12px;font-size:14px}
+footer{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;padding:8px 16px calc(8px + env(safe-area-inset-bottom,0));border-top:1px solid var(--line);position:relative}
+footer button{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:12px;padding:8px 16px;font:600 14px system-ui;cursor:pointer}
+#pl{background:var(--c)!important;border-color:var(--c)!important;color:#fff!important;min-width:130px}
+#bar{width:min(260px,22vw);height:5px;background:var(--line);border-radius:9px;overflow:hidden}#bar i{display:block;height:100%;width:0;background:var(--c)}
+#bar i.go{animation:fill var(--dur) linear forwards}#bar i.pz{animation-play-state:paused}@keyframes fill{to{width:100%}}
+#ct{font:600 13px system-ui;color:var(--mut);min-width:44px}
+.a{opacity:0;animation:fadeup .6s var(--d,0s) both}@keyframes fadeup{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.t{font:600 13px system-ui;fill:var(--fg)}.t2{font:700 17px system-ui;fill:var(--fg)}.s{font:11.5px system-ui;fill:var(--mut)}.q{font:13px system-ui;fill:var(--fg)}.es{font:italic 12px system-ui;fill:var(--mut)}
+.tg{font:700 10.5px system-ui;letter-spacing:.1em}.w{font:700 12px system-ui;fill:#fff}.mn{font:11px ui-monospace,Menlo,monospace;fill:var(--mut)}.big{font:800 64px system-ui;fill:var(--fg)}
+@media(prefers-reduced-motion:reduce){.a,#tx>*{animation:none;opacity:1}}
+:root{--aw:clamp(96px,7vw,134px);--pop:color-mix(in srgb,var(--card) 88%,var(--fg) 12%)}
+#gd{position:absolute;left:0;top:0;z-index:20;width:var(--aw);transition:transform 1.15s cubic-bezier(.45,.05,.25,1);will-change:transform}
+#gd.drag{transition:none}#gd.inst{transition:none}
+#bw{position:relative}#gd.walk #bw{animation:hop .29s ease-in-out 4}
+@keyframes hop{50%{transform:translateY(-9px) rotate(-1.5deg)}}
+#av{position:relative;width:100%;aspect-ratio:348/546;transform-origin:50% 100%;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;outline-offset:4px;border-radius:12px}#gd.drag #av{cursor:grabbing}#av:focus-visible{outline:2px solid var(--c)}
+#av .g{position:absolute;inset:0}#av .rl{position:absolute;pointer-events:none;user-select:none}#av img.fb{width:100%;height:100%;object-fit:contain;position:absolute;inset:0;pointer-events:none}
+#tip{position:absolute;left:50%;bottom:calc(100% + 6px);transform:translateX(calc(-50% + var(--dx,0px)));white-space:nowrap;background:var(--fg);color:var(--bg);font:600 12px system-ui;padding:5px 10px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .18s .25s}
+#gd.tipdn #tip{bottom:auto;top:calc(100% + 6px)}
+#gd:hover:not(.drag):not(.talk) #tip,#av:focus-visible~#tip{opacity:1}
+#bub{position:absolute;left:50%;bottom:calc(100% + 14px);width:max-content;min-width:160px;max-width:min(380px,calc(100vw - 48px));transform:translateX(calc(-50% + var(--dx,0px)));background:var(--pop);border:1.5px solid var(--c);border-radius:16px;padding:12px 15px;font-size:15px;line-height:1.45;box-shadow:0 14px 36px rgba(0,0,0,.34);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+#bub.on{opacity:1;visibility:visible}#bub.ask{max-width:min(430px,calc(100vw - 48px));width:min(430px,calc(100vw - 48px))}
+#bub:after{content:"";position:absolute;left:calc(50% - var(--dx,0px));bottom:-8px;width:13px;height:13px;background:var(--pop);border-right:1.5px solid var(--c);border-bottom:1.5px solid var(--c);transform:translateX(-50%) rotate(45deg)}
+#gd.side-r #bub,#gd.side-l #bub{bottom:auto;top:0;transform:translateY(var(--dy,0px))}
+#gd.side-r #bub{left:calc(100% + 16px)}#gd.side-l #bub{left:auto;right:calc(100% + 16px)}
+#gd.side-r #bub:after,#gd.side-l #bub:after{bottom:auto;top:min(calc(50px - var(--dy,0px)),calc(100% - 24px));border:0;transform:rotate(45deg)}
+#gd.side-r #bub:after{left:-7px;border-left:1.5px solid var(--c);border-bottom:1.5px solid var(--c)}
+#gd.side-l #bub:after{left:auto;right:-7px;border-right:1.5px solid var(--c);border-top:1.5px solid var(--c)}
+#bt{cursor:pointer}#bt .gh{visibility:hidden}
+#bq{display:none;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}#bub.ask #bq{display:block}
+#qc{display:flex;flex-wrap:wrap;gap:6px;max-height:176px;overflow:auto}#qc button{border:1px solid var(--c);background:transparent;color:var(--fg);border-radius:99px;padding:5px 11px;font:600 12.5px system-ui;cursor:pointer}#qc button:hover{background:var(--c);color:#fff}#qc .ct{background:var(--c);color:#fff}
+#qf{display:flex;gap:6px;margin-top:10px}#qf input{flex:1;min-width:0;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:10px;padding:8px 11px;font:14px system-ui}#qf button{border:0;background:var(--c);color:#fff;border-radius:10px;padding:0 14px;font:700 13px system-ui;cursor:pointer}
+#qm{display:flex;justify-content:space-between;margin-top:8px}#qm button{border:0;background:none;color:var(--mut);font:600 12px system-ui;cursor:pointer;padding:2px 0}#qm button:hover{color:var(--fg)}
+@media(prefers-reduced-motion:reduce){#gd{transition:none}#gd.walk #bw{animation:none}}
+#cfg-zone{position:fixed;top:0;right:0;z-index:60;width:44px;height:44px;display:flex;align-items:flex-start;justify-content:flex-end;padding:8px}
+#cfg-btn{width:24px;height:24px;border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:99px;display:grid;place-items:center;cursor:pointer;padding:0;opacity:0;transform:scale(.92);transition:opacity .2s ease,transform .25s ease,color .2s ease,border-color .2s ease}
+#cfg-zone:hover #cfg-btn,#cfg-btn:focus-visible,body.cfg-open #cfg-btn{opacity:1;transform:scale(1)}
+#cfg-btn:hover{color:var(--fg);border-color:var(--c)}#cfg-btn svg{width:13px;height:13px;display:block;transition:transform .3s ease}#cfg-btn:hover svg{transform:rotate(45deg)}
+#cfg-bg{position:fixed;inset:0;z-index:65;background:rgba(0,0,0,.22);opacity:0;visibility:hidden;transition:opacity .22s,visibility .22s}
+body.cfg-open #cfg-bg{opacity:1;visibility:visible}
+#cfg-side{position:fixed;top:0;right:0;bottom:0;z-index:70;width:min(320px,90vw);background:var(--card);border-left:1px solid var(--line);box-shadow:-12px 0 36px rgba(0,0,0,.22);transform:translateX(100%);transition:transform .24s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;padding:18px;gap:14px;overflow:auto}
+body.cfg-open #cfg-side{transform:translateX(0)}
+.cfg-hd{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:10px}
+.cfg-hd h3{margin:0;font:700 15px system-ui}.cfg-x{border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;width:28px;height:28px;cursor:pointer;font:600 16px system-ui;line-height:1}
+.cfg-modes{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.cfg-modes button{border:1px solid var(--line);background:var(--bg);color:var(--mut);border-radius:10px;padding:7px 6px;font:600 12px system-ui;cursor:pointer;transition:.2s}
+.cfg-modes button.on{background:var(--c);border-color:var(--c);color:#fff}
+.cfg-field{display:grid;gap:6px;font:600 13px system-ui}.cfg-field.off{opacity:.45;pointer-events:none}
+.cfg-row{display:flex;align-items:center;gap:10px}.cfg-row input[type=range]{flex:1;accent-color:var(--c)}
+.cfg-num{width:70px;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;padding:5px 8px;font:600 13px system-ui;text-align:right}
+.cfg-info{background:color-mix(in srgb,var(--bg) 70%,var(--card));border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:13px/1.45 system-ui;color:var(--mut);display:grid;gap:4px}
+.cfg-info strong{color:var(--fg)}
+.cfg-track-group{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.cfg-track-group>summary{list-style:none;cursor:pointer;padding:9px 11px;font:700 13px system-ui;color:var(--fg);background:color-mix(in srgb,var(--bg) 55%,var(--card))}
+.cfg-track-group>summary::-webkit-details-marker,.cfg-track>summary::-webkit-details-marker{display:none}
+.cfg-track-group[open]>summary{border-bottom:1px solid var(--line)}
+.cfg-track-list{display:grid;max-height:min(52vh,460px);overflow-y:auto;overscroll-behavior:contain}
+.cfg-track{padding:8px 10px;border-bottom:1px solid var(--line)}
+.cfg-track:last-child{border-bottom:0}
+.cfg-track>summary{cursor:pointer;font:600 12px/1.4 system-ui;color:var(--fg)}
+.cfg-track-body{display:grid;gap:7px;padding-top:8px}
+.cfg-track-body label{font:600 11px/1.35 system-ui;color:var(--mut)}
+.cfg-track-text{width:100%;min-height:76px;resize:vertical;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:7px;padding:7px;font:12px/1.45 system-ui}
+.cfg-track-seconds{width:82px;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:7px;padding:5px 7px;font:600 12px system-ui}
+.cfg-track-file{width:100%;font:11px system-ui;color:var(--mut)}
+.cfg-track-status{font:11px/1.35 system-ui;color:var(--mut);overflow-wrap:anywhere}
+.cfg-track-status.err{color:#c62828}
+.cfg-track-hint{margin:0;padding:7px 10px;font:11px/1.4 system-ui;color:var(--mut);border-bottom:1px solid var(--line)}
+.cfg-track-file:disabled{opacity:.5}
+.cfg-foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding-top:10px;border-top:1px solid var(--line)}
+.cfg-rst{border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:10px;padding:7px 12px;font:600 12.5px system-ui;cursor:pointer}
+.cfg-char{display:grid;gap:8px}
+.cfg-char label{font:600 11px/1.35 system-ui;color:var(--mut);display:flex;flex-direction:column;gap:4px}
+.cfg-char select{width:100%;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:7px;padding:5px 8px;font:12px system-ui}
+.cfg-char select option{background:var(--bg);color:var(--fg)}
+.cfg-char-size{display:flex;align-items:center;gap:10px}
+.cfg-char-size input[type=range]{flex:1;accent-color:var(--c)}
+.cfg-char-row{display:flex;align-items:center;gap:10px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+.cfg-char-row label{font:600 11px/1.35 system-ui;color:var(--mut);margin:0;flex:1}
+.cfg-char-sel{width:150px;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:7px;padding:4px 7px;font:11px system-ui}
+.cfg-char-beat-list{display:grid;gap:6px;max-height:260px;overflow-y:auto;overscroll-behavior:contain;padding-right:4px}
+.cfg-char-config{display:grid;gap:6px;border-top:1px solid var(--line);padding-top:8px}
+.cfg-char-config input,.cfg-char-config select{width:100%;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:7px;padding:5px 8px;font:12px system-ui}
+.cfg-char-actions{display:flex;gap:6px}
+.cfg-char-actions button{flex:1;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;padding:6px;font:600 11px system-ui;cursor:pointer}
+
+/* ---- wiring for the Jetbridge layout ---- */
+footer .rt{position:absolute;right:16px;display:flex;gap:8px}footer .rt button{padding:8px 12px;font-size:13px}footer .rt button[aria-pressed=false]{color:var(--mut)}
+@media(max-width:900px){footer .rt{position:static}}
+#cap.off{display:none}
+#cfg-zone{top:calc(env(safe-area-inset-top,0px) + 6px);right:12px;width:36px;height:36px;padding:0}
+#cfg-btn{width:32px;height:32px;opacity:1;transform:none}#cfg-btn svg{width:16px;height:16px}
+@keyframes wv{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(14deg)}}
+#gd.talk .arm{animation:wv .7s ease-in-out infinite}.arm{transform-box:fill-box;transform-origin:50% 8%}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}.eye{transform-box:fill-box;transform-origin:center;animation:blink 4.5s infinite}
+#av svg{width:100%;height:100%;display:block;overflow:visible;pointer-events:none}
+#gd.side-r #bub,#gd.side-l #bub{top:auto;bottom:20px;transform:none}
+#gd.side-r #bub:after,#gd.side-l #bub:after{top:auto;bottom:30px}
+#gd.side-r #bub:after{left:-7px}#gd.side-l #bub:after{right:-7px}
+#bub{max-width:min(320px,calc(100vw - 48px));padding:10px 13px}#bt{font-size:13px;line-height:1.4}
+#qc button.more{border-style:dashed}
+@media(prefers-reduced-motion:reduce){.eye,#gd.talk .arm{animation:none}}
+body{grid-template-columns:minmax(0,1fr)}
+</style>
+</head>
+<body>
+<div id="cfg-zone"><button id="cfg-btn" aria-label="Narration timing settings" aria-expanded="false" aria-controls="cfg-side" title="Narration timing"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></div>
+<div id="cfg-bg"></div>
+<aside id="cfg-side" aria-label="Narration timing settings">
+<div class="cfg-hd"><h3>Narration timing</h3><button id="cfg-x" class="cfg-x" aria-label="Close settings">×</button></div>
+<p style="margin:0;font-size:13px;color:var(--mut)">Define how long the story narration runs during playback.</p>
+<div class="cfg-modes" role="group" aria-label="Timing mode">
+<button data-tm="auto" class="on">Auto</button><button data-tm="beat">Per beat</button><button data-tm="total">Total story</button>
+</div>
+<label class="cfg-field" id="cfg-f-beat"><span>Seconds per beat</span><div class="cfg-row"><input id="cfg-beat-r" type="range" min="4" max="60" step="1"><input id="cfg-beat-n" class="cfg-num" type="number" min="4" max="120" step="1"></div></label>
+<label class="cfg-field" id="cfg-f-total"><span>Total narration length (seconds)</span><div class="cfg-row"><input id="cfg-tot-r" type="range" min="45" max="600" step="5"><input id="cfg-tot-n" class="cfg-num" type="number" min="30" max="1800" step="5"></div></label>
+<div class="cfg-info" id="cfg-info"></div>
+<details class="cfg-track-group" id="cfg-story-tracks"><summary>Story narrations</summary><div class="cfg-track-list" id="cfg-story-list"><p class="cfg-track-hint">A custom duration overrides the global timing mode for that beat. Blank uses the global mode; audio plays at its natural speed.</p></div></details>
+<details class="cfg-track-group" id="cfg-qa-tracks"><summary>Q&amp;A narrations</summary><div class="cfg-track-list" id="cfg-qa-list"><p class="cfg-track-hint">Custom seconds control answer text and lip-sync timing. Uploaded audio plays at its natural speed.</p></div></details>
+<details class="cfg-track-group" id="cfg-char-tracks"><summary>Character animations</summary><div class="cfg-track-list" id="cfg-char-list"><p class="cfg-track-hint">Choose which animation/expression Beards uses on each beat, and set his overall size for all beats.</p><div class="cfg-char-size"><label for="cfg-char-size">Character size <span id="cfg-char-size-val">100%</span></label><input id="cfg-char-size" name="character-size" type="range" min="50" max="200" step="5" value="100"></div><div class="cfg-char"><label for="cfg-char-default">Default animation <span id="cfg-char-default-val">Random per beat</span></label><select id="cfg-char-default" name="character-default-animation"></select></div><div class="cfg-char-config"><label for="cfg-char-config-name">Saved configuration name</label><input id="cfg-char-config-name" name="character-config-name" type="text" maxlength="60" placeholder="e.g. Natural flow"><label for="cfg-char-config-select">Saved configurations</label><select id="cfg-char-config-select" name="character-config-select"></select><div class="cfg-char-actions"><button id="cfg-char-config-save" type="button">Save current</button><button id="cfg-char-config-load" type="button">Load selected</button><button id="cfg-char-config-delete" type="button">Delete</button></div></div><div class="cfg-char-beat-list" id="cfg-char-beat-list"></div></div></details>
+<div class="cfg-foot"><button id="cfg-rst" class="cfg-rst">Reset all timing</button><span id="cfg-save-status" role="status" style="font-size:12px;color:var(--mut)">Narration settings saved locally</span></div>
+</aside>
+<header><div class="brand">DISCONZI v. LATAM<span>13-The Post-PDI Corridor</span></div><nav id="rail" aria-label="Story beats"></nav></header>
+<main><section class="stage"><div id="pf"><svg id="sv" viewBox="0 0 800 420" role="img" aria-label="Animated diagram"><g id="st"></g></svg>
+<div id="gd"><div id="bw"><div id="av" role="button" tabindex="0" aria-haspopup="true" aria-label="Your guide. Press Enter to ask a question."></div></div>
+<div id="tip">Click me to ask a question</div>
+<div id="bub" role="status" aria-live="polite"><div id="bt" title="Click to skip the typing"><span id="ty"></span><span class="gh" id="gh"></span></div>
+<div id="bq"><div id="qc"></div><div id="qf"><input id="qi" placeholder="Ask about this story…" aria-label="Ask a question"><button id="qb">Ask</button></div><div id="qm"><button id="qx">Close</button></div></div></div></div></div><div id="cap"><div id="tx"></div></div></section></main>
+<footer><button id="pv" aria-label="Previous">←</button><button id="pl">▶ Play story</button><button id="nx" aria-label="Next">→</button><div id="bar"><i></i></div><span id="ct"></span><div class="rt"><button id="pc" title="Narration pace">Pace: normal</button><button id="sd" aria-pressed="false" title="Turn Beards’ voice on or off (M)">🔇 Sound off</button><button id="tg" aria-pressed="true" title="Show or hide the text (T)">Text</button></div></footer>
+<script>
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const PAX='#1565c0',CREW='#c9443f',OK='#1b7f5c',WARN='#b8741a',RED='#a3262a',GR='#7a7468';
+// Flag types: what the reader must watch for in each beat
+const FL={obs:['OBSERVE',OK],cmp:['COMPLIANCE ISSUE',WARN],vio:['POSSIBLE VIOLATION',RED],wr:['POSSIBLE WRONGDOING (THEORY)',RED],cav:['CAVEAT · VERIFY',GR]};
+const A=(d,h)=>`<g class="a" style="--d:${d}s">${h}</g>`,T=(x,y,s,c='t',an='middle',e='')=>`<text x="${x}" y="${y}" class="${c}" text-anchor="${an}" ${e}>${s}</text>`;
+const R=(x,y,w,h,c,o=.1,rx=10,sw=1.5)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${c}" fill-opacity="${o}" stroke="${c}" stroke-width="${sw}"/>`;
+const wrapL=(s,n)=>{const o=[];let l='';String(s).split(' ').forEach(w=>{if(l&&(l+' '+w).length>n){o.push(l);l=w}else l=l?l+' '+w:w});if(l)o.push(l);return o};
+const W=(x,y,s,n,c='q',lh=15,an='middle')=>wrapL(s,n).map((t,i)=>T(x,y+i*lh,esc(t),c,an)).join('');
+const Q=(x,y,w,who,col,pt,en,d=0,hi=0)=>{const a=wrapL(pt,Math.floor((w-26)/6.4)),b=wrapL(en,Math.floor((w-26)/5.8)),h=34+a.length*15+b.length*14+8;
+let s=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" fill="var(--card)" stroke="${col}" stroke-width="${hi?3:1.5}"/><rect x="${x}" y="${y}" width="6" height="${h}" rx="3" fill="${col}"/>`+T(x+16,y+17,esc(who.toUpperCase()),'tg','start',`fill="${col}"`);
+let yy=y+34;a.forEach(l=>{s+=T(x+16,yy,esc(l),'q','start');yy+=15});b.forEach(l=>{s+=T(x+16,yy,esc(l),'es','start');yy+=14});return A(d,s)};
+const Pill=(cx,y,w,t,c,d=0)=>A(d,`<rect x="${cx-w/2}" y="${y}" width="${w}" height="26" rx="13" fill="${c}"/>`+T(cx,y+17,esc(t),'w'));
+const Person=(x,y,c,s=1)=>`<g transform="translate(${x},${y}) scale(${s})"><circle cy="-26" r="10" fill="${c}"/><path d="M-16 14Q-16-10 0-12Q16-10 16 14Z" fill="${c}" fill-opacity=".88"/></g>`;
+const num=(x,y,n,sfx='',st='')=>`<text x="${x}" y="${y}" class="big" text-anchor="middle" style="${st}"><tspan data-n="${n}">0</tspan>${sfx}</text>`;
+const row=(y,c,a,b,d,rt)=>A(d,R(30,y,740,44,c,.07,8)+T(46,y+19,esc(a),'tg','start',`fill="${c}"`)+T(46,y+36,esc(b),'q','start')+(rt?`<rect x="${770-rt.length*8-26}" y="${y+10}" width="${rt.length*8+16}" height="22" rx="11" fill="${c}"/>`+T(770-rt.length*4-18,y+25,rt,'w'):''));
+const SEG=[[68.0, 68.8, "s"], [68.7, 72.2, "i"], [72.2, 73.0, "i"], [73.0, 74.4, "s"], [74.4, 77.0, "i"], [77.0, 79.5, "s"], [79.5, 80.0, "s"], [80.6, 82.3, "p"], [82.6, 83.8, "s"], [84.1, 85.5, "p"], [86.4, 86.9, "p"], [90.2, 93.1, "p"], [93.9, 94.5, "s"], [94.6, 103.2, "p"], [103.8, 105.5, "s"], [106.1, 108.1, "p"], [108.1, 108.4, "s"], [108.6, 109.7, "p"], [109.7, 110.5, "s"], [113.8, 117.0, "p"], [117.7, 118.9, "p"], [119.3, 120.7, "p"], [120.7, 122.2, "s"], [124.6, 126.0, "s"], [126.5, 130.9, "p"], [142.4, 143.3, "i"], [143.3, 144.9, "i"], [199.7, 202.3, "p"], [202.4, 202.9, "s"], [202.9, 210.3, "p"], [211.2, 212.7, "p"], [212.7, 213.7, "i"], [215.2, 216.3, "p"], [217.5, 218.1, "p"], [218.1, 218.3, "s"], [218.5, 219.8, "p"], [220.1, 222.2, "i"], [222.6, 223.0, "s"], [224.1, 224.8, "p"], [224.8, 225.8, "s"], [227.1, 228.3, "s"], [228.2, 230.4, "i"], [230.4, 235.7, "p"], [235.7, 237.5, "i"], [236.8, 241.4, "p"], [241.4, 242.8, "i"], [244.1, 244.7, "p"], [244.9, 245.5, "i"], [245.5, 246.7, "p"], [246.9, 247.3, "i"], [247.3, 248.2, "p"], [268.3, 270.7, "p"], [271.9, 274.4, "s"], [274.8, 276.3, "p"], [276.3, 277.6, "s"], [277.7, 278.8, "p"], [281.0, 282.7, "p"], [283.7, 286.1, "p"], [286.4, 286.7, "s"], [286.7, 287.8, "s"], [288.4, 288.8, "p"], [289.3, 290.2, "p"], [291.2, 293.3, "s"], [294.3, 295.0, "p"], [304.1, 305.9, "s"], [306.3, 306.5, "i"], [309.0, 311.0, "p"], [310.8, 312.2, "i"], [312.4, 314.4, "p"], [314.7, 315.1, "p"], [324.8, 330.3, "s"], [331.1, 331.5, "p"], [334.1, 335.6, "p"], [336.5, 336.8, "p"], [338.0, 339.6, "p"], [342.0, 342.7, "p"], [343.4, 343.7, "p"], [344.7, 345.1, "p"], [349.6, 350.5, "p"], [352.2, 353.2, "p"], [355.6, 356.4, "p"], [357.6, 360.3, "p"], [364.4, 365.8, "p"], [366.7, 367.1, "p"], [372.6, 376.0, "p"], [376.3, 376.4, "p"], [377.8, 386.0, "p"], [386.0, 389.6, "p"], [390.0, 394.0, "p"], [394.8, 395.7, "p"], [396.4, 399.0, "p"], [400.4, 401.0, "p"], [402.6, 403.4, "p"], [406.0, 410.0, "p"], [447.1, 449.3, "p"], [449.5, 450.7, "p"], [451.1, 453.5, "p"], [455.8, 457.6, "p"], [458.3, 461.1, "p"], [461.6, 464.8, "p"], [465.7, 467.0, "p"], [482.4, 483.3, "p"], [484.7, 485.6, "p"], [509.6, 510.5, "i"], [511.2, 515.3, "s"], [516.0, 518.1, "g"], [518.5, 521.1, "p"], [521.4, 524.7, "g"], [526.6, 527.5, "s"], [528.1, 530.4, "s"], [530.7, 531.6, "s"], [532.1, 533.8, "p"], [534.2, 540.9, "p"], [540.9, 542.9, "s"], [544.2, 546.9, "p"], [546.9, 547.6, "s"], [548.1, 549.6, "s"], [549.9, 551.0, "s"], [553.2, 555.5, "p"], [555.5, 555.8, "s"], [555.9, 557.6, "p"], [559.4, 560.9, "s"], [561.1, 561.6, "p"], [561.9, 564.0, "p"], [564.3, 566.0, "s"], [565.7, 568.9, "p"], [568.9, 573.8, "s"], [574.8, 576.0, "s"], [575.5, 580.2, "p"], [580.2, 585.6, "s"], [585.6, 589.0, "p"], [586.1, 590.8, "s"], [590.9, 592.2, "p"], [592.2, 592.6, "s"], [592.6, 593.5, "p"], [594.1, 594.9, "p"], [595.2, 595.5, "s"], [595.5, 597.1, "p"], [597.1, 597.3, "s"], [597.3, 598.0, "p"], [597.0, 600.0, "s"], [598.6, 600.7, "p"], [601.3, 602.1, "p"], [602.4, 603.1, "p"], [604.8, 607.9, "g"], [607.9, 615.4, "p"], [615.6, 617.4, "g"], [617.4, 623.8, "p"], [624.1, 625.4, "p"], [625.9, 632.2, "p"], [632.6, 633.0, "p"], [633.6, 635.8, "p"], [636.1, 636.4, "g"], [636.4, 640.1, "p"], [640.3, 640.8, "g"], [640.9, 644.2, "p"], [649.1, 654.0, "p"], [654.3, 657.3, "p"], [657.6, 664.4, "g"], [664.8, 669.2, "g"], [669.2, 671.6, "p"], [671.4, 671.9, "p"], [671.9, 673.5, "g"], [673.5, 674.5, "p"], [676.1, 681.0, "p"], [680.2, 682.0, "g"], [682.1, 686.3, "p"], [687.6, 688.6, "p"], [690.5, 703.7, "p"], [704.5, 707.7, "p"], [707.5, 711.5, "g"], [711.9, 719.3, "g"], [719.2, 722.1, "p"], [722.5, 732.2, "p"], [732.6, 733.0, "g"], [733.0, 736.3, "p"], [737.2, 740.9, "p"], [740.9, 743.3, "g"], [743.1, 744.0, "p"], [744.6, 746.9, "g"], [746.9, 752.9, "p"], [752.9, 760.9, "g"], [761.5, 766.8, "g"], [773.1, 777.4, "g"], [779.7, 782.3, "g"], [783.5, 792.0, "p"], [793.0, 797.0, "g"], [801.2, 801.8, "g"], [803.5, 804.2, "g"], [804.9, 805.4, "g"], [806.1, 806.6, "g"], [807.5, 808.1, "g"], [834.0, 836.6, "g"], [838.1, 840.9, "p"], [842.2, 843.5, "p"], [843.7, 844.5, "g"], [844.5, 846.3, "p"], [847.8, 848.9, "p"]];
+const card=(x,y,w,h,c,tag,title,body,d)=>A(d,R(x,y,w,h,c,.07,12)+T(x+14,y+22,esc(tag),'tg','start',`fill="${c}"`)+T(x+14,y+46,esc(title),'t2','start')+W(x+14,y+70,body,Math.floor((w-24)/6.2),'s',14,'start'));
+const qH=(w,pt,en)=>34+wrapL(pt,Math.floor((w-26)/6.4)).length*15+wrapL(en,Math.floor((w-26)/5.8)).length*14+8;
+const QS=(items,y0,gap=9,d0=.2,dd=.5)=>{let y=y0;const o=items.map((it,i)=>{const[x,w,who,col,pt,en,hi]=it;const h=qH(w,pt,en);const s=Q(x,y,w,who,col,pt,en,d0+i*dd,hi);y+=h+gap;return s}).join('');QS.end=y-gap;return o};
+const AUTH='#2e7d6b',PDIC='#7a4fa3',LUG='#c07a2b';
+const L1=22,L2=408,CW=370;
+const PS='Passenger',SC='LATAM security (label)',PD='PDI officer',LG='LATAM luggage staff';
+const M=[
+{k:'Start',h:'After the PDI check, in the corridor',c:PAX,f:'obs',
+ p:'Recording STG 13 of the chain: 15 min 21 s of audio made on Friday 5 July 2024 at Arturo Merino Benítez airport (SCL), airside, after the passenger’s PDI interview. Leandro Disconzi asks why he was taken off the flight and asks for it in writing. The text runs from 1:08 to 14:09.',
+ pw:'He wants a written reason. Staff say they already explained it, the police say to ask LATAM, and the luggage desk says it only handles bags.',
+ ul:['Case I-002 · stage 8 in the chain · previous: PDI identity control (STG 8) · next: luggage recovery (STG 15)','Language: Spanish, with some Portuguese-influenced phrasing from the passenger','The file header cites three violation codes (BR-012, CL-010, CL-019); the tape itself never mentions them'],
+ ob:'Hold two questions while you read: who says why he was removed, and who says where a written reason could come from? The answers change from speaker to speaker.',
+ v:()=>A(0,R(30,26,360,330,PAX,.06,12,2))+A(.2,T(60,120,'STG 13','t2','start','style="font-size:40px;font-weight:800"')+T(60,148,'post-PDI corridor · airside','s','start'))+A(.4,W(60,180,'An airside corridor and the offices beyond it at Santiago airport (SCL). Friday 5 July 2024, file stamp 15:50:40 (Chile). The first text comes at 68 s and the last at 14:09.',40,'s',15,'start'))+[[921,'seconds','15 min 21 s of audio'],[217,'segments','indexed 0–216'],[5,'speaker groups','plus background audio'],[0,'codes on tape','none cited aloud']].map((d,i)=>{const x=410+(i%2)*190,y=26+Math.floor(i/2)*170;return A(.4+i*.15,R(x,y,180,160,PAX,.06,12)+num(x+90,y+80,d[0],'','font-size:44px')+T(x+90,y+108,d[1],'t2')+T(x+90,y+130,d[2],'s'))}).join('')+Pill(400,376,640,'The question on the tape: who owes him a written reason?',AUTH,1.3)},
+{k:'How to read',h:'Heard, read, argued',c:OK,f:'cav',
+ p:'Same method as the earlier stories. Every quote below comes from a transcript segment with its audio time. Where the case file’s labels say more than the tape, the gap is flagged. English lines are my translations of the Spanish.',
+ pw:'Green = you can hear it. Amber = a reading of it. Red = a theory, or a claim that goes past the tape.',
+ ul:['Quotes, times and speaker labels come from the JSON (217 segments, 29 with case-team notes)','Notes such as “Joaquin explains/justifies something to PDI” are annotations, not evidence, and none is quoted as fact','The JSON lists no key evidentiary findings and its reviewed flag is false'],
+ ob:'Speaker labels are a good example. The JSON gives one named participant, “Joaquín Barraza”, but tags airline security, luggage staff, PDI and DGAC lines to him. On the tape, different voices answer in different places, so the speaker is shown as the transcript label.',
+ v:()=>card(22,28,240,230,OK,'1 · ON THE TAPE','Verifiable','The request for a written reason, “yo lo vi en cámara”, “por 24 horas no puede viajar”.',.1)+card(280,28,240,230,WARN,'2 · A READING','Interpretation','What the 24-hour line covers, and whether PDI’s “sí” to “¿estoy liberado?” is a legal release.',.5)+card(538,28,240,230,RED,'3 · A THEORY','Pattern or overreach','“Manufactured pretext”, “burden inversion”. This tape shows a corridor argument, not proof of intent.',.9)+Pill(400,290,640,'Each beat carries a flag: Observe · Compliance · Possible violation · Caveat',GR,1.6)},
+{k:'Timeline',h:'Who speaks, minute by minute',c:GR,f:'obs',
+ p:'Four lanes: the passenger, LATAM security, PDI and DGAC together, and LATAM luggage staff. PDI is heard mostly before 4:08 (DGAC briefly at 5:06, one PDI word at 8:29). The luggage staff come in at 8:36 and the security lane ends at 10:00.',
+ pw:'The passenger speaks in every stretch that has text. Security’s last line is at 10:00.',
+ ul:['Words by label: passenger 828 · luggage staff 236 · LATAM security 230 · PDI 64 · DGAC 7 · background 14','Text starts at 68 s and ends at 848.9 s; the audio runs to 921.5 s','Segments 28–40 and 115 are background markers with no words'],
+ ob:'Count words, not seconds: the segment times are padded around some long turns and several segments overlap, so a lane being busy does not mean the person was heard for that whole time.',
+ v:()=>{const T0=921.5,x=t=>40+t/T0*720,Ln={p:[96,PAX,'PASSENGER'],s:[132,CREW,'LATAM SECURITY'],i:[168,PDIC,'PDI / DGAC'],g:[204,LUG,'LUGGAGE STAFF']};return A(0,Object.values(Ln).map(l=>`<rect x="40" y="${l[0]}" width="720" height="28" rx="5" fill="var(--line)"/>`+T(40,l[0]-4,l[2],'tg','start',`fill="${l[1]}"`)).join('')+[[0,68],[848.9,T0]].map(g=>`<rect x="${x(g[0])}" y="92" width="${x(g[1])-x(g[0])}" height="144" fill="${GR}" fill-opacity=".16"/>`).join('')+`<rect x="${x(540.9)}" y="92" width="${x(551)-x(540.9)}" height="144" fill="${WARN}" fill-opacity=".2"/>`)+SEG.map((s,i)=>A(.1+i*.004,`<rect x="${x(s[0])}" y="${Ln[s[2]][0]}" width="${Math.max(1.2,x(s[1])-x(s[0]))}" height="28" fill="${Ln[s[2]][1]}"/>`)).join('')+[0,120,240,360,480,600,720,840].map(t=>T(x(t),256,Math.round(t/60)+' min','mn')).join('')+A(1.4,T(x(546),86,'24 h','tg','middle',`fill="${WARN}"`))+A(1.6,R(60,278,680,62,WARN,.1,8)+T(400,302,'Shaded bands: no text. The last one is 1 min 12 s of audio after 14:09.','t')+T(400,322,'The “24 hours” lines sit at 9:00–9:11, between PDI’s “sí” and the luggage desk.','s'))}},
+{k:'The request',h:'“Necesito algo por escrito”',c:PAX,f:'obs',seg:'10 · 14 · 16 · 27',
+ p:'The text opens with the passenger asking someone to explain what is happening. At 1:30 he asks why he was thrown off, and at 1:34 he says he needs something in writing because he has to find another ticket. At 1:22 he is asked if he will enter the country and says yes.',
+ pw:'From the first minutes he asks for a written reason, and he repeats the request at 2:06.',
+ ul:['1:22 security asks “¿Va a hacer ingreso al país?”; he says he will enter Chile','1:34 and 2:06: the same request, “por escrito”','Nothing in these lines says what happened before the recording'],
+ ob:'The tape starts after the removal. These lines show what he asks, not what led to it.',
+ v:()=>QS([[L1,CW,PS+' · 1:20',PAX,'Por allá. ¿Tú me explicas lo que está pasando?','Over there. Can you explain to me what is happening?'],[L1,CW,SC+' · 1:22',CREW,'¿Va a hacer ingreso al país?','Are you going to enter the country?'],[L1,CW,PS+' · 1:30',PAX,'¿Por qué me tiraron? ¿Por qué me sacaron del vuelo?','Why did they throw me out? Why did they take me off the flight?']],26,12,.2,.5)+QS([[L2,CW,PS+' · 1:34',PAX,'Necesito algo por escrito para saber por qué me sacaron del vuelo. Porque ahora voy a ir atrás de un otro pasaje.','I need something in writing to know why they took me off the flight. I have to get another ticket now.',1],[L2,CW,PS+' · 2:06',PAX,'Yo quiero por escrito por qué me sacaron del vuelo.','I want, in writing, why they took me off the flight.']],26,12,.4,.5)+Pill(400,376,640,'Asked at 1:34, again at 2:06, again at 3:22, 3:50, 9:00 and 13:58',PAX,2)},
+{k:'The camera claim',h:'“Yo lo vi en cámara”',c:CREW,f:'cav',seg:'17–25',
+ p:'A voice labelled airline security gives a reason: did you not follow staff instructions. The passenger asks if anything was verified. The answer is yes, “I saw it on camera”. He says the police checked it and that he thinks this is not it.',
+ pw:'One speaker says he saw footage. Nobody shows it, and the tape does not say what it shows.',
+ ul:['1:43 reason given as a question: “¿no respetó las instrucciones del personal?”','1:48–1:50 “Sí” … “yo lo vi en cámara”','1:53 passenger: “la policía lo checó”; 2:00 security asks if the police no longer want to speak with him'],
+ ob:'Observe: the camera line is one person’s statement. It does not establish what any footage shows or that anyone else reviewed it. His own camera claim comes at 11:30.',
+ v:()=>QS([[L1,CW,SC+' · 1:43',CREW,'¿Porque no respetó las instrucciones del personal?','Because you did not follow the staff’s instructions?'],[L1,CW,PS+' · 1:46',PAX,'¿Pero fue comprobado algo?','But was anything verified?'],[L1,CW,SC+' · 1:48',CREW,'Sí, … yo lo vi en cámara.','Yes … I saw it on camera.',1]],26,12,.2,.5)+QS([[L2,CW,PS+' · 1:53',PAX,'Yo creo que tenemos que volver a hablar con la policía, porque la policía lo checó.','I think we need to talk to the police again, because the police checked it.'],[L2,CW,SC+' · 2:00',CREW,'¿La policía no quiere hablar más con usted?','Do the police not want to talk to you anymore?'],[L2,CW,PS+' · 11:30',PAX,'Eso no funcionó, porque vieron las cámaras, no tenía.','That did not work, because they saw the cameras, there was none. (his claim)']],26,12,.4,.5)+Pill(400,376,640,'A stated rationale and a footage claim, both unverified on this tape',WARN,2)},
+{k:'Referred to LATAM',h:'“Eso tiene que verlo con Latam”',c:PDIC,f:'obs',seg:'41–64',
+ p:'From 3:19 he asks again for something in writing. A PDI officer says it must be handled with LATAM, three times. Security says “ya le explicamos”. At 3:38 the passenger asks a security speaker if he is LATAM, and the answer is yes. At 4:05 he asks if he is released and PDI says yes.',
+ pw:'The police voice does not give a reason. It sends him back to the airline and confirms he can go.',
+ ul:['3:22 “ya le explicamos”; 3:50 and 3:55 PDI: “eso tiene que verlo con Latam”','4:01 “Tiene que ir a verlo con Latam”','4:05–4:06 “¿Yo estoy liberado?” “Sí.”; 4:07 “Muchas gracias”'],
+ ob:'Observe: “liberado” and “sí” are two short lines. They do not establish a legal status, what he was released from, or what happened before the recording.',
+ v:()=>QS([[L1,CW,PS+' · 3:22',PAX,'Algo por escrito, porque yo tengo que ahora ir a comprar otro pasaje.','Something in writing, because now I have to go and buy another ticket.'],[L1,CW,SC+' · 3:22',CREW,'Ya le explicamos.','We already explained it to you.'],[L1,CW,PS+' · 3:31',PAX,'¿La Latam puede dar eso?','Can LATAM provide that?']],26,12,.2,.5)+QS([[L2,CW,PD+' · 3:55',PDIC,'Eso tiene que verlo con Latam.','That has to be handled with LATAM.'],[L2,CW,PS+' · 4:05',PAX,'¿Ya? ¿Yo estoy liberado?','Okay? Am I released?'],[L2,CW,PD+' · 4:06',PDIC,'Sí.','Yes.',1]],26,12,.4,.5)+Pill(400,376,640,'PDI: ask LATAM · “Sí” to released · no reason given by PDI',PDIC,2)},
+{k:'“Ya le explicamos”',h:'Forty minutes, and “no voy a seguir”',c:CREW,f:'cav',seg:'66–86',
+ p:'At 4:31 security says they already spent 40 minutes explaining it on the plane. The passenger asks if it was verified and why the speaker does not know. At 4:36: “no voy a seguir explicándole”. At 5:09 he says he was taken off, not that the flight was cancelled, and a speaker says that is different.',
+ pw:'The explanation was given in a place and at a time this tape does not cover, so the tape cannot show what it was.',
+ ul:['4:31 “40 minutos todavía más arriba del avión explicándole todo”','4:36 “No voy a seguir explicándole”','5:24 “Me cancelaron el vuelo… No, tú me sacó del vuelo. Es distinto” (speaker unclear)'],
+ ob:'Caveat: the 4:51 line reads as a question about not letting him leave the airport, and the transcript wording is unclear. The 5:24 line is labelled as security but reads like the passenger’s distinction. Check the audio for both.',
+ v:()=>QS([[L1,CW,SC+' · 4:31',CREW,'Ya le explicamos. 40 minutos todavía más arriba del avión explicándole todo.','We already explained it. 40 more minutes up on the plane, explaining everything.',1],[L1,CW,PS+' · 4:34',PAX,'¿Y fue comprobado?','And was it verified?'],[L1,CW,SC+' · 4:36',CREW,'No voy seguir explicándole.','I am not going to keep explaining it to you.']],26,12,.2,.5)+QS([[L2,CW,SC+' · 5:04',CREW,'Le cancelaste el vuelo.','You cancelled his flight.'],[L2,CW,PS+' · 5:09',PAX,'No, me sacaron del vuelo.','No, they took me off the flight.'],[L2,CW,'Unclear speaker · 5:24',GR,'No, tú me sacó del vuelo. Es distinto.','No, you took me off the flight. It is different.']],26,12,.4,.5)+Pill(400,376,640,'The 40-minute explanation is described, not heard, on this tape',CREW,2)},
+{k:'The 24 hours',h:'“No puede viajar. Por 24 horas.”',c:WARN,f:'cav',seg:'127–146',
+ p:'At 9:00 he says he needs to fly to Brasília at once and asks for it in writing. A security-labelled voice says he cannot travel for 24 hours. At 9:06–9:11 the same voice says with LATAM, any other airline yes, with LATAM no. He says he lost the flight and the money. At 9:21 he asks where the written explanation is.',
+ pw:'The speaker says one thing in plain words: no LATAM travel for 24 hours. No document or rule is named.',
+ ul:['9:00 “No puede viajar. Por 24 horas.” 9:46 repeated with “más información no se le puede entregar”','9:06–9:11 “Con Latam” · “¿Cualquier otra aerolínea? Sí.” · “Con Latam, no.”','9:28 “Ninguna explicación por escrito”; 9:40 “eso es entre la aerolínea y la policía”'],
+ ob:'Caveat: the tape does not say who decided the 24 hours, under what rule, or how it would be applied. “Más información no se le puede entregar” is a statement of refusal, not of a legal basis.',
+ v:()=>QS([[L1,CW,PS+' · 9:00',PAX,'Yo necesito ahora volar a Brasilia inmediatamente. Yo necesito por escrito.','I need to fly to Brasília right now. I need it in writing.'],[L1,CW,SC+' · 9:00',CREW,'No puede viajar. Por 24 horas.','You cannot travel. For 24 hours.',1],[L1,CW,SC+' · 9:09',CREW,'¿Cualquier otra aerolínea? Sí. … Con Latam, no.','Any other airline? Yes. … With LATAM, no.']],26,12,.2,.5)+QS([[L2,CW,PS+' · 9:13',PAX,'Entonces, yo perdí mi vuelo. Yo perdí la plata de mi vuelo.','So I lost my flight. I lost the money for my flight.'],[L2,CW,SC+' · 9:28',CREW,'Ninguna explicación por escrito. Yo pasé 40 minutos explicándole arriba del avión.','No written explanation. I spent 40 minutes explaining it to you on the plane.'],[L2,CW,SC+' · 9:46',CREW,'Por 24 horas no puede viajar. Más información no se le puede entregar.','For 24 hours you cannot travel. No more information can be given to you.']],26,12,.4,.5)+Pill(400,376,640,'Stated, not sourced: no rule, order or document is named',WARN,2)},
+{k:'The name',h:'“Yo lo bajé del avión”',c:CREW,f:'cav',seg:'147–158',
+ p:'At 9:50 the passenger asks the security speaker for his name. The answer is “Joaquín”, and when the passenger says “Joaquín Barraza” at 9:55 he gets “sí” at 9:57. At 9:57 the same label says “yo lo bajé del avión”, overlapping the passenger’s “sí, exactamente”. He then says they will talk some time.',
+ pw:'The speaker gives a first name and agrees to the full name. He says he took the passenger off the plane.',
+ ul:['9:50–9:55 name exchange, “Joaquín” · “Joaquín Barraza” · “Sí”','9:57 “Yo lo bajé del avión” (overlaps 9:58 “Sí, exactamente”)','The JSON names “Joaquín Barraza” as LATAM Security Chief; the tape only has the passenger saying the name'],
+ ob:'Caveat: the title and role come from the file’s metadata, not from a line on the tape. The “bajé” line is short and overlapped; listen to it before quoting.',
+ v:()=>QS([[L1,CW,PS+' · 9:50',PAX,'Ya, ¿cómo es tu nombre, por favor?','Okay, what is your name, please?'],[L1,CW,SC+' · 9:52',CREW,'Joaquín.','Joaquín.'],[L1,CW,PS+' · 9:55',PAX,'Joaquín Barraza.','Joaquín Barraza.']],26,12,.2,.5)+QS([[L2,CW,SC+' · 9:57',CREW,'Sí. Está.','Yes. That’s right.'],[L2,CW,SC+' · 9:57',CREW,'Yo lo bajé del avión.','I took him off the plane.',1],[L2,CW,PS+' · 9:58',PAX,'Sí, exactamente. Sí, ya.','Yes, exactly. Yes, okay.']],26,12,.4,.5)+Pill(400,376,640,'Name from the passenger, role from the metadata, line overlapped',CREW,2)},
+{k:'The luggage desk',h:'“Solo le puedo ayudar con el equipaje”',c:LUG,f:'obs',seg:'159–216',
+ p:'From 10:04 the speaker is labelled LATAM luggage staff. The passenger says two false allegations were made about him and asks for the procedure, since he has to go to Brazil. He is told to ask about rebooking on the third floor. At 12:24: “no sé por qué lo bajaron”. At 12:32: boarding staff are on the third floor.',
+ pw:'The luggage desk says it knows nothing about the removal and sends him to another floor.',
+ ul:['10:33 “Hicieron dos falsas alegaciones sobre mí” (his allegation)','10:57 “en el tercer piso… si hay alguna forma de reprogramar el vuelo”','12:24 “Yo no sé por qué lo bajaron. No sé qué pasó.”','12:59 “Solo lo puedo ayudar con la maleta”'],
+ ob:'Observe: the two allegations are the passenger’s words. At 11:30 he describes them as aggression, then not giving a boarding pass; the tape records that claim and does not verify it.',
+ v:()=>QS([[L1,CW,LG+' · 10:04',LUG,'Yo solo le puedo ayudar con el tema del equipaje.','I can only help you with the luggage.'],[L1,CW,PS+' · 10:33',PAX,'Hicieron dos falsas alegaciones sobre mí.','They made two false allegations about me. (his claim)',1],[L1,CW,LG+' · 10:57',LUG,'Tiene que preguntar en el tercer piso si hay alguna forma de reprogramar el vuelo.','You have to ask on the third floor whether the flight can be rebooked.']],26,12,.2,.5)+QS([[L2,CW,PS+' · 12:17',PAX,'Si tú me mandas de vuelta a la policía, es como un juego de ping-pong.','If you send me back to the police, it is like ping-pong.'],[L2,CW,LG+' · 12:24',LUG,'Yo no sé por qué lo bajaron. No sé qué pasó.','I do not know why they took you off. I do not know what happened.',1],[L2,CW,LG+' · 12:32',LUG,'Este departamento es aparte. Tiene que hablar con personal de embarque; están en el tercer piso.','This department is separate. Speak to boarding staff; they are on the third floor.']],26,12,.4,.5)+Pill(400,376,640,'Police say ask LATAM; LATAM luggage says ask boarding',LUG,2)},
+{k:'The loop',h:'Where the written reason was sent',c:GR,f:'cav',
+ p:'Read in order, each speaker points elsewhere. Security says it was explained and cannot be written. PDI says ask LATAM. Security says it is between the airline and the police. The luggage desk says ask police or boarding on the third floor. At 13:58 he asks the luggage speaker to ask about the letter too, and is told “un minuto”.',
+ pw:'Four speakers, four referrals, and no written reason on the tape.',
+ ul:['3:55 PDI → LATAM','9:40 security → “entre la aerolínea y la policía”','11:47 luggage → third floor, police, or “una denuncia”','14:03 “De un minuto”; 14:07 “todo el tiempo del mundo”'],
+ ob:'Caveat: the passenger says the police told him they would release him once they had a written LATAM letter (10:17–10:32 and 12:02). That is his account of what the police said; the PDI lines on tape (4:06) only say “sí” to released.',
+ v:()=>[[1,'PDI officer','3:55 “Eso tiene que verlo con Latam”',PDIC,'→ LATAM'],[2,'LATAM security','9:40 “Eso es entre la aerolínea y la policía”',CREW,'→ airline / police'],[3,'LATAM luggage','11:47 “tercer piso… personal de la policía… una denuncia”',LUG,'→ 3rd floor / police'],[4,'LATAM luggage','12:59 “Solo lo puedo ayudar con la maleta”',LUG,'→ baggage only']].map((r,i)=>row(40+i*58,r[3],r[0]+' · '+r[1].toUpperCase(),r[2],.2+i*.4,r[4])).join('')+Pill(400,290,640,'No speaker on this tape produces or promises a written reason',RED,2.2)+A(2.6,T(400,336,'The passenger’s own claim: police wanted a LATAM letter before releasing him.','s'))},
+{k:'File vs. tape',h:'What the file says, what the tape says',c:RED,f:'wr',
+ p:'The JSON’s subtitle and tags frame this tape as a manufactured pretext, a documentation denial and a burden inversion, and it cites three violation codes. The title says he was “removed from airside”. The tape’s words are narrower, so each framing is compared with the lines.',
+ pw:'The tape shows refusals and referrals. “Pretext” is a theory it does not prove.',
+ ul:['Title “Removed from Airside”: the 24-hour line is heard; removal from airside is not said','“Manufactured pretext”: the rationale is stated (1:43) and disputed, not shown to be false','“Documentation denial”: 9:28 and 9:46 are heard, with no legal basis stated','Key findings: none listed, so nothing to check against the tape'],
+ ob:'Possible wrongdoing (theory): that a rationale was invented and then closed off from challenge. What is heard is a stated rationale, a camera claim, no written reason and a 24-hour statement. Intent is a reading, not a finding of this tape.',
+ v:()=>[['Rationale','“No respetó las instrucciones” (1:43)','HEARD',OK],['Camera claim','“Yo lo vi en cámara” (1:49)','HEARD · UNVERIFIED',WARN],['No written reason','“Ninguna explicación por escrito” (9:28)','HEARD',OK],['24-hour limit','“No puede viajar” (9:00), LATAM only (9:11)','HEARD · SCOPE OPEN',WARN],['Pretext','Rationale invented to cover the removal','THEORY',RED],['Violation codes','BR-012, CL-010, CL-019 in the file header','NOT ON TAPE',RED]].map((r,i)=>A(.2+i*.3,R(30,10+i*50,740,42,r[3],.07,8)+T(46,29+i*50,r[0].toUpperCase(),'tg','start',`fill="${r[3]}"`)+T(46,45+i*50,esc(r[1]),'q','start')+`<rect x="${770-r[2].length*7.4-30}" y="${20+i*50}" width="${r[2].length*7.4+16}" height="22" rx="11" fill="${r[3]}"/>`+T(770-r[2].length*3.7-22,35+i*50,r[2],'w'))).join('')+Pill(400,326,640,'Two heard · two heard but open · one theory · one not on tape',GR,2.6)+A(3,T(400,372,'Anchors: the JSON lists no key findings and reviewed is false.','s'))},
+{k:'Check before citing',h:'What still has to be verified',c:WARN,f:'cav',
+ p:'Four groups of checks before this tape is put in a complaint.',
+ pw:'The words from the passenger, security, PDI and the luggage desk are clear. The roles, the footage and the 24-hour rule still need documents.',
+ ul:['Listen to the full 15:21, including the first 68 s and the last 72 s after the final line','Check the overlapped lines: 4:51, 5:24, 9:57 and the unfinished 11:04','Get the camera review, the removal report and the rule behind the 24 hours','Confirm the roles of each voice: the file tags luggage, PDI and DGAC lines to one named participant'],
+ ob:'Records: the file’s reviewed flag is false, 29 segments carry case-team notes, and the segment list has two “Como quiera” duplicates (286–287 s) and a duplicated “Joaquín O .Ké” (segments 149–150). Segment 155 overlaps 154 and 156.',
+ v:()=>[['Audio','The first 68 s · the last 72 s · 4:51, 5:24, 9:57',PAX],['Records','Camera review · removal report · written reason',WARN],['Rules','What backs the 24 hours · who set it · for which airlines',RED],['Roles','Who each voice is · the file’s labels vs. the tape',GR]].map((c,i)=>{const x=22+(i%2)*388,y=26+Math.floor(i/2)*150;return card(x,y,370,130,c[2],String(i+1)+' · '+c[0].toUpperCase(),c[0],c[1],.2+i*.4)}).join('')+Pill(400,340,640,'The words are on tape. Who verified what, and why, is the open question.',OK,2)},
+{k:'Reference',h:'Key facts and glossary',c:OK,f:'obs',
+ p:'Everything on one card. The glossary covers the Spanish terms used in the quotes.',
+ pw:'A short recap of who said what, plus the words you will see in the transcript.',
+ ul:['Recorded 5 July 2024, SCL airside, 15:50:40 file stamp; 15 min 21 s','Passenger: Leandro Disconzi · security voice “Joaquín” · PDI · DGAC · luggage staff','Previous: STG 8, PDI identity control · next: STG 15, luggage recovery'],
+ ob:'Habit to keep: said, read, unknown. The words on the tape with a time, the file’s argument with its name on it, and what nobody knows, labelled as such.',
+ v:()=>[['PDI','Policía de Investigaciones, Chile’s investigations police'],['DGAC','Dirección General de Aeronáutica Civil, civil aviation authority'],['liberado','released; here, the passenger’s word at 4:05'],['por escrito','in writing; the passenger’s repeated request'],['embarque','boarding; the staff on the third floor'],['equipaje / maleta','luggage / suitcase']].map((r,i)=>A(.2+i*.25,R(30,12+i*52,740,44,OK,.07,8)+T(46,32+i*52,r[0].toUpperCase(),'tg','start',`fill="${OK}"`)+T(200,32+i*52,esc(r[1]),'q','start'))).join('')+Pill(400,334,640,'Said · read · unknown',GR,2)+A(2.6,T(400,376,'Case I-002 · STG 13 · Disconzi v. LATAM','s'))}
+];
+M.forEach((m,i)=>{m.i=i});
+const NARR=[
+{r:'Start',e:'happy',ch:['what','audio'],n:'Hi, I’m Beards. This story is fourteen transcribed minutes in an airside corridor at Santiago airport, on 5 July 2024. The passenger has been taken off his flight, and he keeps asking for the reason in writing. I’ll show you the words, and where the file reads more into them.'},
+{r:'How to read',e:'think',ch:['sources','who'],n:'How I read it. Said, read, unknown. Every quote has a time from the transcript. The case file’s labels, like manufactured pretext, are theory, so I check them against the lines. And the speaker labels are the transcript’s, not names.'},
+{r:'Timeline',e:'neutral',ch:['timeline'],n:'Here’s the shape. Four lanes. The passenger speaks all through. PDI is heard early. LATAM security speaks until about ten minutes, then the luggage desk takes over. The text starts at one minute eight and ends at fourteen nine.'},
+{r:'The request',e:'neutral',ch:['written'],n:'First, the request. At one thirty he asks why they took him off. At one thirty-four he says he needs something in writing, because he has to find another ticket. He asks again at two oh six. The tape starts after the removal, so these lines show what he asks, not what led to it.'},
+{r:'The camera claim',e:'think',ch:['camera'],n:'Now the reason. At one forty-three a voice labelled security asks: because you did not follow staff instructions. He asks if anything was verified. The answer is yes, I saw it on camera. That is one person’s statement. The tape does not show the footage or who reviewed it.'},
+{r:'Referred to LATAM',e:'neutral',ch:['pdi','liberado'],n:'Then PDI. Three times, at three thirty-two, three fifty-five and four oh one, the officer says it has to be handled with LATAM. At four oh five he asks: am I released? PDI says yes. That is all. It does not tell us his legal status.'},
+{r:'Ya le explicamos',e:'think',ch:['explained','cancelled'],n:'At four thirty-one, security says they spent forty minutes explaining it on the plane. He asks if it was verified, and the answer is: I won’t keep explaining. That explanation happened before this tape. And a couple of lines about cancelled versus removed are unclear, so check the audio.'},
+{r:'The 24 hours',e:'surprised',ch:['24h'],n:'The hardest line. At nine oh oh: you cannot travel, for twenty-four hours. Then: with LATAM, any other airline yes, with LATAM no. He says he lost his flight and the money. Nobody names a rule, an order or a document. Whose decision it is, the tape does not say.'},
+{r:'The name',e:'think',ch:['name'],n:'At nine fifty he asks for the name. A first name, Joaquín, and he adds Barraza, and gets a yes. Then, overlapping, a line that reads: I took him off the plane. It is short and overlapped, so listen first. The job title comes from the file, not from the tape.'},
+{r:'The luggage desk',e:'neutral',ch:['luggage','allegations'],n:'From ten oh four it is the luggage desk. He says two false allegations were made about him. He is told to ask about rebooking on the third floor. At twelve twenty-four: I don’t know why they took you off. The desk says it can only help with the bag.'},
+{r:'The loop',e:'think',ch:['loop'],n:'Put the referrals in order. PDI says LATAM. Security says it is between the airline and the police. The luggage desk says boarding, third floor, or the police. He calls it ping-pong. No speaker produces a written reason, or promises one.'},
+{r:'File vs. tape',e:'think',ch:['file','gaps'],n:'Now the file. Its tags say manufactured pretext, documentation denial, burden inversion, and cite three codes. On the tape I hear a rationale, a camera claim, no written reason and a twenty-four-hour line. The pretext is a theory. The codes never appear in the audio.'},
+{r:'Check',e:'think',ch:['gaps','audio'],n:'Four checks before anyone cites this. The audio, especially the overlapped lines. The camera review and the removal report. The rule behind the twenty-four hours. And who each voice really is, since the file tags several to one name.'},
+{r:'Reference',e:'happy',ch:['glossary','what'],n:'That’s the story. This last card keeps the key facts and a short glossary. Click me any time if you want to ask something.'}
+];
+M.forEach((m,i)=>Object.assign(m,NARR[i]));
+const QA=[
+{id:'what',q:'What is this recording?',k:['what','recording','stg 13','stg13','this','about','tape'],a:'STG 13: a 15:21 voice memo from 5 July 2024 at Santiago airport, airside, after the PDI check. The passenger asks why he was removed from his flight and asks for it in writing. The transcript text runs from 1:08 to 14:09.',e:'happy'},
+{id:'audio',q:'Is the recording itself included?',k:['audio','recording','mp3','listen','play','embedded'],a:'No. This page has the transcript only, with times. The original audio runs 15:21.5; the text starts at 68 s and ends at 848.9 s, so the first minute and the last 72 s are not transcribed. Beards’ voice clips are optional, and play only if clip files sit beside the page.',e:'think'},
+{id:'sources',q:'What sources were used?',k:['sources','transcript','json','file','metadata','case'],a:'The transcript JSON: 217 segments with audio times, speaker labels and case-team notes. The file’s title, tags and violation codes are treated as the case team’s framing, and checked against the lines. It lists no key findings.',e:'think'},
+{id:'who',q:'Who is speaking?',k:['who','speaker','speakers','labels','participants','barraza','joaquin'],a:'Transcript labels: passenger, airline security, PDI, DGAC, luggage staff, background. The JSON names Leandro Disconzi and Joaquín Barraza, and tags all non-passenger voices to Barraza. On the tape, the name only comes from the passenger at 9:55, and the security voice says yes.',e:'neutral'},
+{id:'timeline',q:'Who speaks when?',k:['timeline','lanes','minutes','when','lane','words'],a:'PDI is heard mostly before 4:08, security from 1:08 to 10:00, and the luggage staff from 8:36 to 14:04. Words by label: passenger 828, luggage 236, security 230, PDI 64, DGAC 7, background 14. Those are word counts, not seconds.',e:'neutral'},
+{id:'written',q:'What does he ask for?',k:['written','writing','escrito','letter','carta','explanation','reason'],a:'A written reason for the removal. He asks at 1:34, 2:06, 3:22, 3:50, 4:01, 9:00, 9:21 and 13:58. He says he needs it to buy another ticket and, later, that police wanted a LATAM letter. No one on the tape provides one.',e:'neutral'},
+{id:'camera',q:'What is said about the camera?',k:['camera','cámara','camara','footage','video','verified'],a:'At 1:48–1:50 a security-labelled voice says yes, it was verified, “yo lo vi en cámara”. At 1:53 the passenger says the police checked it. At 11:30 he says the cameras showed no aggression, which is his claim. The tape does not show the footage or say who reviewed it.',e:'think'},
+{id:'pdi',q:'What does PDI say?',k:['pdi','police','policia','policía','latam','refer'],a:'The PDI officer says the request has to be taken up with LATAM at 3:32, 3:55 and 4:01. Other PDI lines mention a signature upstairs (3:40) and customs (3:48); their context is unclear. PDI gives no reason for the removal on this tape.',e:'neutral'},
+{id:'liberado',q:'What does “¿estoy liberado?” mean here?',k:['liberado','released','release','free','sí','si'],a:'At 4:05 he asks “¿Yo estoy liberado?” and a PDI officer says “Sí.” At 4:07 he thanks them. The two lines do not say what he was released from or give any legal status. The passenger later says the police wanted a LATAM letter first; that is his account.',e:'think'},
+{id:'explained',q:'What about “ya le explicamos”?',k:['explained','explicamos','40 minutes','forty','plane','avion','avión'],a:'At 3:22, 4:31 and 9:24–9:34 security says they already explained it, including 40 minutes on the plane. That explanation is described, not heard, so the tape cannot show what was said. At 4:36 and 9:34 the voice says it will not explain more.',e:'neutral'},
+{id:'cancelled',q:'Was the flight cancelled or was he removed?',k:['cancelled','canceled','cancelado','removed','sacaron','different'],a:'At 5:04 a security voice asks “le cancelaste el vuelo”, and at 5:09 the passenger says no, they took him off. At 5:24 a line says it is different. The speaker label for 5:24 looks off, so I would not quote it before listening.',e:'think'},
+{id:'24h',q:'What is the 24-hour line?',k:['24','hours','horas','travel','viajar','twenty','restriction'],a:'At 9:00 a security voice says “No puede viajar. Por 24 horas.” At 9:06–9:11: “Con Latam”, “¿Cualquier otra aerolínea? Sí”, “Con Latam, no”. It is repeated at 9:46. The tape names no rule, order or decision-maker, so its basis and scope are open.',e:'surprised'},
+{id:'name',q:'What about the name and “yo lo bajé”?',k:['name','nombre','bajé','baje','took','joaquín','barraza'],a:'At 9:50 he asks the name. “Joaquín”, then “Joaquín Barraza” from the passenger and “sí”. At 9:57 the same label says “yo lo bajé del avión”, overlapping “sí, exactamente”. The role “LATAM Security Chief” is from the file’s metadata.',e:'think'},
+{id:'luggage',q:'What does the luggage desk say?',k:['luggage','equipaje','maleta','bag','desk','third floor','tercer piso'],a:'From 10:04: “solo le puedo ayudar con el tema del equipaje”. At 10:57 he is told to ask on the third floor about rebooking. At 12:24: “no sé por qué lo bajaron”. At 12:32 and 12:53: boarding staff are on the third floor. At 13:54 the luggage speaker looks for the bag information.',e:'neutral'},
+{id:'allegations',q:'What are the “two false allegations”?',k:['allegations','alegaciones','false','aggression','boarding pass','agresión'],a:'At 10:33 he says two false allegations were made. At 11:30 he describes them as aggression and then not giving a boarding pass, and says the cameras showed no aggression. All of that is his statement. The tape does not verify it, and nobody answers it.',e:'think'},
+{id:'discrim',q:'Does he raise discrimination?',k:['discrimination','immigrant','discriminado','imigrante','nationality'],a:'At 5:49 he asks “¿Estás discriminado?” and at 5:52 “¿Por qué soy imigrante?”, and at 5:55 “¿ah, no sabes?”. It is his question. No one on the tape answers it, so it is open.',e:'think'},
+{id:'loop',q:'Why does he say ping-pong?',k:['ping','pong','loop','sent','referral','back'],a:'At 12:17 he says that sending him back to the police is like ping-pong. In order: PDI to LATAM at 3:55, security to “the airline and the police” at 9:40, luggage to the third floor or police at 11:47. No one gives a written reason.',e:'neutral'},
+{id:'file',q:'What does the file claim?',k:['file','pretext','manufactured','tags','codes','violation','br-012','cl-010','cl-019','burden'],a:'The file’s subtitle and tags say manufactured pretext, documentation denial and burden inversion, and cite BR-012, CL-010 and CL-019. None of those words or codes is on the tape. What is heard is a rationale, a camera claim, no written reason and a 24-hour line. Pretext is a theory.',e:'think'},
+{id:'gaps',q:'What remains open?',k:['gaps','open','verify','missing','unknown','holes'],a:'The audio of the overlapped lines at 4:51, 5:24 and 9:57. The camera review and removal report. The rule behind the 24 hours. The roles of each voice. And the first 68 s and last 72 s, which have no text.',e:'think'},
+{id:'glossary',q:'What do the terms mean?',k:['glossary','pdi','dgac','liberado','por escrito','embarque','terms'],a:'PDI: investigations police. DGAC: civil aviation authority. Liberado: released. Por escrito: in writing. Embarque: boarding. Equipaje and maleta: luggage and suitcase. Tercer piso: third floor.',e:'neutral'}
+];
+
+const SYS={ask:'Do you have a question? Pick one below, or type your own.',nf:'I don’t have that on this page. Try one of these.'};
+
+/* ===== Beards: free-roaming guide. Balloon only while he talks; right-click for questions; drag to move ===== */
+const svg=$('#sv'),tip=$('#tip'),pinBtn=$('#pin');
+let gl=0,gt=0,pinned=false,fr=[.9,1];
+/* ===== Beards rig (cut-out layers from beards/assets, driven like composition.json rig v3) ===== */
+const RIG=[["face-base.png",0,0,100,100,1,"face","face","base",1],["shirt.png",1.44,55.13,97.7,37.55,6,"body","shirt","main",1],["beard.png",16.67,35.16,65.8,60.99,8,"beard","beard","main",1],["hand-left.png",0.29,76.56,18.39,10.99,10,"hands","hand-left","open",1],["hand-right.png",81.03,77.11,18.97,11.17,12,"hands","hand-right","open",1],["hair-front.png",8.62,0.18,86.21,62.45,14,"head","hair-front","front",1],["hair-back.png",7.76,0.37,87.36,95.6,16,"head","hair-back","back",1],["ear-left.png",9.2,27.47,14.37,18.32,17,"ears","ear-left","base",1],["ear-right.png",77.59,27.47,17.24,20.15,17,"ears","ear-right","base",1],["mouth-rest.png",36.78,47.25,24.71,8.42,19,"mouth","mouth","rest",1],["mouth-a.png",36.78,47.25,24.71,8.42,19.01,"mouth","mouth","a",0],["mouth-e.png",36.78,47.25,24.71,8.42,19.02,"mouth","mouth","e",0],["mouth-i.png",36.78,47.25,24.71,8.42,19.03,"mouth","mouth","i",0],["mouth-o.png",36.78,47.25,24.71,8.42,19.04,"mouth","mouth","o",0],["mouth-u.png",36.78,47.25,24.71,8.42,19.05,"mouth","mouth","u",0],["mouth-mbp.png",36.78,47.25,24.71,8.42,19.06,"mouth","mouth","mbp",0],["mouth-fv.png",36.78,47.25,24.71,8.42,19.07,"mouth","mouth","fv",0],["mouth-l.png",36.78,47.25,24.71,8.42,19.08,"mouth","mouth","l",0],["mouth-wq.png",36.78,47.25,24.71,8.42,19.09,"mouth","mouth","wq",0],["mouth-smile.png",36.78,47.25,24.71,8.42,19.1,"mouth","mouth","smile",0],["mouth-frown.png",36.78,47.25,24.71,8.42,19.11,"mouth","mouth","frown",0],["mouth-open.png",36.78,47.25,24.71,8.42,19.12,"mouth","mouth","open",0],["mustache-upper.png",29.02,44.32,38.79,12.27,20,"mustache","mustache","upper",1],["eye-white-left.png",26.44,26.56,22.99,15.2,21,"eyes","eye-left","open",1],["pupil-left.png",30.46,32.97,4.31,2.75,22,"pupils","pupil-left","center",1],["eye-white-right.png",48.28,26.74,22.7,15.38,23,"eyes","eye-right","open",1],["pupil-right.png",51.44,33.15,4.31,2.75,24,"pupils","pupil-right","center",1],["eye-highlight-left.png",30.46,32.97,4.31,2.75,25,"highlights","highlight-left","lit",1],["eye-highlight-right.png",51.44,33.15,4.31,2.75,26,"highlights","highlight-right","lit",1],["eyelid-half-left.png",26.44,26.56,22.99,15.2,28,"eyelids","eyelid-left","half",0],["eyelid-closed-left.png",26.44,26.56,22.99,15.2,28,"eyelids","eyelid-left","closed",0],["eyelid-half-right.png",48.28,26.74,22.7,15.38,28,"eyelids","eyelid-right","half",0],["eyelid-closed-right.png",48.28,26.74,22.7,15.38,28,"eyelids","eyelid-right","closed",0],["brow-left-neutral.png",25.57,22.53,21.26,5.86,30,"brows","brow-left","neutral",1],["brow-right-neutral.png",50.86,22.89,21.26,5.86,30,"brows","brow-right","neutral",1],["brow-left-raised.png",25.57,22.53,21.26,5.86,31,"brows","brow-left","raised",0],["brow-right-raised.png",50.86,22.89,21.26,5.86,31,"brows","brow-right","raised",0],["brow-left-furrowed.png",25.57,22.53,21.26,5.86,32,"brows","brow-left","furrowed",0],["brow-right-furrowed.png",50.86,22.89,21.26,5.86,32,"brows","brow-right","furrowed",0],["brow-left-sad.png",25.57,22.53,21.26,5.86,33,"brows","brow-left","sad",0],["brow-right-sad.png",50.86,22.89,21.26,5.86,33,"brows","brow-right","sad",0]],BASE='beards/',av=$('#av'),G={on:0,expr:'neutral',gx:-.6,gy:-.15,tg:[-.6,-.15],ns:0,nb:2,bl:0,spk:0,vis:'rest',ms:{},br:{},lid:{half:[],closed:[]},pu:[],iv:0,aud:null,blocked:0,sid:0},CHAR_PREFS={size:100,default:'random',beats:{},randomByBeat:{},configs:{}};let cur=0,play=false,paused=false,tm,tmLeft=0,tmStart=0,askOpen=false,pace=1;
+const VM={m:'mbp',b:'mbp',p:'mbp',f:'fv',v:'fv',l:'l',t:'l',d:'l',n:'l',w:'wq',q:'wq',s:'i',z:'i',c:'e',k:'e',g:'e',h:'e',r:'e',y:'e',j:'e',x:'e'};
+/* ===== voice: optional recorded/TTS clips, one file per line, dropped into beards/audio/ =====
+   beards/audio/beats/NN-slug.mp3|wav   what Beards says on each beat
+   beards/audio/qa/<id>.mp3|wav         his prepared answers
+   beards/audio/system/<name>.mp3|wav   small fixed lines
+   A line with no file simply stays silent (text only). Run ATLAS_AUDIO_REPORT() in the console to see which files are found. */
+const SND={dir:(window.EXPLAINER_CONFIG&&typeof BASE!=='undefined')?BASE+'audio/':(window.EXPLAINER_CONFIG?'audio/':'audio/13-Post-PDI_Corridor/'),exts:['mp3','wav'],on:false},clips={};
+try{SND.on=localStorage.getItem('atlas.sound')==='1'}catch(_){}
+/* keep the balloon (and the hover hint) inside the stage: above his head, or beside him when he is near the top */
+
+function placeBub(){const b=box(),side=cur%2==0?'r':'l';gd.classList.remove('side-l','side-r');gd.classList.add('side-'+side);bub.style.setProperty('--dx','0px');bub.style.setProperty('--dy','0px');
+ gd.classList.toggle('tipdn',gt<40);const tw=tip.offsetWidth,c=gl+b.gw/2;let td=0;if(c-tw/2<6)td=6-(c-tw/2);else if(c+tw/2>b.pw-6)td=b.pw-6-(c+tw/2);tip.style.setProperty('--dx',td+'px')}
+
+function audioLines(){return[...M.map((m,i)=>({key:beatKey(i),text:m.n})),...QA.map(q=>({key:'qa/'+q.id,text:q.a})),...Object.entries(SYS).map(([k,t])=>({key:k,text:t}))]}
+window.ATLAS_AUDIO_REPORT=async()=>{const r=[];for(const l of audioLines()){const a=await loadClip(l.key);r.push({file:SND.dir+l.key+'.mp3 | .wav',found:a?'yes':'MISSING',seconds:a?+a.duration.toFixed(1):''})}console.table(r);return r};
+const EXB={neutral:'neutral',happy:'raised',sad:'sad',surprised:'raised',angry:'furrowed',think:'furrowed'},EXM={happy:'smile',sad:'frown',surprised:'open'};
+function buildRig(){const mk=c=>{const d=document.createElement('div');d.className='g';d.style.zIndex=c;av.appendChild(d);return d},bd=mk(1),hd=mk(2),hn=mk(3);G.hd=hd;G.bd=bd;G.bp={};G.fv={};
+ RIG.forEach(r=>{const im=new Image();im.src=BASE+(r[0].startsWith('poses/')?r[0]:'assets/'+r[0]);im.className='rl';im.alt='';im.draggable=false;const s=im.style;s.left=r[1]+'%';s.top=r[2]+'%';s.width=r[3]+'%';s.height=r[4]+'%';s.zIndex=Math.round(r[5]*100);s.opacity=r[9];
+  (r[6]=='body'?bd:r[6]=='hands'?hn:hd).appendChild(im);const g=r[7],v=r[8];
+  if(g=='mouth')G.ms[v]=im;else if(g.startsWith('brow'))(G.br[v]=G.br[v]||[]).push(im);else if(g.startsWith('eyelid'))(G.lid[v]=G.lid[v]||[]).push(im);else if(g.startsWith('pupil')||g.startsWith('highlight'))G.pu.push(im);else if(g==='body'||g.startsWith('body-pose')){const pose=g.startsWith('body-pose')?(g==='body-pose1'?'main':g.replace('body-pose','pose')):v;G.bp[pose]=G.bp[pose]||[];G.bp[pose].push(im);im.style.transition='opacity .45s ease'}else if(g==='face'&&(v.startsWith('pose')||v==='base')){G.fv[v]=G.fv[v]||[];G.fv[v].push(im);im.style.transition='opacity .45s ease'}});
+ hd.style.transformOrigin='50% 62%';bd.style.transformOrigin='50% 100%';G.on=1;setExpr('neutral');setBodyPose('main');setFaceVariant('base');applyCharAnim(cur)}
+function buildFallback(){av.innerHTML='<svg viewBox="0 0 348 546" aria-hidden="true"><path d="M30 546Q30 370 174 345Q318 370 318 546Z" fill="#3b6ea5"/><g class="arm"><path d="M52 400Q8 470 34 520" stroke="#3b6ea5" stroke-width="34" fill="none" stroke-linecap="round"/><circle cx="34" cy="524" r="17" fill="#e8b890"/></g><g class="arm"><path d="M296 400Q340 470 314 520" stroke="#3b6ea5" stroke-width="34" fill="none" stroke-linecap="round"/><circle cx="314" cy="524" r="17" fill="#e8b890"/></g><rect x="148" y="290" width="52" height="70" fill="#d9a67e"/><ellipse cx="174" cy="150" rx="118" ry="125" fill="#3a2a20"/><ellipse cx="174" cy="172" rx="100" ry="112" fill="#e8b890"/><path d="M72 150Q80 48 174 46Q268 48 276 150Q250 92 174 92Q98 92 72 150Z" fill="#3a2a20"/><path d="M76 190Q78 335 174 345Q270 335 272 190Q252 238 174 238Q96 238 76 190Z" fill="#3a2a20"/><g class="eye"><ellipse cx="136" cy="178" rx="13" ry="9" fill="#fff"/><circle cx="136" cy="178" r="5" fill="#222"/></g><g class="eye"><ellipse cx="212" cy="178" rx="13" ry="9" fill="#fff"/><circle cx="212" cy="178" r="5" fill="#222"/></g><rect id="fbbl" x="114" y="152" width="44" height="7" rx="3" fill="#3a2a20"/><rect id="fbbr" x="190" y="152" width="44" height="7" rx="3" fill="#3a2a20"/><path d="M174 190Q160 222 174 228Q188 222 174 190Z" fill="#d9a67e"/><ellipse id="fbm" cx="174" cy="266" rx="22" ry="3" fill="#7a2e2e"/></svg>';G.fbM=av.querySelector('#fbm');G.fbBL=av.querySelector('#fbbl');G.fbBR=av.querySelector('#fbbr');G.on=0;setExpr('neutral')}
+const FBV={rest:[22,3],a:[22,14],e:[24,8],i:[26,6],o:[13,13],u:[12,9],mbp:[22,2],fv:[22,4],l:[22,7],wq:[13,8],smile:[27,6],frown:[18,3],open:[22,16]};
+function fbMouth(v){const t=FBV[v]||FBV.rest;G.fbM.setAttribute('rx',t[0]);G.fbM.setAttribute('ry',t[1])}
+function fbBrows(e){const up=e==='happy'||e==='surprised',fu=e==='angry'||e==='think',sd=e==='sad';
+ G.fbBL.setAttribute('transform',up?'translate(0,-9)':fu?'rotate(12 136 160)':sd?'rotate(-12 136 160)':'');
+ G.fbBR.setAttribute('transform',up?'translate(0,-9)':fu?'rotate(-12 212 160)':sd?'rotate(12 212 160)':'')}
+const probe=new Image();probe.onload=buildRig;probe.onerror=buildFallback;probe.src=BASE+'assets/face-base.png';
+function setOp(o,v){for(const k in o)(Array.isArray(o[k])?o[k]:[o[k]]).forEach(i=>i.style.opacity=k==v?1:0)}
+function restV(){return EXM[G.expr]||'rest'}
+function setV(v){if(v===G.vis)return;if(G.fbM){G.vis=v;fbMouth(v);return}if(G.on){G.vis=v;setOp(G.ms,v)}}
+function setBodyPose(b){if(!G.on||!G.bp)return;G.currentBodyPose=b;for(const k in G.bp)(Array.isArray(G.bp[k])?G.bp[k]:[G.bp[k]]).forEach(i=>i.style.opacity=k===b?1:0)}
+function setExpr(e){G.expr=e;if(G.fbM){fbBrows(e);if(!G.spk)setV(restV());return}if(!G.on)return;setOp(G.br,EXB[e]||'neutral');G.by=e=='think'?-.5:-.15;G.bx=e=='think'?-.2:-.6;if(!G.spk)setV(restV())}
+function tick(ms){const t=ms/1000;requestAnimationFrame(tick);const W=av.clientWidth,s=G.spk,sc=charScale();
+ if(!G.on){av.style.transform=`translateY(${Math.sin(t*1.6)*-2}px) scale(${sc*(1+(s?Math.abs(Math.sin(t*9))*.015:0))})`;return}
+ if(t>G.ns){G.ns=t+.5+Math.random()*1.6;G.tg=[G.bx+(Math.random()-.5)*.5,G.by+(Math.random()-.5)*.3]}
+ G.gx+=(G.tg[0]-G.gx)*.12;G.gy+=(G.tg[1]-G.gy)*.12;const pt=`translate(${(G.gx*W*.02).toFixed(1)}px,${(G.gy*W*.011).toFixed(1)}px)`;G.pu.forEach(i=>i.style.transform=pt);
+ G.hd.style.transform=`translateY(${(Math.sin(t*1.5)*W*.004).toFixed(1)}px) rotate(${(Math.sin(t*.7)*1.1+s*Math.sin(t*5.3)*.6).toFixed(2)}deg)`;G.bd.style.transform=`scaleY(${(1+.012*Math.sin(t*1.5)).toFixed(4)})`;
+ if(t>G.nb&&!G.bl){G.bl=t;G.nb=t+2.5+Math.random()*3.5}
+ if(G.bl){const d=t-G.bl,k=d<.07||(d>=.14&&d<.2)?'half':d<.14?'closed':null;if(!k)G.bl=0;setOp(G.lid,k||'-')}}
+requestAnimationFrame(tick);
+const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const BEAT_SLUGS=['start','how-to-read','timeline','request','camera','pdi-referral','explained','24-hours','name','luggage','loop','file-vs-tape','check','reference'];
+function beatKey(i){return'beats/'+String(i+1).padStart(2,'0')+'-'+BEAT_SLUGS[i]}
+function loadClip(key){return clips[key]||(clips[key]=new Promise(res=>{let i=0,tm;const fin=a=>{clearTimeout(tm);res(a)};tm=setTimeout(()=>fin(null),5000);const next=()=>{if(i>=SND.exts.length)return fin(null);const a=new Audio();a.preload='auto';a.addEventListener('loadedmetadata',()=>isFinite(a.duration)&&a.duration>0?fin(a):next(),{once:true});a.addEventListener('error',next,{once:true});a.src=SND.dir+key+'.'+SND.exts[i++];a.load()};next()}))}
+function stopAudio(){if(G.aud){try{G.aud.pause();G.aud.currentTime=0}catch(_){}G.aud=null}}
+function paintSound(){sd.textContent=SND.on?'🔊 Sound on':'🔇 Sound off';sd.setAttribute('aria-pressed',String(SND.on))}
+function setSound(on){SND.on=on;try{localStorage.setItem('atlas.sound',on?'1':'0')}catch(_){}paintSound();if(!on){stopAudio();if(G.skip)G.skip()}else{loadClip(beatKey(cur));if(G.last)say(G.last[0],G.last[1],null,G.last[2],G.last[3])}}
+const gd=$('#gd'),pf=$('#pf'),tyEl=$('#ty'),ghEl=$('#gh'),bub=$('#bub'),capEl=$('#cap'),rail=$('#rail'),tg=$('#tg'),sd=$('#sd'),pc=$('#pc');
+M.forEach((m,i)=>{const b=document.createElement('button');b.textContent=m.r;b.onclick=()=>{stop();show(i)};rail.appendChild(b)});
+const box=()=>({pw:pf.clientWidth,ph:pf.clientHeight,gw:gd.offsetWidth,gH:gd.offsetHeight});
+function setPos(l,t){gl=l;gt=t;gd.style.transform=`translate(${l.toFixed(1)}px,${t.toFixed(1)}px)`}
+function roam(instant){const b=box(),left=cur%2==0,l=left?10:b.pw-b.gw-10,t=b.ph-b.gH-6;gd.classList.remove('side-l','side-r');gd.classList.add(left?'side-r':'side-l');if(instant){gd.classList.add('inst');setPos(l,t);void gd.offsetWidth;gd.classList.remove('inst')}else{gd.classList.add('walk');setPos(l,t);setTimeout(()=>gd.classList.remove('walk'),1200)}}
+const SPD=46;function steps(x){const o=[];for(let i=0;i<x.length;i++){const c=x[i].toLowerCase();o.push([i+1,c==' '?'rest':/[aeiou]/.test(c)?c:VM[c]||'rest']);if(/[.!?]/.test(c))for(let k=0;k<7;k++)o.push([i+1,'rest']);else if(c==',')for(let k=0;k<3;k++)o.push([i+1,'rest'])}return o}
+function sayDur(x){return steps(x).length*SPD*pace}
+function openBub(){gd.classList.add('talk');bub.classList.add('on')}
+function closeBub(){if(askOpen)return;bub.classList.remove('on');gd.classList.remove('talk')}
+function hold(x,ms){clearTimeout(G.ht);if(askOpen||paused)return;G.ht=setTimeout(closeBub,ms||Math.max(3200,x.length*38))}
+function say(x,e,done,key,ready){clearInterval(G.iv);clearTimeout(G.ht);stopAudio();const id=++G.sid;G.last=[x,e,key,ready];G.pauseSpeech=G.resumeSpeech=null;G.pz=paused?1:0;setExpr(e||G.expr);const st=steps(x);G.spk=1;
+ const paint=n=>{tyEl.textContent=x.slice(0,n);ghEl.textContent=x.slice(n)};
+ const end=()=>{clearInterval(G.iv);paint(x.length);G.spk=0;setV(restV());G.skip=null;G.pauseSpeech=G.resumeSpeech=null;const a=G.aud,left=a&&!a.ended&&isFinite(a.duration)?(a.duration-a.currentTime)*1000+1500:0;hold(x,Math.max(left,3200,x.length*38));done&&done()};
+ /* Typing, mouth and audio share one pausable clock (G.pz): pausing freezes all three, resuming continues where they stopped. */
+ const start=a=>{if(id!==G.sid)return;const dur=a?a.duration*1000:0,custom=key&&key.startsWith('beats/')?trackDuration('beats',key):key&&key.startsWith('qa/')?trackDuration('qa',key):0,animationMs=custom?custom*1000:dur,spd=animationMs?Math.max(18,animationMs/st.length):SPD*pace;let acc=0,last=performance.now();ready&&dur&&ready(dur);G.skip=end;
+  G.pauseSpeech=()=>{if(a){try{a.pause()}catch(_){}}};
+  G.resumeSpeech=()=>{if(a&&!a.ended){try{const p=a.play();if(p&&p.catch)p.catch(()=>{})}catch(_){}}};
+  if(G.pz&&a){try{a.pause()}catch(_){}}
+  G.iv=setInterval(()=>{const n=performance.now();if(!G.pz)acc+=n-last;last=n;const k=Math.floor(acc/spd);if(k>=st.length)return end();paint(st[k][0]);setV(st[k][1])},30)};
+ paint(0);openBub();placeBub();
+ if(SND.on&&key){let fired=0;const go=a=>{if(fired||id!==G.sid)return;fired=1;if(!a)return start(null);
+   a.currentTime=0;G.aud=a;
+   if(G.pz)return start(a);
+   const p=a.play();
+   if(p&&p.then)p.then(()=>start(a),()=>{if(G.aud===a)G.aud=null;G.blocked=1;start(null)});else start(a)};
+  loadClip(key).then(go);setTimeout(()=>go(null),2000)}else start(null)}
+function replay(){if(!G.last)return;if(SND.on&&G.last[2])return say(G.last[0],G.last[1],null,G.last[2],G.last[3]);clearInterval(G.iv);stopAudio();G.spk=0;G.skip=null;setV(restV());tyEl.textContent=G.last[0];ghEl.textContent='';openBub();placeBub();hold(G.last[0])}
+$('#bt').onclick=()=>G.skip&&G.skip();
+bub.addEventListener('mouseenter',()=>clearTimeout(G.ht));
+bub.addEventListener('mouseleave',()=>{if(!askOpen&&!G.spk)hold('',1800)});
+function paintPlay(){const b=$('#pl');b.textContent=!play?'\u25B6 Play story':paused?'\u25B6 Resume':'\u275A\u275A Pause';b.setAttribute('aria-pressed',String(play&&!paused))}
+function schedule(D){const b=$('#bar i');b.className='';void b.offsetWidth;clearTimeout(tm);tmLeft=D;if(play){b.style.setProperty('--dur',D+'ms');b.className='go'+(paused?' pz':'');if(!paused){tmStart=performance.now();tm=setTimeout(next,D)}}}
+function next(){cur<M.length-1?show(cur+1):stop()}
+function pauseStory(){if(!play||paused)return;paused=true;G.pz=1;clearTimeout(tm);tmLeft=Math.max(0,tmLeft-(performance.now()-tmStart));clearTimeout(G.ht);G.pauseSpeech&&G.pauseSpeech();setV(restV());$('#bar i').classList.add('pz');paintPlay()}
+function resumeStory(){if(!play||!paused)return;paused=false;G.pz=0;G.resumeSpeech&&G.resumeSpeech();$('#bar i').classList.remove('pz');tmStart=performance.now();clearTimeout(tm);tm=setTimeout(next,tmLeft);if(!G.spk&&G.last)hold(G.last[0]);paintPlay()}
+function show(i){cur=(i+M.length)%M.length;const m=M[cur],[fl,fc]=FL[m.f];document.documentElement.style.setProperty('--c',m.c);roam(!G.placed);G.placed=1;
+$('#st').innerHTML=m.v();
+$('#tx').innerHTML=`<div><span class="k">${m.k||m.r}${m.seg?' · seg '+m.seg:''}</span><h2>${m.h}</h2></div><div><p>${m.p}</p><div class="pw"><b>In plain words</b>${m.pw}</div><div class="ob" style="--f:${fc}"><b>${fl}</b>${m.ob}</div></div><ul>${m.ul.map((f,j)=>`<li style="animation-delay:${.4+j*.2}s">${f}</li>`).join('')}</ul>`;
+[...rail.children].forEach((b,j)=>{b.className=j==cur?'on':j<cur?'done':'';b.style.setProperty('--c',M[j].c)});rail.children[cur].scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});
+$('#ct').textContent=(cur+1)+' / '+M.length;try{history.replaceState(null,'','#b'+(cur+1))}catch(e){}
+document.querySelectorAll('[data-n]').forEach(e=>{const n=+e.dataset.n,t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1500);e.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)});
+$('#cap').scrollTop=0;
+schedule(beatDurMs(m,0));say(m.n,m.e,null,beatKey(cur),ms=>{if(play)schedule(beatDurMs(m,ms))});chips(m.ch||[]);applyCharAnim(cur);if(document.body.classList.contains('cfg-open'))paintTiming();if(SND.on)loadClip(beatKey((cur+1)%M.length))}
+function guide(m){showAll=0;say(m.n,m.e,null,beatKey(cur),ms=>{if(play)schedule(beatDurMs(m,ms))});chips(m.ch||[])}
+
+const TIMING={mode:'auto',beatSec:12,totalSec:180};
+try{const sv=JSON.parse(localStorage.getItem('atlas.timing')||'null');if(sv&&['auto','beat','total'].includes(sv.mode)){TIMING.mode=sv.mode;if(+sv.beatSec>=4)TIMING.beatSec=+sv.beatSec;if(+sv.totalSec>=30)TIMING.totalSec=+sv.totalSec}}catch(_){}
+function fmtSec(s){s=Math.round(s);const m=Math.floor(s/60),r=s%60;return m?`${m}m ${String(r).padStart(2,'0')}s`:`${r}s`}
+function beatDurMs(m,audioMs){ const i=M.indexOf(m),custom=i>=0?trackDuration('beats',beatKey(i)):0;if(custom)return custom*1000;
+ if(TIMING.mode==='beat')return Math.max(2000,TIMING.beatSec*1000);
+ if(TIMING.mode==='total')return Math.max(2000,Math.round(TIMING.totalSec*1000/M.length));
+ return audioMs?Math.max(12000,audioMs+3000):Math.max(12000,sayDur(m.n)+3500)}
+function saveTiming(){try{localStorage.setItem('atlas.timing',JSON.stringify(TIMING))}catch(_){}}
+const trackPrefsKey='atlas.narration-editor.v1:'+((window.EXPLAINER_CONFIG&&window.EXPLAINER_CONFIG.page)||location.pathname);
+const trackPrefs={beats:Object.create(null),qa:Object.create(null),texts:{beats:Object.create(null),qa:Object.create(null)}};
+const trackEditors=[];
+try{const saved=JSON.parse(localStorage.getItem(trackPrefsKey)||'null');for(const kind of ['beats','qa']){if(saved&&saved[kind]&&typeof saved[kind]==='object')for(const[k,v] of Object.entries(saved[kind]))if(Number.isFinite(+v)&&+v>=1&&+v<=1800)trackPrefs[kind][k]=+v;if(saved&&saved.texts&&saved.texts[kind]&&typeof saved.texts[kind]==='object')for(const[k,v] of Object.entries(saved.texts[kind]))if(typeof v==='string'&&v.length<=5000)trackPrefs.texts[kind][k]=v}}catch(e){console.error('Could not load narration preferences:',e)}
+function saveTrackPrefs(){const status=$('#cfg-save-status');try{localStorage.setItem(trackPrefsKey,JSON.stringify(trackPrefs));status.textContent='Narration settings saved locally';return true}catch(e){console.error('Could not save narration preferences:',e);status.textContent='Could not save narration settings locally';return false}}
+function trackDuration(kind,key){return trackPrefs[kind][key]||0}
+function stop(){play=false;paused=false;G.pz=0;$('#bar i').className='';clearTimeout(tm);paintPlay()}
+$('#pl').onclick=()=>{if(play){paused?resumeStory():pauseStory();return}closeAsk();play=true;paused=false;G.pz=0;paintPlay();show(cur===M.length-1?0:cur)};
+$('#pv').onclick=()=>{stop();show(cur-1)};$('#nx').onclick=()=>{stop();show(cur+1)};
+function setText(on){capEl.classList.toggle('off',!on);tg.setAttribute('aria-pressed',String(on));tg.style.color=on?'':'#555'}
+tg.onclick=()=>setText(capEl.classList.contains('off'));
+sd.onclick=()=>setSound(!SND.on);
+const PACES=[['slow',1.4],['normal',1],['fast',.7]];let pi=1;pc.onclick=()=>{pi=(pi+1)%3;pace=PACES[pi][1];pc.textContent='Pace: '+PACES[pi][0]};
+/* ---- ask ---- */
+const qc=$('#qc');let showAll=0;
+function chips(ids){qc.innerHTML='';const add=(l,f,c)=>{const b=document.createElement('button');b.textContent=l;if(c)b.className=c;b.onclick=f;qc.appendChild(b)};const list=showAll?QA:ids.map(i=>QA.find(x=>x.id==i)).filter(Boolean);list.forEach(x=>add(x.q,()=>answer(x)));if(!showAll)add('More questions…',()=>{showAll=1;chips(ids)},'more')}
+function openAsk(){if(askOpen){$('#qi').focus({preventScroll:true});return}askOpen=true;stop();bub.classList.add('ask','on');gd.classList.add('talk');clearInterval(G.iv);clearTimeout(G.ht);stopAudio();say(SYS.ask,'happy',null,'system/ask-prompt');chips(M[cur].ch||[]);$('#qi').focus({preventScroll:true})}
+function closeAsk(){if(!askOpen)return;askOpen=false;bub.classList.remove('ask');G.ht=setTimeout(closeBub,1500)}
+function answer(x){const keep=askOpen;say(x.a,x.e,null,'qa/'+x.id);chips((M[cur].ch||[]));if(keep){bub.classList.add('ask','on')}}
+function ask(raw){const q=' '+raw.toLowerCase().trim()+' ';if(!raw.trim())return;let best=null,bs=0;QA.forEach(x=>{let s=0;x.k.forEach(k=>{if(q.includes(k.toLowerCase()))s+=k.length>4?2:1});if(s>bs){bs=s;best=x}});if(best)answer(best);else{say(SYS.nf,'sad',null,'system/not-found');showAll=1;chips([]);bub.classList.add('ask','on')}$('#qi').value=''}
+av.onclick=openAsk;av.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();openAsk()}};av.oncontextmenu=e=>{e.preventDefault();openAsk()};
+$('#qb').onclick=()=>ask($('#qi').value);$('#qi').onkeydown=e=>{e.stopPropagation();if(e.key=='Enter')ask($('#qi').value);if(e.key=='Escape')closeAsk()};$('#qx').onclick=closeAsk;
+document.addEventListener('keydown',e=>{const editing=e.target instanceof Element&&e.target.closest('input,textarea,select,summary,[contenteditable="true"]');if(e.key==='Escape'){if(document.body.classList.contains('cfg-open'))setCfgOpen(false);else closeAsk();return}if(editing||document.body.classList.contains('cfg-open'))return;if(e.key=='ArrowRight')$('#nx').click();else if(e.key=='ArrowLeft')$('#pv').click();else if(e.key==' '&&e.target.tagName!='BUTTON'){e.preventDefault();$('#pl').click()}else if(e.key=='t'||e.key=='T')tg.click();else if(e.key=='m'||e.key=='M')sd.click()});
+window.addEventListener('resize',()=>roam(1));
+const cfgBtn=$('#cfg-btn'),cfgBg=$('#cfg-bg'),cfgX=$('#cfg-x'),cfgBeatR=$('#cfg-beat-r'),cfgBeatN=$('#cfg-beat-n'),cfgTotR=$('#cfg-tot-r'),cfgTotN=$('#cfg-tot-n'),cfgInfo=$('#cfg-info');
+function buildTrackEditor(kind,key,label,textValue,list){
+ const row=document.createElement('details');row.className='cfg-track';
+ const summary=document.createElement('summary');summary.textContent=label;row.append(summary);
+ const body=document.createElement('div');body.className='cfg-track-body';
+ const durationLabel=document.createElement('label');durationLabel.textContent='Narration duration (seconds)';
+ const duration=document.createElement('input');duration.className='cfg-track-seconds';duration.type='number';duration.min='1';duration.max='1800';duration.step='.5';duration.placeholder='Auto';duration.value=trackDuration(kind,key)||'';
+ trackEditors.push({kind,key,duration});
+ durationLabel.append(duration);body.append(durationLabel);
+ const durationStatus=document.createElement('div');durationStatus.className='cfg-track-status';durationStatus.textContent=duration.value?`Custom timing: ${duration.value} seconds`:'Uses automatic timing';
+ duration.addEventListener('change',()=>{
+  const raw=duration.value.trim(),seconds=raw?Number(raw):0;
+  if(raw&&(!Number.isFinite(seconds)||seconds<1||seconds>1800)){duration.value=trackDuration(kind,key)||'';durationStatus.textContent='Enter a duration from 1 to 1800 seconds.';durationStatus.classList.add('err');return}
+  durationStatus.classList.remove('err');
+  if(seconds)trackPrefs[kind][key]=seconds;else delete trackPrefs[kind][key];
+  saveTrackPrefs();durationStatus.textContent=seconds?`Custom timing: ${seconds} seconds`:'Uses automatic timing';
+  if(kind==='beats'&&key===beatKey(cur)&&play){const aDur=G.aud&&isFinite(G.aud.duration)?G.aud.duration*1000:0;schedule(beatDurMs(M[cur],aDur))}
+  if(document.body.classList.contains('cfg-open'))paintTiming();
+ });
+ body.append(durationStatus);
+ const narrationLabel=document.createElement('label');narrationLabel.textContent='Narration text (replace audio below if it no longer matches)';
+ const narrationText=document.createElement('textarea');narrationText.className='cfg-track-text';narrationText.rows=4;narrationText.maxLength=5000;narrationText.value=Object.hasOwn(trackPrefs.texts[kind],key)?trackPrefs.texts[kind][key]:textValue;
+ narrationText.addEventListener('change',()=>{
+  const text=narrationText.value;trackPrefs.texts[kind][key]=text;
+  if(kind==='beats'){const i=M.findIndex((_,index)=>beatKey(index)===key);if(i>=0){M[i].n=text;if(i===cur){guide(M[i]);if(play)schedule(beatDurMs(M[i],0))}}}
+  else{const q=QA.find(item=>'qa/'+item.id===key);if(q){q.a=text;if(G.last&&G.last[2]===key)say(text,q.e,null,key)}}
+  saveTrackPrefs();
+ });
+ narrationLabel.append(narrationText);body.append(narrationLabel);
+ const fileLabel=document.createElement('label');fileLabel.textContent='Import or replace audio (MP3 or WAV)';
+ const file=document.createElement('input');file.className='cfg-track-file';file.type='file';file.accept='.mp3,.wav,audio/mpeg,audio/wav';
+ const pageId=location.pathname.match(/^\/play\/([^/]+)\//)?.[1];
+ const canUpload=Boolean(pageId&&window.EXPLAINER_CONFIG&&window.EXPLAINER_CONFIG.audio);
+ file.disabled=!canUpload;
+ const fileStatus=document.createElement('div');fileStatus.className='cfg-track-status';fileStatus.textContent=canUpload?'Checking for an audio file…':'Open this page in the dashboard with an audio folder selected to upload clips.';
+ file.addEventListener('change',async()=>{
+  const selected=file.files&&file.files[0];if(!selected)return;
+  const ext=selected.name.toLowerCase().split('.').pop();
+  if(!['mp3','wav'].includes(ext)){fileStatus.textContent='Choose an MP3 or WAV file.';fileStatus.classList.add('err');file.value='';return}
+  fileStatus.classList.remove('err');fileStatus.textContent=`Uploading ${selected.name}…`;
+  try{
+   const trackName=key.slice(kind.length+1);
+   const response=await fetch(`/api/audio/${encodeURIComponent(pageId)}/${kind}/${encodeURIComponent(trackName+'.'+ext)}`,{method:'POST',headers:{'Content-Type':selected.type|| (ext==='mp3'?'audio/mpeg':'audio/wav')},body:selected});
+   let result;try{result=await response.json()}catch(_){throw new Error('The server returned an invalid upload response.')}
+   if(!response.ok)throw new Error(result.error||`Upload failed (${response.status}).`);
+   delete clips[key];fileStatus.textContent=`Saved ${selected.name} (${(selected.size/1024).toFixed(0)} KB).`;
+   if(G.last&&G.last[2]===key&&SND.on)say(G.last[0],G.last[1],null,key,G.last[3]);
+   else loadClip(key).then(audio=>{if(audio)fileStatus.textContent=`Current file: ${ext.toUpperCase()} · ${audio.duration.toFixed(1)} seconds`;});
+  }catch(e){fileStatus.textContent=`Upload failed: ${e.message}`;fileStatus.classList.add('err');console.error('Narration audio upload failed:',e)}
+  file.value='';
+ });
+ fileLabel.append(file);body.append(fileLabel,fileStatus);
+ row.append(body);list.append(row);
+ row.addEventListener('toggle',()=>{
+  if(!row.open)return;
+  loadClip(key).then(audio=>{if(audio)fileStatus.textContent=`Current file: ${audio.src.toLowerCase().endsWith('.wav')?'WAV':'MP3'} · ${audio.duration.toFixed(1)} seconds`;else fileStatus.textContent=canUpload?'No audio file uploaded yet.':'Open this page in the dashboard with an audio folder selected to upload clips.'});
+ });
+}
+function buildTrackEditors(){
+ const story=$('#cfg-story-list'),qaList=$('#cfg-qa-list');
+ M.forEach((m,i)=>{const key=beatKey(i);if(Object.hasOwn(trackPrefs.texts.beats,key))m.n=trackPrefs.texts.beats[key];buildTrackEditor('beats',key,`${String(i+1).padStart(2,'0')} · ${m.r}`,m.n,story)});
+ QA.forEach(q=>{const key='qa/'+q.id;if(Object.hasOwn(trackPrefs.texts.qa,key))q.a=trackPrefs.texts.qa[key];buildTrackEditor('qa',key,q.q,q.a,qaList)});
+ $('#cfg-story-tracks summary').textContent=`Story narrations (${M.length})`;
+ $('#cfg-qa-tracks summary').textContent=`Q&A narrations (${QA.length})`;
+}
+function paintTiming(){
+ document.querySelectorAll('.cfg-modes button').forEach(b=>b.classList.toggle('on',b.dataset.tm===TIMING.mode));
+ $('#cfg-f-beat').classList.toggle('off',TIMING.mode!=='beat');
+ $('#cfg-f-total').classList.toggle('off',TIMING.mode!=='total');
+ cfgBeatR.value=Math.min(60,Math.max(4,TIMING.beatSec));cfgBeatN.value=TIMING.beatSec;
+ cfgTotR.value=Math.min(600,Math.max(45,TIMING.totalSec));cfgTotN.value=TIMING.totalSec;
+ const aDur=G.aud&&isFinite(G.aud.duration)?G.aud.duration*1000:0;
+ const curMs=beatDurMs(M[cur],aDur);
+ const totSec=M.reduce((s,m)=>s+beatDurMs(m,0),0)/1000;
+ cfgInfo.innerHTML=`<div>Mode: <strong>${TIMING.mode==='auto'?'Auto (text & voice)':TIMING.mode==='beat'?'Fixed per beat':'Target total length'}</strong></div><div>Current beat: <strong>${(curMs/1000).toFixed(1)}s</strong></div><div>Total story (${M.length} beats): <strong>${fmtSec(totSec)}</strong></div>`}
+function applyTiming(){saveTiming();paintTiming();if(play){const aDur=G.aud&&isFinite(G.aud.duration)?G.aud.duration*1000:0;schedule(beatDurMs(M[cur],aDur))}}
+function setCfgOpen(open){document.body.classList.toggle('cfg-open',open);cfgBtn.setAttribute('aria-expanded',String(open));if(open)paintTiming();try{(open?cfgX:cfgBtn).focus({preventScroll:true})}catch(_){}}
+cfgBtn.onclick=()=>setCfgOpen(!document.body.classList.contains('cfg-open'));
+cfgBg.onclick=()=>setCfgOpen(false);cfgX.onclick=()=>setCfgOpen(false);
+document.querySelectorAll('.cfg-modes button').forEach(b=>b.onclick=()=>{TIMING.mode=b.dataset.tm;applyTiming()});
+cfgBeatR.oninput=()=>{TIMING.beatSec=+cfgBeatR.value;applyTiming()};
+cfgBeatN.onchange=()=>{TIMING.beatSec=Math.max(4,Math.min(120,+cfgBeatN.value||12));applyTiming()};
+cfgTotR.oninput=()=>{TIMING.totalSec=+cfgTotR.value;applyTiming()};
+cfgTotN.onchange=()=>{TIMING.totalSec=Math.max(30,Math.min(1800,+cfgTotN.value||180));applyTiming()};
+$('#cfg-rst').onclick=()=>{for(const kind of ['beats','qa'])trackPrefs[kind]=Object.create(null);for(const editor of trackEditors)editor.duration.value='';saveTrackPrefs();TIMING.mode='auto';TIMING.beatSec=12;TIMING.totalSec=180;applyTiming();document.querySelectorAll('.cfg-track').forEach(row=>{const status=row.querySelector('.cfg-track-status');if(status)status.textContent='Uses automatic timing'})};
+const CHAR_ANIMS=[
+ {id:'random',name:'Random per beat',expr:null,body:null,face:'base'},
+ {id:'natural',name:'Natural preset',expr:null,body:null,face:'base'},
+ {id:'idle',name:'Idle — waiting',expr:'neutral',body:'main',face:'base'},
+ {id:'pose-cycle',name:'Pose Cycle — All Poses',expr:'neutral',body:'cycle',face:'base'},
+ {id:'pose-1-neutral',name:'Pose 1 — Neutral Stance',expr:'neutral',body:'main',face:'pose1'},
+ {id:'pose-2-relaxed',name:'Pose 2 — Relaxed Lean',expr:'happy',body:'pose2',face:'pose2'},
+ {id:'pose-3-gesture',name:'Pose 3 — Gesturing',expr:'neutral',body:'pose3',face:'pose3'},
+ {id:'pose-4-thinking',name:'Pose 4 — Thinking',expr:'sad',body:'pose4',face:'pose4'},
+ {id:'pose-5-alert',name:'Pose 5 — Alert/Attentive',expr:'surprised',body:'pose5',face:'pose5'},
+ {id:'pose-6-grounded',name:'Pose 6 — Grounded/Stable',expr:'angry',body:'pose6',face:'pose6'},
+ {id:'pose-7',name:'Pose 7',expr:'neutral',body:'pose7',face:'base'},
+ {id:'pose-8',name:'Pose 8',expr:'happy',body:'pose8',face:'base'},
+ {id:'pose-9',name:'Pose 9',expr:'neutral',body:'pose9',face:'base'},
+ {id:'pose-10',name:'Pose 10',expr:'sad',body:'pose10',face:'base'},
+ {id:'pose-11',name:'Pose 11',expr:'surprised',body:'pose11',face:'base'},
+ {id:'pose-12',name:'Pose 12',expr:'angry',body:'pose12',face:'base'},
+ {id:'talk-well-met',name:'Talk — Well met',expr:'neutral',body:'main',face:'base'},
+ {id:'talk-entao-ta-neh',name:'Talk — Então tá né',expr:'sad',body:'main',face:'base'},
+ {id:'happy',name:'Happy',expr:'happy',body:'main',face:'base'},
+ {id:'sad',name:'Sad',expr:'sad',body:'main',face:'base'},
+ {id:'surprised',name:'Surprised',expr:'surprised',body:'main',face:'base'},
+ {id:'angry',name:'Angry',expr:'angry',body:'main',face:'base'},
+ {id:'blink-test',name:'Blink test',expr:'neutral',body:'main',face:'base'},
+ {id:'talk-loop',name:'Talk loop — mumbling',expr:'neutral',body:'main',face:'base'},
+ {id:'gaze-reading',name:'Gaze — Reading',expr:'neutral',body:'main',face:'base'},
+ {id:'gaze-pointing',name:'Gaze — Pointing',expr:'neutral',body:'main',face:'base'},
+ {id:'none',name:'None (keep current)',expr:null,body:null,face:'base'}
+];
+const CHAR_PREFS_KEY='atlas.char-anim.v1:'+((window.EXPLAINER_CONFIG&&window.EXPLAINER_CONFIG.page)||location.pathname);
+const CHAR_CONFIGS_KEY='atlas.char-anim.configs.v1:'+((window.EXPLAINER_CONFIG&&window.EXPLAINER_CONFIG.page)||location.pathname);
+try{const s=JSON.parse(localStorage.getItem(CHAR_PREFS_KEY)||'null');if(s){if(Number.isFinite(+s.size)&&+s.size>=50&&+s.size<=200)CHAR_PREFS.size=+s.size;if(s.default&&CHAR_ANIMS.some(a=>a.id===s.default))CHAR_PREFS.default=s.default;if(s.beats&&typeof s.beats==='object')for(const[k,v]of Object.entries(s.beats))if(CHAR_ANIMS.some(a=>a.id===v))CHAR_PREFS.beats[k]=v;if(s.randomByBeat&&typeof s.randomByBeat==='object')for(const[k,v]of Object.entries(s.randomByBeat))if(CHAR_ANIMS.some(a=>a.id===v))CHAR_PREFS.randomByBeat[k]=v}}catch(_){}
+try{const c=JSON.parse(localStorage.getItem(CHAR_CONFIGS_KEY)||'null');if(c&&typeof c==='object')CHAR_PREFS.configs=c}catch(_){}
+function saveCharPrefs(){try{localStorage.setItem(CHAR_PREFS_KEY,JSON.stringify({size:CHAR_PREFS.size,default:CHAR_PREFS.default,beats:CHAR_PREFS.beats,randomByBeat:CHAR_PREFS.randomByBeat}));$('#cfg-save-status').textContent='Character settings saved locally'}catch(e){console.error('Could not save character preferences:',e);$('#cfg-save-status').textContent='Could not save character settings locally'}}
+function saveCharConfigs(){try{localStorage.setItem(CHAR_CONFIGS_KEY,JSON.stringify(CHAR_PREFS.configs));return true}catch(e){console.error('Could not save character configurations:',e);$('#cfg-save-status').textContent='Could not save character configurations locally';return false}}
+function charScale(){return CHAR_PREFS.size/100}
+const NATURAL_PRESET=['pose-1-neutral','pose-2-relaxed','pose-3-gesture','pose-4-thinking','pose-5-alert','pose-6-grounded','pose-7','pose-8','pose-9','pose-10','pose-11','pose-12'];
+function randomAnimPool(){return CHAR_ANIMS.filter(a=>!['random','natural','pose-cycle','none'].includes(a.id))}
+function randomizeRandomBeats(){const pool=randomAnimPool();M.forEach((_,i)=>{const key=beatKey(i);CHAR_PREFS.randomByBeat[key]=pool[Math.floor(Math.random()*pool.length)].id})}
+function beatSelectionForBeat(i){const key=beatKey(i);return CHAR_PREFS.beats[key]||CHAR_PREFS.default}
+function charAnimForBeat(i){const key=beatKey(i),selection=beatSelectionForBeat(i);if(selection==='random'){if(!CHAR_PREFS.randomByBeat[key])randomizeRandomBeats();return CHAR_PREFS.randomByBeat[key]}if(selection==='natural')return NATURAL_PRESET[i%NATURAL_PRESET.length];return selection}
+function applyCharSize(){$('#cfg-char-size').value=CHAR_PREFS.size;$('#cfg-char-size-val').textContent=CHAR_PREFS.size+'%';av.style.transform=`scale(${charScale()})`;setPos(gl,gt)}
+function applyCharAnim(i){const anim=CHAR_ANIMS.find(a=>a.id===charAnimForBeat(i));if(!anim||!G.on)return;
+ // Handle facial expression
+ if(anim.expr!==null)setExpr(anim.expr);
+ // Handle body pose
+ if(anim.body!==undefined&&anim.body!==null){clearTimeout(G.bpTmr);if(anim.body==='cycle'){G.bodyPoseCycle=true;nextBodyPose()}else{G.bodyPoseCycle=false;setBodyPose(anim.body)}}
+ // Handle face variant
+ if(anim.face!==undefined&&anim.face!==null){setFaceVariant(anim.face)}}
+function setFaceVariant(v){if(!G.on)return;
+ // v can be 'base' (use face-base + facial animations) or 'poseN' (use painted pose face, hide facial animations)
+ if(v==='base'||!G.fv[v]){G.faceVariant='base';G.usingPoseFace=false;setOp(G.fv,'base');setOp(G.br,G.expr==='think'?'furrowed':G.expr==='happy'?'raised':G.expr==='sad'?'sad':G.expr==='angry'?'furrowed':G.expr==='surprised'?'raised':'neutral');setV(restV());if(G.pu)G.pu.forEach(p=>p.style.opacity='1')}
+ else{G.faceVariant=v;G.usingPoseFace=true;setOp(G.fv,v);setOp(G.br,'');setOp(G.lid,'');setOp(G.ms,'');if(G.pu)G.pu.forEach(p=>p.style.opacity='0')}}
+function buildCharUI(){
+ const def=$('#cfg-char-default');def.innerHTML='';CHAR_ANIMS.forEach(a=>{const o=document.createElement('option');o.value=a.id;o.textContent=a.name;o.selected=a.id===CHAR_PREFS.default;def.append(o)});
+ def.onchange=()=>{CHAR_PREFS.default=def.value;if(def.value==='random')randomizeRandomBeats();saveCharPrefs();applyCharAnim(cur);paintCharInfo();buildCharUI()};
+ const size=$('#cfg-char-size');size.oninput=()=>{CHAR_PREFS.size=+size.value;$('#cfg-char-size-val').textContent=CHAR_PREFS.size+'%';applyCharSize();saveCharPrefs()};
+ size.onchange=()=>{saveCharPrefs()};
+ const list=$('#cfg-char-beat-list');list.innerHTML='';
+ M.forEach((m,i)=>{const row=document.createElement('div');row.className='cfg-char-row';const id=`cfg-char-beat-${i+1}`,label=document.createElement('label');label.htmlFor=id;label.textContent=`${String(i+1).padStart(2,'0')} · ${m.r}`;const sel=document.createElement('select');sel.id=id;sel.name=`character-animation-beat-${i+1}`;sel.className='cfg-char-sel';CHAR_ANIMS.forEach(a=>{const o=document.createElement('option');o.value=a.id;o.textContent=a.name;o.selected=a.id===beatSelectionForBeat(i);sel.append(o)});sel.onchange=()=>{CHAR_PREFS.beats[beatKey(i)]=sel.value;saveCharPrefs();if(i===cur)applyCharAnim(i)};row.append(label,sel);list.append(row)});
+ const autoBtn=document.createElement('button');autoBtn.type='button';autoBtn.textContent='Randomize all beats';autoBtn.style.cssText='margin-top:10px;padding:6px 12px;font:600 11px system-ui;border:1px solid var(--line);background:var(--bg);border-radius:8px;cursor:pointer;width:100%';autoBtn.onclick=()=>{CHAR_PREFS.default='random';CHAR_PREFS.beats={};randomizeRandomBeats();saveCharPrefs();buildCharUI();if(cur!==undefined)applyCharAnim(cur);$('#cfg-save-status').textContent='Beat animations randomized'};
+ list.append(autoBtn);
+ refreshCharConfigSelect();
+}
+function paintCharInfo(){$('#cfg-char-default-val').textContent=CHAR_ANIMS.find(a=>a.id===CHAR_PREFS.default)?.name||CHAR_PREFS.default}
+function refreshCharConfigSelect(){const select=$('#cfg-char-config-select');select.replaceChildren();const placeholder=document.createElement('option');placeholder.value='';placeholder.textContent='Select a saved configuration';select.append(placeholder);Object.keys(CHAR_PREFS.configs).sort().forEach(name=>{const o=document.createElement('option');o.value=name;o.textContent=name;select.append(o)})}
+function charConfigSnapshot(){return{size:CHAR_PREFS.size,default:CHAR_PREFS.default,beats:{...CHAR_PREFS.beats},randomByBeat:{...CHAR_PREFS.randomByBeat}}}
+function applyCharConfig(config){if(!config||typeof config!=='object')return false;if(Number.isFinite(+config.size)&&+config.size>=50&&+config.size<=200)CHAR_PREFS.size=+config.size;if(config.default&&CHAR_ANIMS.some(a=>a.id===config.default))CHAR_PREFS.default=config.default;CHAR_PREFS.beats={};CHAR_PREFS.randomByBeat={};if(config.beats&&typeof config.beats==='object')for(const[k,v]of Object.entries(config.beats))if(CHAR_ANIMS.some(a=>a.id===v))CHAR_PREFS.beats[k]=v;if(config.randomByBeat&&typeof config.randomByBeat==='object')for(const[k,v]of Object.entries(config.randomByBeat))if(CHAR_ANIMS.some(a=>a.id===v))CHAR_PREFS.randomByBeat[k]=v;saveCharPrefs();buildCharUI();applyCharSize();applyCharAnim(cur);paintCharInfo();return true}
+function saveNamedCharConfig(){const input=$('#cfg-char-config-name'),name=input.value.trim();if(!name){$('#cfg-save-status').textContent='Enter a configuration name';return}CHAR_PREFS.configs[name]=charConfigSnapshot();if(saveCharConfigs()){refreshCharConfigSelect();$('#cfg-char-config-select').value=name;input.value='';$('#cfg-save-status').textContent=`Saved configuration: ${name}`}}
+function loadNamedCharConfig(){const name=$('#cfg-char-config-select').value;if(!name||!CHAR_PREFS.configs[name]){$('#cfg-save-status').textContent='Select a saved configuration';return}if(applyCharConfig(CHAR_PREFS.configs[name]))$('#cfg-save-status').textContent=`Loaded configuration: ${name}`}
+function deleteNamedCharConfig(){const select=$('#cfg-char-config-select'),name=select.value;if(!name||!CHAR_PREFS.configs[name]){$('#cfg-save-status').textContent='Select a saved configuration';return}delete CHAR_PREFS.configs[name];if(saveCharConfigs()){refreshCharConfigSelect();$('#cfg-save-status').textContent=`Deleted configuration: ${name}`}}
+$('#cfg-char-config-save').onclick=saveNamedCharConfig;
+$('#cfg-char-config-load').onclick=loadNamedCharConfig;
+$('#cfg-char-config-delete').onclick=deleteNamedCharConfig;
+function resetCharPrefs(){CHAR_PREFS.size=100;CHAR_PREFS.default='random';CHAR_PREFS.beats={};CHAR_PREFS.randomByBeat={};randomizeRandomBeats();saveCharPrefs();buildCharUI();applyCharSize();applyCharAnim(cur);paintCharInfo();$('#cfg-save-status').textContent='Character settings reset'}
+
+    /* ===== Body pose cycling ===== */
+    const BODY_POSES = ['main', 'pose2', 'pose3', 'pose4', 'pose5', 'pose6', 'pose7', 'pose8', 'pose9', 'pose10', 'pose11', 'pose12'];
+    function nextBodyPose() { if (!G.bodyPoseCycle || !G.on) return; clearTimeout(G.bpTmr); const cur = BODY_POSES.indexOf(G.currentBodyPose || 'main'); const next = BODY_POSES[(cur + 1) % BODY_POSES.length]; setBodyPose(next); G.bpTmr = setTimeout(nextBodyPose, 1667) }
+    buildTrackEditors(); buildCharUI(); applyCharSize(); paintPlay();
+    const hh = location.hash.match(/^#b(\d+)$/); show(hh ? Math.min(M.length, Math.max(1, +hh[1])) - 1 : 0);
+
+  </script>
+  <script>window.M = M.map(o => { const a = [o.r, o.k, o.h, o.p, o.ul, o.c, o.pw, o.n, o.e, o.ch]; Object.defineProperty(a, 7, { get: () => o.n, set: v => { o.n = v }, enumerable: true }); return a }); window.QA = QA;</script>
+  <script src="../narration-editor.js"></script>
+</body>

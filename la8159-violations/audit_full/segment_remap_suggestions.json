@@ -1,0 +1,930 @@
+[
+ {
+  "transcript": "I-002_21_NAR_CARABINEROS_1",
+  "finding": "CAR-3",
+  "cited": [],
+  "suggested": "DARTNEL-1.seg-116",
+  "quote": "abuso de autoridad",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_22_NAR_CARABINEROS_2",
+  "finding": "CB2-1",
+  "cited": [],
+  "suggested": "DARTNEL-2.seg-2",
+  "quote": "pasa con mucha frecuencia",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_22_NAR_CARABINEROS_2",
+  "finding": "CB2-4",
+  "cited": [],
+  "suggested": "DARTNEL-2.seg-23",
+  "quote": "Cuando al frente no dan de nada.",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_22_NAR_CARABINEROS_2",
+  "finding": "CB2-7",
+  "cited": [],
+  "suggested": "DARTNEL-2.seg-179",
+  "quote": "Es de siempre, casi todos los días, que se ve en alguien detenido por agresión",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_22_NAR_CARABINEROS_2",
+  "finding": "CB2-8",
+  "cited": [],
+  "suggested": "DARTNEL-2.seg-178",
+  "quote": "hágale una denuncia a ellos porque ya es",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_22_NAR_CARABINEROS_2",
+  "finding": "CB2-10",
+  "cited": [],
+  "suggested": "DARTNEL-2.seg-202",
+  "quote": "Es que ellos siempre hacen eso",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_23_NAR_CARABINEROS_3",
+  "finding": "CB3-1",
+  "cited": [],
+  "suggested": "DARTNEL-3.seg-4",
+  "quote": "era mi derecho a tener una documentación explicando por qué hicieron eso",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_23_NAR_CARABINEROS_3",
+  "finding": "CB3-3",
+  "cited": [],
+  "suggested": "DARTNEL-3.seg-36",
+  "quote": "las razones que la PDI ya confirmó.",
+  "score": 0.77,
+  "method": "fuzzy-tokens",
+  "needs_review": true
+ },
+ {
+  "transcript": "I-002_23_NAR_CARABINEROS_3",
+  "finding": "CB3-4",
+  "cited": [],
+  "suggested": "DARTNEL-3.seg-39",
+  "quote": "Les recomiendo que haga un reclamo contra la aerolínea",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_23_NAR_CARABINEROS_3",
+  "finding": "CB3-5",
+  "cited": [],
+  "suggested": "DARTNEL-3.seg-41",
+  "quote": "PDI lo más probable es que no quiera hacer nada",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_23_NAR_CARABINEROS_3",
+  "finding": "CB3-6",
+  "cited": [],
+  "suggested": "DARTNEL-3.seg-87",
+  "quote": "tengo que adoptar el procedimiento",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_23_NAR_CARABINEROS_3",
+  "finding": "CB3-6",
+  "cited": [],
+  "suggested": "DARTNEL-3.seg-89",
+  "quote": "ellos me pueden denunciar a mí",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_23_NAR_CARABINEROS_3",
+  "finding": "CB3-7",
+  "cited": [],
+  "suggested": "DARTNEL-3.seg-83",
+  "quote": "hoy han pasado detenidos",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_23_NAR_CARABINEROS_3",
+  "finding": "CB3-7",
+  "cited": [],
+  "suggested": "DARTNEL-3.seg-81",
+  "quote": "hartas personas",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_23_NAR_CARABINEROS_3",
+  "finding": "CB3-8",
+  "cited": [],
+  "suggested": "DARTNEL-3.seg-61",
+  "quote": "como una pelota de ping pong",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_23_NAR_CARABINEROS_3",
+  "finding": "CB3-8",
+  "cited": [],
+  "suggested": "DARTNEL-3.seg-102",
+  "quote": "cola presa",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_23_NAR_CARABINEROS_3",
+  "finding": "CB3-9",
+  "cited": [],
+  "suggested": "DARTNEL-3.seg-67",
+  "quote": "reclamos y sugerencias DGAC",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_18_NAR_LATAM_STG_2",
+  "finding": "LS2-2",
+  "cited": [],
+  "suggested": "LATAM-2.seg-13",
+  "quote": "no podemos cambiar la información que tenemos",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_18_NAR_LATAM_STG_2",
+  "finding": "LS2-3",
+  "cited": [],
+  "suggested": "LATAM-2.seg-6",
+  "quote": "agresiona al personal de la latam",
+  "score": 0.9,
+  "method": "fuzzy-tokens",
+  "needs_review": true
+ },
+ {
+  "transcript": "I-002_20_NAR_LATAM_STG_4",
+  "finding": "LS4-1",
+  "cited": [],
+  "suggested": "LATAM-4.seg-22",
+  "quote": "ninguno de nuestros documentos tiene firma.",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_20_NAR_LATAM_STG_4",
+  "finding": "LS4-2",
+  "cited": [],
+  "suggested": "LATAM-4.seg-59",
+  "quote": "nadie se lo va a hacer, señor. Va a perder su tiempo aquí.",
+  "score": 0.55,
+  "method": "fuzzy-tokens",
+  "needs_review": true
+ },
+ {
+  "transcript": "I-002_20_NAR_LATAM_STG_4",
+  "finding": "LS4-3",
+  "cited": [],
+  "suggested": "LATAM-4.seg-110",
+  "quote": "yo solamente la entregue",
+  "score": 0.68,
+  "method": "fuzzy-tokens",
+  "needs_review": true
+ },
+ {
+  "transcript": "I-002_20_NAR_LATAM_STG_4",
+  "finding": "LS4-4",
+  "cited": [],
+  "suggested": "LATAM-4.seg-49",
+  "quote": "esto no dice lo que a usted le pasó, es solamente para cancelamientos de vuelo.",
+  "score": 0.95,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_20_NAR_LATAM_STG_4",
+  "finding": "LS4-5",
+  "cited": [],
+  "suggested": "LATAM-4.seg-47",
+  "quote": "solamente nosotros lo llenamos.",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_20_NAR_LATAM_STG_4",
+  "finding": "LS4-6",
+  "cited": [],
+  "suggested": "LATAM-4.seg-113",
+  "quote": "escribir y modificar",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_20_NAR_LATAM_STG_4",
+  "finding": "LS4-6",
+  "cited": [],
+  "suggested": "LATAM-4.seg-114",
+  "quote": "entregarse y,",
+  "score": 0.83,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_24_NAR-19_STG_12",
+  "finding": "STG12-1",
+  "cited": [],
+  "suggested": "STG-12.seg-8",
+  "quote": "No puede embarcar.",
+  "score": 0.9,
+  "method": "fuzzy-tokens",
+  "needs_review": true
+ },
+ {
+  "transcript": "I-002_24_NAR-19_STG_12",
+  "finding": "STG12-2",
+  "cited": [],
+  "suggested": "STG-12.seg-9",
+  "quote": "¿qué hizo anoche?",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_24_NAR-19_STG_12",
+  "finding": "STG12-3",
+  "cited": [],
+  "suggested": "STG-12.seg-20",
+  "quote": "La PDI vio la cámara y comprobó que no pasó nada.",
+  "score": 0.9,
+  "method": "fuzzy-tokens",
+  "needs_review": true
+ },
+ {
+  "transcript": "I-002_24_NAR-19_STG_12",
+  "finding": "STG12-5",
+  "cited": [],
+  "suggested": "STG-12.seg-92",
+  "quote": "Esto es una declaración que tú hiciste en cara de dinero.",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_24_NAR-19_STG_12",
+  "finding": "STG12-6",
+  "cited": [],
+  "suggested": "STG-12.seg-100",
+  "quote": "voy a hacer una denuncia contra las dos personas también.",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_24_NAR-19_STG_12",
+  "finding": "STG12-7",
+  "cited": [],
+  "suggested": "STG-12.seg-65",
+  "quote": "¿Por qué cambiaron de narrativa? ¿Porque una no funcionó?",
+  "score": 0.6,
+  "method": "fuzzy-tokens",
+  "needs_review": true
+ },
+ {
+  "transcript": "I-002_24_NAR-19_STG_12",
+  "finding": "STG12-8",
+  "cited": [],
+  "suggested": "STG-12.seg-200",
+  "quote": "también no vio nada.",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_24_NAR-19_STG_12",
+  "finding": "STG12-9",
+  "cited": [],
+  "suggested": "STG-12.seg-186",
+  "quote": "tengo varias grabaciones",
+  "score": 0.9,
+  "method": "fuzzy-tokens",
+  "needs_review": true
+ },
+ {
+  "transcript": "I-002_24_NAR-19_STG_12",
+  "finding": "STG12-10",
+  "cited": [],
+  "suggested": "STG-12.seg-259",
+  "quote": "85 % de los vuelos para donde voy, a la TAM.",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_24_NAR-19_STG_12",
+  "finding": "STG12-11",
+  "cited": [],
+  "suggested": "STG-12.seg-262",
+  "quote": "de propósito, sabiendo que estaban incorrectos",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_24_NAR-19_STG_12",
+  "finding": "STG12-11",
+  "cited": [],
+  "suggested": "STG-12.seg-263",
+  "quote": "sabiendo que estaban mentindo.",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_24_NAR-19_STG_12",
+  "finding": "STG12-12",
+  "cited": [],
+  "suggested": "STG-12.seg-268",
+  "quote": "me miran como lo malo.",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_08_NAR-09_STG_15_luggage_recovery",
+  "finding": "S15-2",
+  "cited": [
+   8
+  ],
+  "suggested": "STG-15.seg-10",
+  "quote": "pasó solito su Boarding Pass",
+  "score": 0.54,
+  "method": "fuzzy-tokens",
+  "needs_review": true
+ },
+ {
+  "transcript": "I-002_08_NAR-09_STG_15_luggage_recovery",
+  "finding": "S15-5",
+  "cited": [
+   49
+  ],
+  "suggested": "STG-15.seg-50",
+  "quote": "su país de origen",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_08_NAR-09_STG_15_luggage_recovery",
+  "finding": "S15-6",
+  "cited": [
+   45
+  ],
+  "suggested": "STG-15.seg-46",
+  "quote": "Pelota de ping-pong",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_08_NAR-09_STG_15_luggage_recovery",
+  "finding": "S15-7",
+  "cited": [
+   51
+  ],
+  "suggested": "STG-15.seg-52",
+  "quote": "No lo sé por qué son así",
+  "score": 0.64,
+  "method": "fuzzy-tokens",
+  "needs_review": true
+ },
+ {
+  "transcript": "I-002_09_NAR-10_STG_16_counter_confrontation",
+  "finding": "S16-5",
+  "cited": [
+   19,
+   37,
+   45
+  ],
+  "suggested": "STG-16.seg-119",
+  "quote": "yo lo vi en cámara",
+  "score": 0.83,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_09_NAR-10_STG_16_counter_confrontation",
+  "finding": "S16-6",
+  "cited": [
+   48
+  ],
+  "suggested": "STG-16.seg-106",
+  "quote": "Nadie más le va a dar otra respuesta",
+  "score": 0.68,
+  "method": "fuzzy-tokens",
+  "needs_review": true
+ },
+ {
+  "transcript": "I-002_02_NAR-02_STG_2_boarding_gate",
+  "finding": "S2-1",
+  "cited": [
+   4
+  ],
+  "suggested": "STG-2.seg-5",
+  "quote": "ah no, en unos minutos",
+  "score": 0.54,
+  "method": "fuzzy-tokens",
+  "needs_review": true
+ },
+ {
+  "transcript": "I-002_02_NAR-02_STG_2_boarding_gate",
+  "finding": "S2-3",
+  "cited": [
+   16
+  ],
+  "suggested": "STG-2.seg-31",
+  "quote": "correr y pelear con PDI",
+  "score": 0.9,
+  "method": "fuzzy-tokens",
+  "needs_review": true
+ },
+ {
+  "transcript": "I-002_02_NAR-02_STG_2_boarding_gate",
+  "finding": "S2-5",
+  "cited": [
+   25
+  ],
+  "suggested": "STG-2.seg-55",
+  "quote": "Ellos tienen otro tiempo al que le sale acá en su teléfono",
+  "score": 0.9,
+  "method": "fuzzy-tokens",
+  "needs_review": true
+ },
+ {
+  "transcript": "I-002_02_NAR-02_STG_2_boarding_gate",
+  "finding": "S2-6",
+  "cited": [
+   28
+  ],
+  "suggested": "STG-2.seg-59",
+  "quote": "ah no po, no ta correcto",
+  "score": 0.75,
+  "method": "fuzzy-tokens",
+  "needs_review": true
+ },
+ {
+  "transcript": "I-002_14_NAR-16_STG_23_DGAC_don_nicolas",
+  "finding": "S23-2",
+  "cited": [],
+  "suggested": "STG-23.seg-80",
+  "quote": "No importa para este efecto el motivo",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_14_NAR-16_STG_23_DGAC_don_nicolas",
+  "finding": "S23-3",
+  "cited": [],
+  "suggested": "STG-23.seg-126",
+  "quote": "Esto puede ser simplemente discriminación?!",
+  "score": 0.9,
+  "method": "fuzzy-tokens",
+  "needs_review": true
+ },
+ {
+  "transcript": "I-002_14_NAR-16_STG_23_DGAC_don_nicolas",
+  "finding": "S23-4",
+  "cited": [],
+  "suggested": "STG-23.seg-159",
+  "quote": "Atados de mano",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_14_NAR-16_STG_23_DGAC_don_nicolas",
+  "finding": "S23-5",
+  "cited": [],
+  "suggested": "STG-23.seg-160",
+  "quote": "No le podemos preguntar por qué",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_14_NAR-16_STG_23_DGAC_don_nicolas",
+  "finding": "S23-6",
+  "cited": [],
+  "suggested": "STG-23.seg-165",
+  "quote": "Para eso existen los tribunales",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_14_NAR-16_STG_23_DGAC_don_nicolas",
+  "finding": "S23-7",
+  "cited": [],
+  "suggested": "STG-23.seg-157",
+  "quote": "se cambie esa parte de la normativa",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_14_NAR-16_STG_23_DGAC_don_nicolas",
+  "finding": "S23-9",
+  "cited": [],
+  "suggested": "STG-23.seg-248",
+  "quote": "estampó la denuncia",
+  "score": 0.9,
+  "method": "fuzzy-tokens",
+  "needs_review": true
+ },
+ {
+  "transcript": "I-002_14_NAR-16_STG_23_DGAC_don_nicolas",
+  "finding": "S23-9",
+  "cited": [],
+  "suggested": "STG-23.seg-250",
+  "quote": "multa o sanción o cárcel",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_14_NAR-16_STG_23_DGAC_don_nicolas",
+  "finding": "S23-10",
+  "cited": [],
+  "suggested": "STG-23.seg-17",
+  "quote": "¿Y quién es el transportador?",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_17_NAR-21_STG_29",
+  "finding": "S29-4",
+  "cited": [],
+  "suggested": "STG-29.seg-48",
+  "quote": "nadie estuvo en el hecho",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_03_NAR-05_STG_5_aircraft_removal",
+  "finding": "S5-5",
+  "cited": [
+   24
+  ],
+  "suggested": "STG-5.seg-26",
+  "quote": "me saquen de acá a la fuerza y de ahí tenemos más algo para el proceso contra Latam",
+  "score": 0.65,
+  "method": "fuzzy-tokens",
+  "needs_review": true
+ },
+ {
+  "transcript": "I-002_03_NAR-05_STG_5_aircraft_removal",
+  "finding": "S5-6",
+  "cited": [
+   24
+  ],
+  "suggested": "STG-5.seg-25",
+  "quote": "Vai ter que bajar",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_03_NAR-05_STG_5_aircraft_removal",
+  "finding": "S5-7",
+  "cited": [
+   10
+  ],
+  "suggested": "STG-5.seg-16",
+  "quote": "yo estoy grabando también",
+  "score": 0.68,
+  "method": "fuzzy-tokens",
+  "needs_review": true
+ },
+ {
+  "transcript": "I-002_04_NAR-06_STG_6_jetbridge_standoff",
+  "finding": "S6-2",
+  "cited": [],
+  "suggested": "STG-6.seg-8",
+  "quote": "eso es lo que me indican.",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_04_NAR-06_STG_6_jetbridge_standoff",
+  "finding": "S6-2",
+  "cited": [],
+  "suggested": "STG-6.seg-123",
+  "quote": "No mencione nada sobre agression.",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_04_NAR-06_STG_6_jetbridge_standoff",
+  "finding": "S6-3",
+  "cited": [],
+  "suggested": "STG-6.seg-52",
+  "quote": "No se puede traer ahora.",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_04_NAR-06_STG_6_jetbridge_standoff",
+  "finding": "S6-4",
+  "cited": [],
+  "suggested": "STG-6.seg-213",
+  "quote": "lo unico que han mencionado e que",
+  "score": 0.88,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_04_NAR-06_STG_6_jetbridge_standoff",
+  "finding": "S6-5",
+  "cited": [],
+  "suggested": "STG-6.seg-173",
+  "quote": "han venido con distintas versiones.",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_04_NAR-06_STG_6_jetbridge_standoff",
+  "finding": "S6-6",
+  "cited": [],
+  "suggested": "STG-6.seg-297",
+  "quote": "se verifica con la compañía, no lo podemos verificar en el avión.",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_04_NAR-06_STG_6_jetbridge_standoff",
+  "finding": "S6-7",
+  "cited": [],
+  "suggested": "STG-6.seg-284",
+  "quote": "te voy a empujar.",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_04_NAR-06_STG_6_jetbridge_standoff",
+  "finding": "S6-7",
+  "cited": [],
+  "suggested": "STG-6.seg-278",
+  "quote": "agresión, agresión.",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_05_NAR-07_STG_7_post_removal_investigation",
+  "finding": "S7-1",
+  "cited": [
+   44,
+   53,
+   55
+  ],
+  "suggested": "STG-7.seg-49",
+  "quote": "en las cámaras obviamente se va a ver que agresión",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_05_NAR-07_STG_7_post_removal_investigation",
+  "finding": "S7-2",
+  "cited": [
+   45,
+   51,
+   62,
+   63,
+   64
+  ],
+  "suggested": "STG-7.seg-58",
+  "quote": "como tu persona, NO COMO LATAM",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_05_NAR-07_STG_7_post_removal_investigation",
+  "finding": "S7-3",
+  "cited": [
+   141
+  ],
+  "suggested": "STG-7.seg-136",
+  "quote": "Él está llorando ya, que me pegaste, mentira.",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_05_NAR-07_STG_7_post_removal_investigation",
+  "finding": "S7-4",
+  "cited": [
+   178
+  ],
+  "suggested": "STG-7.seg-173",
+  "quote": "no hai ninguna denuncia en tu contra.",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_05_NAR-07_STG_7_post_removal_investigation",
+  "finding": "S7-5",
+  "cited": [
+   86
+  ],
+  "suggested": "STG-7.seg-82",
+  "quote": "nosotros no somos los que decidimos si de usted lo bajamos o no.",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_05_NAR-07_STG_7_post_removal_investigation",
+  "finding": "S7-6",
+  "cited": [
+   178
+  ],
+  "suggested": "STG-7.seg-173",
+  "quote": "tu llegaste a la hora, que tu tuviste todo bien.",
+  "score": 0.9,
+  "method": "fuzzy-tokens",
+  "needs_review": true
+ },
+ {
+  "transcript": "I-002_05_NAR-07_STG_7_post_removal_investigation",
+  "finding": "S7-8",
+  "cited": [
+   172
+  ],
+  "suggested": "STG-7.seg-167",
+  "quote": "un tema entre particulares",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_10_NAR-14_Terminal_Internacional_T2_counter",
+  "finding": "T2-1",
+  "cited": [],
+  "suggested": "STG-T2.seg-81",
+  "quote": "ALGO POR ESCRITO NO EXISTE",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_10_NAR-14_Terminal_Internacional_T2_counter",
+  "finding": "T2-2",
+  "cited": [],
+  "suggested": "STG-T2.seg-133",
+  "quote": "disruptivo",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_10_NAR-14_Terminal_Internacional_T2_counter",
+  "finding": "T2-3",
+  "cited": [],
+  "suggested": "STG-T2.seg-173",
+  "quote": "passa diario",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_10_NAR-14_Terminal_Internacional_T2_counter",
+  "finding": "T2-3",
+  "cited": [],
+  "suggested": "STG-T2.seg-173",
+  "quote": "siempre la línea aérea va a tener",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_10_NAR-14_Terminal_Internacional_T2_counter",
+  "finding": "T2-5",
+  "cited": [],
+  "suggested": "STG-T2.seg-62",
+  "quote": "PUEDE QUE SEA FALSA PERO",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_10_NAR-14_Terminal_Internacional_T2_counter",
+  "finding": "T2-6",
+  "cited": [],
+  "suggested": "STG-T2.seg-140",
+  "quote": "No se va discutir si tu fuiste o no",
+  "score": 0.9,
+  "method": "fuzzy-tokens",
+  "needs_review": true
+ },
+ {
+  "transcript": "I-002_10_NAR-14_Terminal_Internacional_T2_counter",
+  "finding": "T2-7",
+  "cited": [],
+  "suggested": "STG-T2.seg-133",
+  "quote": "La empresa no tiene ninguna solución para casos cuando el pasajero queda como disruptivo",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_10_NAR-14_Terminal_Internacional_T2_counter",
+  "finding": "T2-8",
+  "cited": [],
+  "suggested": "STG-T2.seg-151",
+  "quote": "solamente puede hablar CON SEGURIDAD.",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_10_NAR-14_Terminal_Internacional_T2_counter",
+  "finding": "T2-10",
+  "cited": [],
+  "suggested": "STG-T2.seg-121",
+  "quote": "ACA NOS DAMOS PAPELES!",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_10_NAR-14_Terminal_Internacional_T2_counter",
+  "finding": "T2-11",
+  "cited": [],
+  "suggested": "STG-T2.seg-163",
+  "quote": "seguimos instrucciones",
+  "score": 0.9,
+  "method": "fuzzy-tokens",
+  "needs_review": true
+ },
+ {
+  "transcript": "I-002_10_NAR-14_Terminal_Internacional_T2_counter",
+  "finding": "T2-12",
+  "cited": [],
+  "suggested": "STG-T2.seg-84",
+  "quote": "NO EXISTE,",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_10_NAR-14_Terminal_Internacional_T2_counter",
+  "finding": "T2-12",
+  "cited": [],
+  "suggested": "STG-T2.seg-180",
+  "quote": "el jefe de seguridad te lo puede conseguir",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ }
+]

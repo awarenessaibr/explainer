@@ -1,0 +1,98 @@
+[
+ {
+  "transcript": "I-002_02_NAR-02_STG_2_boarding_gate",
+  "finding": "S2-1",
+  "cited": [
+   4
+  ],
+  "suggested": "STG-2.seg-5",
+  "quote": "ah no, en unos minutos",
+  "score": 0.54,
+  "method": "fuzzy-tokens",
+  "needs_review": true
+ },
+ {
+  "transcript": "I-002_02_NAR-02_STG_2_boarding_gate",
+  "finding": "S2-3",
+  "cited": [
+   16
+  ],
+  "suggested": "STG-2.seg-31",
+  "quote": "correr y pelear con PDI",
+  "score": 0.9,
+  "method": "fuzzy-tokens",
+  "needs_review": true
+ },
+ {
+  "transcript": "I-002_02_NAR-02_STG_2_boarding_gate",
+  "finding": "S2-5",
+  "cited": [
+   25
+  ],
+  "suggested": "STG-2.seg-55",
+  "quote": "Ellos tienen otro tiempo al que le sale acá en su teléfono",
+  "score": 0.9,
+  "method": "fuzzy-tokens",
+  "needs_review": true
+ },
+ {
+  "transcript": "I-002_02_NAR-02_STG_2_boarding_gate",
+  "finding": "S2-6",
+  "cited": [
+   28
+  ],
+  "suggested": "STG-2.seg-59",
+  "quote": "ah no po, no ta correcto",
+  "score": 0.75,
+  "method": "fuzzy-tokens",
+  "needs_review": true
+ },
+ {
+  "transcript": "I-002_08_NAR-09_STG_15_luggage_recovery",
+  "finding": "S15-2",
+  "cited": [
+   8
+  ],
+  "suggested": "STG-15.seg-10",
+  "quote": "pasó solito su Boarding Pass",
+  "score": 0.54,
+  "method": "fuzzy-tokens",
+  "needs_review": true
+ },
+ {
+  "transcript": "I-002_08_NAR-09_STG_15_luggage_recovery",
+  "finding": "S15-5",
+  "cited": [
+   49
+  ],
+  "suggested": "STG-15.seg-50",
+  "quote": "su país de origen",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_08_NAR-09_STG_15_luggage_recovery",
+  "finding": "S15-6",
+  "cited": [
+   45
+  ],
+  "suggested": "STG-15.seg-46",
+  "quote": "Pelota de ping-pong",
+  "score": 1.0,
+  "method": "substring",
+  "needs_review": false
+ },
+ {
+  "transcript": "I-002_08_NAR-09_STG_15_luggage_recovery",
+  "finding": "S15-7",
+  "cited": [
+   51
+  ],
+  "suggested": "STG-15.seg-52",
+  "quote": "No lo sé por qué son así",
+  "score": 0.64,
+  "method": "fuzzy-tokens",
+  "needs_review": true
+ }
+]

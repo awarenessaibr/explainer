@@ -1,0 +1,18 @@
+﻿where,item,status,note
+script_1.csv,All rows,OUTDATED,Written for the 16:50 / 106-line version. Page now has 375 segments to 41:28. Rewritten to the page’s 29 beat slugs and 30 Q&A ids.
+script_1.csv,Missing rows,ADDED,"9 beats (opening, the-letter, cameras, categoria-3, force, tokyo, analogy, latam-staff, what-changed) and 8 Q&A (opening, letter, cameras, complaint, force, tokyo, analogy, latam)."
+script_1.csv,Superseded facts,FIXED,10:18 is now 10:38; 16:40 is 16:33; garbled 12:52 line is clear; 14:57 line is whole; names are labelled; “Dirección Tecnológica” fixed; 24-hour ban became category 3; “last 25 minutes” is now 1:16; “ten stretches” is now fifteen.
+script_1.csv,Characters column,FIXED,41 of 46 counts were wrong. New file computes them from the text.
+script_1.csv,Reused,KEPT,"Voice, said/read/unknown habit, and the wording of beats 06–15, 17, 20, 21 where still true, with updated times."
+Page beat 11 vs QA discrimination,33:41 vs 33:43,CHECK AUDIO,"Page body says 33:41, Q&A says 33:43. Script uses 33:41."
+Page beat 12,“24 hours stand until 26:56”,FIXED,"Open-ended ban is stated at 27:24 (list, Q&A, beat 18). 26:56 is when Nicolás returns. Script says 27:24."
+Page beat 18 narration,“duty manager”,FIXED,Body and Q&A say “head manager”. Script uses head manager.
+Page beat 26,“Seven things” lists six,FIXED,"Page names six items. Script splits the missing audio from the blank segment and stray stamp, giving seven."
+Page QA map,Edgardo’s summary (22:36),FIXED,"22:36 is when the blank segment ends; Edgardo starts at 22:51 (beats 4 and 17). Script uses 22:51. Analogy start is 31:45, not 32:40."
+Page beat 24,"“forty-one minutes, not seventeen”",FIXED,"Old coverage was 0:35–16:50, about sixteen minutes. Script says sixteen."
+Page beat 3 and QA setting,PDI “looked at the cameras / cameras showed no aggression”,REWORDED,"The STG 7 review found PDI predicted, but never confirmed, it had watched the footage. Script says PDI interviewed him, and drops the camera claim."
+Page beat 14 narration,“It supports reform as his view”,SOFTENED,"Q&A says “Nearly”, and the speaker is unnamed. Script says it reads as favouring reform, with the label caveat."
+Page beat 21 and 16 narration,“That’s not the same”; “answer will take days”,FIXED,"Neither is in the page body, which has “acción y reacción” and only “it’s Friday night”. Script follows the body."
+Page beat 1 and 24,“I checked every quote against the tape page”,NOT CARRIED,"I do not have the transcript, so I could not verify quotes. This review checks the page, Q&A and script against each other only."
+Page beat 27,Header “eight lines”,MINOR,Text is five sentences. Not changed here.
+system/thinking,Row in script_1.csv,DROPPED,The page only calls ask-prompt and not-found.

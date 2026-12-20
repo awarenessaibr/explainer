@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>02-The Boarding Gate</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f3ec;--fg:#1d1b18;--mut:#5f594f;--card:#fffdf8;--line:#ddd5c6;--c:#1565c0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1116;--fg:#ecebe6;--mut:#a0a7af;--card:#161a21;--line:#29303a}}
+:root[data-theme=dark]{--bg:#0e1116;--fg:#ecebe6;--mut:#a0a7af;--card:#161a21;--line:#29303a}
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;display:grid;grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden;padding-top:env(safe-area-inset-top,0)}
+header{display:flex;align-items:center;gap:16px;padding:8px 60px 4px 16px}
+.brand{font-weight:800;letter-spacing:.12em;font-size:14px;white-space:nowrap}.brand span{font-weight:500;letter-spacing:0;color:var(--mut);margin-left:8px}
+#rail{flex:1;min-width:0;display:flex;gap:6px;overflow-x:auto;padding:4px 0;scrollbar-width:none}
+#rail button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:99px;padding:5px 11px;font:600 12px system-ui;cursor:pointer}
+#rail button.on{background:var(--c);border-color:var(--c);color:#fff}#rail button.done{color:var(--fg);border-color:var(--c)}
+@media(max-width:760px){header{flex-direction:column;align-items:stretch;gap:2px}}
+main{position:relative;min-height:0}
+.stage{position:absolute;inset:0 8px 8px;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:22px 22px}
+#pf{flex:1;min-height:0;position:relative}#sv{position:absolute;inset:8px 14px 4px;width:calc(100% - 28px);height:calc(100% - 12px)}
+#cap{flex:none;max-height:46%;overflow:auto;border-top:1px solid var(--line);background:color-mix(in srgb,var(--bg) 60%,var(--card));padding:14px 22px 16px}
+#tx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1fr);gap:10px 32px;max-width:1800px;margin:auto}
+@media(max-width:900px){#tx{grid-template-columns:1fr}#cap{max-height:50%}}
+#tx>*{animation:in .5s both}@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.k{display:inline-block;font:700 11px system-ui;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--c);padding:3px 10px;border-radius:99px}
+h2{font-size:clamp(20px,2.3vw,30px);line-height:1.15;margin:10px 0 0;letter-spacing:-.01em}
+#tx p{color:var(--mut);margin:0 0 10px;font-size:15px}
+.pw{border:1px dashed var(--c);border-radius:10px;padding:8px 12px;font-size:14px}.pw b{display:block;font:700 11px system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--c)}
+.ob{margin-top:10px;border-radius:10px;padding:8px 12px;font-size:14px;background:color-mix(in srgb,var(--f) 12%,transparent);border-left:4px solid var(--f)}
+.ob b{display:block;font:700 11px system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--f)}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+li{border-left:3px solid var(--c);background:color-mix(in srgb,var(--c) 8%,transparent);border-radius:0 10px 10px 0;padding:6px 12px;font-size:14px}
+footer{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;padding:8px 16px calc(8px + env(safe-area-inset-bottom,0));border-top:1px solid var(--line);position:relative}
+footer button{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:12px;padding:8px 16px;font:600 14px system-ui;cursor:pointer}
+#pl{background:var(--c)!important;border-color:var(--c)!important;color:#fff!important;min-width:130px}
+#bar{width:min(260px,22vw);height:5px;background:var(--line);border-radius:9px;overflow:hidden}#bar i{display:block;height:100%;width:0;background:var(--c)}
+#bar i.go{animation:fill var(--dur) linear forwards}#bar i.pz{animation-play-state:paused}@keyframes fill{to{width:100%}}
+#ct{font:600 13px system-ui;color:var(--mut);min-width:44px}
+.a{opacity:0;animation:fadeup .6s var(--d,0s) both}@keyframes fadeup{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.t{font:600 13px system-ui;fill:var(--fg)}.t2{font:700 17px system-ui;fill:var(--fg)}.s{font:11.5px system-ui;fill:var(--mut)}.q{font:13px system-ui;fill:var(--fg)}.es{font:italic 12px system-ui;fill:var(--mut)}
+.tg{font:700 10.5px system-ui;letter-spacing:.1em}.w{font:700 12px system-ui;fill:#fff}.mn{font:11px ui-monospace,Menlo,monospace;fill:var(--mut)}.big{font:800 64px system-ui;fill:var(--fg)}
+@media(prefers-reduced-motion:reduce){.a,#tx>*{animation:none;opacity:1}}
+:root{--aw:clamp(96px,7vw,134px);--pop:color-mix(in srgb,var(--card) 88%,var(--fg) 12%)}
+#gd{position:absolute;left:0;top:0;z-index:20;width:var(--aw);transition:transform 1.15s cubic-bezier(.45,.05,.25,1);will-change:transform}
+#gd.drag{transition:none}#gd.inst{transition:none}
+#bw{position:relative}#gd.walk #bw{animation:hop .29s ease-in-out 4}
+@keyframes hop{50%{transform:translateY(-9px) rotate(-1.5deg)}}
+#av{position:relative;width:100%;aspect-ratio:348/546;transform-origin:50% 100%;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;outline-offset:4px;border-radius:12px}#gd.drag #av{cursor:grabbing}#av:focus-visible{outline:2px solid var(--c)}
+#av .g{position:absolute;inset:0}#av .rl{position:absolute;pointer-events:none;user-select:none}#av img.fb{width:100%;height:100%;object-fit:contain;position:absolute;inset:0;pointer-events:none}
+#tip{position:absolute;left:50%;bottom:calc(100% + 6px);transform:translateX(calc(-50% + var(--dx,0px)));white-space:nowrap;background:var(--fg);color:var(--bg);font:600 12px system-ui;padding:5px 10px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .18s .25s}
+#gd.tipdn #tip{bottom:auto;top:calc(100% + 6px)}
+#gd:hover:not(.drag):not(.talk) #tip,#av:focus-visible~#tip{opacity:1}
+#bub{position:absolute;left:50%;bottom:calc(100% + 14px);width:max-content;min-width:160px;max-width:min(380px,calc(100vw - 48px));transform:translateX(calc(-50% + var(--dx,0px)));background:var(--pop);border:1.5px solid var(--c);border-radius:16px;padding:12px 15px;font-size:15px;line-height:1.45;box-shadow:0 14px 36px rgba(0,0,0,.34);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+#bub.on{opacity:1;visibility:visible}#bub.ask{max-width:min(430px,calc(100vw - 48px));width:min(430px,calc(100vw - 48px))}
+#bub:after{content:"";position:absolute;left:calc(50% - var(--dx,0px));bottom:-8px;width:13px;height:13px;background:var(--pop);border-right:1.5px solid var(--c);border-bottom:1.5px solid var(--c);transform:translateX(-50%) rotate(45deg)}
+#gd.side-r #bub,#gd.side-l #bub{bottom:auto;top:0;transform:translateY(var(--dy,0px))}
+#gd.side-r #bub{left:calc(100% + 16px)}#gd.side-l #bub{left:auto;right:calc(100% + 16px)}
+#gd.side-r #bub:after,#gd.side-l #bub:after{bottom:auto;top:min(calc(50px - var(--dy,0px)),calc(100% - 24px));border:0;transform:rotate(45deg)}
+#gd.side-r #bub:after{left:-7px;border-left:1.5px solid var(--c);border-bottom:1.5px solid var(--c)}
+#gd.side-l #bub:after{left:auto;right:-7px;border-right:1.5px solid var(--c);border-top:1.5px solid var(--c)}
+#bt{cursor:pointer}#bt .gh{visibility:hidden}
+#bq{display:none;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}#bub.ask #bq{display:block}
+#qc{display:flex;flex-wrap:wrap;gap:6px;max-height:176px;overflow:auto}#qc button{border:1px solid var(--c);background:transparent;color:var(--fg);border-radius:99px;padding:5px 11px;font:600 12.5px system-ui;cursor:pointer}#qc button:hover{background:var(--c);color:#fff}#qc .ct{background:var(--c);color:#fff}
+#qf{display:flex;gap:6px;margin-top:10px}#qf input{flex:1;min-width:0;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:10px;padding:8px 11px;font:14px system-ui}#qf button{border:0;background:var(--c);color:#fff;border-radius:10px;padding:0 14px;font:700 13px system-ui;cursor:pointer}
+#qm{display:flex;justify-content:space-between;margin-top:8px}#qm button{border:0;background:none;color:var(--mut);font:600 12px system-ui;cursor:pointer;padding:2px 0}#qm button:hover{color:var(--fg)}
+@media(prefers-reduced-motion:reduce){#gd{transition:none}#gd.walk #bw{animation:none}}
+#cfg-zone{position:fixed;top:0;right:0;z-index:60;width:44px;height:44px;display:flex;align-items:flex-start;justify-content:flex-end;padding:8px}
+#cfg-btn{width:24px;height:24px;border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:99px;display:grid;place-items:center;cursor:pointer;padding:0;opacity:0;transform:scale(.92);transition:opacity .2s ease,transform .25s ease,color .2s ease,border-color .2s ease}
+#cfg-zone:hover #cfg-btn,#cfg-btn:focus-visible,body.cfg-open #cfg-btn{opacity:1;transform:scale(1)}
+#cfg-btn:hover{color:var(--fg);border-color:var(--c)}#cfg-btn svg{width:13px;height:13px;display:block;transition:transform .3s ease}#cfg-btn:hover svg{transform:rotate(45deg)}
+#cfg-bg{position:fixed;inset:0;z-index:65;background:rgba(0,0,0,.22);opacity:0;visibility:hidden;transition:opacity .22s,visibility .22s}
+body.cfg-open #cfg-bg{opacity:1;visibility:visible}
+#cfg-side{position:fixed;top:0;right:0;bottom:0;z-index:70;width:min(320px,90vw);background:var(--card);border-left:1px solid var(--line);box-shadow:-12px 0 36px rgba(0,0,0,.22);transform:translateX(100%);transition:transform .24s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;padding:18px;gap:14px;overflow:auto}
+body.cfg-open #cfg-side{transform:translateX(0)}
+.cfg-hd{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:10px}
+.cfg-hd h3{margin:0;font:700 15px system-ui}.cfg-x{border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;width:28px;height:28px;cursor:pointer;font:600 16px system-ui;line-height:1}
+.cfg-modes{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.cfg-modes button{border:1px solid var(--line);background:var(--bg);color:var(--mut);border-radius:10px;padding:7px 6px;font:600 12px system-ui;cursor:pointer;transition:.2s}
+.cfg-modes button.on{background:var(--c);border-color:var(--c);color:#fff}
+.cfg-field{display:grid;gap:6px;font:600 13px system-ui}.cfg-field.off{opacity:.45;pointer-events:none}
+.cfg-row{display:flex;align-items:center;gap:10px}.cfg-row input[type=range]{flex:1;accent-color:var(--c)}
+.cfg-num{width:70px;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;padding:5px 8px;font:600 13px system-ui;text-align:right}
+.cfg-info{background:color-mix(in srgb,var(--bg) 70%,var(--card));border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:13px/1.45 system-ui;color:var(--mut);display:grid;gap:4px}
+.cfg-info strong{color:var(--fg)}
+.cfg-track-group{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.cfg-track-group>summary{list-style:none;cursor:pointer;padding:9px 11px;font:700 13px system-ui;color:var(--fg);background:color-mix(in srgb,var(--bg) 55%,var(--card))}
+.cfg-track-group>summary::-webkit-details-marker,.cfg-track>summary::-webkit-details-marker{display:none}
+.cfg-track-group[open]>summary{border-bottom:1px solid var(--line)}
+.cfg-track-list{display:grid;max-height:min(52vh,460px);overflow-y:auto;overscroll-behavior:contain}
+.cfg-track{padding:8px 10px;border-bottom:1px solid var(--line)}
+.cfg-track:last-child{border-bottom:0}
+.cfg-track>summary{cursor:pointer;font:600 12px/1.4 system-ui;color:var(--fg)}
+.cfg-track-body{display:grid;gap:7px;padding-top:8px}
+.cfg-track-body label{font:600 11px/1.35 system-ui;color:var(--mut)}
+.cfg-track-text{width:100%;min-height:76px;resize:vertical;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:7px;padding:7px;font:12px/1.45 system-ui}
+.cfg-track-seconds{width:82px;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:7px;padding:5px 7px;font:600 12px system-ui}
+.cfg-track-file{width:100%;font:11px system-ui;color:var(--mut)}
+.cfg-track-status{font:11px/1.35 system-ui;color:var(--mut);overflow-wrap:anywhere}
+.cfg-track-status.err{color:#c62828}
+.cfg-track-hint{margin:0;padding:7px 10px;font:11px/1.4 system-ui;color:var(--mut);border-bottom:1px solid var(--line)}
+.cfg-track-file:disabled{opacity:.5}
+.cfg-foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding-top:10px;border-top:1px solid var(--line)}
+.cfg-rst{border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:10px;padding:7px 12px;font:600 12.5px system-ui;cursor:pointer}
+.cfg-char{display:grid;gap:8px}
+.cfg-char label{font:600 11px/1.35 system-ui;color:var(--mut);display:flex;flex-direction:column;gap:4px}
+.cfg-char select{width:100%;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:7px;padding:5px 8px;font:12px system-ui}
+.cfg-char select option{background:var(--bg);color:var(--fg)}
+.cfg-char-size{display:flex;align-items:center;gap:10px}
+.cfg-char-size input[type=range]{flex:1;accent-color:var(--c)}
+.cfg-char-row{display:flex;align-items:center;gap:10px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+.cfg-char-row label{font:600 11px/1.35 system-ui;color:var(--mut);margin:0;flex:1}
+.cfg-char-sel{width:150px;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:7px;padding:4px 7px;font:11px system-ui}
+.cfg-char-beat-list{display:grid;gap:6px;max-height:260px;overflow-y:auto;overscroll-behavior:contain;padding-right:4px}
+.cfg-char-config{display:grid;gap:6px;border-top:1px solid var(--line);padding-top:8px}
+.cfg-char-config input,.cfg-char-config select{width:100%;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:7px;padding:5px 8px;font:12px system-ui}
+.cfg-char-actions{display:flex;gap:6px}
+.cfg-char-actions button{flex:1;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;padding:6px;font:600 11px system-ui;cursor:pointer}
+
+/* ---- wiring for the Jetbridge layout ---- */
+footer .rt{position:absolute;right:16px;display:flex;gap:8px}footer .rt button{padding:8px 12px;font-size:13px}footer .rt button[aria-pressed=false]{color:var(--mut)}
+@media(max-width:900px){footer .rt{position:static}}
+#cap.off{display:none}
+#cfg-zone{top:calc(env(safe-area-inset-top,0px) + 6px);right:12px;width:36px;height:36px;padding:0}
+#cfg-btn{width:32px;height:32px;opacity:1;transform:none}#cfg-btn svg{width:16px;height:16px}
+@keyframes wv{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(14deg)}}
+#gd.talk .arm{animation:wv .7s ease-in-out infinite}.arm{transform-box:fill-box;transform-origin:50% 8%}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}.eye{transform-box:fill-box;transform-origin:center;animation:blink 4.5s infinite}
+#av svg{width:100%;height:100%;display:block;overflow:visible;pointer-events:none}
+#gd.side-r #bub,#gd.side-l #bub{top:auto;bottom:20px;transform:none}
+#gd.side-r #bub:after,#gd.side-l #bub:after{top:auto;bottom:30px}
+#gd.side-r #bub:after{left:-7px}#gd.side-l #bub:after{right:-7px}
+#bub{max-width:min(320px,calc(100vw - 48px));padding:10px 13px}#bt{font-size:13px;line-height:1.4}
+#qc button.more{border-style:dashed}
+@media(prefers-reduced-motion:reduce){.eye,#gd.talk .arm{animation:none}}
+</style>
+</head>
+<body>
+<div id="cfg-zone"><button id="cfg-btn" aria-label="Narration timing settings" aria-expanded="false" aria-controls="cfg-side" title="Narration timing"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></div>
+<div id="cfg-bg"></div>
+<aside id="cfg-side" aria-label="Narration timing settings">
+<div class="cfg-hd"><h3>Narration timing</h3><button id="cfg-x" class="cfg-x" aria-label="Close settings">×</button></div>
+<p style="margin:0;font-size:13px;color:var(--mut)">Define how long the story narration runs during playback.</p>
+<div class="cfg-modes" role="group" aria-label="Timing mode">
+<button data-tm="auto" class="on">Auto</button><button data-tm="beat">Per beat</button><button data-tm="total">Total story</button>
+</div>
+<label class="cfg-field" id="cfg-f-beat"><span>Seconds per beat</span><div class="cfg-row"><input id="cfg-beat-r" type="range" min="4" max="60" step="1"><input id="cfg-beat-n" class="cfg-num" type="number" min="4" max="120" step="1"></div></label>
+<label class="cfg-field" id="cfg-f-total"><span>Total narration length (seconds)</span><div class="cfg-row"><input id="cfg-tot-r" type="range" min="45" max="600" step="5"><input id="cfg-tot-n" class="cfg-num" type="number" min="30" max="1800" step="5"></div></label>
+<div class="cfg-info" id="cfg-info"></div>
+<details class="cfg-track-group" id="cfg-story-tracks"><summary>Story narrations</summary><div class="cfg-track-list" id="cfg-story-list"><p class="cfg-track-hint">A custom duration overrides the global timing mode for that beat. Blank uses the global mode; audio plays at its natural speed.</p></div></details>
+<details class="cfg-track-group" id="cfg-qa-tracks"><summary>Q&amp;A narrations</summary><div class="cfg-track-list" id="cfg-qa-list"><p class="cfg-track-hint">Custom seconds control answer text and lip-sync timing. Uploaded audio plays at its natural speed.</p></div></details>
+<details class="cfg-track-group" id="cfg-char-tracks"><summary>Character animations</summary><div class="cfg-track-list" id="cfg-char-list"><p class="cfg-track-hint">Choose which animation/expression Beards uses on each beat, and set his overall size for all beats.</p><div class="cfg-char-size"><label for="cfg-char-size">Character size <span id="cfg-char-size-val">100%</span></label><input id="cfg-char-size" name="character-size" type="range" min="50" max="200" step="5" value="100"></div><div class="cfg-char"><label for="cfg-char-default">Default animation <span id="cfg-char-default-val">Random per beat</span></label><select id="cfg-char-default" name="character-default-animation"></select></div><div class="cfg-char-config"><label for="cfg-char-config-name">Saved configuration name</label><input id="cfg-char-config-name" name="character-config-name" type="text" maxlength="60" placeholder="e.g. Natural flow"><label for="cfg-char-config-select">Saved configurations</label><select id="cfg-char-config-select" name="character-config-select"></select><div class="cfg-char-actions"><button id="cfg-char-config-save" type="button">Save current</button><button id="cfg-char-config-load" type="button">Load selected</button><button id="cfg-char-config-delete" type="button">Delete</button></div></div><div class="cfg-char-beat-list" id="cfg-char-beat-list"></div></div></details>
+<div class="cfg-foot"><button id="cfg-rst" class="cfg-rst">Reset all timing</button><span id="cfg-save-status" role="status" style="font-size:12px;color:var(--mut)">Narration settings saved locally</span></div>
+</aside>
+<header><div class="brand">DISCONZI v. LATAM<span>02-The Boarding Gate</span></div><nav id="rail" aria-label="Story beats"></nav></header>
+<main><section class="stage"><div id="pf"><svg id="sv" viewBox="0 0 800 420" role="img" aria-label="Animated diagram"><g id="st"></g></svg>
+<div id="gd"><div id="bw"><div id="av" role="button" tabindex="0" aria-haspopup="true" aria-label="Your guide. Press Enter to ask a question."></div></div>
+<div id="tip">Click me to ask a question</div>
+<div id="bub" role="status" aria-live="polite"><div id="bt" title="Click to skip the typing"><span id="ty"></span><span class="gh" id="gh"></span></div>
+<div id="bq"><div id="qc"></div><div id="qf"><input id="qi" placeholder="Ask about this story…" aria-label="Ask a question"><button id="qb">Ask</button></div><div id="qm"><button id="qx">Close</button></div></div></div></div></div><div id="cap"><div id="tx"></div></div></section></main>
+<footer><button id="pv" aria-label="Previous">←</button><button id="pl">▶ Play story</button><button id="nx" aria-label="Next">→</button><div id="bar"><i></i></div><span id="ct"></span><div class="rt"><button id="pc" title="Narration pace">Pace: normal</button><button id="sd" aria-pressed="false" title="Turn Beards’ voice on or off (M)">🔇 Sound off</button><button id="tg" aria-pressed="true" title="Show or hide the text (T)">Text</button></div></footer>
+<script src="stg-runtime.js"></script>
+<script>
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const RIG=window.STG_RIG||[],BASE='beards/',av=$('#av');
+function buildRig(){RIG.forEach(r=>{const im=new Image();im.src=BASE+(r[0].startsWith('poses/')?r[0]:'assets/'+r[0]);im.className='rl';im.alt='';im.draggable=false;const s=im.style;s.left=r[1]+'%';s.top=r[2]+'%';s.width=r[3]+'%';s.height=r[4]+'%';s.zIndex=Math.round(r[5]*100);s.opacity=r[9];av.appendChild(im)})}
+const probe=new Image();probe.onload=buildRig;probe.onerror=()=>{};probe.src=BASE+'assets/face-base.png';
+const PAX='#1565c0',CREW='#c9443f',OK='#1b7f5c',WARN='#b8741a',RED='#a3262a',GR='#7a7468';
+// Flag types: what the reader must watch for in each beat
+const FL={obs:['OBSERVE',OK],cmp:['COMPLIANCE ISSUE',WARN],vio:['POSSIBLE VIOLATION',RED],wr:['POSSIBLE WRONGDOING (THEORY)',RED],cav:['CAVEAT · VERIFY',GR]};
+const A=(d,h)=>`<g class="a" style="--d:${d}s">${h}</g>`,T=(x,y,s,c='t',an='middle',e='')=>`<text x="${x}" y="${y}" class="${c}" text-anchor="${an}" ${e}>${s}</text>`;
+const R=(x,y,w,h,c,o=.1,rx=10,sw=1.5)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${c}" fill-opacity="${o}" stroke="${c}" stroke-width="${sw}"/>`;
+const wrapL=(s,n)=>{const o=[];let l='';String(s).split(' ').forEach(w=>{if(l&&(l+' '+w).length>n){o.push(l);l=w}else l=l?l+' '+w:w});if(l)o.push(l);return o};
+const W=(x,y,s,n,c='q',lh=15,an='middle')=>wrapL(s,n).map((t,i)=>T(x,y+i*lh,esc(t),c,an)).join('');
+const Q=(x,y,w,who,col,pt,en,d=0,hi=0)=>{const a=wrapL(pt,Math.floor((w-26)/6.4)),b=wrapL(en,Math.floor((w-26)/5.8)),h=34+a.length*15+b.length*14+8;
+let s=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" fill="var(--card)" stroke="${col}" stroke-width="${hi?3:1.5}"/><rect x="${x}" y="${y}" width="6" height="${h}" rx="3" fill="${col}"/>`+T(x+16,y+17,esc(who.toUpperCase()),'tg','start',`fill="${col}"`);
+let yy=y+34;a.forEach(l=>{s+=T(x+16,yy,esc(l),'q','start');yy+=15});b.forEach(l=>{s+=T(x+16,yy,esc(l),'es','start');yy+=14});return A(d,s)};
+const Pill=(cx,y,w,t,c,d=0)=>A(d,`<rect x="${cx-w/2}" y="${y}" width="${w}" height="26" rx="13" fill="${c}"/>`+T(cx,y+17,esc(t),'w'));
+const Person=(x,y,c,s=1)=>`<g transform="translate(${x},${y}) scale(${s})"><circle cy="-26" r="10" fill="${c}"/><path d="M-16 14Q-16-10 0-12Q16-10 16 14Z" fill="${c}" fill-opacity=".88"/></g>`;
+const num=(x,y,n,sfx='',st='')=>`<text x="${x}" y="${y}" class="big" text-anchor="middle" style="${st}"><tspan data-n="${n}">0</tspan>${sfx}</text>`;
+const SEG=[[25.71,28.97,"p"],[29.33,30.1,"s"],[30.03,39.01,"p"],[38.0,39.5,"s"],[41.54,44.53,"p"],[44.53,45.3,"s"],[45.4,46.5,"p"],[47.0,53.3,"p"],[53.68,54.4,"s"],[54.4,55.28,"p"],[55.3,55.6,"s"],[55.6,59.0,"p"],[59.2,60.5,"s"],[60.6,67.16,"p"],[67.1,67.95,"s"],[68.0,72.3,"p"],[72.32,73.0,"s"],[73.0,74.9,"s"],[75.0,78.9,"s"],[78.9,81.1,"p"],[81.43,82.85,"s"],[82.92,83.8,"p"],[83.85,85.4,"s"],[85.5,92.5,"p"],[95.49,98.82,"p"],[98.83,101.2,"s"],[101.25,103.0,"s"],[103.1,104.5,"p"],[104.69,109.6,"s"],[109.7,113.0,"p"],[113.0,125.0,"p"],[125.0,136.0,"p"],[136.0,139.8,"p"],[139.85,147.5,"p"],[146.7,149.6,"s"],[149.65,156.5,"p"],[156.5,157.0,"s"],[157.2,160.5,"p"],[160.6,167.9,"s"],[167.99,171.4,"p"],[171.2,173.0,"s"],[173.2,177.5,"p"],[178.9,181.4,"s"],[181.45,188.2,"p"],[188.2,192.0,"p"],[192.0,192.2,"s"],[193.0,193.7,"s"],[193.7,200.0,"p"],[199.8,201.0,"s"],[201.0,202.1,"s"],[202.0,203.5,"p"],[203.5,205.0,"s"],[205.0,207.0,"p"],[207.0,209.6,"s"],[209.6,210.0,"p"],[210.0,214.0,"s"],[214.2,220.0,"p"],[219.8,224.5,"s"],[224.6,229.0,"p"],[229.1,231.0,"s"]];
+const card=(x,y,w,h,c,tag,title,body,d)=>A(d,R(x,y,w,h,c,.07,12)+T(x+14,y+22,esc(tag),'tg','start',`fill="${c}"`)+T(x+14,y+46,esc(title),'t2','start')+W(x+14,y+70,body,Math.floor((w-24)/6.2),'s',14,'start'));
+
+const qH=(w,pt,en)=>34+wrapL(pt,Math.floor((w-26)/6.4)).length*15+wrapL(en,Math.floor((w-26)/5.8)).length*14+8;
+const QS=(items,y0,gap=9,d0=.2,dd=.5)=>{let y=y0;return items.map((it,i)=>{const[x,w,who,col,pt,en,hi]=it;const h=qH(w,pt,en);const s=Q(x,y,w,who,col,pt,en,d0+i*dd,hi);y+=h+gap;return s}).join('')};
+const ST='#7a4fa3';
+const row=(y,c,a,b,d,rt)=>A(d,R(30,y,740,44,c,.07,8)+T(46,y+19,esc(a),'tg','start',`fill="${c}"`)+T(46,y+36,esc(b),'q','start')+(rt?`<rect x="${770-rt.length*8-26}" y="${y+10}" width="${rt.length*8+16}" height="22" rx="11" fill="${c}"/>`+T(770-rt.length*4-18,y+25,rt,'w'):''));
+const M=[
+{k:'Start',h:'Four minutes at the gate',c:PAX,f:'obs',
+ p:'The second recording in the chain (STG 2): the passenger stands at the LATAM counter at 13:08 and asks what “boarding” means when the screen already says it has started.',
+ pw:'Eleven minutes after the calm chat with the pilot, the first real disagreement begins. It is about one word: embarque.',
+ ul:['Case I-002 · stage 2 · next in the chain: aircraft removal (STG 5)','Language: Spanish, with Portuguese mixed into the passenger’s speech','The file assigns no violation code (CL-) to this recording'],
+ ob:'Hold one question while you read: is the passenger confused, or is the information he was given actually inconsistent?',
+ v:()=>A(0,R(30,26,360,330,PAX,.06,12,2))+A(.2,T(60,120,'STG 2','t2','start','style="font-size:40px;font-weight:800"')+T(60,148,'boarding display and the first dispute at the gate','s','start'))+A(.4,W(60,180,'Boarding gate, Arturo Merino Benítez International Airport (SCL), Santiago de Chile. Friday 5 July 2024, from about 13:08.',40,'s',15,'start'))+[[283,'seconds','4 min 42 s of audio'],[60,'segments','indexed 0–59'],[5,'speaker labels','passenger · staff · pilot'],[0,'CL codes','none assigned here']].map((d,i)=>{const x=410+(i%2)*190,y=26+Math.floor(i/2)*170;return A(.4+i*.15,R(x,y,180,160,PAX,.06,12)+num(x+90,y+80,d[0],'','font-size:48px')+T(x+90,y+108,d[1],'t2')+T(x+90,y+130,d[2],'s'))}).join('')+Pill(400,376,640,'The question on the tape: what does the screen promise, and who says so?',ST,1.3)},
+{k:'How to read',h:'Heard, read, argued',c:OK,f:'cav',
+ p:'As in story 01, this one keeps the tape apart from the readings built on it. Here the record also rates its own findings “High”, so each one is re-checked against the exact words.',
+ pw:'Green = you can hear it. Amber = a reading of it. Red = a theory or a finding that stretches the tape.',
+ ul:['Quotes, times and speakers come from the transcript (60 segments)','The record’s seven findings are checked one by one in beat 12','Several finding references (segments 10, 14, 16, 23, 24, 28) no longer match the current numbering'],
+ ob:'Tone, laughter and who “ellos” are cannot be settled from text. Anything that rests on them needs the audio.',
+ v:()=>card(22,28,240,230,OK,'1 · ON THE TAPE','Verifiable','Words, speakers and times in the transcript: the display discussion, the 40-minute rule, “no está correcto”.',.1)+card(280,28,240,230,WARN,'2 · A READING','Interpretation','What the words suggest: shifting definitions, no paper trail, a screen ahead of reality.',.5)+card(538,28,240,230,RED,'3 · A THEORY','Pattern or overreach','“Misleading system”, “un engaño”, F-003 and F-005 patterns. Plausible, but not proven by this tape alone.',.9)+Pill(400,290,640,'Each beat carries a flag: Observe · Compliance · Possible violation · Caveat',GR,1.6)},
+{k:'Cast',h:'One passenger, several uniforms',c:ST,f:'cav',
+ p:'The passenger talks to one main gate agent. A second staff voice is described, a pilot is said to make announcements, and the record gives the agent a label that points to later events.',
+ pw:'Do not assume who is who. The tape labels most of the other side simply “airline staff”.',
+ ul:['Passenger: Leandro Disconzi','Gate staff, greeter, then the main disputant labelled “Acuser”','“Staff 2”, said to explain the security-crew wait, has no separate label in the segments','Pilot Ruiz: PA announcements, but none appear in the 60 segments'],
+ ob:'“Acuser” (accuser) is a label from the case file, applied with later events in mind. Nothing on this tape is an accusation. Do not read it back into the 13:08 conversation.',
+ v:()=>[['The passenger','Leandro Disconzi',PAX,'Asks, defines, challenges. Never raises a claim beyond the screen and the app.'],['Gate staff','Initial greeter',ST,'Answers “¿para embarcar?” and little else.'],['Gate staff “Acuser”','Primary disputant',CREW,'Repeats “hora de presentación”, confirms boarding starts now.'],['Pilot Ruiz','PA announcements',GR,'Said to welcome passengers to the flight. Not in the transcribed text.']].map((a,i)=>{const x=14+i*196;return A(.2+i*.4,R(x,28,186,270,a[2],.07,12)+Person(x+93,96,a[2],1.8)+W(x+93,142,a[0],18,'t',16)+T(x+93,176,esc(a[1]),'s')+W(x+93,208,a[3],24,'q',15))}).join('')+A(1.9,T(400,330,'Speaker labels come from the transcript metadata; the page version of the same tape marks one line as “NEW_SPEAKER”.','s'))},
+{k:'Timeline',h:'Sixty turns in 3 minutes 25',c:GR,f:'obs',
+ p:'Here is the whole conversation in time. The text starts at 25.7 s and stops at 231 s, while the audio runs to 282.7 s.',
+ pw:'Look at the shape: staff answer in short bursts, the passenger carries the long turns, and a final run of fast exchanges ends in “no está correcto”.',
+ ul:['Transcribed span: 25.7 s – 231.0 s, about 73% of the audio','Untranscribed: the first 25.7 s and the last 51.7 s','The final minute is where the staff concessions cluster'],
+ ob:'The page says the recording “continues for another two minutes”. By the metadata it is 51.7 seconds. The pilot’s announcement is said to sit in that gap: it is not in the text.',
+ v:()=>{const x=t=>40+t/282.7*720,L=[[110,'p',PAX,'PASSENGER'],[170,'s',ST,'LATAM STAFF']];return A(0,L.map(l=>`<rect x="40" y="${l[0]}" width="720" height="44" rx="6" fill="var(--line)"/>`+T(40,l[0]-10,l[3],'tg','start',`fill="${l[2]}"`)).join('')+`<rect x="40" y="104" width="${x(25.7)-40}" height="116" fill="${GR}" fill-opacity=".18"/><rect x="${x(231)}" y="104" width="${x(282.7)-x(231)}" height="116" fill="${GR}" fill-opacity=".18"/>`+T((40+x(25.7))/2,238,'no text','mn')+T((x(231)+760)/2,238,'no text','mn'))+SEG.map((s,i)=>A(.2+i*.03,`<rect x="${x(s[0])}" y="${s[2]=='p'?110:170}" width="${Math.max(2,x(s[1])-x(s[0]))}" height="44" rx="2" fill="${s[2]=='p'?PAX:ST}"/>`)).join('')+[0,60,120,180,240].map(t=>T(x(t),262,t+' s','mn')).join('')+T(x(282.7),262,'282.7 s','mn')+A(2.4,R(60,284,680,60,WARN,.1,8)+T(400,308,'Transcribed 25.7–231.0 s · the staff’s “no está correcto” is at 229.1 s','t')+T(400,328,'Everything after it, including any pilot announcement, is outside the text.','s'))}},
+{k:'The screen',h:'“Ya está embarcando”',c:CREW,f:'vio',seg:'2 · 3 · 4 · 5',
+ p:'The passenger says the board shows 12:35 and that it is already “boarding”. The agent first calls it his “presentation” time, then concedes boarding is only a few minutes away.',
+ pw:'The screen said one thing. The agent’s answer shows it was ahead of what was happening.',
+ ul:['30.03 s · passenger asks what the 12:35 time means','38.00 s · “es su presentación”','41.54 s · passenger: the screen says it is already boarding','44.53 s · “en unos minutos sí”: the agent concedes it is not yet'],
+ ob:'Possible violation: passenger-facing information that is inaccurate or misleading. The file assigns no CL code here and cites no rule, so the legal basis still has to be identified. The display itself is not on the tape: only the passenger’s description of it and the agent’s reply.',
+ v:()=>QS([[20,560,'Passenger · seg 2 · 30.03 s',PAX,'Si no era una pregunta sobre... me gustaría entender lo embarque porque acá es 12.35','If it wasn’t a question about… I’d like to understand boarding, because here it says 12:35.'],[220,560,'LATAM staff · seg 3 · 38.00 s',ST,'es su presentación','it’s your presentation (time)'],[20,560,'Passenger · seg 4 · 41.54 s',PAX,'allí está diciendo que ya está embarcando','it’s saying there that it’s already boarding'],[220,560,'LATAM staff · seg 5 · 44.53 s',CREW,'en uns minutos si','in a few minutes, yes',1]],12,8,.2,.6)+Pill(400,376,640,'The agent’s own answer separates what the screen says from what is happening',CREW,3)},
+{k:'Two words',h:'Presentation or boarding?',c:WARN,f:'cmp',seg:'7 · 8 · 19–28',
+ p:'The passenger asks what “embarque” means and whether any document explains it. Over the next minute the agent’s answers shift, and no document is named.',
+ pw:'He asks for something written. He gets the same word again.',
+ ul:['47.0 s · is boarding arriving here, or entering the plane? “de llegar acá”','81.4 s · “La hora de presentación”, then 98.8 s the same line again','85.5 s · “¿Hay alguna documentación explicándolo?” is never answered','104.7 s · the boarding time “we say here”, aloud, not shown'],
+ ob:'Compliance issue: a distinction between “presentation time” and “boarding time” that exists only in speech. The record calls this the documentation-refusal pattern (F-005). Note that she first defines boarding as “arriving here” (seg 8), which is what she later calls presentation.',
+ v:()=>[['seg 8 · 53.7 s','“de llegar acá”: boarding = arriving at the gate',WARN,'1'],['seg 18 · 75.0 s','“nosotros comenzamos el embarco 40 minutos antes de la salida”',GR,'2'],['seg 20 · 81.4 s','“La hora de apresentacion”: what the screen shows',CREW,'3'],['seg 23 · 85.5 s','Passenger asks for any document: no answer on the tape',PAX,'4'],['seg 26 · 101.3 s','“la hora del embarque es otra”',CREW,'5'],['seg 28 · 104.7 s','“La hora del embarque nosotros la decimos acá”: told aloud, not shown',RED,'6']].map((r,i)=>row(14+i*56,r[2],r[0],r[1],.2+i*.5)).join('')+Pill(400,360,640,'Two times, one screen, and no written source for the difference',WARN,3.6)},
+{k:'The late plane',h:'“Llegó atrasado”… “Estamos bien”',c:PAX,f:'obs',seg:'13 · 14 · 15 · 16–18',
+ p:'The passenger says the Brasília aircraft arrived late, so its boarding must be late too. The staff agree the plane was late, then say boarding is on time.',
+ pw:'The same speaker confirms the plane was late and says there is no delay.',
+ ul:['60.6 s · passenger: the plane arrived late','67.1 s · staff: “sí”','72.3 s · “No. Estamos bien en la hora del embarque”','75.0 s · boarding begins 40 minutes before departure'],
+ ob:'Contradiction to test: a late inbound aircraft is acknowledged, yet “we are fine” is asserted. Also compare the pilot’s “still on time” at 12:56 (story 01): the claim of no delay is made twice, by two different crew members.',
+ v:()=>QS([[20,560,'Passenger · seg 13 · 60.60 s',PAX,'Lo que veo es que este vuelo que llegó, que es el que va a Brasilia, llegó atrasado.','What I see is that this flight that arrived, the one going to Brasília, arrived late.'],[220,300,'Staff · seg 14 · 67.10 s',ST,'si','yes'],[20,560,'Passenger · seg 15 · 68.00 s',PAX,'Ya, entonces, lo embarque de ese va a atrasar un poco también.','Right, so its boarding will also be a little late.'],[220,560,'Staff · seg 16–18 · 72.32 s',CREW,'No. Estamos bien en la hora del embarque, nosotros comenzamos el embarco 40 minutos antes de la salida del avion','No. We’re fine on boarding time; we start boarding 40 minutes before the aircraft leaves.',1]],10,8,.2,.6)},
+{k:'The cost',h:'“Tuve que correr”',c:RED,f:'cav',seg:'30 · 31 · 32–33',
+ p:'He explains why it matters: he ran through the airport because the system showed boarding. He also says he understands why LATAM does not announce delays.',
+ pw:'He describes hurry and frustration, and gives the airline credit for having reasons.',
+ ul:['113.0 s · LATAM could warn of delays; he says he understands why it doesn’t','125.0 s · “tuve que correr y tener que pelear con PDI”','139.9 s · the “signal” is already on, so other parts of the system say boarding'],
+ ob:'Caution. “Pelear con PDI” is a figure of speech (to struggle with immigration), but the airline could quote it out of context as a sign of conflict. The hurry is his own account: PDI is not on this tape, so the claim needs another source.',
+ v:()=>QS([[20,760,'Passenger · seg 30 · 113.0 s',PAX,'la Latam podría, pero yo sé por qué no lo hace, que no está avisando los atrasos, porque esto todo tiene mucha cosa envolvida, yo entiendo eso','LATAM could, but I know why it doesn’t: it isn’t announcing delays because a lot is involved. I understand that.'],[20,760,'Passenger · seg 31 · 125.0 s',PAX,'entiende? pero lo que me carga es porque yo tuve que correr y tener que pelear con PDI, pelear con este, pelear con aquel','You understand? What bothers me is that I had to run and fight with PDI, with this one, with that one.',1],[20,760,'Passenger · seg 32–33 · 136.0 s',PAX,'porque llegué acá y todavía no está, pero el señal ya está. Eso da señal para otras partes del sistema. El sistema esta que ya está embarcando.','Because I got here and it isn’t yet, but the signal is. It signals other parts of the system. The system says it’s already boarding.']],10,8,.2,.7)},
+{k:'The clocks',h:'Where is it written?',c:WARN,f:'cmp',seg:'34–42',
+ p:'The agent says boarding starts now, at about 13:10. The passenger asks where that rule is written, and adds 40 minutes to the time on the screen.',
+ pw:'Boarding at 13:10 plus 40 minutes puts departure near 13:50, not on the original schedule.',
+ ul:['146.7 s · “en este minuto vamos a empezar el embarco”; 156.5 s · “exacto”','160.6 s · “sale cuando usted compra el pasaje… No en el pasaje”','167.99 s · passenger: 12:35 + 40 min gives the departure time','178.9 s · answer: “esa es la hora de presentación”'],
+ ob:'Compliance issue: a rule said to be disclosed at purchase, then said not to be on the ticket, with no source. Numbers to reconcile: the record gives a 13:15 departure; the pilot at 12:56 gave ~13:41; boarding at 13:10 plus 40 gives ~13:50. The tape does not state the scheduled time: check the boarding pass.',
+ v:()=>{const x=m=>40+(m-750)/85*720,P=[[755,'12:35','screen time',PAX,0],[790,'13:10','boarding starts (staff)',CREW,1],[795,'13:15','12:35 + 40 min (record)',GR,0],[821.6,'~13:41','pilot: 45 min (12:56)',OK,1],[830,'~13:50','13:10 + 40 min',RED,0]];return A(.1,Q(20,10,760,'LATAM staff · seg 38 · 160.6 s',CREW,'Eso sale cuando usted compra el pasaje, que el embarque comienza 40 minutos antes. No. No en el pasaje, sale cuando usted lo compra.','That comes up when you buy the ticket, that boarding starts 40 minutes before. No, not on the ticket, it comes up when you buy it.',0,1))+A(.8,`<line x1="40" y1="250" x2="760" y2="250" stroke="${GR}" stroke-width="3"/>`)+P.map((p,i)=>A(1+i*.4,`<line x1="${x(p[0])}" y1="250" x2="${x(p[0])}" y2="${p[4]?195:305}" stroke="${p[3]}" stroke-width="2"/><circle cx="${x(p[0])}" cy="250" r="6" fill="${p[3]}"/>`+T(x(p[0]),p[4]?186:322,p[1],'t','middle',`fill="${p[3]}"`)+T(x(p[0]),p[4]?172:338,esc(p[2]),'s'))).join('')+A(3.2,T(400,376,'Five clock times from three sources: none of them is the scheduled departure printed on the ticket.','t'))}},
+{k:'The laugh',h:'“Cuando se hacen estúpidos”',c:ST,f:'cav',seg:'47–52',
+ p:'The passenger says the schedules are not the problem, the problem is when they play dumb. The staff member laughs and says “Claro”.',
+ pw:'He speaks of the airline’s conduct, not of the staff member herself. She laughs, then says boarding is about to start.',
+ ul:['193.7 s · “el problema es cuando se hacen estúpidos”','199.8 s · laughter; 201.0 s · “Claro, Es el”','202.0 s · he finishes the sentence: “es el embarque”','205.0 s · “ya, ahora ya van a embarcar”; 207.0 s · “es un engaño”'],
+ ob:'Be careful here. The record says the staff “laughed and agreed” the system is stupid. But “Claro, es el…” runs straight into “es el embarque”: she may be answering about boarding, not about the system. A laugh can be nerves, surprise or courtesy.',
+ v:()=>QS([[14,382,'Passenger · seg 47 · 193.7 s',PAX,'Porque están manejando los horarios y no es un problema. Pero el problema es cuando se hacen estúpidos.','They’re handling the schedules and that’s not a problem. The problem is when they play dumb.'],[14,382,'Passenger · seg 50 · 202.0 s',PAX,'es el embarque','it’s the boarding'],[14,382,'Passenger · seg 52 · 205.0 s',PAX,'Mira, yo se. pero es como, es un engaño.','Look, I know. But it’s like, it’s a deception.',1]],10,8,.2,.8)+QS([[404,382,'Staff · seg 48–49 · 199.8 s',ST,'(laughs) Claro, Es el','(laughs) Of course, it’s the…',1],[404,382,'Staff · seg 51 · 203.5 s',ST,'ya, ahora ya van a embarcar.','OK, now they’re about to board.']],10,8,.6,.8)},
+{k:'“No está correcto”',h:'The sentence on the tape',c:CREW,f:'obs',seg:'53–59',
+ p:'A staff member says passengers’ phones show a different time from the one staff use. The passenger says that time should be shared. The last words are “ah no po, no está correcto”.',
+ pw:'An airline employee, in a casual moment, agrees the displayed information is not right.',
+ ul:['210.0 s · “tienen otro tiempo al que les sale acá en su teléfono”','214.2 s · “debería ser passado a los clientes”','219.8 s · crew and passengers have to clear before boarding','229.1 s · “Ah no po, no está correcto”'],
+ ob:'This is the strongest line on the tape, and still has limits. “Ellos” is unclear (crew? operations?), the speaker may be a gate agent with no authority over the system, and “ah no po” is colloquial Chilean Spanish. Listen to confirm what “no está correcto” refers to.',
+ v:()=>QS([[404,382,'Staff · seg 55 · 210.0 s',ST,'Ellos tienen otro tiempos al que les sale acá en su teléfono.','They have a different time from the one that shows on your phone.'],[404,382,'Staff · seg 57 · 219.8 s',ST,'Claro! A veces tienen que esperar a que llegue toda la tripulación y a que salgan todos los pasajeros','Of course! Sometimes they have to wait for the whole crew to arrive and all the passengers to get off.'],[404,382,'Staff · seg 59 · 229.1 s',CREW,'Ah no po, no esta correcto.','Ah, no [colloquial], it’s not correct.',1]],10,8,.2,.8)+QS([[14,382,'Passenger · seg 56 · 214.2 s',PAX,'Sí, pero entonces si ese tiempo es más correcto, debería ser passado a los clientes','Yes, but then if that time is more correct, it should be passed on to customers.'],[14,382,'Passenger · seg 58 · 224.6 s',PAX,'esta triste eso, pero tu entiendes que no esta correcto?','That’s sad, but do you understand it’s not correct?']],10,8,.6,.8)},
+{k:'The findings',h:'How firm are the seven?',c:RED,f:'wr',
+ p:'The record lists seven key findings, six rated “High”. Re-read against the words, some are heard directly, some are readings, and one is the passenger’s own opinion.',
+ pw:'Not every “High” finding is an admission by the airline.',
+ ul:['S2-1, S2-2 and S2-6 are solid on the tape','S2-3 and S2-7 are the passenger’s own account and word','S2-4 and S2-5 depend on tone and on who “ellos” is'],
+ ob:'Possible wrongdoing (theory): the record links the display to a wider pattern of passenger misinformation (F-003). This tape shows an inaccurate screen and no written explanation. It does not show intent.',
+ v:()=>[['S2-1','Display said “embarcando” before boarding began','HEARD',OK],['S2-2','No written proof of “presentation” vs “boarding”','HEARD',OK],['S2-3','“Run and fight with PDI” to reach the gate','OWN WORD',GR],['S2-4','Laugh and “Claro” = acknowledgement','WEAK',RED],['S2-5','“Otro tiempo” on the phone: system differs','READING',WARN],['S2-6','Staff: “no está correcto”','HEARD',OK],['S2-7','“Un engaño”: a deception','OPINION',GR]].map((r,i)=>A(.2+i*.3,R(30,14+i*49,740,42,r[3],.07,8)+T(46,40+i*49,r[0],'tg','start',`fill="${r[3]}"`)+T(100,40+i*49,esc(r[1]),'q','start')+`<rect x="${680-r[2].length*3.4}" y="${22+i*49}" width="${r[2].length*7+24}" height="22" rx="11" fill="${r[3]}"/>`+T(692,37+i*49,r[2],'w'))).join('').replace(/(<text[^>]*>)(HEARD|OWN WORD|WEAK|READING|OPINION)/g,'$1$2')+Pill(400,368,640,'My reading of the record’s ratings: three solid, one weak, the rest are words or context',GR,2.6)},
+{k:'Check before citing',h:'What still has to be verified',c:WARN,f:'cav',
+ p:'Four groups of checks before this tape is put in a complaint.',
+ pw:'The conversation is clear. The numbers and the record around it are not.',
+ ul:['Listen to the full 282.7 s, including the unwritten last 51.7 s','Match the finding and cluster segment numbers to the current indexes','Get the boarding pass and conditions of carriage for the real times','Explain the timestamp offsets and the later file edit'],
+ ob:'Data points: the file header time is 3 h later than the “verified” time (as in STG 1); the file was modified on 2025-07-06; the clock stamp 13:08:31 sits 31 s after the assumed start here, but after the end in STG 1; the top-level reviewed flag is false; clusters cite pilot lines at segments 29–30, which are passenger lines now.',
+ v:()=>[['Audio','Laugh, “claro”, “ellos”, the pilot PA',PAX],['Records','Stale segment numbers · no CL codes · NEW_SPEAKER',WARN],['Facts','Scheduled departure · boarding pass · terms of carriage',RED],['Data','+3 h header · 2025 edit · reviewed=false',GR]].map((c,i)=>{const x=22+(i%2)*388,y=26+Math.floor(i/2)*150;return card(x,y,370,130,c[2],String(i+1)+' · '+c[0].toUpperCase(),c[0],c[1],.2+i*.4)}).join('')+Pill(400,340,640,'The exchange is calm and the staff concessions are real. Their weight is the open question.',OK,2)}
+];
+M.forEach((m,i)=>{m.i=i});
+/* ===== Guide content: one spoken line per beat (n), his expression (e), suggested questions (ch), short rail label (r) ===== */
+const NARR=[
+{r:'Start',e:'happy',ch:['what','length','codes'],n:'Hi, I’m Beards. This is the second recording, from the boarding gate. The passenger stands at the LATAM counter at 13:08 and asks what “boarding” means when the screen already says it has started. The first real disagreement is about one word: embarque. Hold one question: is he confused, or is the information he was given actually inconsistent?'},
+{r:'How to read',e:'think',ch:['flags','tone','stale'],n:'Same method as the first story. Green is what you can hear. Amber is a reading of it. Red is a theory, or a finding that stretches the tape. The record rates its own findings High, so each one is re-checked against the exact words. And tone, laughter and who “ellos” are cannot be settled from text.'},
+{r:'Cast',e:'neutral',ch:['who','acuser','pilot'],n:'One passenger, several uniforms. He talks to one main gate agent, but the tape labels most of the other side simply airline staff. The record calls her “Acuser”, a label from the case file that looks ahead to later events. Nothing on this tape is an accusation, so do not read it back into the 13:08 conversation.'},
+{r:'Timeline',e:'think',ch:['coverage','gap'],n:'Here is the whole conversation in time. The text starts at 25.7 seconds and stops at 231, while the audio runs to 282.7. Staff answer in short bursts, the passenger carries the long turns, and the staff concessions cluster in the last stretch, ending in “no está correcto”. The final 51.7 seconds have no text.'},
+{r:'The screen',e:'angry',ch:['screen','display'],n:'The passenger says the board shows 12:35 and that it already says boarding. The agent first calls it his presentation time, then concedes boarding is only a few minutes away. The screen said one thing, and her own answer shows it was ahead of what was happening. The display itself is not on the tape, only his description of it.'},
+{r:'Two words',e:'think',ch:['presentation','docs'],n:'Presentation or boarding? He asks what “embarque” means and whether any document explains it. Over the next minute the answers shift, and no document is named. The difference between the two times is told aloud, never shown. He asks for something written, and he gets the same word again.'},
+{r:'Late plane',e:'surprised',ch:['late','nodelay'],n:'The passenger says the Brasília aircraft arrived late, so its boarding must be late too. The staff agree the plane was late, then say boarding is on time. The same speaker confirms the plane was late and says there is no delay. And the pilot said “still on time” at 12:56, so the claim is made twice, by two crew members.'},
+{r:'The cost',e:'sad',ch:['cost','pdi'],n:'He explains why it matters: he ran through the airport because the system showed boarding. He also says he understands why LATAM does not announce delays, so he gives the airline credit for having reasons. A caution: “pelear con PDI” is a figure of speech, but the airline could quote it out of context. PDI is not on this tape.'},
+{r:'Clocks',e:'think',ch:['rule40','times'],n:'Where is it written? The agent says boarding starts now, at about 13:10. The passenger asks where the rule is, and adds 40 minutes to the time on the screen. She says it comes up when you buy the ticket, then that it is not on the ticket. The tape never states the scheduled departure, so check the boarding pass.'},
+{r:'The laugh',e:'surprised',ch:['laugh','claro'],n:'He says schedules are not the problem, the problem is when they play dumb. The staff member laughs and says “Claro”. The record says she laughed and agreed the system is stupid. But her “Claro, es el” runs straight into “es el embarque”, so she may be answering about boarding. A laugh can be nerves, surprise or courtesy.'},
+{r:'Not correct',e:'surprised',ch:['correct','ellos'],n:'The last words on the tape. A staff member says passengers’ phones show a different time from the one staff use, and he says that time should be shared. Then: “ah no po, no está correcto”. It is the strongest line on the tape, with limits. Who “ellos” are is unclear, and the speaker may have no authority over the system.'},
+{r:'Findings',e:'think',ch:['findings','weak','patterns'],n:'The record lists seven key findings, six rated High. Re-read against the words: three are heard directly, one is a reading, one is weak, and two are the passenger’s own account and opinion. Not every High finding is an admission by the airline. The tape shows an inaccurate screen and no written explanation. It does not show intent.'},
+{r:'Verify',e:'neutral',ch:['verify','data'],n:'Four groups of checks before this tape goes into a complaint. Listen to the full 282.7 seconds, including the unwritten last 51.7. Match the segment numbers to the current indexes. Get the boarding pass and the conditions of carriage for the real times. And explain the timestamp offsets. The exchange is calm and the concessions are real. Their weight is the open question.'}
+];
+M.forEach((m,i)=>Object.assign(m,NARR[i]));
+
+/* ===== Prepared answers. k = keywords matched against typed questions. Every answer is drawn from this page’s own content. ===== */
+const QA=[
+{id:'what',q:'What is this tape?',k:['what is','this','tape','stg 2','stg2','boarding gate','about','recording','counter'],a:'It is STG 2, the second recording in case I-002. The passenger stands at the LATAM counter at 13:08 on Friday 5 July 2024 and asks what “boarding” means when the screen already says it has started. The file’s dispute is about one word: embarque.',e:'happy'},
+{id:'length',q:'How long is it?',k:['long','length','duration','seconds','segments','how long','minutes'],a:'The audio is 4 min 42 s (282.7 s) and has 60 segments, indexed 0 to 59. The text covers 25.7 s to 231.0 s, about 73% of the audio.',e:'neutral'},
+{id:'codes',q:'Are any violation codes assigned?',k:['code','codes','cl-','violation','violations','assigned','none','legal basis','rule'],a:'No. The file assigns no CL code to this recording. Where the page flags a possible violation, such as the screen, it cites no rule, so the legal basis still has to be identified.',e:'neutral'},
+{id:'flags',q:'What do the colours and flags mean?',k:['flag','flags','colour','color','green','amber','red','theory','legend','observe','compliance','caveat','mean'],a:'Green is what you can hear: words, speakers and times in the transcript. Amber is a reading of it, such as shifting definitions or a screen ahead of reality. Red is a theory or pattern the tape alone does not prove. Each beat also carries a flag: Observe, Compliance issue, Possible violation, Possible wrongdoing (theory) or Caveat.',e:'think'},
+{id:'tone',q:'Can the transcript show tone or laughter?',k:['tone','laughter','laugh','voice','audio','listen','sound','ellos','who is ellos'],a:'Not reliably. Tone, laughter and who “ellos” are cannot be settled from text, so anything that rests on them needs the audio.',e:'think'},
+{id:'stale',q:'Do the record’s segment numbers still match?',k:['stale','segment numbers','numbering','index','indexes','references','10','14','16','23','24','28','mismatch','match'],a:'Not all of them. Several finding references, to segments 10, 14, 16, 23, 24 and 28, no longer match the current numbering. The clusters also cite pilot lines at segments 29–30, which are passenger lines now. The page checks the findings against the exact words rather than the old numbers.',e:'think'},
+{id:'who',q:'Who speaks on this tape?',k:['who','speak','speaks','cast','voices','people','involved','speakers','staff'],a:'The passenger, Leandro Disconzi, and airline staff: a gate greeter, then the main disputant labelled “Acuser”. A second staff voice, “Staff 2”, is said to explain the security-crew wait but has no separate label in the segments. The file shows five speaker labels in all, including the pilot.',e:'neutral'},
+{id:'acuser',q:'Why is the agent called “Acuser”?',k:['acuser','accuser','label','labelled','new_speaker','agent','gate agent','named'],a:'“Acuser” (accuser) is a label from the case file, applied with later events in mind. Nothing on this tape is an accusation, so it should not be read back into the 13:08 conversation. The page version of the same tape also marks one line as “NEW_SPEAKER”.',e:'think'},
+{id:'pilot',q:'Does the pilot speak?',k:['pilot','ruiz','pa','announcement','announcements','captain'],a:'Pilot Ruiz is said to make PA announcements, welcoming passengers to the flight, but none appear in the 60 transcribed segments. The announcement is said to sit in the untranscribed last 51.7 s.',e:'neutral'},
+{id:'coverage',q:'How much of the audio has text?',k:['coverage','transcribed','span','text','73','25.7','231','covered','how much'],a:'The transcribed span runs from 25.7 s to 231.0 s, about 73% of the audio. The first 25.7 s and the last 51.7 s have no text. The staff’s “no está correcto” is at 229.1 s.',e:'think'},
+{id:'gap',q:'What is in the last 51.7 seconds?',k:['gap','last','end','51.7','untranscribed','two minutes','continues','missing','no text','silence'],a:'Nobody knows from the text, because it is not transcribed. The page says the recording “continues for another two minutes”, but by the metadata the gap is 51.7 seconds. The pilot’s announcement is said to sit in that gap. It has to be heard before anything is cited about it.',e:'think'},
+{id:'screen',q:'What did the screen say?',k:['screen','12:35','12.35','board','boarding','embarcando','display','shows','showing'],a:'The passenger says it shows 12:35 and that it is already “boarding”. At 30.03 s he asks what the 12:35 means. At 38.00 s the agent says “es su presentación”. At 41.54 s he says the screen says it is already boarding, and at 44.53 s she answers “en unos minutos sí”, conceding it is not yet.',e:'angry'},
+{id:'display',q:'Is the display itself on the tape?',k:['display itself','is the screen on','proof of the screen','photo','evidence','visible','see it','misleading'],a:'No. Only the passenger’s description of the display and the agent’s reply are on the tape. The page flags possible inaccurate or misleading passenger information, but the file cites no rule.',e:'think'},
+{id:'presentation',q:'Presentation time or boarding time?',k:['presentation','presentación','presentacion','embarque','difference','two times','definition','definitions','apresentacion'],a:'The agent’s definitions shift. At 53.7 s boarding is “de llegar acá”, arriving at the gate. At 75.0 s “nosotros comenzamos el embarco 40 minutos antes de la salida”. At 81.4 s the screen time is “La hora de apresentacion”, and at 101.3 s “la hora del embarque es otra”. The difference exists only in speech, with no written source.',e:'think'},
+{id:'docs',q:'Did he ask for any written document?',k:['document','documents','documentación','documentacion','written','paper','proof','f-005','refusal','answered'],a:'Yes. At 85.5 s he asks “¿Hay alguna documentación explicándolo?” and no answer to that is on the tape. At 104.7 s the agent says “La hora del embarque nosotros la decimos acá”: told aloud, not shown. The record calls this the documentation-refusal pattern (F-005).',e:'angry'},
+{id:'late',q:'Was the plane late?',k:['late','arrived late','atrasado','llegó atrasado','plane','aircraft','brasília','brasilia','delay'],a:'Both sides agree it was. At 60.60 s he says the Brasília flight arrived late, and at 67.10 s the staff member says “sí”. At 68.00 s he says its boarding will be late too.',e:'surprised'},
+{id:'nodelay',q:'Then why does she say there is no delay?',k:['no delay','estamos bien','on time','still on time','contradiction','contradict','twice','pilot said','horário'],a:'At 72.32 s she answers “No. Estamos bien en la hora del embarque”, and says boarding begins 40 minutes before departure. That is the contradiction to test: a late inbound aircraft is acknowledged, yet “we are fine” is asserted. The pilot said “still on time” at 12:56 in story 01, so the no-delay claim is made twice, by two different crew members.',e:'surprised'},
+{id:'cost',q:'Why does it matter to him?',k:['cost','matter','run','corrí','correr','hurry','rush','frustration','understand','announce'],a:'At 125.0 s he says “tuve que correr”: he ran through the airport because the system showed boarding. At 113.0 s he says LATAM could warn of delays but he understands why it doesn’t. At 139.9 s he says the “signal” is already on, which tells other parts of the system that boarding has begun. The hurry is his own account.',e:'sad'},
+{id:'pdi',q:'What does “pelear con PDI” mean?',k:['pdi','pelear','fight','immigration','figure of speech','struggle','quote'],a:'It is a figure of speech: to struggle with immigration. The airline could quote it out of context as a sign of conflict. PDI is not on this tape, so the claim that he had to deal with PDI needs another source.',e:'think'},
+{id:'rule40',q:'Where is the 40-minute rule written?',k:['40','40-minute','forty','rule','written','ticket','pasaje','purchase','conditions','boarding pass'],a:'The tape does not say. At 160.6 s the agent says it comes up when you buy the ticket, “No en el pasaje”: not on the ticket. At 167.99 s he adds 40 minutes to 12:35, and at 178.9 s the answer is “esa es la hora de presentación”. The rule is a compliance issue because it is said to be disclosed at purchase, then not on the ticket, with no source.',e:'think'},
+{id:'times',q:'Which times need reconciling?',k:['times','clocks','13:10','13:15','13:41','13:50','departure','scheduled','reconcile','numbers'],a:'Several. The screen says 12:35. The agent says boarding starts at about 13:10, and 13:10 plus 40 minutes is about 13:50. The record gives a 13:15 departure, which is 12:35 plus 40. The pilot at 12:56 gave about 13:41. The tape does not state the scheduled time, so check the boarding pass.',e:'think'},
+{id:'laugh',q:'What does the laugh mean?',k:['laugh','laughed','laughter','agreed','stupid','estúpidos','estupidos','play dumb','199.8','201'],a:'At 193.7 s he says the problem is when they “se hacen estúpidos”. The staff member laughs at 199.8 s and says “Claro, Es el” at 201.0 s. The record says she laughed and agreed the system is stupid. But the line runs straight into his “es el embarque” at 202.0 s, so she may be answering about boarding. A laugh can be nerves, surprise or courtesy.',e:'surprised'},
+{id:'claro',q:'And “es un engaño”?',k:['engaño','engano','deception','deceive','un engaño','opinion','207','207.0'],a:'At 205.0 s she says “ya, ahora ya van a embarcar”, and at 207.0 s he says “es un engaño”, a deception. That is his opinion of the situation, not a finding. The record’s finding S2-7 on it is rated an opinion.',e:'neutral'},
+{id:'correct',q:'What exactly is “no está correcto”?',k:['correcto','no está correcto','no esta correcto','ah no po','229','strongest','admission','last words','correct'],a:'At 229.1 s a staff member says “Ah no po, no esta correcto”. It follows her saying passengers’ phones show a different time from the staff’s (210.0 s) and his reply that it should be passed on to customers (214.2 s). It is the strongest line on the tape, and still has limits.',e:'surprised'},
+{id:'ellos',q:'Who are “ellos”?',k:['ellos','they','who are they','crew','operations','authority','agent','colloquial','limits'],a:'The tape does not say. “Ellos” could be the crew or operations. The speaker may be a gate agent with no authority over the system, and “ah no po” is colloquial Chilean Spanish. Listen to the audio to confirm what “no está correcto” refers to.',e:'think'},
+{id:'findings',q:'How firm are the seven findings?',k:['finding','findings','seven','six','high','rated','firm','s2','ratings','solid'],a:'Six of the seven are rated High. Re-read against the words: S2-1, S2-2 and S2-6 are heard directly; S2-5 is a reading; S2-4 is weak; S2-3 is his own account (“own word”) and S2-7 his opinion. Not every High finding is an admission by the airline.',e:'think'},
+{id:'weak',q:'Which finding is the weakest?',k:['weak','weakest','s2-4','s2-5','s2-3','own word','laugh and claro','phone','otro tiempo'],a:'S2-4, the laugh and “Claro” as an acknowledgement, is rated weak because it depends on tone and on how the line is read. S2-5, the “otro tiempo” on the phones, depends on who “ellos” is. S2-3, “run and fight with PDI”, is the passenger’s own word.',e:'think'},
+{id:'patterns',q:'What are F-003 and F-005?',k:['f-003','f-005','pattern','patterns','overreach','misinformation','wider','intent','misleading system'],a:'They are the record’s patterns. F-003 links the display to a wider pattern of passenger misinformation, and F-005 is the documentation-refusal pattern. This tape shows an inaccurate screen and no written explanation. It does not show intent, so they remain theories.',e:'think'},
+{id:'verify',q:'What must be checked before citing it?',k:['verify','check','before citing','cite','citing','to do','todo','missing','still'],a:'Four groups of checks. Audio: the laugh, “claro”, “ellos” and the pilot PA. Records: stale segment numbers, no CL codes and NEW_SPEAKER. Facts: the scheduled departure, the boarding pass and the terms of carriage. Data: the +3 h header, the 2025 edit and the reviewed flag.',e:'neutral'},
+{id:'data',q:'What is wrong with the data?',k:['data','timestamp','timestamps','header','13:08:31','modified','2025','reviewed','offset','clock stamp','3 h'],a:'The file header time is 3 h later than the “verified” time, as in STG 1. The file was modified on 2025-07-06. The clock stamp 13:08:31 sits 31 s after the assumed start here, but after the end in STG 1. And the top-level reviewed flag is false.',e:'think'}
+];
+
+
+const SYS={ask:'Do you have a question? Pick one below, or type your own.',nf:'I don’t have that on this page. Try one of these.'};
+const BEAT_SLUGS=['start','how-to-read','cast','timeline','the-screen','two-words','the-late-plane','the-cost','the-clocks','the-laugh','no-esta-correcto','the-findings','verify'];
+function beatKey(i){return'beats/'+String(i+1).padStart(2,'0')+'-'+BEAT_SLUGS[i]}
+
+const rail=$('#rail');M.forEach((m,i)=>{const b=document.createElement('button');b.textContent=(i+1)+' · '+m.k;b.onclick=()=>show(i);rail.appendChild(b)});
+let cur=0,play=0,paused=0,tm,tmStart,tmLeft;
+function dur(m){return Math.max(11000,(m.p.length+m.ob.length+m.pw.length)*52)}
+function show(i){cur=(i+M.length)%M.length;const m=M[cur],[fl,fc]=FL[m.f];document.documentElement.style.setProperty('--c',m.c);
+$('#st').innerHTML=m.v();
+$('#tx').innerHTML=`<div><span class="k">${m.k}${m.seg?' · seg '+m.seg:''}</span><h2>${m.h}</h2></div><div><p>${m.p}</p><div class="pw"><b>In plain words</b>${m.pw}</div><div class="ob" style="--f:${fc}"><b>${fl}</b>${m.ob}</div></div><ul>${m.ul.map(f=>`<li>${f}</li>`).join('')}</ul>`;
+[...rail.children].forEach((b,j)=>{b.className=j==cur?'on':j<cur?'done':''});rail.children[cur].scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});
+$('#ct').textContent=(cur+1)+' / '+M.length;try{history.replaceState(null,'','#b'+(cur+1))}catch(e){}
+document.querySelectorAll('[data-n]').forEach(e=>{const n=+e.dataset.n,t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1500);e.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)});
+$('#cap').scrollTop=0;schedule(dur(m));if(window.STG_RUNTIME){STG_RUNTIME.roam(cur);STG_RUNTIME.say(m.n,beatKey(cur),BASE)}}
+function schedule(D){const b=$('#bar i');b.className='';void b.offsetWidth;clearTimeout(tm);tmLeft=D;if(play){b.style.setProperty('--dur',D+'ms');b.className='go'+(paused?' pz':'');if(!paused){tmStart=performance.now();tm=setTimeout(()=>show(cur+1<M.length?cur+1:(stop(),cur)),D)}}}
+function paint(){$('#pl').textContent=!play?'▶ Play story':paused?'▶ Resume':'❚❚ Pause'}
+function stop(){play=0;paused=0;clearTimeout(tm);$('#bar i').className='';if(window.STG_RUNTIME)STG_RUNTIME.stop();paint()}
+$('#pl').onclick=()=>{if(!play){play=1;paused=0;schedule(dur(M[cur]))}else if(!paused){paused=1;clearTimeout(tm);tmLeft-=performance.now()-tmStart;$('#bar i').classList.add('pz');if(window.STG_RUNTIME)STG_RUNTIME.pause()}else{paused=0;$('#bar i').classList.remove('pz');tmStart=performance.now();tm=setTimeout(()=>show(cur+1),tmLeft);if(window.STG_RUNTIME)STG_RUNTIME.resume()}paint()};
+$('#pv').onclick=()=>show(cur-1);$('#nx').onclick=()=>show(cur+1);
+addEventListener('keydown',e=>{if(e.key=='ArrowRight')show(cur+1);else if(e.key=='ArrowLeft')show(cur-1);else if(e.key==' '){e.preventDefault();$('#pl').click()}});
+if(window.STG_RUNTIME)STG_RUNTIME.init();show(Math.max(0,Math.min(M.length-1,(parseInt(location.hash.slice(2))||1)-1)));paint();
+  </script>
+  <script>window.M = M.map(o => { const a = [o.r, o.k, o.h, o.p, o.ul, o.c, o.pw, o.n, o.e, o.ch]; Object.defineProperty(a, 7, { get: () => o.n, set: v => { o.n = v }, enumerable: true }); return a }); window.QA = QA;</script>
+  <script src="../narration-editor.js"></script>
+</body>
+
+</html>

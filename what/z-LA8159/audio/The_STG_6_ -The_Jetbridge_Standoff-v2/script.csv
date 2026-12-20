@@ -1,0 +1,114 @@
+file,text,characters
+beats/01-start.mp3,"The fourth recording in the chain (STG 6) and by far the longest. On the author’s corrected clock it starts at 13:48, about 13 minutes after the cabin recording of STG 5, and the passenger is still in his own seat. Over 40 minutes he faces the stewardess, LATAM security, the captain’s announcement, DGAC, fellow passengers and PDI.",332
+beats/02-how-to-read.mp3,"Same method as stories 01 to 03. This tape is long and carries nine findings and seventeen codes, so the check is stricter: every quote below is taken from the transcript segment itself, not from the narrative pages.",216
+beats/03-cast.mp3,"More people speak here than on all earlier tapes together. They fall into three camps: LATAM, the state officers, and fellow passengers.",136
+beats/04-timeline.mp3,"The whole 40 minutes by speaker group. The stewardess comes first, security next, the authorities take the middle and the end, and the witnesses cluster around minute 22.",170
+beats/05-clocks.mp3,"The stamps on the tape put the start at 14:47 to 14:48. The author says the true clock is one hour earlier: 13:48. That puts this recording 13 minutes after the cabin recording of STG 5 (13:33, 1 min 45 s), not 75.",214
+beats/06-the-stewardess.mp3,"He is in his own seat. The stewardess comes and asks him to come with her. This time the ground is that he hit her colleague. When he asks if she saw it, she says it is what she has been told.",192
+beats/07-the-captain.mp3,"Barraza, LATAM security, says the captain decided not to let him fly. Later the DGAC officers say the same: the captain has requested his removal, and when there is a request they must carry it out.",198
+beats/08-joaquin.mp3,"Joaquín, from LATAM security, arrives at 395 s and gives his first name. Asked for the proof, he says it is on the camera but cannot be brought. Asked for a witness who saw a hit, he says there is nothing about hitting anyone. Then the captain speaks on the PA.",261
+beats/09-five-grounds.mp3,"Each time he asks why, he is given a different answer, by a different person. Taken together they run from hitting a colleague to scanning his own boarding pass.",161
+beats/10-the-ladder.mp3,"Every statement on the tape that answers “why is he being removed?”, in order: eighteen rungs, from the stewardess at 18.9 s to the DGAC officer at 2068 s.",155
+beats/11-numbers.mp3,Some numbers in the written record do not match the tape. Four of them matter.,78
+beats/12-the-witnesses.mp3,Fellow passengers join in. Some say the story keeps changing and they will record any removal. Others are visibly tired of the delay.,133
+beats/13-not-on-the-tape.mp3,Six people or things are named on this tape and never appear on it.,67
+beats/14-the-removal.mp3,"The tape: he asks for the first reason, says “let me go”, tells an officer “don’t touch me”, and a PDI voice says that if he stops he will be pushed. The author’s account adds what the tape does not carry: six PDI officers came to remove him from the plane, he said he would not resist but would not help, and he was dragged through the corridor, calm, without insulting anyone.",378
+beats/15-the-video.mp3,"A passenger sent the author a video of the removal. It shows it in the cabin aisle: 35.6 seconds, filmed in portrait. Its sound matches the side recording IMG_2561 at 6:42 to 7:17, and nothing in this tape.",206
+beats/16-img-2561.mp3,"IMG_2561 is an 8 min 19 s audio file the author says starts at 14:24. It is a separate capture: its sound matches nothing in this tape. A machine transcript (unreviewed, speaker labels unreliable) has an official explaining the boarding-card claim, his refusal, “¿Bastón?”, the passenger saying he is seated and will not use force but they will have to take him out of his seat, and then the lift.",397
+beats/17-no-hiciste-nada.mp3,"On the way down, a DGAC officer tells him he did nothing. Minutes later PDI calls the situation not normal and says it will review the cameras itself.",150
+beats/18-pdi-and-the-camera.mp3,"At 2126 s a PDI officer introduces himself and asks his name. He wants both sides, to be “totalmente objetivos”. The passenger tells it again, from the first accusation to the boarding times. The officer says PDI will review the cameras itself, and that he must wait while they decide.",285
+beats/19-the-register.mp3,"The record cites seventeen codes for this tape, the most of any recording so far. The files give no titles, legal bases or segment anchors for any of them.",155
+beats/20-the-findings.mp3,"The record lists nine key findings, eight rated “High”. Re-read against the transcript, three are on the tape as stated, two are readings of it, two have the wrong speaker, one is overstated and one is the passenger’s own word, which the author confirms.",254
+beats/21-corrections.mp3,"The author reviewed the first version of this story and corrected it. These are the changes, so that no earlier reading is quoted by mistake.",141
+beats/22-check-before-citing.mp3,Four groups of checks before this tape is put in a complaint.,61
+beats/23-next.mp3,"Open items, roughly in the order they block the scene.",54
+qa/01-start-q01.mp3,"The fourth recording in the chain, STG 6, and the longest: about 40 minutes. The passenger is in his own seat the whole time.",125
+qa/01-start-q02.mp3,"On the author’s corrected clock, 13:48, about 13 minutes after the cabin recording of STG 5. The file stamps say 14:47 to 14:48.",128
+qa/01-start-q03.mp3,"The stewardess, LATAM security, DGAC officers, fellow passengers and PDI. The captain is heard only on the public address.",122
+qa/01-start-q04.mp3,"No. It is the transcript of the tape, plus clearly labelled notes from the author and from the video. Anything not on the tape is tagged as such.",145
+qa/02-how-to-read-q01.mp3,"From the transcript segments themselves, not from the earlier narrative pages. Each beat shows the segment numbers.",115
+qa/02-how-to-read-q02.mp3,"They say what kind of statement you are reading: heard on the tape, a reading of it, a violation cited, a caveat, the author’s account, or the video.",149
+qa/02-how-to-read-q03.mp3,One sentence that says what the beat does and does not claim.,61
+qa/02-how-to-read-q04.mp3,They are translations of the Spanish or Portuguese lines. The original wording is kept beside them where it matters.,116
+qa/03-cast-q01.mp3,"The passenger, with 206 segments. Then DGAC with 104, PDI 45, other passengers 23, LATAM security 19, the stewardess 13, the pilot 4 and background audio 4.",156
+qa/03-cast-q02.mp3,Segments 283 to 348 were assigned by the author’s review: PDI for 283 to 289 and DGAC for 290 to 348. The speaker labels come from the supplied transcript data.,160
+qa/03-cast-q03.mp3,"The author says six came to remove him. The tape does not count them, and the speaker data labels them as one PDI voice.",120
+qa/03-cast-q04.mp3,Only in the speaker identifiers. The story uses his first name.,63
+qa/04-timeline-q01.mp3,"The 40 minutes by speaker group. The stewardess is first, security next, the authorities take the middle and the end, and the witnesses cluster around minute 22.",161
+qa/04-timeline-q02.mp3,"Stretches of silence or background audio. For example, the first 11 seconds have no speech.",91
+qa/04-timeline-q03.mp3,Recording time on the bar. Add 13:48:00 for the corrected clock time.,69
+qa/05-clocks-q01.mp3,The author says the true clock is one hour earlier than the stamps. Every clock time in the story is 13:48:00 plus the recording time.,134
+qa/05-clocks-q02.mp3,"A possible cause, which is an inference and is not stated in any file: the phone clock was on Brazil time but stamped with the Chile offset.",140
+qa/05-clocks-q03.mp3,"At 39:54, which is 14:27:54 on the corrected clock. Speech ends at 39:23.",73
+qa/05-clocks-q04.mp3,"Not yet. The author says it starts at 14:24, which puts its seat lift near 14:30:40, but the tape already has him with PDI from 14:23. The conflict is left open.",161
+qa/05-clocks-q05.mp3,The file stamp is 14:47:13 and the segment times start at 14:48:00. Nothing in the files explains it.,101
+qa/06-the-stewardess-q01.mp3,"That he hit her colleague. When he asks whether she saw it, she says it is what she has been told.",98
+qa/06-the-stewardess-q02.mp3,No. The colleague never speaks on this tape. The author says he is heard on NAR-07.,83
+qa/06-the-stewardess-q03.mp3,In his own seat. The seat number is never shown on screen.,58
+qa/06-the-stewardess-q04.mp3,Nothing is said for the first 11 seconds. The first words come after that.,74
+qa/07-the-captain-q01.mp3,"No. The captain is heard only on the public address, about the delay.",69
+qa/07-the-captain-q02.mp3,LATAM security. Later the DGAC officers say the captain requested his removal and that when there is a request they must carry it out.,134
+qa/07-the-captain-q03.mp3,Not on this tape. Only what others say the captain decided.,59
+qa/08-joaquin-q01.mp3,A LATAM security man who arrives at 395 seconds and gives his first name.,73
+qa/08-joaquin-q02.mp3,That it is on the camera but cannot be brought.,47
+qa/08-joaquin-q03.mp3,That there is nothing about hitting anyone.,43
+qa/08-joaquin-q04.mp3,Not on this tape.,17
+qa/09-five-grounds-q01.mp3,"Hit a colleague, the captain decided, denied boarding, scanned his own boarding pass, and entered through the boarding door.",124
+qa/09-five-grounds-q02.mp3,Earlier pages counted four. Counting from the segments gives five.,66
+qa/09-five-grounds-q03.mp3,"No. It lists what was said, by whom and when. It gives no verdict.",66
+qa/10-the-ladder-q01.mp3,"Every statement that answers ‘why is he being removed?’, in order. There are eighteen rungs, from the stewardess at 18.9 seconds to the DGAC officer at 2068 seconds.",165
+qa/10-the-ladder-q02.mp3,"Conduct: 1, 2, 3, 6, 7, 8. The captain or the company as source: 4, 11, 17, 18. Boarding: 5, 9, 10, 12, 13, 16. Other: 14 and 15.",129
+qa/10-the-ladder-q03.mp3,"It is about the delay, not about why he is removed.",51
+qa/10-the-ladder-q04.mp3,No. ‘There is a complaint’ names no one.,40
+qa/10-the-ladder-q05.mp3,"The DGAC official saying that the only thing they have mentioned is nothing. It says nothing was told to him, so it is a different kind of rung.",144
+qa/11-numbers-q01.mp3,"Four: fifteen seconds, not three, between two DGAC lines; ten seconds, not eleven; eighteen rungs, not 17; and five grounds, not four.",134
+qa/11-numbers-q02.mp3,"From earlier responses and the article. The page recomputes every counter from the transcript, so use its numbers, not the narrative’s.",135
+qa/11-numbers-q03.mp3,"Yes: DGAC says the flight is delayed 20 minutes at 12:49 into the tape, and the tape does not say against what.",111
+qa/11-numbers-q04.mp3,"Segments 80 to 83, 14.8 seconds.",32
+qa/12-the-witnesses-q01.mp3,Fellow passengers on the flight. There are 23 of their segments.,64
+qa/12-the-witnesses-q02.mp3,Some say the story keeps changing and that they will record any removal. Others are visibly tired of the delay.,111
+qa/12-the-witnesses-q03.mp3,No.,3
+qa/13-not-on-the-tape-q01.mp3,"The colleague, the captain except on the public address, José, gate staff, the complainant and the camera.",106
+qa/13-not-on-the-tape-q02.mp3,Dashed means named on the tape and never heard or shown on it. The scene never draws a face for them.,101
+qa/13-not-on-the-tape-q03.mp3,Named on the tape at about 1370 seconds and never heard. The page gives no more than that.,90
+qa/13-not-on-the-tape-q04.mp3,No. They stay open.,19
+qa/14-the-removal-q01.mp3,"He asks for the first reason, says ‘let me go’, tells an officer ‘don’t touch me’, and a PDI voice says that if he stops he will be pushed.",139
+qa/14-the-removal-q02.mp3,"Six PDI officers came to remove him. He said he would not resist but would not help. He was dragged through the corridor, calm, without insulting anyone.",153
+qa/14-the-removal-q03.mp3,The author says yes and mentioned it in his reports. The video is the place where contact can be seen. The transcript alone does not prove it.,142
+qa/14-the-removal-q04.mp3,"After he was taken off the plane, during the dragging.",54
+qa/15-the-video-q01.mp3,"Another passenger, who sent it to the author.",45
+qa/15-the-video-q02.mp3,"35.6 seconds, in portrait, with no cuts.",40
+qa/15-the-video-q03.mp3,IMG_2561 at 6:42 to 7:17. It matches nothing in this tape.,58
+qa/15-the-video-q04.mp3,"No. The author decided it can be shown in full, unblurred.",58
+qa/15-the-video-q05.mp3,No. They come from a machine transcript and are a guide of about half a second. Confirm the words before citing.,112
+qa/15-the-video-q06.mp3,The spoken name and spelling are replaced with a short note.,60
+qa/16-img-2561-q01.mp3,An audio file of 8 minutes 19 seconds. The author says it starts at 14:24.,74
+qa/16-img-2561-q02.mp3,No. Its sound matches nothing in it.,36
+qa/16-img-2561-q03.mp3,No. It is a machine draft and its speaker labels are unreliable.,64
+qa/16-img-2561-q04.mp3,"Yes, once the proper transcription is finished.",47
+qa/17-no-hiciste-nada-q01.mp3,"A DGAC officer, on the way down.",32
+qa/17-no-hiciste-nada-q02.mp3,That the situation is not normal and that it will review the cameras itself.,76
+qa/18-pdi-and-the-camera-q01.mp3,At 2126 seconds. He asks the passenger’s name.,46
+qa/18-pdi-and-the-camera-q02.mp3,"To hear both sides and be ‘totalmente objetivos’, and to review the cameras himself.",84
+qa/18-pdi-and-the-camera-q03.mp3,"Yes, from the first accusation to the boarding times.",53
+qa/18-pdi-and-the-camera-q04.mp3,No. Only the promise.,21
+qa/19-the-register-q01.mp3,"Seventeen for this tape, the most of any recording so far.",58
+qa/19-the-register-q02.mp3,"No titles, legal bases or segment anchors.",42
+qa/19-the-register-q03.mp3,The page does not rule on them. They are what the record cites.,63
+qa/20-the-findings-q01.mp3,"Nine, eight of them rated High.",31
+qa/20-the-findings-q02.mp3,"Three are on the tape as stated. Two are readings. Two have the wrong speaker. One is overstated. One is the passenger’s own word, which the author confirms.",157
+qa/20-the-findings-q03.mp3,S6-9.,5
+qa/20-the-findings-q04.mp3,"It was a counting error in the original page, now corrected.",60
+qa/21-corrections-q01.mp3,"The clock moved to 13:48, he is seated, six officers instead of one, contact is acknowledged, and the push line is placed after he left the plane.",146
+qa/21-corrections-q02.mp3,So no earlier reading is quoted by mistake.,43
+qa/22-check-before-citing-q01.mp3,"Four: listen to the full 39 min 54 s including the four text holes; the speaker labels, now confirmed by the author for the push line and ‘you did nothing’; the 17 register entries, each anchored to segments; and the officers’ names, the passengers and the camera review.",271
+qa/22-check-before-citing-q02.mp3,"Segments 256 and 283, to be checked against the video. Segment 283, ‘¿Quiere un tiquete?’, was said while he was dragged.",121
+qa/22-check-before-citing-q03.mp3,"No. At about 14:01 on the corrected clock DGAC says the flight is 20 minutes late, which fits none of the earlier scheduled times. The real departure time is still needed.",171
+qa/22-check-before-citing-q04.mp3,The passenger himself.,22
+qa/23-next-q01.mp3,"Which clock is right (IMG_2561 at 14:24 or the corrected tape), the boarding pass with the seat number, photos and videos of the cabin, the finished IMG_2561 transcript and its own story, and NAR-07.",199
+qa/23-next-q02.mp3,No. Family details are accurate but left out by default.,56
+qa/23-next-q03.mp3,"The author says it is on NAR-07, where the PDI officer coaches the LATAM manager and the accuser at the same time.",114
+qa/23-next-q04.mp3,"No. Six officers or one, and whether a second officer introduces himself at 35:26, are still open.",98
+system/ask-prompt.mp3,"Do you have a question? Pick one below, or type your own.",57
+system/not-found.mp3,I don’t have that in the file. Try one of these.,48
+system/thinking.mp3,Let me think…,13

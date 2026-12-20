@@ -1,0 +1,15 @@
+﻿original_rows,new_files,status,note
+1-6,beats/01-06,OK,"Timestamps all match segment starts (1:34, 2:40, 3:13, 4:07). Fixed: DGAC also says security is asked to check (seg 16), not only the captain and police."
+2,beats/02-sources,FIX,Says “segment numbers don’t agree with each other”. Verified fact: the findings’ anchors are 4 to 5 off in 7 of 8 cases. Source list now names the three files I actually have.
+"3,24","beats/03, qa/setting",UNVERIFIED,13:30 removal and “29 minutes” come from other files. Overlap is confirmed: the standoff tape runs to about 15:28 on its own clock. 12:40 is the passenger’s own correction (seg 106).
+"4,25","beats/04, qa/who",FIX,"Names (Felipe, Edgardo) are not in the transcript; kept as “narrative page names”. Added: two LATAM voices exist (8 lines)."
+"7-8,28-29","beats/07-08, qa/coaching, qa/other",FIX,"6:46 and 7:09 are labelled PDI in the transcript (original said “a voice”). “El Capitán” lines DO exist: 8:22 and 8:29 (segs 64, 67). 8:27 “obviamente lo hiciste mal” added. Original “fabrication” wording dropped: its source is not in my files. A second reading of “as yourself” added."
+"9,30","beats/09, qa/cameras",FIX,Original lists five camera lines and says none says the footage was watched. A sixth exists at 6:43: “como hai visto en la camara”. Now listed; wording softened to “none clearly says PDI watched it”.
+"10,31","beats/10, qa/notours",OK / UNVERIFIED,Times and quotes verified. The “contradiction with force on another tape” rests on a file I do not have.
+"11,32","beats/11, qa/charge",OK,Times and quotes verified. Added that PDI’s “we decide” is about a different decision from DGAC’s.
+"12,33","beats/12, qa/nothing",FIX,“Spoliation risk” is not in my files; removed. “No” ambiguity and 15:46 verified.
+"13,34","beats/13, qa/private",FIX,"Added the identity check time (16:58, not 16:45) and the answer “El baño”. 18:04 line is future tense about the system, as the original says."
+"14,35","beats/14, qa/check",FIX,"Original scores nine claims from files I do not have. Rewritten to the 8 findings in the JSON: 3 heard, 3 readings, 1 overstated, 1 part heard."
+"15,36","beats/15, qa/differ",FIX,"Counts: the JSON has 183 segments, not 187 or 177. “Everything under your responsibility” is PDI in the transcript (seg 61), not LATAM."
+"2,22,23",characters column,FIX,"Original counts were wrong in 4 rows (10, 16, 31, 32). New file computes them from the text."
+new,"beats/07, 12, 14, 18, 20; qa/sources, boarding, mentira, findings, holes, captain",ADDED,"Covers material the original skipped: São Paulo story, the boarding questions, the “mentira” grammar, the eight findings, transcript holes, the El Capitán line."

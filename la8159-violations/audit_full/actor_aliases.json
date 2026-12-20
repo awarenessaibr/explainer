@@ -1,0 +1,16 @@
+{
+ "SPK-latam-gate-staff-acuser": {
+  "canonical": "SPK-latam-gate-staff-acuser",
+  "aliases": [
+   "SPK-latam-staff-acuser"
+  ],
+  "status": "confirmed-by-user",
+  "reason": "Same LATAM gate staff accuser appears in STG-2 and STG-7"
+ },
+ "SPK-stewardess-accuser": {
+  "canonical": "SPK-stewardess-accuser",
+  "aliases": [],
+  "status": "confirmed-by-user",
+  "reason": "Separate LATAM cabin-crew/stewardess speaker; reports hearsay"
+ }
+}

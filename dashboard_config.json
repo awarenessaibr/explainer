@@ -6,7 +6,7 @@
   "pages": {
     "what/atlas/atlas-explainer-start-to-finish.html": {
       "character": "leandro",
-      "updated": "2026-12-19T10:53:18+00:00"
+      "updated": "2026-12-20T06:27:07+00:00"
     },
     "what/fife/FIFE_Tay_Cities_Olivia-start-to-finish.html": {
       "character": "beards",
@@ -57,8 +57,8 @@
       "updated": "2026-12-19T04:49:42+00:00"
     },
     "what/z-LA8159-explainer-narratives/CL-001_ Forced disembarkation and false accusation, explained.html": {
-      "character": "beards",
-      "updated": "2026-12-19T03:52:37+00:00"
+      "character": "leandro",
+      "updated": "2026-12-20T03:43:44+00:00"
     },
     "what/z-LA8159-explainer/The_LA8159_Incident_Explainer-es.html": {
       "character": "beards",
@@ -74,7 +74,67 @@
     },
     "what/z-LA8159-explainer/The_Latam_4_Explainer.html": {
       "character": "leandro",
-      "updated": "2026-12-19T11:17:58+00:00"
+      "updated": "2026-12-20T02:43:51+00:00"
+    },
+    "what/z-LA8159-explainer/The_STG_7_Explainer.html": {
+      "character": "leandro",
+      "updated": "2026-12-19T18:46:52+00:00"
+    },
+    "what/olivia/Docs explainer, start to finish.html": {
+      "character": "leandro",
+      "updated": "2026-12-20T08:02:35+00:00"
+    },
+    "what/z-LA8159/The_STG_1_ -A_Story_Told_in_Fifty-Nine_Seconds.html": {
+      "character": "leandro",
+      "updated": "2026-12-20T13:58:54+00:00"
+    },
+    "what/z-LA8159/The_STG_2_ -The_Boarding_Gate.html": {
+      "character": "leandro",
+      "updated": "2026-12-20T18:03:14+00:00"
+    },
+    "what/z-LA8159/The_STG_5_ -The_Removal_Order.html": {
+      "character": "leandro",
+      "updated": "2026-12-20T14:51:13+00:00"
+    },
+    "what/z-LA8159/The_STG_6_ -The_Jetbridge_Standoff.html": {
+      "character": "boric",
+      "updated": "2026-12-20T14:29:38+00:00"
+    },
+    "what/z-LA8159/The_STG_7_ -The Post-Removal Investigation.html": {
+      "character": "leandro",
+      "updated": "2026-12-20T16:58:02+00:00"
+    },
+    "what/z-LA8159/The_STG_23_ -DGAC Don Nicolas.html": {
+      "character": "accuser",
+      "updated": "2026-12-20T14:28:27+00:00"
+    },
+    "what/z-LA8159/The_STG_6_ -The_Jetbridge_Standoff-v2.html": {
+      "character": "leandro",
+      "updated": "2026-12-20T12:08:37+00:00"
+    },
+    "what/z-LA8159/The_STG_8_ -The Identity Control.html": {
+      "character": "leandro",
+      "updated": "2026-12-20T16:19:05+00:00"
+    },
+    "what/z-LA8159/The_STG_T2_ – Labelled Disruptive at the Counter.html": {
+      "character": "leandro",
+      "updated": "2026-12-20T16:39:50+00:00"
+    },
+    "what/z-LA8159/The_STG_13_ -The_Post-PDI_Corridor.html": {
+      "character": "beards",
+      "updated": "2026-12-20T17:09:10+00:00"
+    },
+    "what/z-LA8159/The_STG_20_ -Barraza_Counter.html": {
+      "character": "accuser",
+      "updated": "2026-12-20T16:20:18+00:00"
+    },
+    "what/z-LA8159/The_STG_16_ -The_Counter_Confrontation.html": {
+      "character": "beards",
+      "updated": "2026-12-20T17:11:36+00:00"
+    },
+    "what/z-LA8159-events-scene-segments/The_STG_T2_ The_Terminal_Confrontation_article_local.html": {
+      "character": "leandro",
+      "updated": "2026-12-20T19:55:49+00:00"
     }
   }
 }

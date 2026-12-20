@@ -1,0 +1,7 @@
+{
+ "SPK-passageiro-leandro": {
+  "candidate": "SPK-passenger-leandro",
+  "status": "unconfirmed",
+  "reason": "Portuguese localized actor slug appears only in BR-001; requires human confirmation"
+ }
+}

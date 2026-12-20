@@ -115,7 +115,10 @@ RIG_RE = re.compile(r"\bRIG\s*=\s*\[")
 LEGACY_RE = re.compile(r"^buildSvg\(\);[ \t]*$", re.M)
 TITLE_RE = re.compile(r"<title>(.*?)</title>", re.S | re.I)
 PROBE_LINE = "BASE+'assets/face-base.png'"
-PROBE_OFF = "BASE+'assets/__no-rig__.png'"
+PROBE_OFF = "'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw=='"
+PROBE_ONLOAD = "probe.onload=buildRig"
+PROBE_ONLOAD_OFF = "probe.onload=buildFallback"
+PROBE_ONLOAD_NOOP = "probe.onload=()=>{}"
 UPGRADE_JS = ("{const probe=new Image();probe.onload=buildRig;probe.onerror=buildSvg;"
               "probe.src=BASE+'assets/face-base.png'}")
 
@@ -1182,7 +1185,73 @@ def resolve_violation_audio(filename: str) -> str | None:
     return None
 
 
+def resolve_actors_registry() -> str | None:
+    full = os.path.realpath(os.path.join(VIOLATIONS_DIR, "actors.json"))
+    if within(os.path.realpath(VIOLATIONS_DIR), full) and os.path.isfile(full):
+        return full
+    return None
+
+
+def resolve_actor_aliases() -> str | None:
+    full = os.path.realpath(os.path.join(VIOLATIONS_DIR, "audit_full", "actor_aliases.json"))
+    if within(os.path.realpath(VIOLATIONS_DIR), full) and os.path.isfile(full):
+        return full
+    return None
+
+
 TRANSCRIPT_LIBRARY = {
+    "stg-1": {
+        "label": "STG-1 · Fifty-nine seconds",
+        "file": "what/z-LA8159-events-scene-segments/The_STG_1_ Fifty-nine seconds before the retaliation.html",
+    },
+    "stg-2": {
+        "label": "STG-2 · Boarding gate",
+        "file": "what/z-LA8159-events-scene-segments/The_STG_2_Four minutes at the boarding gate.html",
+    },
+    "stg-5": {
+        "label": "STG-5 · Removal order",
+        "file": "what/z-LA8159-events-scene-segments/The_STG_5_ The removal order.html",
+    },
+    "stg-6": {
+        "label": "STG-6 · Jetbridge standoff",
+        "file": "what/z-LA8159-events-scene-segments/The_STG_6_ The jet bridge standoff.html",
+    },
+    "stg-7": {
+        "label": "STG-7 · Post-removal investigation",
+        "file": "what/z-LA8159-events-scene-segments/The_STG_7_ The post-removal investigation.html",
+    },
+    "stg-8": {
+        "label": "STG-8 · Identity control",
+        "file": "what/z-LA8159-events-scene-segments/The_STG_8_ Identity_Control_and_the_Request_for_a_Written_Reason.html",
+    },
+    "stg-15": {
+        "label": "STG-15 · Luggage counter",
+        "file": "what/z-LA8159-events-scene-segments/The_STG_15_ The luggage counter confrontation.html",
+    },
+    "stg-16": {
+        "label": "STG-16 · Counter confrontation",
+        "file": "what/z-LA8159-events-scene-segments/The_STG_16_ The_Counter_Confrontation_article.html",
+    },
+    "stg-20": {
+        "label": "STG-20 · Barraza counter",
+        "file": "what/z-LA8159-events-scene-segments/The_STG_20_ The Barraza counter.html",
+    },
+    "stg-23": {
+        "label": "STG-23 · Don Nicolás at DGAC",
+        "file": "what/z-LA8159-events-scene-segments/The_STG_23_ Don Nicolás at the DGAC.html",
+    },
+    "stg-28": {
+        "label": "STG-28 · Supervisor encounter",
+        "file": "what/z-LA8159-events-scene-segments/The_STG_28_ The supervisor encounter.html",
+    },
+    "stg-t2": {
+        "label": "STG-T2 · Terminal confrontation",
+        "file": "what/z-LA8159-events-scene-segments/The_STG_T2_ The terminal confrontation.html",
+    },
+    "dartnel-2": {
+        "label": "DARTNEL-2 · Carabineros recording",
+        "file": "what/z-LA8159-events-scene-segments/The_Dartnell_2_ Almost_every_day.html",
+    },
     "latam-2": {
         "label": "LATAM STG-2 · Delivered letter",
         "file": "what/z-LA8159-events-scene-segments/The_Latam_2_ The delivered letter.html",
@@ -1201,11 +1270,75 @@ TRANSCRIPT_LIBRARY = {
     },
 }
 TRANSCRIPT_MAP = {
+    "what/z-LA8159/01-A_Story_Told_in_Fifty-Nine_Seconds.html": "what/z-LA8159-events-scene-segments/The_STG_1_ Fifty-nine seconds before the retaliation.html",
+    "what/z-LA8159/02-The_Boarding_Gate.html": "what/z-LA8159-events-scene-segments/The_STG_2_Four minutes at the boarding gate.html",
+    "what/z-LA8159/03-The_Removal_Order.html": "what/z-LA8159-events-scene-segments/The_STG_5_ The removal order.html",
+    "what/z-LA8159/04-The_Jetbridge_Standoff.html": "what/z-LA8159-events-scene-segments/The_STG_6_ The jet bridge standoff.html",
+    "what/z-LA8159/04-The_Jetbridge_Standoff-v2.html": "what/z-LA8159-events-scene-segments/The_STG_6_ The jet bridge standoff.html",
     "what/z-LA8159-explainer/The_Latam_4_Explainer.html": "what/z-LA8159-events-scene-segments/The_Latam_4_ The contingency certificate.html",
 }
+TRANSCRIPT_SOURCE_MAP = {
+    "what/z-LA8159/01-A_Story_Told_in_Fifty-Nine_Seconds.html": ("stg-1", "STG-1"),
+    "what/z-LA8159/02-The_Boarding_Gate.html": ("stg-2", "STG-2"),
+    "what/z-LA8159/03-The_Removal_Order.html": ("stg-5", "STG-5"),
+    "what/z-LA8159/04-The_Jetbridge_Standoff.html": ("stg-6", "STG-6"),
+    "what/z-LA8159/04-The_Jetbridge_Standoff-v2.html": ("stg-6", "STG-6"),
+    "what/z-LA8159-explainer/The_Latam_4_Explainer.html": ("latam-4", "LATAM-4"),
+}
 TRANSCRIPT_AUDIO_MAP = {
+    "what/z-LA8159/The_STG_1_ -A_Story_Told_in_Fifty-Nine_Seconds.html": "what/z-LA8159-events-scene-segments/audio/The_STG_1",
+    "what/z-LA8159/01-A_Story_Told_in_Fifty-Nine_Seconds.html": "what/z-LA8159-events-scene-segments/audio/The_STG_1",
     "what/z-LA8159-explainer/The_Latam_4_Explainer.html": "what/z-LA8159-events-scene-segments/audio/The_Latam_4",
 }
+
+
+def transcript_filename_token(page_path: str) -> str | None:
+    """Derive a transcript source token from a current explainer filename."""
+    name = os.path.basename(page_path)
+    match = re.match(r"The_(STG(?:_[A-Za-z0-9]+)+)_", name, flags=re.I)
+    if not match:
+        return None
+    return match.group(1).replace("_", "-").lower()
+
+
+def transcript_title_key(path: str) -> str:
+    """Normalize the descriptive part of a transcript filename for comparison."""
+    name = os.path.splitext(os.path.basename(path))[0]
+    name = re.sub(r"^The_(?:STG(?:_[A-Za-z0-9]+)+|Latam_[A-Za-z0-9]+)_", "", name, flags=re.I)
+    name = name.lstrip(" _-")
+    name = re.sub(r"[-_ ]*v\d+$", "", name, flags=re.I)
+    return re.sub(r"[^a-z0-9]+", "", unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower())
+
+
+def resolve_transcript_path_by_filename(page_path: str) -> str | None:
+    """Match a scene-segment transcript using the shared STG filename token."""
+    token = transcript_filename_token(page_path)
+    if not token:
+        return None
+    token_parts = token.split("-")
+    if len(token_parts) < 2:
+        return None
+    prefix = f"The_{token_parts[0]}_{token_parts[1]}_"
+    directory = os.path.realpath(os.path.join(WHAT_DIR, "z-LA8159-events-scene-segments"))
+    candidates = []
+    try:
+        names = os.listdir(directory)
+    except OSError:
+        return None
+    for name in names:
+        if not name.lower().startswith(prefix.lower()) or not name.lower().endswith(".html"):
+            continue
+        full = os.path.realpath(os.path.join(directory, name))
+        if within(directory, full) and os.path.isfile(full):
+            candidates.append(full)
+    if len(candidates) == 1:
+        return candidates[0]
+    if len(candidates) > 1:
+        wanted = transcript_title_key(page_path)
+        exact = [path for path in candidates if transcript_title_key(path) == wanted]
+        if len(exact) == 1:
+            return exact[0]
+    return None
 
 
 def resolve_transcript_by_id(tid: str) -> str | None:
@@ -1218,9 +1351,45 @@ def resolve_transcript_by_id(tid: str) -> str | None:
     return None
 
 
+def resolve_transcript_json_by_alias(alias: str) -> str | None:
+    clean = str(alias or "").strip().lower()
+    if clean == "stg-t2":
+        folder = "STG_T2"
+    else:
+        match = re.fullmatch(r"(stg|latam|dartnel)-(\d+)", clean)
+        if not match:
+            return None
+        prefix, number = match.groups()
+        folder = {
+            "stg": "STG",
+            "latam": "Latam",
+            "dartnel": "Dartnell",
+        }[prefix] + "_" + number
+    audio_root = os.path.realpath(os.path.join(ROOT, "audios"))
+    folder_path = os.path.realpath(os.path.join(audio_root, folder))
+    if not within(audio_root, folder_path) or not os.path.isdir(folder_path):
+        return None
+    candidates = []
+    for name in os.listdir(folder_path):
+        if not name.lower().endswith(".json"):
+            continue
+        full = os.path.realpath(os.path.join(folder_path, name))
+        if within(folder_path, full) and os.path.isfile(full):
+            candidates.append(full)
+    return candidates[0] if len(candidates) == 1 else None
+
+
 # --------------------------------------------------------------------------- #
 # Law library (law/ markdown corpus  <->  law/_mapping/law_registry.json)
+# Parsing, ELI canonicalisation and narration scripts live in law_corpus.py (shared with its CLI).
 # --------------------------------------------------------------------------- #
+if HERE not in sys.path:
+    sys.path.insert(0, HERE)
+import law_corpus  # noqa: E402
+
+_fold = law_corpus.fold
+
+
 def _find_law_dir() -> str:
     for cand in (os.path.join(ROOT, "law"), os.path.join(ROOT, "data", "law")):
         if os.path.isdir(cand):
@@ -1229,13 +1398,8 @@ def _find_law_dir() -> str:
 
 
 LAW_DIR = _find_law_dir()
+LAW_AUDIO_DIR = os.path.join(LAW_DIR, law_corpus.AUDIO_DIRNAME)
 LAW_REGISTRY_PATH = os.path.join(LAW_DIR, "_mapping", "law_registry.json")
-
-
-def _fold(text: str) -> str:
-    """lower-case, accent-free copy used for all fuzzy matching."""
-    norm = unicodedata.normalize("NFKD", str(text or ""))
-    return "".join(c for c in norm if not unicodedata.combining(c)).lower()
 
 
 def _law_slug(rel: str) -> str:
@@ -1246,9 +1410,8 @@ def _law_slug(rel: str) -> str:
 def build_law_library() -> dict:
     """id -> {label, file, jurisdiction, language, reference_only, stem}.
 
-    The id is the slug of the path under law/ (e.g. CL/CHIPENCOD_CP.md ->
-    "cl-chipencod-cp"). Titles/languages come from law_registry.json when present.
-    """
+    The id is the slug of the path under law/ (CL/CHIPENCOD_CP.md -> "cl-chipencod-cp").
+    Titles/languages come from law_registry.json when present."""
     registry = {}
     try:
         with open(LAW_REGISTRY_PATH, "r", encoding="utf-8") as fh:
@@ -1258,24 +1421,17 @@ def build_law_library() -> dict:
     except (OSError, ValueError):
         pass
     lib = {}
-    if not os.path.isdir(LAW_DIR):
-        return lib
-    for dirpath, dirnames, filenames in os.walk(LAW_DIR):
-        dirnames[:] = sorted(d for d in dirnames if d not in ("_mapping", "pdf") and not d.startswith("."))
-        for fn in sorted(filenames):
-            if not fn.lower().endswith(".md") or fn.lower() == "law.md":
-                continue
-            rel = os.path.relpath(os.path.join(dirpath, fn), LAW_DIR).replace(os.sep, "/")
-            meta = registry.get(rel, {})
-            stem = fn[:-3]
-            lib[_law_slug(rel)] = {
-                "label": meta.get("title") or stem,
-                "file": rel,
-                "jurisdiction": rel.split("/")[0],
-                "language": meta.get("language"),
-                "reference_only": bool(meta.get("reference_only")),
-                "stem": stem,
-            }
+    for rel in law_corpus.iter_law_files(LAW_DIR) if os.path.isdir(LAW_DIR) else []:
+        meta = registry.get(rel, {})
+        stem = os.path.splitext(os.path.basename(rel))[0]
+        lib[_law_slug(rel)] = {
+            "label": meta.get("title") or stem,
+            "file": rel,
+            "jurisdiction": rel.split("/")[0],
+            "language": law_corpus.law_language(rel, meta.get("language")),
+            "reference_only": bool(meta.get("reference_only")),
+            "stem": stem,
+        }
     return lib
 
 
@@ -1293,34 +1449,7 @@ def resolve_law_by_id(lid: str) -> str | None:
     return None
 
 
-_ART_SUFFIXES = "bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies"
 _LAW_PARSE_CACHE: dict = {}
-_LAW_META_RE = re.compile(r"^\s*[-|]\s*\*\*(.+?)\*\*:?\s*\|?\s*(.*?)\s*\|?\s*$")
-_LAW_FIELD_RE = re.compile(r"^\*\*(Theme|ELI ID|Hierarchy|Tags):\*\*\s*(.*?)\s*$")
-
-
-def _art_key(num: str, suffix: str | None = None, sub: str | None = None) -> str:
-    key = str(num)
-    if suffix:
-        key += "_" + suffix.lower()
-    if sub:
-        key += "." + str(sub)
-    return key
-
-
-def _key_from_label(label: str) -> str | None:
-    """'Art. 269 ter' / 'Art. 494 N 16' / 'Artigo 5' -> '269_ter' / '494.16' / '5'."""
-    m = re.search(
-        r"\d+(?:[\s_\-]*(?:" + _ART_SUFFIXES + r"))?(?:[\s,]*n(?:o|\u00b0|\u00ba)?\.?\s*\d+)?",
-        _fold(label),
-    )
-    if not m:
-        return None
-    seg = m.group(0)
-    num = re.match(r"\d+", seg).group(0)
-    suf = re.search(_ART_SUFFIXES, seg)
-    sub = re.search(r"n(?:o|\u00b0|\u00ba)?\.?\s*(\d+)\s*$", seg)
-    return _art_key(num, suf.group(0) if suf else None, sub.group(1) if sub else None)
 
 
 def parse_law_file(path: str) -> dict:
@@ -1328,67 +1457,73 @@ def parse_law_file(path: str) -> dict:
     hit = _LAW_PARSE_CACHE.get(path)
     if hit and hit[0] == mtime:
         return hit[1]
-    text = read_text(path)
-    head, sep, body = text.partition("\n## Articles")
-    if not sep:
-        head, body = text, ""
-    title = ""
-    meta: dict = {}
-    for line in head.splitlines():
-        if not title and line.startswith("# "):
-            title = line[2:].strip()
-            continue
-        m = _LAW_META_RE.match(line)
-        if m:
-            meta[m.group(1).strip().rstrip(":")] = m.group(2).strip()
-    articles = []
-    blocks = re.split(r"(?m)^###\s+", body)
-    for block in blocks[1:]:
-        lines = block.splitlines()
-        heading = lines[0].strip() if lines else ""
-        fields: dict = {}
-        content = []
-        for ln in lines[1:]:
-            fm = _LAW_FIELD_RE.match(ln.strip())
-            if fm:
-                fields[fm.group(1)] = fm.group(2).strip().strip("`")
-            else:
-                content.append(ln.rstrip())
-        while content and not content[0].strip():
-            content.pop(0)
-        while content and (not content[-1].strip() or content[-1].strip() == "---"):
-            content.pop()
-        eli = fields.get("ELI ID", "")
-        em = re.search(r"\.Art\.(.+)$", eli)
-        key = None
-        if em:
-            raw = em.group(1)
-            key = raw if re.fullmatch(r"\d+(?:_[a-z]+)?(?:\.\d+)?", raw) else (_key_from_label(raw) or _fold(raw))
-        if not key:
-            key = _key_from_label(heading.split(" \u2014 ")[0]) or _law_slug(heading)
-        parts = heading.split(" \u2014 ", 1)
-        num_m = re.match(r"\d+", key)
-        articles.append({
-            "key": key,
-            "num": num_m.group(0) if num_m else key,
-            "anchor": "article-" + re.sub(r"[^a-z0-9_.\-]", "-", key.lower()),
-            "heading": parts[0].strip(),
-            "title": (parts[1] if len(parts) > 1 else parts[0]).strip(),
-            "eli": eli,
-            "theme": fields.get("Theme", ""),
-            "hierarchy": fields.get("Hierarchy", ""),
-            "tags": fields.get("Tags", ""),
-            "text": "\n".join(content).strip(),
-        })
-    framework = ""
-    for a in articles:
-        parts = a["eli"].split(".")
-        if len(parts) > 1:
-            framework = parts[1]
-            break
-    out = {"title": title, "meta": meta, "framework": framework, "articles": articles,
-           "raw": text[:400000] if not articles else ""}
+    out = law_corpus.parse_law_file(path)
     _LAW_PARSE_CACHE[path] = (mtime, out)
+    return out
+
+
+# ---- narration scripts + audio (law/_audio/<folder>/<stem>.csv and .../<stem>/<ELI>.mp3) ----
+def law_script_path(lid: str) -> str | None:
+    entry = LAW_LIBRARY.get(str(lid or "").strip().lower())
+    if not entry:
+        return None
+    full = os.path.realpath(law_corpus.script_csv_path(LAW_DIR, entry["file"]))
+    return full if within(os.path.realpath(LAW_AUDIO_DIR), full) and os.path.isfile(full) else None
+
+
+def law_script_rows(lid: str) -> dict:
+    path = law_script_path(lid)
+    return law_corpus.load_script(path) if path else {}
+
+
+def resolve_law_audio(lid: str, eli: str) -> str | None:
+    """Audio file for an article (matched by canonical or source ELI): the CSV's `file` column first,
+    then <folder>/<stem>/<ELI>.mp3|wav. Never leaves law/_audio."""
+    eli = str(eli or "").strip()
+    entry = LAW_LIBRARY.get(str(lid or "").strip().lower())
+    if not entry or not re.fullmatch(r"[A-Za-z0-9_.\-]{1,200}", eli) or ".." in eli:
+        return None
+    ext = ""
+    low = eli.lower()
+    if low.endswith(".mp3") or low.endswith(".wav"):
+        eli, ext = eli[:-4], low[-3:]
+    row = law_script_rows(lid).get(eli)
+    base = os.path.realpath(LAW_AUDIO_DIR)
+    folder = os.path.dirname(entry["file"])
+    canon = (row or {}).get("eli_id") or eli
+    cands = []
+    if row and row.get("file"):
+        cands.append(row["file"])
+    cands.append(f"{folder}/{entry['stem']}/{canon}.mp3" if folder else f"{entry['stem']}/{canon}.mp3")
+    for cand in cands:
+        stem_path = os.path.splitext(cand)[0]
+        for e in ([ext] if ext else ["mp3", "wav"]):
+            full = os.path.realpath(os.path.join(base, f"{stem_path}.{e}"))
+            if within(base, full) and os.path.isfile(full):
+                return full
+    return None
+
+
+def law_articles_payload(lid: str, info: dict) -> list:
+    rows = law_script_rows(lid)
+    lang = LAW_LIBRARY[lid]["language"]
+    out = []
+    for a in info["articles"]:
+        d = {k: v for k, v in a.items() if not k.startswith("_") and k != "raw_heading"}
+        row = rows.get(a["eli_canonical"]) or rows.get(a["eli"])
+        if row:
+            d["narration"] = row.get("text", "")
+            d["audio"] = {
+                "eli": row["eli_id"],
+                "url": f"/api/laws/{lid}/audio/{row['eli_id']}",
+                "available": bool(resolve_law_audio(lid, row["eli_id"])),
+                "characters": int(row.get("characters") or 0),
+                "lang": row.get("lang") or lang,
+            }
+        else:
+            d["narration"] = ""
+            d["audio"] = None
+        out.append(d)
     return out
 
 
@@ -1398,6 +1533,8 @@ def law_summary(lid: str, parsed: dict | None = None) -> dict | None:
     if not entry or not full:
         return None
     parsed = parsed or parse_law_file(full)
+    rows = {r["eli_id"]: r for r in law_script_rows(lid).values()}
+    avail = sum(1 for e in rows if resolve_law_audio(lid, e))
     return {
         "id": lid,
         "title": parsed["title"] or entry["label"],
@@ -1408,6 +1545,8 @@ def law_summary(lid: str, parsed: dict | None = None) -> dict | None:
         "framework": parsed["framework"],
         "reference_only": entry["reference_only"],
         "article_count": len(parsed["articles"]),
+        "script_rows": len(rows),
+        "audio_available": avail,
         "url": f"/api/laws/{lid}",
     }
 
@@ -1415,28 +1554,7 @@ def law_summary(lid: str, parsed: dict | None = None) -> dict | None:
 _LAW_STOP = {"de", "del", "la", "las", "los", "el", "da", "do", "of", "the", "and", "republica", "republic",
              "art", "arts", "artigo", "articulo", "article", "law", "ley", "lei", "no", "n"}
 _LAW_JUR_HINTS = (("CL", ("chile", "chileno", "chilena")), ("BR", ("brasil", "brazil", "brasileiro", "brasileira")))
-_ELI_RE = re.compile(r"\b([A-Z]{2,5}\.[A-Z0-9]+(?:\.[A-Za-z0-9_]+)*\.Art\.[A-Za-z0-9_.]+)")
-
-
-def parse_cite(cite: str) -> dict:
-    """Split a free-text citation into law-name words, article key and title."""
-    raw = str(cite or "")
-    f = _fold(raw)
-    m = re.search(
-        r"\b(?:arts?|artigos?|articulos?|articles?)\b\.?\s*(\d+)"
-        r"(?:[\s_\-]*(" + _ART_SUFFIXES + r"))?"
-        r"(?:[\s,]*n(?:o|\u00b0|\u00ba)?\.?\s*(\d+))?",
-        f,
-    )
-    out = {"article": None, "num": None, "has_detail": False, "name": f, "title": ""}
-    if m:
-        out["num"] = m.group(1)
-        out["article"] = _art_key(m.group(1), m.group(2), m.group(3))
-        out["has_detail"] = bool(m.group(2) or m.group(3))
-        out["name"] = f[:m.start()]
-        dm = re.match(r"^[\s,.;:]*[\u2014\u2013-]\s*(.+)$", f[m.end():])
-        out["title"] = dm.group(1).strip() if dm else ""
-    return out
+_ELI_RE = re.compile(r"\b([A-Z]{2,5}\.[A-Z0-9_]+(?:\.[A-Za-z0-9_]+)*\.Art\.[A-Za-z0-9_.]+)")
 
 
 def _law_tokens(text: str) -> list:
@@ -1445,12 +1563,12 @@ def _law_tokens(text: str) -> list:
 
 def resolve_law_cite(cite: str = "", eli: str = "", lang: str = "", strict: bool = False) -> dict | None:
     """Resolve a citation ('Codigo Penal de Chile, Art. 211 \u2014 Calumnia') or an ELI id
-    to the best (law id, article key) plus ranked alternates.
+    (canonical or as originally written) to the best (law id, article) plus ranked alternates.
 
     strict=True only accepts hits where the law name / code / jurisdiction in the citation
     (or an exact ELI id) backs the match, so a bare "Art. 5" never guesses a law."""
     want_lang = (lang or "en").lower()
-    parsed_cite = parse_cite(cite)
+    parsed_cite = law_corpus.parse_cite(cite)
     eli_text = str(eli or "").strip() or ((_ELI_RE.search(str(cite or "")) or [None, ""])[1])
     eli_fold = _fold(eli_text)
     jur_hint = next((j for j, words in _LAW_JUR_HINTS if any(w in parsed_cite["name"] for w in words)), None)
@@ -1479,6 +1597,12 @@ def resolve_law_cite(cite: str = "", eli: str = "", lang: str = "", strict: bool
             if entry["jurisdiction"] == jur_hint:
                 law_pos += 15
         name_flat = re.sub(r"[^a-z0-9]", "", parsed_cite["name"])
+        # "Ley 19.496" / "Ley 20285" -> match the law number against the file stem / title
+        cite_nums = re.findall(r"\d{4,}", re.sub(r"(?<=\d)\.(?=\d)", "", parsed_cite["name"]))
+        law_nums = re.findall(r"\d{4,}", entry["stem"] + " " + re.sub(r"(?<=\d)\.(?=\d)", "", info["title"]))
+        if any(n in law_nums for n in cite_nums):
+            law_score += 30
+            law_pos += 30
         for code in (stem_fold, fw_fold):
             if code and len(code) >= 4 and re.sub(r"[^a-z0-9]", "", code) in name_flat:
                 law_score += 30
@@ -1486,7 +1610,7 @@ def resolve_law_cite(cite: str = "", eli: str = "", lang: str = "", strict: bool
         lang_bonus = 1 if (entry["language"] or "").lower() == want_lang else 0
         for art in info["articles"]:
             score = None
-            if eli_fold and _fold(art["eli"]) == eli_fold:
+            if eli_fold and eli_fold in (_fold(art["eli"]), _fold(art["eli_canonical"])):
                 score = 1000
             elif parsed_cite["article"] and art["key"] == parsed_cite["article"]:
                 score = 100
@@ -1508,20 +1632,17 @@ def resolve_law_cite(cite: str = "", eli: str = "", lang: str = "", strict: bool
     def row(item):
         sc, _o, lid, art, _m = item
         return {"law_id": lid, "article_key": art["key"], "label": LAW_LIBRARY[lid]["label"],
-                "heading": art["heading"], "article_title": art["title"], "eli": art["eli"], "score": sc,
-                "url": f"/api/laws/{lid}/article/{art['key']}"}
+                "heading": art["heading"], "article_title": art["title"], "eli": art["eli_canonical"],
+                "score": sc, "url": f"/api/laws/{lid}/article/{art['eli_canonical'] or art['key']}"}
 
     out = row(best)
-    seen_eli = {best[3]["eli"]}
-    seen_pair = {(best[2], best[3]["key"])}
+    seen = {(best[2], best[3]["eli_canonical"] or best[3]["key"])}
     cands = []
     for item in scored[1:]:
-        pair = (item[2], item[3]["key"])
-        if pair in seen_pair or (item[3]["eli"] and item[3]["eli"] in seen_eli):
+        ident = (item[2], item[3]["eli_canonical"] or item[3]["key"])
+        if ident in seen:
             continue
-        seen_pair.add(pair)
-        if item[3]["eli"]:
-            seen_eli.add(item[3]["eli"])
+        seen.add(ident)
         cands.append(row(item))
         if len(cands) >= 5:
             break
@@ -1529,15 +1650,26 @@ def resolve_law_cite(cite: str = "", eli: str = "", lang: str = "", strict: bool
     return out
 
 
-
 def resolve_transcript_path(page_path: str) -> str | None:
     rel = TRANSCRIPT_MAP.get(page_path)
-    if not rel:
-        return None
-    full = os.path.realpath(os.path.join(ROOT, rel))
-    if within(os.path.realpath(WHAT_DIR), full) and os.path.isfile(full):
-        return full
-    return None
+    if rel:
+        full = os.path.realpath(os.path.join(ROOT, rel))
+        if within(os.path.realpath(WHAT_DIR), full) and os.path.isfile(full):
+            return full
+    return resolve_transcript_path_by_filename(page_path)
+
+
+def resolve_transcript_source(page_path: str) -> tuple[str, str]:
+    explicit = TRANSCRIPT_SOURCE_MAP.get(page_path)
+    if explicit:
+        return explicit
+    token = transcript_filename_token(page_path)
+    if token:
+        label = token.upper().replace("-", "_")
+        if label.startswith("STG_"):
+            label = "STG-" + label.split("_", 1)[1]
+        return token, label
+    return "story", "Story"
 
 
 def resolve_transcript_script(page_path: str) -> str | None:
@@ -1586,6 +1718,10 @@ def render_page(page: dict, char: dict | None, eff: dict, embed: bool = False) -
                 style = f"<style>#av{{aspect-ratio:{char['aspect']:.5f}}}</style>"
         else:
             src = src.replace(PROBE_LINE, PROBE_OFF)
+            fallback = "function buildFallback" in src
+            runtime_rig = "window.STG_RIG" in src
+            if not runtime_rig:
+                src = src.replace(PROBE_ONLOAD, PROBE_ONLOAD_OFF if fallback else PROBE_ONLOAD_NOOP)
             if char.get("states") and char.get("aspect"):
                 style = f"<style>#av{{aspect-ratio:{char['aspect']:.5f}}}</style>"
     if eff["renameText"] and char["name"] != "Beards":
@@ -1596,11 +1732,17 @@ def render_page(page: dict, char: dict | None, eff: dict, embed: bool = False) -
         meta["states"] = char["states"]
     if resolve_transcript_path(page["path"]):
         meta["transcript"] = f"/play/{page['id']}/transcript.html"
+        source_id, source_label = resolve_transcript_source(page["path"])
+        meta["transcriptSource"] = source_id
+        meta["transcriptLabel"] = source_label
         if resolve_transcript_script(page["path"]):
             meta["transcriptAudio"] = f"/play/{page['id']}/transcript-audio"
             meta["transcriptScript"] = f"/play/{page['id']}/transcript-script.csv"
     if resolve_violations_index():
         meta["violations"] = "/api/violations"
+    if resolve_actors_registry():
+        meta["actors"] = "/api/actors"
+        meta["actorAliases"] = "/api/actors/aliases"
     boot = "<script>window.EXPLAINER_CONFIG=" + json.dumps(meta).replace("<", "\\u003c") + ";</script>" + style
     head = re.search(r"<head[^>]*>", src, re.I)
     if head:
@@ -1700,7 +1842,10 @@ aside{border-right:1px solid var(--line);background:var(--panel);display:flex;fl
 aside .search{padding:12px;border-bottom:1px solid var(--line)}
 aside input{width:100%;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg)}
 #list{overflow:auto;padding:6px 8px 20px;flex:1}
-.group{margin:14px 6px 4px;font-size:13px;font-weight:700;color:var(--mut)}
+.group{margin:14px 6px 4px;font-size:13px;font-weight:700;color:var(--mut);cursor:pointer;user-select:none;position:relative;padding-right:18px}
+.group::after{content:'▼';position:absolute;right:6px;top:50%;transform:translateY(-50%);font-size:10px;line-height:1}
+.group-wrap.collapsed .row{display:none}
+.group-wrap.collapsed .group::after{content:'▶'}
 .row{width:100%;text-align:left;display:grid;grid-template-columns:34px 1fr auto;gap:10px;align-items:center;border:1px solid transparent;background:none;border-radius:10px;padding:7px 8px;cursor:pointer}
 .row:hover{background:var(--chip)}
 .row[aria-current=true]{background:var(--sel);border-color:var(--ac)}
@@ -1801,12 +1946,21 @@ function renderList(){
   const q=query.trim().toLowerCase();
   const pages=S.pages.filter(p=>!q||(p.name+' '+p.category+' '+(charOf(p.effective.character)||{name:''}).name).toLowerCase().includes(q));
   if(!pages.length){list.append(h('div',{class:'empty',text:S.pages.length?'Nothing matches that search.':'No explainers found. Put .html pages in a folder inside what/ and press Rescan folders.'}));return}
-  let last=null;
+  let last=null, prevWrap=null;
   for(const p of pages){
-    if(p.category!==last){list.append(h('div',{class:'group',text:p.category}));last=p.category}
+    let wrap;
+    if(p.category!==last){
+      last=p.category;
+      wrap=h('div',{class:'group-wrap'});
+      list.append(wrap);
+      wrap.append(h('div',{class:'group',text:p.category,onclick:()=>wrap.classList.toggle('collapsed')}));
+      prevWrap=wrap;
+    } else {
+      wrap=prevWrap;
+    }
     const c=charOf(p.effective.character);
-    list.append(h('button',{class:'row',type:'button','aria-current':String(p.id===sel),onclick:()=>{sel=p.id;previewOpen=false;history.replaceState(null,'','#'+p.id);try{localStorage.setItem('explainer.last',p.id)}catch(_){ }renderList();renderDetail()}},
-      h('span',{class:'mini'},c&&c.hasImage?h('img',{src:'/thumb/'+encodeURIComponent(c.id),alt:'',loading:'lazy'}):(c?c.name[0]:'?')),
+    wrap.append(h('button',{class:'row',type:'button','aria-current':String(p.id===sel),onclick:()=>{sel=p.id;previewOpen=false;history.replaceState(null,'','#'+p.id);try{localStorage.setItem('explainer.last',p.id)}catch(_){ }renderList();renderDetail()}},
+      h('span',{class:'mini'},c&&c.hasImage?h('img',{src:'/thumb/'+encodeURIComponent(c.id),alt:'',loading:'lazy',width:34,height:42}):(c?c.name[0]:'?')),
       h('span',{},h('span',{class:'t',text:p.name}),h('br'),h('span',{class:'s',text:(c?c.name:'No character')+', '+voiceLine(p)})),
       p.issues.some(i=>i.level==='warn'||i.level==='bad')?h('span',{class:'dot',title:'Needs attention','aria-label':'Needs attention'}):null))}}
 
@@ -1832,7 +1986,7 @@ function renderDetail(keepScroll){
   for(const ch of S.characters){const on=ch.id===eff.character;
     grid.append(h('button',{class:'cast'+(on?' sel':''),type:'button',role:'radio','aria-checked':String(on),onclick:()=>setChar(p,ch.id),title:ch.rig.status==='ready'?ch.rig.layers+' layers from '+ch.rig.source:(ch.rig.problems||[]).join('; ')},
       on&&eff.characterSource!=='page'?h('span',{class:'tag',text:'Default'}):null,
-      h('span',{class:'stage'},ch.hasImage?h('img',{src:'/thumb/'+encodeURIComponent(ch.id),alt:'',loading:'lazy'}):h('span',{class:'noimg',text:ch.name[0]})),
+      h('span',{class:'stage'},ch.hasImage?h('img',{src:'/thumb/'+encodeURIComponent(ch.id),alt:'',loading:'lazy',width:132,height:160}):h('span',{class:'noimg',text:ch.name[0]})),
       h('span',{class:'cname',text:ch.name}),
       h('span',{class:'csub',text:rigLabel(ch)})))}
   if(!S.characters.length)grid.append(h('div',{class:'empty',text:'No characters found. Add a folder with assets/ inside character/.'}));
@@ -2030,6 +2184,12 @@ class Handler(BaseHTTPRequestHandler):
                     if resolve_transcript_by_id(tid):
                         out[tid] = {"label": info["label"], "url": f"/api/transcripts/{tid}"}
                 return self._send(200, {"transcripts": out})
+            if path.startswith("/api/transcript-json/"):
+                alias = path[len("/api/transcript-json/"):].strip()
+                tpath = resolve_transcript_json_by_alias(alias)
+                if not tpath:
+                    return self._error(404, "Transcript JSON not found")
+                return self._file(tpath)
             if path.startswith("/api/transcripts/"):
                 tid = path[len("/api/transcripts/"):].strip()
                 tpath = resolve_transcript_by_id(tid)
@@ -2059,11 +2219,24 @@ class Handler(BaseHTTPRequestHandler):
                 info = parse_law_file(lpath)
                 if len(parts) == 1:
                     payload = law_summary(lid, info)
-                    payload.update({"meta": info["meta"], "articles": info["articles"], "raw": info["raw"]})
+                    payload.update({"meta": info["meta"], "articles": law_articles_payload(lid, info), "raw": info["raw"]})
                     return self._send(200, payload)
+                if len(parts) == 2 and parts[1] == "script.csv":
+                    spath = law_script_path(lid)
+                    if not spath:
+                        return self._error(404, "Law script.csv not found")
+                    return self._file(spath)
+                if len(parts) == 3 and parts[1] == "audio":
+                    apath = resolve_law_audio(lid, parts[2])
+                    if not apath:
+                        return self._error(404, "Law audio not found")
+                    return self._file(apath)
                 if len(parts) == 3 and parts[1] == "article":
-                    want = _key_from_label("Art. " + parts[2]) or parts[2].strip().lower()
-                    art = next((a for a in info["articles"] if a["key"] == want or a["key"] == parts[2]), None)
+                    arts = law_articles_payload(lid, info)
+                    art = next((a for a in arts if a["eli_canonical"] == parts[2] or a["eli"] == parts[2]), None)
+                    if not art:
+                        want = law_corpus.key_from_eli_tail(parts[2]) or (law_corpus.parse_article_ref("Art. " + parts[2]) or {}).get("key") or parts[2].strip().lower()
+                        art = next((a for a in arts if a["key"] == want), None)
                     if not art:
                         return self._error(404, "Article not found")
                     return self._send(200, {"law": law_summary(lid, info), "article": art})
@@ -2090,6 +2263,16 @@ class Handler(BaseHTTPRequestHandler):
                 if not dpath:
                     return self._error(404, "Violation not found")
                 return self._file(dpath)
+            if path == "/api/actors":
+                apath = resolve_actors_registry()
+                if not apath:
+                    return self._error(404, "Actors registry not found")
+                return self._file(apath)
+            if path == "/api/actors/aliases":
+                apath = resolve_actor_aliases()
+                if not apath:
+                    return self._error(404, "Actor aliases not found")
+                return self._file(apath)
             if path == "/api/health":
                 return self._send(200, {"ok": True, "root": ROOT})
             if path.startswith("/api/rig/"):
@@ -2099,6 +2282,12 @@ class Handler(BaseHTTPRequestHandler):
                 if ch and ch["reference_path"] and os.path.isfile(ch["reference_path"]):
                     return self._file(ch["reference_path"])
                 return self._error(404, "No picture for that character")
+            if path.startswith("/audios/"):
+                root = os.path.realpath(os.path.join(ROOT, "audios"))
+                full = os.path.realpath(os.path.join(root, path[len("/audios/"):]))
+                if within(root, full) and os.path.isfile(full):
+                    return self._file(full)
+                return self._error(404, "Audio asset not found")
             if path.startswith("/play/"):
                 return self._play(path[len("/play/"):], query)
             return self._error(404, "Not found")

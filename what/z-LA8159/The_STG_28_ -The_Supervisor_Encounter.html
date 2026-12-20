@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>06-The Supervisor Encounter</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f3ec;--fg:#1d1b18;--mut:#5f594f;--card:#fffdf8;--line:#ddd5c6;--c:#1565c0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1116;--fg:#ecebe6;--mut:#a0a7af;--card:#161a21;--line:#29303a}}
+:root[data-theme=dark]{--bg:#0e1116;--fg:#ecebe6;--mut:#a0a7af;--card:#161a21;--line:#29303a}
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;display:grid;grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden;padding-top:env(safe-area-inset-top,0)}
+header{display:flex;align-items:center;gap:16px;padding:8px 16px 4px}
+.brand{font-weight:800;letter-spacing:.12em;font-size:14px;white-space:nowrap}.brand span{font-weight:500;letter-spacing:0;color:var(--mut);margin-left:8px}
+#rail{flex:1;min-width:0;display:flex;gap:6px;overflow-x:auto;padding:4px 0;scrollbar-width:none}
+#rail button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:99px;padding:5px 11px;font:600 12px system-ui;cursor:pointer}
+#rail button.on{background:var(--c);border-color:var(--c);color:#fff}#rail button.done{color:var(--fg);border-color:var(--c)}
+@media(max-width:760px){header{flex-direction:column;align-items:stretch;gap:2px}}
+main{position:relative;min-height:0}
+.stage{position:absolute;inset:0 8px 8px;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:22px 22px}
+#pf{flex:1;min-height:0;position:relative}#sv{position:absolute;inset:8px 14px 4px;width:calc(100% - 28px);height:calc(100% - 12px)}
+#cap{flex:none;max-height:46%;overflow:auto;border-top:1px solid var(--line);background:color-mix(in srgb,var(--bg) 60%,var(--card));padding:14px 22px 16px}
+#tx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1fr);gap:10px 32px;max-width:1800px;margin:auto}
+@media(max-width:900px){#tx{grid-template-columns:1fr}#cap{max-height:50%}}
+#tx>*{animation:in .5s both}@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.k{display:inline-block;font:700 11px system-ui;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--c);padding:3px 10px;border-radius:99px}
+h2{font-size:clamp(20px,2.3vw,30px);line-height:1.15;margin:10px 0 0;letter-spacing:-.01em}
+#tx p{color:var(--mut);margin:0 0 10px;font-size:15px}
+.pw{border:1px dashed var(--c);border-radius:10px;padding:8px 12px;font-size:14px}.pw b{display:block;font:700 11px system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--c)}
+.ob{margin-top:10px;border-radius:10px;padding:8px 12px;font-size:14px;background:color-mix(in srgb,var(--f) 12%,transparent);border-left:4px solid var(--f)}
+.ob b{display:block;font:700 11px system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--f)}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+li{border-left:3px solid var(--c);background:color-mix(in srgb,var(--c) 8%,transparent);border-radius:0 10px 10px 0;padding:6px 12px;font-size:14px}
+footer{display:flex;gap:10px;align-items:center;justify-content:center;padding:8px 16px calc(8px + env(safe-area-inset-bottom,0));border-top:1px solid var(--line);position:relative}
+footer button{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:12px;padding:8px 16px;font:600 14px system-ui;cursor:pointer}
+#pl{background:var(--c)!important;border-color:var(--c)!important;color:#fff!important;min-width:130px}
+#bar{width:min(260px,22vw);height:5px;background:var(--line);border-radius:9px;overflow:hidden}#bar i{display:block;height:100%;width:0;background:var(--c)}
+#bar i.go{animation:fill var(--dur) linear forwards}#bar i.pz{animation-play-state:paused}@keyframes fill{to{width:100%}}
+#ct{font:600 13px system-ui;color:var(--mut)}
+.a{opacity:0;animation:fadeup .6s var(--d,0s) both}@keyframes fadeup{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.t{font:600 13px system-ui;fill:var(--fg)}.t2{font:700 17px system-ui;fill:var(--fg)}.s{font:11.5px system-ui;fill:var(--mut)}.q{font:13px system-ui;fill:var(--fg)}.es{font:italic 12px system-ui;fill:var(--mut)}
+.tg{font:700 10.5px system-ui;letter-spacing:.1em}.w{font:700 12px system-ui;fill:#fff}.mn{font:11px ui-monospace,Menlo,monospace;fill:var(--mut)}.big{font:800 64px system-ui;fill:var(--fg)}
+@media(prefers-reduced-motion:reduce){.a,#tx>*{animation:none;opacity:1}}
+</style>
+</head>
+<body>
+<header><div class="brand">DISCONZI v. LATAM<span>06-The Supervisor Encounter</span></div><nav id="rail" aria-label="Story beats"></nav></header>
+<main><section class="stage"><div id="pf"><svg id="sv" viewBox="0 0 800 420" role="img" aria-label="Animated diagram"><g id="st"></g></svg></div><div id="cap"><div id="tx"></div></div></section></main>
+<footer><button id="pv" aria-label="Previous">←</button><button id="pl">▶ Play story</button><button id="nx" aria-label="Next">→</button><div id="bar"><i></i></div><span id="ct"></span></footer>
+<script>
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const PAX='#1565c0',CREW='#c9443f',OK='#1b7f5c',WARN='#b8741a',RED='#a3262a',GR='#7a7468';
+// Flag types: what the reader must watch for in each beat
+const FL={obs:['OBSERVE',OK],cmp:['COMPLIANCE ISSUE',WARN],vio:['POSSIBLE VIOLATION',RED],wr:['POSSIBLE WRONGDOING (THEORY)',RED],cav:['CAVEAT · VERIFY',GR]};
+const A=(d,h)=>`<g class="a" style="--d:${d}s">${h}</g>`,T=(x,y,s,c='t',an='middle',e='')=>`<text x="${x}" y="${y}" class="${c}" text-anchor="${an}" ${e}>${s}</text>`;
+const R=(x,y,w,h,c,o=.1,rx=10,sw=1.5)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${c}" fill-opacity="${o}" stroke="${c}" stroke-width="${sw}"/>`;
+const wrapL=(s,n)=>{const o=[];let l='';String(s).split(' ').forEach(w=>{if(l&&(l+' '+w).length>n){o.push(l);l=w}else l=l?l+' '+w:w});if(l)o.push(l);return o};
+const W=(x,y,s,n,c='q',lh=15,an='middle')=>wrapL(s,n).map((t,i)=>T(x,y+i*lh,esc(t),c,an)).join('');
+const Q=(x,y,w,who,col,pt,en,d=0,hi=0)=>{const a=wrapL(pt,Math.floor((w-26)/6.4)),b=wrapL(en,Math.floor((w-26)/5.8)),h=34+a.length*15+b.length*14+8;
+let s=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" fill="var(--card)" stroke="${col}" stroke-width="${hi?3:1.5}"/><rect x="${x}" y="${y}" width="6" height="${h}" rx="3" fill="${col}"/>`+T(x+16,y+17,esc(who.toUpperCase()),'tg','start',`fill="${col}"`);
+let yy=y+34;a.forEach(l=>{s+=T(x+16,yy,esc(l),'q','start');yy+=15});b.forEach(l=>{s+=T(x+16,yy,esc(l),'es','start');yy+=14});return A(d,s)};
+const Pill=(cx,y,w,t,c,d=0)=>A(d,`<rect x="${cx-w/2}" y="${y}" width="${w}" height="26" rx="13" fill="${c}"/>`+T(cx,y+17,esc(t),'w'));
+const Person=(x,y,c,s=1)=>`<g transform="translate(${x},${y}) scale(${s})"><circle cy="-26" r="10" fill="${c}"/><path d="M-16 14Q-16-10 0-12Q16-10 16 14Z" fill="${c}" fill-opacity=".88"/></g>`;
+const num=(x,y,n,sfx='',st='')=>`<text x="${x}" y="${y}" class="big" text-anchor="middle" style="${st}"><tspan data-n="${n}">0</tspan>${sfx}</text>`;
+const SEG=[[7.0,10.9,"s"],[10.9,19.0,"s"],[16.8,18.5,"p"],[19.0,40.0,"s",1],[29.0,40.0,"p"],[38.8,40.0,"s"],[40.0,44.0,"p"],[45.0,47.2,"p"],[47.8,50.0,"s"],[49.3,50.4,"p"],[50.3,51.5,"s"],[51.1,51.6,"s"],[53.0,54.6,"p"],[82.3,84.3,"p"],[84.4,86.0,"s"],[87.5,89.4,"p"],[89.3,91.2,"s"],[91.6,93.4,"p"],[93.4,94.5,"s"],[94.9,98.4,"p"],[104.1,111.2,"p"],[110.9,111.7,"w"],[111.7,112.6,"p"]];
+const card=(x,y,w,h,c,tag,title,body,d)=>A(d,R(x,y,w,h,c,.07,12)+T(x+14,y+22,esc(tag),'tg','start',`fill="${c}"`)+T(x+14,y+46,esc(title),'t2','start')+W(x+14,y+70,body,Math.floor((w-24)/6.2),'s',14,'start'));
+
+const qH=(w,pt,en)=>34+wrapL(pt,Math.floor((w-26)/6.4)).length*15+wrapL(en,Math.floor((w-26)/5.8)).length*14+8;
+const QS=(items,y0,gap=9,d0=.2,dd=.5)=>{let y=y0;const o=items.map((it,i)=>{const[x,w,who,col,pt,en,hi]=it;const h=qH(w,pt,en);const s=Q(x,y,w,who,col,pt,en,d0+i*dd,hi);y+=h+gap;return s}).join('');QS.end=y-gap;return o};
+const WIT='#7a4fa3';
+const row=(y,c,a,b,d,rt)=>A(d,R(30,y,740,44,c,.07,8)+T(46,y+19,esc(a),'tg','start',`fill="${c}"`)+T(46,y+36,esc(b),'q','start')+(rt?`<rect x="${770-rt.length*8-26}" y="${y+10}" width="${rt.length*8+16}" height="22" rx="11" fill="${c}"/>`+T(770-rt.length*4-18,y+25,rt,'w'):''));
+const M=[
+{k:'Start',h:'Two minutes with a supervisor',c:PAX,f:'obs',
+ p:'The sixth recording in the chain (STG 28). Hours after the removal, the passenger asks an airline supervisor, once more, for the reason in writing. The answer is that security will come and talk to him.',
+ pw:'The shortest tape so far, and the same request, answered the same way.',
+ ul:['Case I-002 · stage 28 · previous: self-narration (STG 27) · next: STG 29','Language: Spanish','The file cites no violations, has no forensic clusters, and one placeholder finding'],
+ ob:'Hold one question while you read: does the supervisor say a reason, say no reason exists, or say nothing? And is the title, “Supervisor creates The Letter”, what the tape shows?',
+ v:()=>A(0,R(30,26,360,330,PAX,.06,12,2))+A(.2,T(60,120,'STG 28','t2','start','style="font-size:40px;font-weight:800"')+T(60,148,'the supervisor encounter · post-incident','s','start'))+A(.4,W(60,180,'Arturo Merino Benítez International Airport (SCL), Santiago de Chile. Evening of Friday 5 July 2024; the exact clock time is in dispute (beats 4 and 11).',40,'s',15,'start'))+[[138,'seconds','2 min 18 s of audio'],[25,'segments','indexed 0–24'],[3,'voices','passenger · supervisor · other'],[0,'codes cited','no findings yet']].map((d,i)=>{const x=410+(i%2)*190,y=26+Math.floor(i/2)*170;return A(.4+i*.15,R(x,y,180,160,PAX,.06,12)+num(x+90,y+80,d[0],'','font-size:48px')+T(x+90,y+108,d[1],'t2')+T(x+90,y+130,d[2],'s'))}).join('')+Pill(400,376,640,'The question on the tape: who will give him the reason, and on what?',CREW,1.3)},
+{k:'How to read',h:'A thin tape, handled thinly',c:OK,f:'cav',
+ p:'Same method as stories 01 to 05. This time there is no draft article and the file’s own notes are placeholders, so there are no claims to re-check: this story only lists what the tape shows and where it is unclear.',
+ pw:'Green = you can hear it. Amber = a reading of it. Red = a claim the tape does not support.',
+ ul:['Quotes, times and speaker labels come from the JSON (25 segments, 2 of them silence markers)','Times are seconds into the tape','I rate my own findings in beat 10, because the file has none'],
+ ob:'With 112 seconds of text, one line can carry too much. Where a line is ambiguous (“tu sabrás el por qué”, “pueblo”, “nada. Mira”) the beat says so.',
+ v:()=>card(22,28,240,230,OK,'1 · ON THE TAPE','Verifiable','Three requests in writing, “security will come”, “yo no tengo aquí…”.',.1)+card(280,28,240,230,WARN,'2 · A READING','Interpretation','What “el correo” is, what “tu sabrás el por qué” means, what the lost 21 seconds held.',.5)+card(538,28,240,230,RED,'3 · NOT SUPPORTED','Title and clock','“Creates The Letter” is not on the tape, and the clock has two answers.',.9)+Pill(400,290,640,'Each beat carries a flag: Observe · Compliance · Possible violation · Caveat',GR,1.6)},
+{k:'Cast',h:'A passenger, a supervisor, a passer-by',c:CREW,f:'cav',
+ p:'Three voices. The supervisor is never named: the transcript labels him “airline_supervisor” and the passenger calls him “el supervisor”.',
+ pw:'We know his job title only because the passenger says it.',
+ ul:['Passenger: 12 segments','Supervisor: 10 segments, one of them stamped 21 seconds long','Another passenger: one line, “por que?”','Security: mentioned, never heard'],
+ ob:'The participants list names only the passenger. The supervisor’s name, company and location are not on the tape. Who he is has to be established from outside it.',
+ v:()=>[['The passenger','Leandro Disconzi',PAX,'Asks three times for something in writing.'],['The supervisor','Unnamed · “airline_supervisor”',CREW,'Answers each request with “security will come”.'],['Another passenger','One line',WIT,'Asks “por que?” at 1:50.'],['Security','Offstage',GR,'“Already came to talk since one o’clock”, says the passenger.']].map((a,i)=>{const x=14+i*196;return A(.2+i*.4,R(x,28,186,270,a[2],.07,12)+Person(x+93,96,a[2],1.8)+W(x+93,142,a[0],18,'t',16)+T(x+93,176,esc(a[1]).slice(0,34),'s')+W(x+93,208,a[3],24,'q',15))}).join('')+A(1.9,T(400,330,'The page lists “DGAC officials” in its legend; no DGAC voice is on this tape.','s'))},
+{k:'Timeline',h:'Two minutes, three gaps',c:GR,f:'obs',
+ p:'The text starts at 7 s, stops at 55 s, resumes at 82 s and ends at 112.6 s. The audio runs to 137.6 s.',
+ pw:'Roughly a third of the recording has no words in the transcript.',
+ ul:['Untranscribed: 0–7 s, 55–82 s (two silence markers at 74 s), 112.6–137.6 s','The supervisor’s “nada. Mira” is stamped 19.0 to 40.0 s and overlaps two passenger lines','Passenger 12 segments · supervisor 10 · other passenger 1'],
+ ob:'The 21-second “nada. Mira” (drawn hollow) holds two words, so the supervisor’s answer to “why won’t you hand over anything?” is mostly not captured. Clock: segments are stamped from 19:30:07, but the recording is stamped 21:39:55 −04:00, two hours and ten minutes later.',
+ v:()=>{const x=t=>40+t/137.6*720,Ln={p:[100,PAX,'PASSENGER'],s:[138,CREW,'SUPERVISOR'],w:[176,WIT,'OTHER']};return A(0,Object.values(Ln).map(l=>`<rect x="40" y="${l[0]}" width="720" height="28" rx="5" fill="var(--line)"/>`+T(40,l[0]-5,l[2],'tg','start',`fill="${l[1]}"`)).join('')+[[0,7],[54.6,82.3],[112.6,137.6]].map(g=>`<rect x="${x(g[0])}" y="92" width="${x(g[1])-x(g[0])}" height="116" fill="${GR}" fill-opacity=".16"/>`).join(''))+SEG.map((s,i)=>A(.1+i*.05,`<rect x="${x(s[0])}" y="${Ln[s[2]][0]}" width="${Math.max(2,x(s[1])-x(s[0]))}" height="28" fill="${Ln[s[2]][1]}" fill-opacity="${s[3]?.25:1}" ${s[3]?`stroke="${Ln[s[2]][1]}" stroke-dasharray="4 3"`:''}/>`)).join('')+[0,20,40,60,80,100,120].map(t=>T(x(t),228,t+' s','mn')).join('')+A(1.6,R(60,248,680,92,WARN,.1,8)+T(400,274,'Shaded bands: no text. The hollow bar is the 21-second “nada. Mira”.','t')+T(400,298,'The five words the tape does hold between 19 s and 40 s are the passenger’s.','s')+T(400,320,'Recording stamp 21:39:55 · segment clock from 19:30:07 · 2 h 10 min apart','s'))}},
+{k:'The request',h:'“Yo necesito el impreso”',c:CREW,f:'cmp',seg:'2 · 3 · 4 · 5',
+ p:'He says he needs the printout. The supervisor’s reply is captured as “nada. Mira”. He asks why nothing will be handed over after being taken off the flight by force without an explanation. The answer: security will come to talk to him.',
+ pw:'He asks for paper. He is offered a conversation.',
+ ul:['16.8 s · “yo necesito el impreso”','19.0 s · supervisor: “nada. Mira”, a 21-second stamp','29.0 s · “si me sacaron del vuelo a fuerza y no me dan una explicación”','38.75 s · “Por eso va a venir seguridad a hablar con usted”'],
+ ob:'Compliance issue: the reason in writing again. The loop matches earlier tapes: the document is asked for, the reply is spoken, from someone else. The key reply (19–40 s) is largely missing, so do not quote the supervisor as refusing: only his “nada” is on tape.',
+ v:()=>QS([[14,382,'Passenger · seg 2 · 16.83 s',PAX,'yo necesito el impreso.','I need the printout.'],[14,382,'Passenger · seg 4 · 28.99 s',PAX,'¿por qué que no van a entregar nada si me sacaron del vuelo a fuerza y no me dan una explicación de por qué pasó, amigo? Es que está muy incorrecto eso.','Why are they not going to hand over anything, if they took me off the flight by force and give me no explanation of why it happened, my friend? That’s very wrong.',1]],10,8,.6,.8)+QS([[404,382,'Supervisor · seg 3 · 19.0 s (stamped to 40.0 s)',CREW,'nada. Mira','nothing. Look'],[404,382,'Supervisor · seg 5 · 38.75 s',CREW,'Por eso va a venir seguridad a hablar con usted, ¿ya?','That’s why security is going to come and talk to you, okay?',1]],10,8,.2,.8)+Pill(400,350,640,'The reply to a request for paper is a promise of a conversation',CREW,2.4)},
+{k:'Security again',h:'“Yo no tengo aquí…”',c:'#2e7d6b',f:'obs',seg:'6–12',
+ p:'He says security already came to talk at one o’clock and will say the same. He repeats that he wants something in writing. The supervisor starts three sentences and finishes none. He ends by naming the disembarkation letter.',
+ pw:'The supervisor does not say the letter does not exist. He says he does not have it, and is cut off.',
+ ul:['40.0 s · “como ya vino a hablar desde la una, va a decir lo mismo”','45.0 s · “pero yo quiero algo por escrito”','47.8 s · “yo no tengo aquí…”','49.3 s · “tú no tienes, pero la seguridad sí”','53.0 s · “la carta de desembarque”'],
+ ob:'“Yo no tengo aquí” means “I don’t have it here”, and the sentence stops. “La seguridad sí” is the passenger’s assumption, not something the tape shows. In the DGAC office (story 05) an official said the document does exist, for the captain and DGAC. Compare wording with earlier tapes where staff said it does not exist.',
+ v:()=>QS([[14,382,'Passenger · seg 6 · 40.01 s',PAX,'sí, como ya vino a hablar desde la una, va a decir lo mismo.','Yes, as they already came to talk since one o’clock, they’ll say the same thing.'],[14,382,'Passenger · seg 7 · 45.0 s',PAX,'pero yo quiero algo por escrito.','But I want something in writing.'],[14,382,'Passenger · seg 9 · 49.30 s',PAX,'tú no tienes, pero la seguridad si','You don’t have it, but security does.'],[14,382,'Passenger · seg 12 · 53.0 s',PAX,'la carta de desembarque.','the disembarkation letter.',1]],10,8,.2,.6)+QS([[404,382,'Supervisor · seg 8 · 47.78 s',CREW,'yo no tengo aquí...','I don’t have it here…',1],[404,382,'Supervisor · seg 10 · 50.26 s',CREW,'por eso, pero...','that’s why, but…'],[404,382,'Supervisor · seg 11 · 51.10 s',CREW,'pero la...','but the…']],10,8,.6,.6)+Pill(400,350,640,'Three unfinished sentences · no denial that the letter exists','#2e7d6b',2.8)},
+{k:'You’ll know why',h:'“Tu sabrás el por qué”',c:RED,f:'cav',seg:'15–21',
+ p:'After a quiet half minute, he asks whether anyone will explain what is happening. The supervisor says he already spoke with him and asks whether security is coming. Asked if he knows why it was done, the supervisor answers “tu sabrás el por qué”.',
+ pw:'Asked for a reason, the supervisor gives none, and the one answer he gives can be read two ways.',
+ ul:['82.3 s · “van a explicar lo que está pasando?”','84.4 s · “yo ya hablé con usted, ¿está venindo la seguridad”','89.3 s · “tu sabrás el por qué”','93.4 s · “Ya hable con ustede”','94.9 s · “tú no me dio ninguna respuesta. Y tú eres el supervisor”'],
+ ob:'“Tu sabrás el por qué” can mean “you will know why” (a deferral to security) or “you know why” (a quiet suggestion that he did something). The text cannot tell tone, so listen. Note what is absent: the supervisor never gives a ground, never denies one, and never mentions aggression or a boarding pass.',
+ v:()=>QS([[14,382,'Passenger · seg 15 · 82.33 s',PAX,'van a explicar lo que está pasando?','are they going to explain what’s happening?'],[14,382,'Passenger · seg 17 · 87.50 s',PAX,'pero tú sabes el porqué que me hicieran eso?','But do you know why they did that to me?'],[14,382,'Passenger · seg 19 · 91.57 s',PAX,'y tú vas a me ignorar, simplemente.','And you’re just going to ignore me.'],[14,382,'Passenger · seg 21 · 94.93 s',PAX,'pero tú no me dio ninguna respuesta. Y tú eres el supervisor.','But you didn’t give me any answer. And you’re the supervisor.']],10,8,.2,.6)+QS([[404,382,'Supervisor · seg 16 · 84.44 s',CREW,'yo ya hablé con usted, ¿está venindo la seguridad','I already spoke with you, is security coming?'],[404,382,'Supervisor · seg 18 · 89.30 s',CREW,'tu sabrás el por qué','you’ll know why / you know why',1],[404,382,'Supervisor · seg 20 · 93.44 s',CREW,'Ya hable con ustede','I already spoke with you.']],10,8,.4,.6)+Pill(400,366,640,'No reason given · no ground named · one ambiguous line',RED,2.8)},
+{k:'This town',h:'“Cuidado con este pueblo”',c:WIT,f:'cav',seg:'22 · 23 · 24',
+ p:'The passenger says something that is not addressed to the supervisor: it is hard here, careful with this town, they threw him off the flight, why, at one in the afternoon. Another voice asks why. He says he does not know.',
+ pw:'A remark to bystanders, and a time he gives loosely.',
+ ul:['104.1 s · “Cuidado con este pueblo aquí. Me tiraron del vuelo”','110.9 s · another passenger: “por que?”','111.7 s · “no sé”'],
+ ob:'Two cautions. (1) “Pueblo” (town, or people) may be a mistranscription. If it is what he said, it could be quoted as a slight on Chile, though in story 04 he says he lives there. (2) “A las una de la tarde”: the tapes put the removal order at about 13:33 (story 03) and the physical removal at about 15:18 (story 04). Use the tapes’ times, not his.',
+ v:()=>QS([[20,560,'Passenger · seg 22 · 104.07 s',PAX,'mira, está difícil aquí, ¿ves? Cuidado con este pueblo aquí. Me tiraron del vuelo. ¿por qué? A las una de la tarde.','Look, it’s hard here, see? Careful with this town here. They threw me off the flight. Why? At one in the afternoon.',1],[220,560,'Other passenger · seg 23 · 110.94 s',WIT,'por que?.','Why?'],[20,560,'Passenger · seg 24 · 111.72 s',PAX,'no sé.','I don’t know.']],10,8,.2,.8)+A(2.2,R(40,292,720,84,WARN,.08,10)+T(400,316,'Four clock times for the same removal','t')+T(400,338,'He says 13:00 · order about 13:33 (story 03) · walk down about 15:18 (story 04)','s')+T(400,358,'“Desde la una” (seg 6) may mean from about one o’clock security was talking to him.','s'))},
+{k:'The file',h:'What the file says, what the tape shows',c:RED,f:'cav',
+ p:'The file’s title says the supervisor “creates The Letter”. It cites no violations, has no clusters, and its one finding is a placeholder.',
+ pw:'The tape shows a request for a letter, not a letter being made.',
+ ul:['Title: “Latam Supervisor creates The Letter”','Participants: the passenger only','Violations cited: none · forensic clusters: none','S28-1: “context to be determined by manual review”'],
+ ob:'Nothing in these 112 seconds shows a letter being written or handed over. The supervisor says “yo no tengo aquí…”. The letter may appear in the next recording (STG 29), which I do not have. Until then, correct the title before citing. An empty violation list is right for a tape this thin: do not stretch it.',
+ v:()=>[['Title','“Latam Supervisor creates The Letter”','NOT ON TAPE',RED],['Subtitle','“Post-Incident, Encounter / Interaction”','FITS',OK],['Participants','Only the passenger is listed','INCOMPLETE',WARN],['Violations · clusters','None cited · none built','NONE',GR],['Finding S28-1','“context to be determined by manual review”','PLACEHOLDER',GR],['Clock','Stamp 21:39:55 · segments from 19:30:07','CONFLICT',RED]].map((r,i)=>row(14+i*54,r[3],r[0],r[1],.2+i*.4,r[2])).join('')+Pill(400,350,640,'The tape supports the request and the reply. Not the title.',RED,3)},
+{k:'The findings',h:'What the tape supports',c:OK,f:'obs',
+ p:'The file has no findings, so these are mine, rated against the words.',
+ pw:'Three lines are firm. The rest are readings or gaps.',
+ ul:['Three requests for something in writing, 16.8 s, 45.0 s and 53.0 s','Each is answered with “security will come”','“Yo no tengo aquí…” is not a denial that the letter exists'],
+ ob:'Possible wrongdoing (theory): a deflection loop, with the reason always one conversation away. The tape shows the loop for 112 seconds. It does not show intent, and a pattern across tapes needs source-audio and legal review.',
+ v:()=>[['F1','Three requests for something in writing','HEARD',OK],['F2','Answer each time: security will come','HEARD',OK],['F3','“Yo no tengo aquí…”: not a denial','HEARD',OK],['F4','“El correo… por tema de internos de LATAM”','READING',WARN],['F5','“Tu sabrás el por qué”','READING',WARN],['F6','“Cuidado con este pueblo”','CAUTION',WARN],['F7','Title: supervisor “creates The Letter”','NOT ON TAPE',RED],['F8','Start time: 19:30 or 21:39','UNRESOLVED',RED]].map((r,i)=>A(.2+i*.25,R(30,12+i*42,740,36,r[3],.07,8)+T(46,35+i*42,r[0],'tg','start',`fill="${r[3]}"`)+T(100,35+i*42,esc(r[1]),'q','start')+`<rect x="${700-r[2].length*3.8}" y="${19+i*42}" width="${r[2].length*7.6+22}" height="22" rx="11" fill="${r[3]}"/>`+T(700,34+i*42,r[2],'w'))).join('')+Pill(400,356,640,'Three solid, three readings, two claims the tape does not support',GR,2.8)},
+{k:'Check before citing',h:'What still has to be verified',c:WARN,f:'cav',
+ p:'Four groups of checks before this tape is put in a complaint.',
+ pw:'The words are plain. The time, the speaker and the lost 21 seconds are not.',
+ ul:['Listen to all 2 min 18 s, especially 19–40 s and the last 25 s','Establish who the supervisor is and what “ahí dice” refers to','Ask LATAM for the internal email and incident record, and for them to be preserved','Fix the clock: 19:30 or 21:39'],
+ ob:'Data: earlier tapes in this series differ between recording stamp and segment clock by seconds to three minutes. This one differs by 2 h 10 min, so one of the two is wrong. The phone’s original file metadata would settle it. Also: segment 3 (19–40 s) overlaps segments 4 and 5, the two silence markers at 74 s carry no speech, and the text ends 25 s before the audio does.',
+ v:()=>[['Audio','19–40 s · “tu sabrás” · “pueblo” · last 25 s',PAX],['Records','Title · one participant · placeholder finding',WARN],['Facts','Who the supervisor is · which email · did security come',RED],['Data','19:30 vs 21:39 · overlapping segments · silence markers',GR]].map((c,i)=>{const x=22+(i%2)*388,y=26+Math.floor(i/2)*150;return card(x,y,370,130,c[2],String(i+1)+' · '+c[0].toUpperCase(),c[0],c[1],.2+i*.4)}).join('')+Pill(400,340,640,'A short tape with a clear request. The open question is what comes next.',OK,2)}
+];
+M.forEach((m,i)=>{m.i=i});
+const rail=$('#rail');M.forEach((m,i)=>{const b=document.createElement('button');b.textContent=(i+1)+' · '+m.k;b.onclick=()=>show(i);rail.appendChild(b)});
+let cur=0,play=0,paused=0,tm,tmStart,tmLeft;
+function dur(m){return Math.max(11000,(m.p.length+m.ob.length+m.pw.length)*52)}
+function show(i){cur=(i+M.length)%M.length;const m=M[cur],[fl,fc]=FL[m.f];document.documentElement.style.setProperty('--c',m.c);
+$('#st').innerHTML=m.v();
+$('#tx').innerHTML=`<div><span class="k">${m.k}${m.seg?' · seg '+m.seg:''}</span><h2>${m.h}</h2></div><div><p>${m.p}</p><div class="pw"><b>In plain words</b>${m.pw}</div><div class="ob" style="--f:${fc}"><b>${fl}</b>${m.ob}</div></div><ul>${m.ul.map(f=>`<li>${f}</li>`).join('')}</ul>`;
+[...rail.children].forEach((b,j)=>{b.className=j==cur?'on':j<cur?'done':''});rail.children[cur].scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});
+$('#ct').textContent=(cur+1)+' / '+M.length;try{history.replaceState(null,'','#b'+(cur+1))}catch(e){}
+document.querySelectorAll('[data-n]').forEach(e=>{const n=+e.dataset.n,t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1500);e.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)});
+$('#cap').scrollTop=0;schedule(dur(m))}
+function schedule(D){const b=$('#bar i');b.className='';void b.offsetWidth;clearTimeout(tm);tmLeft=D;if(play){b.style.setProperty('--dur',D+'ms');b.className='go'+(paused?' pz':'');if(!paused){tmStart=performance.now();tm=setTimeout(()=>show(cur+1<M.length?cur+1:(stop(),cur)),D)}}}
+function paint(){$('#pl').textContent=!play?'▶ Play story':paused?'▶ Resume':'❚❚ Pause'}
+function stop(){play=0;paused=0;clearTimeout(tm);$('#bar i').className='';paint()}
+$('#pl').onclick=()=>{if(!play){play=1;paused=0;schedule(dur(M[cur]))}else if(!paused){paused=1;clearTimeout(tm);tmLeft-=performance.now()-tmStart;$('#bar i').classList.add('pz')}else{paused=0;$('#bar i').classList.remove('pz');tmStart=performance.now();tm=setTimeout(()=>show(cur+1),tmLeft)}paint()};
+$('#pv').onclick=()=>show(cur-1);$('#nx').onclick=()=>show(cur+1);
+addEventListener('keydown',e=>{if(e.key=='ArrowRight')show(cur+1);else if(e.key=='ArrowLeft')show(cur-1);else if(e.key==' '){e.preventDefault();$('#pl').click()}});
+show(Math.max(0,Math.min(M.length-1,(parseInt(location.hash.slice(2))||1)-1)));paint();
+</script>
+</body>
+</html>

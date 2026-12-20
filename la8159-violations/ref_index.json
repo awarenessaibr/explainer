@@ -1,0 +1,7476 @@
+{
+ "by_kind": {
+  "actor": {
+   "SPK-antonela-latam-agent": {
+    "count": 15,
+    "violations": [
+     "CL-001",
+     "CL-016",
+     "CL-040"
+    ],
+    "files": [
+     "actors.json",
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 3,
+     "element_grids/<key>/[]/argument": 2,
+     "element_grids/<key>/[]/open_questions/[]": 2,
+     "open_questions/[]/question": 2,
+     "<key>": 1,
+     "<key>/name": 1,
+     "probative_chain": 1,
+     "evidence/[]/relevance": 1,
+     "open_questions/[]/id": 1,
+     "title": 1
+    },
+    "occurrences": [
+     "occ-ba7106a3fb",
+     "occ-57743dfefe",
+     "occ-860e71d5d6",
+     "occ-013425b6cd",
+     "occ-b937c849f4",
+     "occ-f81a97a494",
+     "occ-e91be89b03",
+     "occ-149553577a",
+     "occ-6fe8415aae",
+     "occ-2e666ea9d7",
+     "occ-1814378278",
+     "occ-7e30260e57",
+     "occ-9293e31268",
+     "occ-e767aace8f",
+     "occ-407f61d483"
+    ]
+   },
+   "SPK-diego-latam-supervisor": {
+    "count": 2,
+    "violations": [
+     "CL-001",
+     "CL-035"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "probative_chain": 1,
+     "title": 1
+    },
+    "occurrences": [
+     "occ-2c8decfc80",
+     "occ-40032ba3a0"
+    ]
+   },
+   "SPK-passenger-leandro": {
+    "count": 25,
+    "violations": [
+     "BR-001",
+     "BR-003",
+     "BR-004",
+     "BR-005",
+     "BR-006",
+     "BR-007",
+     "BR-008",
+     "BR-010",
+     "BR-011",
+     "BR-012",
+     "BR-013",
+     "BR-016",
+     "CL-002",
+     "CL-021",
+     "CL-025",
+     "CL-027",
+     "CL-028",
+     "INT-002",
+     "INT-003",
+     "INT-004",
+     "INT-008",
+     "INT-011",
+     "INT-013"
+    ],
+    "files": [
+     "actors.json",
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 23,
+     "SPK-passenger-leandro/name": 1,
+     "SPK-passenger-leandro/aliases/[]": 1
+    },
+    "occurrences": [
+     "occ-bb51c52606",
+     "occ-e8f56f36cc",
+     "occ-ce571b2eaa",
+     "occ-cef3e35065",
+     "occ-1e929e68a8",
+     "occ-2083764cc6",
+     "occ-f8c6ee29f7",
+     "occ-8e89c4dfaf",
+     "occ-8508e013b5",
+     "occ-8dffee8a21",
+     "occ-ef6e9b5e5c",
+     "occ-cf8e3a9fc4",
+     "occ-f64ee6b3d6",
+     "occ-55e88196a9",
+     "occ-78a5358090",
+     "occ-3a70d1911c",
+     "occ-144929abfd",
+     "occ-8c1f3bcfb4",
+     "occ-1b499c6314",
+     "occ-0e6d8f4b94",
+     "occ-0e2f691be5",
+     "occ-872ff815fa",
+     "occ-2c74a1fe7a",
+     "occ-6662b43817",
+     "occ-d8ede1d501"
+    ]
+   },
+   "SPK-stewardess-accuser": {
+    "count": 15,
+    "violations": [
+     "CL-001",
+     "CL-002",
+     "CL-013",
+     "CL-015",
+     "CL-021"
+    ],
+    "files": [
+     "actors.json",
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 5,
+     "key_admissions/[]/speaker": 2,
+     "element_grids/<key>/[]/argument": 2,
+     "SPK-stewardess-accuser/name": 1,
+     "title": 1,
+     "allegation_summary": 1,
+     "evidentiary_strength": 1,
+     "element_grids/<key>/[]/weakness": 1,
+     "probative_chain": 1
+    },
+    "occurrences": [
+     "occ-c2178de106",
+     "occ-0c19ac5712",
+     "occ-53d8a973d1",
+     "occ-b564c93017",
+     "occ-5fb86429a1",
+     "occ-358534775e",
+     "occ-53a20f5e2f",
+     "occ-a1e1bef860",
+     "occ-3f627413fe",
+     "occ-e463be5ee8",
+     "occ-50e1562fbd",
+     "occ-d7d34328bb",
+     "occ-55440b1f71",
+     "occ-cacba0e4cf",
+     "occ-17bf78cbb9"
+    ]
+   }
+  },
+  "authority": {
+   "AUTH-CACH133-CAUSA-FALSA-JURI": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "authorities/[]/id": 1
+    },
+    "occurrences": [
+     "occ-6a295145ab"
+    ]
+   },
+   "AUTH-CACH133-DENEGACION-JURI": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "authorities/[]/id": 1
+    },
+    "occurrences": [
+     "occ-0ef70fa512"
+    ]
+   },
+   "AUTH-CACH133-REGISTRO-FALSO-JURI": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "authorities/[]/id": 1
+    },
+    "occurrences": [
+     "occ-29cf509b85"
+    ]
+   },
+   "AUTH-CALUMNIA-CIVIL-JURI": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "authorities/[]/id": 1
+    },
+    "occurrences": [
+     "occ-7df445544c"
+    ]
+   },
+   "AUTH-COMPARATIVE-EU-DENEGACION": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "authorities/[]/id": 1
+    },
+    "occurrences": [
+     "occ-067ac0a695"
+    ]
+   },
+   "AUTH-COMPARATIVE-IATA-CONDUCTA-PASAJERO": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "authorities/[]/id": 1
+    },
+    "occurrences": [
+     "occ-845065a866"
+    ]
+   },
+   "AUTH-DOCTRINA-DENEGACION-EMBARQUE-CL": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "authorities/[]/id": 1
+    },
+    "occurrences": [
+     "occ-8570dacd7c"
+    ]
+   },
+   "AUTH-DOCTRINA-ELEMENTO-SUBJETIVO-INFRACCION": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "authorities/[]/id": 1
+    },
+    "occurrences": [
+     "occ-d45e8e3634"
+    ]
+   },
+   "AUTH-ELEMENTO-SUBJETIVO-CONOCIMIENTO-JURI": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "authorities/[]/id": 1
+    },
+    "occurrences": [
+     "occ-0426dd87c4"
+    ]
+   },
+   "AUTH-LEY19628-DATOS-REGISTRO": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "authorities/[]/id": 1
+    },
+    "occurrences": [
+     "occ-557904f612"
+    ]
+   },
+   "AUTH-REGLAMENTO-DENEGACION-EMBARQUE-CL": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "authorities/[]/id": 1
+    },
+    "occurrences": [
+     "occ-4718b8a59e"
+    ]
+   },
+   "AUTH-RESPONSABILIDAD-CIVIL-AEROLINEA-JURI": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "authorities/[]/id": 1
+    },
+    "occurrences": [
+     "occ-55bfad4fca"
+    ]
+   }
+  },
+  "element": {
+   "CL.CACH.Art.133.1.elem.acto_denegacion_embarque": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/element_id": 1
+    },
+    "occurrences": [
+     "occ-a31e5e9b6c"
+    ]
+   },
+   "CL.CACH.Art.133.1.elem.causa_invocada_falsa": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/element_id": 1
+    },
+    "occurrences": [
+     "occ-3b049f2e5c"
+    ]
+   },
+   "CL.CACH.Art.133.1.elem.elemento_subjetivo_conocimiento_falsedad": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/element_id": 1
+    },
+    "occurrences": [
+     "occ-d339f2505e"
+    ]
+   },
+   "CL.CACH.Art.133.1.elem.modalidad_omision_opciones_pasajero": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/element_id": 1
+    },
+    "occurrences": [
+     "occ-ac9769de11"
+    ]
+   },
+   "CL.CACH.Art.133.1.elem.persistencia_registro_falso": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/element_id": 1
+    },
+    "occurrences": [
+     "occ-d1dac571fc"
+    ]
+   },
+   "CL.CACH.Art.133.1.elem.sujeto_activo_transportador": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/element_id": 1
+    },
+    "occurrences": [
+     "occ-b140833577"
+    ]
+   },
+   "CL.CACH.Art.133.1.elem.sujeto_pasivo_pasajero": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/element_id": 1
+    },
+    "occurrences": [
+     "occ-baad9afcaa"
+    ]
+   },
+   "CL.CACH.Art.133.2.elem.omision_compensacion": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/element_id": 1
+    },
+    "occurrences": [
+     "occ-4ecf370944"
+    ]
+   },
+   "CL.CC.Art.2314.elem.comision_delito_cuasidelito": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/element_id": 1
+    },
+    "occurrences": [
+     "occ-cdad38eba6"
+    ]
+   },
+   "CL.CC.Art.2314.elem.dano_inferido": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/element_id": 1
+    },
+    "occurrences": [
+     "occ-164f89efcd"
+    ]
+   },
+   "CL.CC.Art.2314.elem.nexo_causal": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/element_id": 1
+    },
+    "occurrences": [
+     "occ-85b3510cae"
+    ]
+   },
+   "CL.CC.Art.2314.elem.responsabilidad_vicaria": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/element_id": 1
+    },
+    "occurrences": [
+     "occ-53e1662faf"
+    ]
+   },
+   "CL.CP.Art.211.elem.elemento_subjetivo": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/element_id": 1
+    },
+    "occurrences": [
+     "occ-acf53ef418"
+    ]
+   },
+   "CL.CP.Art.211.elem.hecha_ante_autoridad": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/element_id": 1
+    },
+    "occurrences": [
+     "occ-edd1c105bd"
+    ]
+   },
+   "CL.CP.Art.211.elem.imputacion_falsa": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/element_id": 1
+    },
+    "occurrences": [
+     "occ-6939dfb66b"
+    ]
+   },
+   "CL.CP.Art.412.elem.delito_perseguible_oficio": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/element_id": 1
+    },
+    "occurrences": [
+     "occ-71c0cecaa9"
+    ]
+   },
+   "CL.CP.Art.412.elem.falsedad_imputacion": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/element_id": 1
+    },
+    "occurrences": [
+     "occ-0f9ea9e567"
+    ]
+   },
+   "CL.CP.Art.412.elem.imputacion_delito_determinado": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/element_id": 1
+    },
+    "occurrences": [
+     "occ-1da47bb5be"
+    ]
+   },
+   "acto_denegacion": {
+    "count": 3,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "authorities/[]/supports_elements/[]": 3
+    },
+    "occurrences": [
+     "occ-64355ac0ba",
+     "occ-acd3bc380b",
+     "occ-0d02242c7a"
+    ]
+   },
+   "acto_denegacion_embarque": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "nexus_matrix/highest_strength_connections/[]/to_element": 1
+    },
+    "occurrences": [
+     "occ-eb15445fd7"
+    ]
+   },
+   "causa_invocada_falsa": {
+    "count": 6,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "authorities/[]/supports_elements/[]": 4,
+     "nexus_matrix/highest_strength_connections/[]/to_element": 1,
+     "open_questions/[]/blocks_element": 1
+    },
+    "occurrences": [
+     "occ-d3dd941190",
+     "occ-0a92ff3f02",
+     "occ-97c9df0bea",
+     "occ-d004c172a6",
+     "occ-a5ad4b2692",
+     "occ-a6d5371d83"
+    ]
+   },
+   "conocimiento_falsedad": {
+    "count": 8,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "authorities/[]/supports_elements/[]": 5,
+     "open_questions/[]/blocks_element": 3
+    },
+    "occurrences": [
+     "occ-d7d8feaf28",
+     "occ-a04472635b",
+     "occ-7a46e5456d",
+     "occ-8584438e88",
+     "occ-cccc79d345",
+     "occ-f18a03ea82",
+     "occ-0f569002c5",
+     "occ-2918ddbfa8"
+    ]
+   },
+   "elemento_subjetivo_conocimiento_falsedad": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "nexus_matrix/highest_strength_connections/[]/to_element": 1
+    },
+    "occurrences": [
+     "occ-9dbd07bf7a"
+    ]
+   },
+   "omision_compensacion": {
+    "count": 6,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "authorities/[]/supports_elements/[]": 5,
+     "open_questions/[]/blocks_element": 1
+    },
+    "occurrences": [
+     "occ-462bf2e069",
+     "occ-370ae702a8",
+     "occ-66bbc791ed",
+     "occ-846047695a",
+     "occ-42dd9b9592",
+     "occ-5e0842c24a"
+    ]
+   },
+   "omision_opciones": {
+    "count": 5,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "authorities/[]/supports_elements/[]": 4,
+     "open_questions/[]/blocks_element": 1
+    },
+    "occurrences": [
+     "occ-541433b92b",
+     "occ-058d8d4c90",
+     "occ-e31d5b1edd",
+     "occ-632028fc2e",
+     "occ-f4c73a0a31"
+    ]
+   },
+   "persistencia_registro_falso": {
+    "count": 4,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "authorities/[]/supports_elements/[]": 2,
+     "nexus_matrix/highest_strength_connections/[]/to_element": 1,
+     "open_questions/[]/blocks_element": 1
+    },
+    "occurrences": [
+     "occ-de4e86c210",
+     "occ-95e11c519b",
+     "occ-1834ff40d2",
+     "occ-f955eaafdd"
+    ]
+   },
+   "sujeto_pasivo_pasajero": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "open_questions/[]/blocks_element": 1
+    },
+    "occurrences": [
+     "occ-edb9fa9e58"
+    ]
+   }
+  },
+  "evidence": {
+   "EVID-CL-001-01": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "evidence/[]/id": 1
+    },
+    "occurrences": [
+     "occ-5c4b76599f"
+    ]
+   },
+   "EVID-CL-001-02": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "evidence/[]/id": 1
+    },
+    "occurrences": [
+     "occ-ed0e6bdf03"
+    ]
+   },
+   "EVID-CL-001-03": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "evidence/[]/id": 1
+    },
+    "occurrences": [
+     "occ-53b0f4fece"
+    ]
+   },
+   "EVID-CL-001-04": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "evidence/[]/id": 1
+    },
+    "occurrences": [
+     "occ-1e26fcc20b"
+    ]
+   }
+  },
+  "framework_agent": {
+   "BR_ABEAR_PLUS": {
+    "count": 3,
+    "violations": [
+     "BR-014",
+     "BR-018",
+     "BR-020"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "primary_agents/[]": 2,
+     "supporting_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-b384ab6e0b",
+     "occ-de88862d4a",
+     "occ-f9a5c9d544"
+    ]
+   },
+   "BR_ANAC_R400": {
+    "count": 6,
+    "violations": [
+     "BR-001",
+     "BR-004",
+     "BR-007",
+     "BR-008",
+     "BR-012",
+     "BR-013"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "primary_agents/[]": 5,
+     "supporting_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-eb64924bfe",
+     "occ-fd6f3aea64",
+     "occ-77402d5367",
+     "occ-19231a5c05",
+     "occ-d4d24cf14e",
+     "occ-8096a2989a"
+    ]
+   },
+   "BR_ANTICORRUPCAO": {
+    "count": 1,
+    "violations": [
+     "BR-020"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "supporting_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-b232f07c6e"
+    ]
+   },
+   "BR_CBA": {
+    "count": 5,
+    "violations": [
+     "BR-001",
+     "BR-002",
+     "BR-003",
+     "BR-013",
+     "BR-015"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "supporting_agents/[]": 3,
+     "primary_agents/[]": 2
+    },
+    "occurrences": [
+     "occ-f7f6b7ccce",
+     "occ-a88804b236",
+     "occ-a34c54ca0d",
+     "occ-27c33ea276",
+     "occ-690aee930c"
+    ]
+   },
+   "BR_CC": {
+    "count": 3,
+    "violations": [
+     "BR-001",
+     "BR-006",
+     "BR-016"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "primary_agents/[]": 2,
+     "supporting_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-1da72a87ab",
+     "occ-760aca0a19",
+     "occ-dc81b233bb"
+    ]
+   },
+   "BR_CDC": {
+    "count": 15,
+    "violations": [
+     "BR-001",
+     "BR-002",
+     "BR-003",
+     "BR-004",
+     "BR-005",
+     "BR-006",
+     "BR-007",
+     "BR-008",
+     "BR-009",
+     "BR-010",
+     "BR-011",
+     "BR-012",
+     "BR-016",
+     "BR-018",
+     "INT-013"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "primary_agents/[]": 10,
+     "supporting_agents/[]": 5
+    },
+    "occurrences": [
+     "occ-e95bc63024",
+     "occ-433fd7d60e",
+     "occ-6dd36a5d8a",
+     "occ-d4adacd9bf",
+     "occ-b07dad893f",
+     "occ-23e6eaec02",
+     "occ-66286bcc4a",
+     "occ-31a96169ad",
+     "occ-74e5f5c779",
+     "occ-25cd5eddb3",
+     "occ-4fa1d95fc1",
+     "occ-384e4b116c",
+     "occ-79cdb76519",
+     "occ-41022d6555",
+     "occ-01dfdfd75d"
+    ]
+   },
+   "BR_CF88": {
+    "count": 5,
+    "violations": [
+     "BR-013",
+     "BR-014",
+     "BR-017",
+     "BR-019",
+     "BR-020"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "primary_agents/[]": 4,
+     "supporting_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-976c9ad98c",
+     "occ-704e166507",
+     "occ-a62a5ab7c2",
+     "occ-59cbd82086",
+     "occ-8ca7c84049"
+    ]
+   },
+   "BR_CONFLITO_INTERESSES": {
+    "count": 1,
+    "violations": [
+     "BR-014"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "supporting_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-738b6aae71"
+    ]
+   },
+   "BR_CP": {
+    "count": 2,
+    "violations": [
+     "BR-016",
+     "CL-028"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "primary_agents/[]": 1,
+     "supporting_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-e9821f388b",
+     "occ-a0b48cf5a0"
+    ]
+   },
+   "BR_LAI_TRANSPARENCY": {
+    "count": 1,
+    "violations": [
+     "BR-019"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "supporting_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-a91b27e834"
+    ]
+   },
+   "BR_LEI9784": {
+    "count": 4,
+    "violations": [
+     "BR-013",
+     "BR-014",
+     "BR-017",
+     "BR-019"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "primary_agents/[]": 3,
+     "supporting_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-0f604d5ab1",
+     "occ-78fc436384",
+     "occ-cdfa19a4bb",
+     "occ-bda5662f04"
+    ]
+   },
+   "BR_OAB_DISCIPLINA": {
+    "count": 1,
+    "violations": [
+     "BR-020"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "supporting_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-839c66b147"
+    ]
+   },
+   "BR_SDC_PROCON_SENACON": {
+    "count": 1,
+    "violations": [
+     "BR-018"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "primary_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-bbad045d57"
+    ]
+   },
+   "CL_CACH": {
+    "count": 8,
+    "violations": [
+     "CL-006",
+     "CL-007",
+     "CL-009",
+     "CL-011",
+     "CL-014",
+     "CL-016",
+     "CL-018",
+     "CL-022"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "primary_agents/[]": 8
+    },
+    "occurrences": [
+     "occ-b7f29ce5fd",
+     "occ-7f16f16a01",
+     "occ-713c49d13a",
+     "occ-9b8aca26ff",
+     "occ-349c70555c",
+     "occ-239358cc5d",
+     "occ-5935fb0234",
+     "occ-17bd0671b6"
+    ]
+   },
+   "CL_CONST": {
+    "count": 4,
+    "violations": [
+     "CL-008",
+     "CL-010",
+     "CL-011",
+     "INT-015"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "primary_agents/[]": 3,
+     "supporting_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-e73865dd3b",
+     "occ-4054605e11",
+     "occ-cc1dc033db",
+     "occ-cfd47bbebb"
+    ]
+   },
+   "CL_CPCL": {
+    "count": 20,
+    "violations": [
+     "CL-002",
+     "CL-003",
+     "CL-004",
+     "CL-005",
+     "CL-006",
+     "CL-007",
+     "CL-012",
+     "CL-013",
+     "CL-014",
+     "CL-015",
+     "CL-017",
+     "CL-019",
+     "CL-020",
+     "CL-021",
+     "CL-023",
+     "CL-024",
+     "CL-025",
+     "CL-028",
+     "CL-030",
+     "INT-015"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "primary_agents/[]": 19,
+     "supporting_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-2d24f3109a",
+     "occ-ad15187919",
+     "occ-6700c17dbd",
+     "occ-19a746eb63",
+     "occ-55ef6e389e",
+     "occ-7e0ea6d087",
+     "occ-a27a5e5ae8",
+     "occ-ed77dfe086",
+     "occ-e6ff2ec001",
+     "occ-c64b88ff0e",
+     "occ-3372ea0750",
+     "occ-2a42985c94",
+     "occ-a4f0d16248",
+     "occ-633a5d0582",
+     "occ-6ab32e6fbb",
+     "occ-b50c912160",
+     "occ-c5e6b7173e",
+     "occ-8585f5cc23",
+     "occ-7e0c421f75",
+     "occ-ba4ed6e807"
+    ]
+   },
+   "CL_DGAC_L16752": {
+    "count": 4,
+    "violations": [
+     "CL-008",
+     "CL-022",
+     "CL-029",
+     "CL-032"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "primary_agents/[]": 3,
+     "supporting_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-4fd7c61f7c",
+     "occ-d3e9e18e42",
+     "occ-a242c2959e",
+     "occ-d066e265bd"
+    ]
+   },
+   "CL_LPDC": {
+    "count": 11,
+    "violations": [
+     "CL-002",
+     "CL-006",
+     "CL-010",
+     "CL-014",
+     "CL-016",
+     "CL-017",
+     "CL-025",
+     "CL-026",
+     "CL-027",
+     "CL-031",
+     "INT-013"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "supporting_agents/[]": 6,
+     "primary_agents/[]": 5
+    },
+    "occurrences": [
+     "occ-6622b25df7",
+     "occ-27cb3f0d1e",
+     "occ-c00118c65f",
+     "occ-9afba475ea",
+     "occ-de44b564a2",
+     "occ-83bcacd8c9",
+     "occ-9853cf2fe9",
+     "occ-f4a689e431",
+     "occ-b0a4f48520",
+     "occ-bd034d149f",
+     "occ-bc9f700348"
+    ]
+   },
+   "CL_TRANSPARENCY_L20285": {
+    "count": 1,
+    "violations": [
+     "CL-032"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "primary_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-1ee1ef9b80"
+    ]
+   },
+   "INT_ACHR": {
+    "count": 7,
+    "violations": [
+     "INT-004",
+     "INT-008",
+     "INT-009",
+     "INT-010",
+     "INT-014",
+     "INT-015",
+     "INT-016"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "primary_agents/[]": 4,
+     "supporting_agents/[]": 3
+    },
+    "occurrences": [
+     "occ-93dfd8e61d",
+     "occ-7fe6b55690",
+     "occ-7ca465f4ab",
+     "occ-9e84c49cab",
+     "occ-69b9b7275c",
+     "occ-fb0c40b735",
+     "occ-f283294a2d"
+    ]
+   },
+   "INT_CHICAGO_VCLT": {
+    "count": 4,
+    "violations": [
+     "CL-009",
+     "INT-001",
+     "INT-012",
+     "INT-019"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "primary_agents/[]": 3,
+     "supporting_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-5dcde14176",
+     "occ-17f03f936a",
+     "occ-91ae4112ce",
+     "occ-efe8f42ce1"
+    ]
+   },
+   "INT_IATA_GC": {
+    "count": 1,
+    "violations": [
+     "INT-011"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "primary_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-65ed10155c"
+    ]
+   },
+   "INT_ICAO_AN17": {
+    "count": 1,
+    "violations": [
+     "INT-012"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "primary_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-aa0b535954"
+    ]
+   },
+   "INT_ICAO_AN6_AN13": {
+    "count": 1,
+    "violations": [
+     "INT-019"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "primary_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-e472ebd6dc"
+    ]
+   },
+   "INT_ICAO_AN9": {
+    "count": 4,
+    "violations": [
+     "INT-001",
+     "INT-002",
+     "INT-003",
+     "INT-006"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "primary_agents/[]": 3,
+     "supporting_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-37762e0dd4",
+     "occ-be3e22c3be",
+     "occ-8a87744980",
+     "occ-18683d0f52"
+    ]
+   },
+   "INT_MC99": {
+    "count": 6,
+    "violations": [
+     "INT-004",
+     "INT-005",
+     "INT-006",
+     "INT-007",
+     "INT-011",
+     "INT-013"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "primary_agents/[]": 5,
+     "supporting_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-f8d9106b3b",
+     "occ-eaffc6bb0d",
+     "occ-7ea15e3bcd",
+     "occ-215a889d8a",
+     "occ-66154f30d2",
+     "occ-714ebfb5d4"
+    ]
+   },
+   "INT_SOFTLAW": {
+    "count": 3,
+    "violations": [
+     "BR-015",
+     "INT-013",
+     "INT-018"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "primary_agents/[]": 3
+    },
+    "occurrences": [
+     "occ-330d7defbc",
+     "occ-b56bd8a74d",
+     "occ-1a9820b7a7"
+    ]
+   },
+   "INT_UNCRC_HAGUE": {
+    "count": 1,
+    "violations": [
+     "INT-016"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "primary_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-badfa81ed9"
+    ]
+   },
+   "INT_VCCR": {
+    "count": 1,
+    "violations": [
+     "INT-017"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "primary_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-d1a6dae7dd"
+    ]
+   },
+   "META_Institutional_Silence": {
+    "count": 1,
+    "violations": [
+     "BR-019"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "supporting_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-4e957680af"
+    ]
+   },
+   "META_Personnel_Accountability": {
+    "count": 1,
+    "violations": [
+     "BR-020"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "supporting_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-8618f6f925"
+    ]
+   },
+   "META_RevolvingDoor": {
+    "count": 1,
+    "violations": [
+     "BR-014"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "supporting_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-cabc603617"
+    ]
+   }
+  },
+  "incident": {
+   "I-002": {
+    "count": 2,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "incident_id": 1,
+     "tags/[]": 1
+    },
+    "occurrences": [
+     "occ-2b7c54c922",
+     "occ-17ac6941c9"
+    ]
+   }
+  },
+  "law": {
+   "?.Art.2": {
+    "count": 2,
+    "violations": [
+     "INT-012"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 2
+    },
+    "occurrences": [
+     "occ-a374ff7127",
+     "occ-21c8fab8d6"
+    ]
+   },
+   "?.Art.37": {
+    "count": 2,
+    "violations": [
+     "BR-014",
+     "INT-001"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 2
+    },
+    "occurrences": [
+     "occ-cb57257429",
+     "occ-8e4612cdef"
+    ]
+   },
+   "?.Art.4": {
+    "count": 1,
+    "violations": [
+     "BR-015"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-54e175d5f2"
+    ]
+   },
+   "?.Art.5": {
+    "count": 1,
+    "violations": [
+     "BR-019"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-b2fa1c7f74"
+    ]
+   },
+   "BR.ANAC.Art.20": {
+    "count": 1,
+    "violations": [
+     "BR-007"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-208839660c"
+    ]
+   },
+   "BR.ANAC.Art.26": {
+    "count": 1,
+    "violations": [
+     "BR-008"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-05ba79ca47"
+    ]
+   },
+   "BR.CBA.Art.1": {
+    "count": 1,
+    "violations": [
+     "BR-013"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-9e84487a51"
+    ]
+   },
+   "BR.CDC.Art.1": {
+    "count": 1,
+    "violations": [
+     "BR-002"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-b79a5c0778"
+    ]
+   },
+   "BR.CDC.Art.14": {
+    "count": 6,
+    "violations": [
+     "BR-001",
+     "BR-009",
+     "BR-012"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 5,
+     "title": 1
+    },
+    "occurrences": [
+     "occ-631a1b6199",
+     "occ-6c63f1d281",
+     "occ-2d7bef772d",
+     "occ-0d7a64eb7f",
+     "occ-e315a33bb1",
+     "occ-2f6cd18613"
+    ]
+   },
+   "BR.CDC.Art.20": {
+    "count": 3,
+    "violations": [
+     "BR-009"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 2,
+     "title": 1
+    },
+    "occurrences": [
+     "occ-5ff4788d55",
+     "occ-54c3c33867",
+     "occ-38b16b45e0"
+    ]
+   },
+   "BR.CDC.Art.39": {
+    "count": 6,
+    "violations": [
+     "BR-005",
+     "BR-010",
+     "BR-018"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 5,
+     "title": 1
+    },
+    "occurrences": [
+     "occ-f8fc202aea",
+     "occ-6960776c11",
+     "occ-5ec9bc8015",
+     "occ-f777fded4c",
+     "occ-8e60e03c29",
+     "occ-8b5aa1d2d0"
+    ]
+   },
+   "BR.CDC.Art.4": {
+    "count": 1,
+    "violations": [
+     "BR-017"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-def99f4959"
+    ]
+   },
+   "BR.CDC.Art.42": {
+    "count": 3,
+    "violations": [
+     "BR-006"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 2,
+     "title": 1
+    },
+    "occurrences": [
+     "occ-b4dba17aee",
+     "occ-045f979b2f",
+     "occ-17a7b69cfe"
+    ]
+   },
+   "BR.CDC.Art.6": {
+    "count": 6,
+    "violations": [
+     "BR-003",
+     "BR-004",
+     "BR-011"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 5,
+     "title": 1
+    },
+    "occurrences": [
+     "occ-11aae27e51",
+     "occ-29d596b66c",
+     "occ-e0d4f6b2cf",
+     "occ-d5da2ab0ba",
+     "occ-96c4cc689c",
+     "occ-7058bfeb39"
+    ]
+   },
+   "BR.CP.Art.140": {
+    "count": 3,
+    "violations": [
+     "BR-016"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 2,
+     "title": 1
+    },
+    "occurrences": [
+     "occ-86c7a9833b",
+     "occ-ed3342f39b",
+     "occ-e2dcff6105"
+    ]
+   },
+   "BR.CP.Art.147": {
+    "count": 2,
+    "violations": [
+     "BR-016"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "title": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-fe22964ac9",
+     "occ-64a091b262"
+    ]
+   },
+   "CL.CACH.Art.133": {
+    "count": 28,
+    "violations": [
+     "CL-001",
+     "CL-006",
+     "CL-007",
+     "CL-009",
+     "CL-011",
+     "CL-014",
+     "CL-016",
+     "CL-018",
+     "CL-022",
+     "CL-039",
+     "CL-041"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 12,
+     "element_grids/<key>/[]/element_name": 2,
+     "confidence_details/components/<key>": 1,
+     "primary_agents/[]": 1,
+     "allegation_summary": 1,
+     "legal_theory": 1,
+     "evidentiary_strength": 1,
+     "legal_basis/[]/article_id": 1,
+     "legal_basis/[]/article_name": 1,
+     "legal_basis/[]/reclassification_note": 1,
+     "element_grids/<key>": 1,
+     "authorities/[]/research_query": 1,
+     "open_questions/[]/question": 1,
+     "recommendation_9_3_log/[]/article": 1,
+     "recommendation_9_3_log/[]/rationale": 1,
+     "title": 1
+    },
+    "occurrences": [
+     "occ-b1b25382e1",
+     "occ-3073bbfbaa",
+     "occ-c25d2a3c37",
+     "occ-18a987dec0",
+     "occ-a9a86eb5df",
+     "occ-ddcafc05cc",
+     "occ-0b2d4ea259",
+     "occ-fe1cc1a633",
+     "occ-c8feda249e",
+     "occ-cd16b329aa",
+     "occ-7d234dbe1c",
+     "occ-5ff4632dd4",
+     "occ-2650576e68",
+     "occ-ca782f865c",
+     "occ-c7cca39129",
+     "occ-96eead69cc",
+     "occ-6dbccdc008",
+     "occ-3375dea8b8",
+     "occ-9db2a77021",
+     "occ-8554577350",
+     "occ-4422371bcd",
+     "occ-ee58d15f94",
+     "occ-5a8f401b2d",
+     "occ-3b83f790e7",
+     "occ-f2d1f3ff92",
+     "occ-038f9ca303",
+     "occ-f86d329206",
+     "occ-84de19d50a"
+    ]
+   },
+   "CL.CACH.Art.134": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "supporting_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-4c671f4053"
+    ]
+   },
+   "CL.CACH.Art.171": {
+    "count": 2,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "supporting_agents/[]": 1,
+     "element_grids/<key>/[]/evidence/[]": 1
+    },
+    "occurrences": [
+     "occ-4a2bc00dc0",
+     "occ-cce781a837"
+    ]
+   },
+   "CL.CC.Art.2314": {
+    "count": 14,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "open_questions/[]/blocks_element": 3,
+     "recommendation_9_3_log/[]/article": 2,
+     "confidence_details/components/<key>": 1,
+     "primary_agents/[]": 1,
+     "allegation_summary": 1,
+     "legal_theory": 1,
+     "evidentiary_strength": 1,
+     "legal_basis/[]/article_id": 1,
+     "legal_basis/[]/article_name": 1,
+     "element_grids/<key>": 1,
+     "element_grids/<key>/[]/argument": 1
+    },
+    "occurrences": [
+     "occ-d9d801f16d",
+     "occ-5065dd09dd",
+     "occ-157c0b94f4",
+     "occ-c5ea735108",
+     "occ-88c1c26414",
+     "occ-2a71560bd9",
+     "occ-6b755895ab",
+     "occ-784357120d",
+     "occ-de4ac93cc0",
+     "occ-c679a3f888",
+     "occ-c285900582",
+     "occ-40a5ae0389",
+     "occ-6321c5c849",
+     "occ-f3a3dc49e4"
+    ]
+   },
+   "CL.CC.Art.2320": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/evidence/[]": 1
+    },
+    "occurrences": [
+     "occ-5e71dca619"
+    ]
+   },
+   "CL.CC.Art.2329": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "supporting_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-9748b6cd08"
+    ]
+   },
+   "CL.CC.Art.2331": {
+    "count": 3,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "supporting_agents/[]": 1,
+     "open_questions/[]/question": 1,
+     "recommendation_9_3_log/[]/action": 1
+    },
+    "occurrences": [
+     "occ-b89f6667e1",
+     "occ-76db0ce4da",
+     "occ-8e74db5655"
+    ]
+   },
+   "CL.CONST.Art.1": {
+    "count": 1,
+    "violations": [
+     "CL-010"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-3cfaa8e7ec"
+    ]
+   },
+   "CL.CP.Art.193": {
+    "count": 3,
+    "violations": [
+     "CL-004",
+     "CL-005",
+     "CL-012"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 3
+    },
+    "occurrences": [
+     "occ-c10fcee6f1",
+     "occ-7df8cf1ddd",
+     "occ-873751f4e7"
+    ]
+   },
+   "CL.CP.Art.194": {
+    "count": 1,
+    "violations": [
+     "CL-015"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-d772b662d0"
+    ]
+   },
+   "CL.CP.Art.197": {
+    "count": 3,
+    "violations": [
+     "CL-033",
+     "CL-034",
+     "CL-035"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 3
+    },
+    "occurrences": [
+     "occ-8580c33309",
+     "occ-a7d8e8e7ed",
+     "occ-d15ca5cd0f"
+    ]
+   },
+   "CL.CP.Art.211": {
+    "count": 22,
+    "violations": [
+     "CL-001",
+     "CL-019",
+     "CL-020",
+     "CL-021",
+     "CL-024",
+     "CL-036",
+     "CL-040"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 6,
+     "open_questions/[]/blocks_element": 2,
+     "recommendation_9_3_log/[]/article": 2,
+     "confidence_details/components/<key>": 1,
+     "confidence_details/note": 1,
+     "primary_agents/[]": 1,
+     "allegation_summary": 1,
+     "legal_theory": 1,
+     "evidentiary_strength": 1,
+     "legal_basis/[]/article_id": 1,
+     "legal_basis/[]/article_name": 1,
+     "element_grids/<key>": 1,
+     "open_questions/[]/question": 1,
+     "recommendation_9_3_log/[]/action": 1,
+     "confidence_note": 1
+    },
+    "occurrences": [
+     "occ-a8a3658110",
+     "occ-efe141dffb",
+     "occ-3e4acc036a",
+     "occ-6c5c67b2c9",
+     "occ-1d811be27f",
+     "occ-ce5ab99f98",
+     "occ-6143cd0325",
+     "occ-bd72472ce6",
+     "occ-c632d3ce21",
+     "occ-a81dcb90fe",
+     "occ-fb30953268",
+     "occ-a9cc8078bd",
+     "occ-145a0754e9",
+     "occ-8a56f753aa",
+     "occ-c444cf9635",
+     "occ-9e885ac6c3",
+     "occ-6c68b1af61",
+     "occ-996cecbe3c",
+     "occ-afb2298202",
+     "occ-9dd1236820",
+     "occ-a03b8abb38",
+     "occ-0c1b0fd573"
+    ]
+   },
+   "CL.CP.Art.412": {
+    "count": 27,
+    "violations": [
+     "CL-001",
+     "CL-013",
+     "CL-017",
+     "CL-023",
+     "CL-025"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 4,
+     "open_questions/[]/blocks_element": 3,
+     "open_questions/[]/question": 3,
+     "element_grids/<key>/[]/evidence/[]": 2,
+     "recommendation_9_3_log/[]/article": 2,
+     "recommendation_9_3_log/[]/action": 2,
+     "confidence_details/components/<key>": 1,
+     "confidence_details/note": 1,
+     "primary_agents/[]": 1,
+     "framework_id": 1,
+     "allegation_summary": 1,
+     "legal_theory": 1,
+     "evidentiary_strength": 1,
+     "legal_basis/[]/article_id": 1,
+     "legal_basis/[]/article_name": 1,
+     "element_grids/<key>": 1,
+     "confidence_note": 1
+    },
+    "occurrences": [
+     "occ-05c8b56d5d",
+     "occ-d934295f4d",
+     "occ-d489d41a1d",
+     "occ-5041ef51a7",
+     "occ-900b70773e",
+     "occ-7610848576",
+     "occ-fe3fbd45f1",
+     "occ-c44f0c1e03",
+     "occ-b29ebd3e2b",
+     "occ-98394c586b",
+     "occ-6f8964bc4d",
+     "occ-22806cbb1b",
+     "occ-df01b2b134",
+     "occ-a0a3747694",
+     "occ-5985fe33d1",
+     "occ-bde1e84974",
+     "occ-620057baa6",
+     "occ-e12570060e",
+     "occ-7cf8e9a42e",
+     "occ-b115fa65ec",
+     "occ-5f5c1eb8d8",
+     "occ-9c1fa0913f",
+     "occ-4703e6ac9e",
+     "occ-5868067373",
+     "occ-81da57ea16",
+     "occ-e8fca08214",
+     "occ-33d35d8e6a"
+    ]
+   },
+   "CL.CP.Art.494": {
+    "count": 1,
+    "violations": [
+     "CL-037"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-e961b1048c"
+    ]
+   },
+   "CL.CPCL.Art.19": {
+    "count": 1,
+    "violations": [
+     "CL-002"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-2fcffa0e33"
+    ]
+   },
+   "CL.CPCL.Art.193": {
+    "count": 1,
+    "violations": [
+     "CL-003"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-e7d7191d3f"
+    ]
+   },
+   "CL.CPCL.Art.6": {
+    "count": 1,
+    "violations": [
+     "CL-028"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-4de80ff6ed"
+    ]
+   },
+   "CL.CPR.Art.1": {
+    "count": 1,
+    "violations": [
+     "CL-010"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-4003c0690d"
+    ]
+   },
+   "CL.CPR.Art.19": {
+    "count": 2,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "supporting_agents/[]": 2
+    },
+    "occurrences": [
+     "occ-0d8ee4665e",
+     "occ-01d5f0e34a"
+    ]
+   },
+   "CL.DGAC.Art.1": {
+    "count": 1,
+    "violations": [
+     "CL-008"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-72c0b2726a"
+    ]
+   },
+   "CL.LPDC.Art.12": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "supporting_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-395a145148"
+    ]
+   },
+   "CL.LPDC.Art.23": {
+    "count": 6,
+    "violations": [
+     "CL-001",
+     "CL-037",
+     "CL-038"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 4,
+     "supporting_agents/[]": 1,
+     "title": 1
+    },
+    "occurrences": [
+     "occ-849be1dca6",
+     "occ-ee4710001d",
+     "occ-726e1aca6f",
+     "occ-df2da14f29",
+     "occ-b763c5c160",
+     "occ-6e28fc71de"
+    ]
+   },
+   "CL.LPDC.Art.3": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "supporting_agents/[]": 1
+    },
+    "occurrences": [
+     "occ-40a38d33e7"
+    ]
+   },
+   "CL.LPDC.Art.6": {
+    "count": 2,
+    "violations": [
+     "CL-026",
+     "CL-027"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 2
+    },
+    "occurrences": [
+     "occ-01c283a8a9",
+     "occ-ab8136a8aa"
+    ]
+   },
+   "INT.ACHR.Art.1": {
+    "count": 4,
+    "violations": [
+     "INT-014"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 3,
+     "title": 1
+    },
+    "occurrences": [
+     "occ-ec835dbf7f",
+     "occ-ddcc825ae6",
+     "occ-78742ad892",
+     "occ-90c9f42700"
+    ]
+   },
+   "INT.ACHR.Art.5": {
+    "count": 4,
+    "violations": [
+     "INT-008"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 3,
+     "title": 1
+    },
+    "occurrences": [
+     "occ-2419525b14",
+     "occ-d100d1182a",
+     "occ-d00fbd3cbd",
+     "occ-7e7c7a1695"
+    ]
+   },
+   "INT.ACHR.Art.7": {
+    "count": 4,
+    "violations": [
+     "INT-009"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 3,
+     "title": 1
+    },
+    "occurrences": [
+     "occ-a6cd01ebe7",
+     "occ-69d02dab8c",
+     "occ-194da4860a",
+     "occ-f38ae3c60a"
+    ]
+   },
+   "INT.ACHR.Art.8": {
+    "count": 4,
+    "violations": [
+     "INT-010"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 3,
+     "title": 1
+    },
+    "occurrences": [
+     "occ-e1868a449d",
+     "occ-d6b33c1698",
+     "occ-69f860921d",
+     "occ-31018de029"
+    ]
+   },
+   "INT.IATA.Art.8": {
+    "count": 1,
+    "violations": [
+     "INT-011"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-6cb59c8164"
+    ]
+   },
+   "INT.ICAO.Art.37": {
+    "count": 2,
+    "violations": [
+     "INT-002",
+     "INT-003"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 2
+    },
+    "occurrences": [
+     "occ-aceffba2eb",
+     "occ-9edbe80819"
+    ]
+   },
+   "INT.MC99.Art.17": {
+    "count": 4,
+    "violations": [
+     "INT-004"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 3,
+     "title": 1
+    },
+    "occurrences": [
+     "occ-351a6d206b",
+     "occ-a90b7ce578",
+     "occ-408e85b5ae",
+     "occ-0fc0d97886"
+    ]
+   },
+   "INT.MC99.Art.19": {
+    "count": 3,
+    "violations": [
+     "INT-005"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 2,
+     "title": 1
+    },
+    "occurrences": [
+     "occ-3afd9fb2da",
+     "occ-86532a2bcb",
+     "occ-2a6aafa17f"
+    ]
+   },
+   "INT.MC99.Art.22": {
+    "count": 4,
+    "violations": [
+     "INT-006"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 3,
+     "title": 1
+    },
+    "occurrences": [
+     "occ-7c013d10c6",
+     "occ-fa0780b5eb",
+     "occ-dc1d90d7cc",
+     "occ-fe5830287e"
+    ]
+   },
+   "INT.MC99.Art.33": {
+    "count": 5,
+    "violations": [
+     "INT-007",
+     "INT-013"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 4,
+     "title": 1
+    },
+    "occurrences": [
+     "occ-980c9e2286",
+     "occ-7c82680d5f",
+     "occ-fc596941ec",
+     "occ-2af0ca99cb",
+     "occ-cd5e5ce71f"
+    ]
+   },
+   "INT.VCCR.Art.36": {
+    "count": 2,
+    "violations": [
+     "INT-017"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "title": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-9762caa68a",
+     "occ-63b28b5937"
+    ]
+   }
+  },
+  "open_question": {
+   "OQ-001-BILLETE-RESERVA": {
+    "count": 2,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/open_question": 1,
+     "open_questions/[]/id": 1
+    },
+    "occurrences": [
+     "occ-4519614a78",
+     "occ-e7a97a10c5"
+    ]
+   },
+   "OQ-001-CCTV-CUSTODIA": {
+    "count": 2,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/open_question": 1,
+     "open_questions/[]/id": 1
+    },
+    "occurrences": [
+     "occ-d046d285a1",
+     "occ-d369afeefe"
+    ]
+   },
+   "OQ-001-COMPENSACION-POSTERIOR": {
+    "count": 2,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/open_question": 1,
+     "open_questions/[]/id": 1
+    },
+    "occurrences": [
+     "occ-fdaa241ef7",
+     "occ-ed4179253e"
+    ]
+   },
+   "OQ-001-COMUNICACION-PDI-[[SPK-antonela-latam-agent]]": {
+    "count": 3,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/open_questions/[]": 2,
+     "open_questions/[]/id": 1
+    },
+    "occurrences": [
+     "occ-b6566f554f",
+     "occ-58fa7d855c",
+     "occ-d28b81b5e5"
+    ]
+   },
+   "OQ-001-DOLO-AZAFATA": {
+    "count": 3,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/open_questions/[]": 2,
+     "open_questions/[]/id": 1
+    },
+    "occurrences": [
+     "occ-9969593c83",
+     "occ-a072ddf228",
+     "occ-ac8e2c1ed5"
+    ]
+   },
+   "OQ-001-IDENTIDAD-LATAMBOSS": {
+    "count": 3,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/open_questions/[]": 2,
+     "open_questions/[]/id": 1
+    },
+    "occurrences": [
+     "occ-8c22c7f5b6",
+     "occ-4b3a751411",
+     "occ-a21c68b698"
+    ]
+   },
+   "OQ-001-OPCIONES-POSTVUELO": {
+    "count": 2,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/open_question": 1,
+     "open_questions/[]/id": 1
+    },
+    "occurrences": [
+     "occ-35f2c89b19",
+     "occ-ccf75856d1"
+    ]
+   },
+   "OQ-001-VETO-DOCUMENTADO": {
+    "count": 2,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/open_question": 1,
+     "open_questions/[]/id": 1
+    },
+    "occurrences": [
+     "occ-2e0ed78567",
+     "occ-ce1c595492"
+    ]
+   },
+   "OQ-CL001-9.3-CC2331-DANO-MORAL": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "open_questions/[]/id": 1
+    },
+    "occurrences": [
+     "occ-e7d2d1d6d7"
+    ]
+   },
+   "OQ-CL001-9.3-CP211-CONCURRENCIA": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "open_questions/[]/id": 1
+    },
+    "occurrences": [
+     "occ-9b18867ed4"
+    ]
+   },
+   "OQ-CL001-9.3-CP412-IMPUTACION-VERBAL": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "open_questions/[]/id": 1
+    },
+    "occurrences": [
+     "occ-02250e2133"
+    ]
+   },
+   "OQ-CL001-9.3-CP412-VIGENCIA": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "open_questions/[]/id": 1
+    },
+    "occurrences": [
+     "occ-a612e5a9ef"
+    ]
+   }
+  },
+  "segment": {
+   "LATAM-2.seg-16": {
+    "count": 1,
+    "violations": [
+     "CL-041"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-c177fa658c"
+    ]
+   },
+   "LATAM-2.seg-3": {
+    "count": 7,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/evidence/[]": 6,
+     "nexus_matrix/highest_strength_connections/[]/from": 1
+    },
+    "occurrences": [
+     "occ-3a1056b66b",
+     "occ-a12454a753",
+     "occ-3a599b2140",
+     "occ-fa2891958a",
+     "occ-b8c6bd0003",
+     "occ-cd3792a503",
+     "occ-6675589a0d"
+    ]
+   },
+   "LATAM-2.seg-4": {
+    "count": 9,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/evidence/[]": 7,
+     "nexus_matrix/highest_strength_connections/[]/from": 2
+    },
+    "occurrences": [
+     "occ-306480517b",
+     "occ-90fe86ab38",
+     "occ-745a2ae1ab",
+     "occ-6e637359a0",
+     "occ-224489287f",
+     "occ-d63e173108",
+     "occ-7d28de23c9",
+     "occ-e9776ffdc1",
+     "occ-6c3a4d420d"
+    ]
+   },
+   "LATAM-4.seg-22": {
+    "count": 2,
+    "violations": [
+     "CL-040"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 2
+    },
+    "occurrences": [
+     "occ-8aab6cb667",
+     "occ-b7f0d196db"
+    ]
+   },
+   "LATAM-4.seg-27": {
+    "count": 1,
+    "violations": [
+     "CL-040"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-bbdac93475"
+    ]
+   },
+   "LATAM-4.seg-99": {
+    "count": 1,
+    "violations": [
+     "CL-040"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-2e9a5a3c44"
+    ]
+   },
+   "STG-29.seg-122": {
+    "count": 1,
+    "violations": [
+     "CL-041"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-4e4f969f44"
+    ]
+   },
+   "STG-29.seg-19": {
+    "count": 3,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/evidence/[]": 3
+    },
+    "occurrences": [
+     "occ-177bbdaecc",
+     "occ-7b228d9bf7",
+     "occ-f1d07ba7ee"
+    ]
+   },
+   "STG-29.seg-36": {
+    "count": 1,
+    "violations": [
+     "CL-033"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-9c9701ee7a"
+    ]
+   },
+   "STG-29.seg-39": {
+    "count": 1,
+    "violations": [
+     "CL-034"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-be8b1c023a"
+    ]
+   },
+   "STG-29.seg-41": {
+    "count": 2,
+    "violations": [
+     "CL-033",
+     "CL-037"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 2
+    },
+    "occurrences": [
+     "occ-13c9baefa7",
+     "occ-081e064f28"
+    ]
+   },
+   "STG-29.seg-44": {
+    "count": 1,
+    "violations": [
+     "CL-036"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-4f417ed894"
+    ]
+   },
+   "STG-29.seg-45": {
+    "count": 1,
+    "violations": [
+     "CL-036"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-4f417ed894"
+    ]
+   },
+   "STG-29.seg-46": {
+    "count": 1,
+    "violations": [
+     "CL-036"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-4f417ed894"
+    ]
+   },
+   "STG-29.seg-47": {
+    "count": 1,
+    "violations": [
+     "CL-036"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-4f417ed894"
+    ]
+   },
+   "STG-29.seg-63": {
+    "count": 1,
+    "violations": [
+     "CL-035"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-3836056d29"
+    ]
+   },
+   "STG-29.seg-66": {
+    "count": 1,
+    "violations": [
+     "CL-037"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-90576c4c01"
+    ]
+   },
+   "STG-29.seg-67": {
+    "count": 1,
+    "violations": [
+     "CL-037"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-90576c4c01"
+    ]
+   },
+   "STG-29.seg-68": {
+    "count": 3,
+    "violations": [
+     "CL-001",
+     "CL-037"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/evidence/[]": 2,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-812473684d",
+     "occ-dbfeafad54",
+     "occ-90576c4c01"
+    ]
+   },
+   "STG-29.seg-69": {
+    "count": 1,
+    "violations": [
+     "CL-037"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-90576c4c01"
+    ]
+   },
+   "STG-29.seg-70": {
+    "count": 1,
+    "violations": [
+     "CL-037"
+    ],
+    "files": [
+     "script.csv"
+    ],
+    "fields": {
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-90576c4c01"
+    ]
+   },
+   "STG-5.seg-1": {
+    "count": 7,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/evidence/[]": 7
+    },
+    "occurrences": [
+     "occ-6750a232dd",
+     "occ-397cb1a3e9",
+     "occ-28e5357460",
+     "occ-1a608eca9f",
+     "occ-039cc3ed9d",
+     "occ-dc1e3e4de4",
+     "occ-9a31fdeff3"
+    ]
+   },
+   "STG-5.seg-28": {
+    "count": 5,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/evidence/[]": 5
+    },
+    "occurrences": [
+     "occ-f01578b520",
+     "occ-634b6ce851",
+     "occ-52209664c7",
+     "occ-7ab25f7130",
+     "occ-e017087be5"
+    ]
+   },
+   "STG-7.seg-44": {
+    "count": 2,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/evidence/[]": 2
+    },
+    "occurrences": [
+     "occ-84d29d8f13",
+     "occ-6ff32f444a"
+    ]
+   },
+   "STG-7.seg-47": {
+    "count": 3,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/evidence/[]": 2,
+     "element_grids/<key>/[]/argument": 1
+    },
+    "occurrences": [
+     "occ-91d30c2a27",
+     "occ-6355007c9f",
+     "occ-ce876e89fd"
+    ]
+   },
+   "STG-7.seg-55": {
+    "count": 7,
+    "violations": [
+     "CL-001",
+     "CL-004",
+     "CL-005"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/evidence/[]": 3,
+     "rows/[]/text": 2,
+     "element_grids/<key>/[]/argument": 1,
+     "nexus_matrix/highest_strength_connections/[]/from": 1
+    },
+    "occurrences": [
+     "occ-4d8869b03e",
+     "occ-3d5d939ec3",
+     "occ-ec4aa46de7",
+     "occ-aed1e30466",
+     "occ-0d09af2f89",
+     "occ-f736dceacb",
+     "occ-29c6eca192"
+    ]
+   },
+   "STG-7.seg-61": {
+    "count": 3,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/evidence/[]": 2,
+     "element_grids/<key>/[]/argument": 1
+    },
+    "occurrences": [
+     "occ-8c47cd6ff3",
+     "occ-9b24835259",
+     "occ-38371a99a0"
+    ]
+   }
+  },
+  "source_file": {
+   "timeline_aeropuerto_arturo_merino_benitez_29.html": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "evidence/[]/source": 1
+    },
+    "occurrences": [
+     "occ-cf02b460d9"
+    ]
+   },
+   "timeline_aeropuerto_arturo_merino_benitez_5.html": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "evidence/[]/source": 1
+    },
+    "occurrences": [
+     "occ-457f316027"
+    ]
+   },
+   "timeline_aeropuerto_arturo_merino_benitez_7.html": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "evidence/[]/source": 1
+    },
+    "occurrences": [
+     "occ-360046c49c"
+    ]
+   },
+   "timeline_latam_stg_2.html": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "evidence/[]/source": 1
+    },
+    "occurrences": [
+     "occ-2454df9e6a"
+    ]
+   }
+  },
+  "timestamp_cue": {
+   "100.01s": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "key_admissions/[]/timestamp": 1
+    },
+    "occurrences": [
+     "occ-e57e0f00db"
+    ]
+   },
+   "2.87s": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "key_admissions/[]/timestamp": 1
+    },
+    "occurrences": [
+     "occ-355dbc88dd"
+    ]
+   }
+  },
+  "transcript": {
+   "LATAM-2": {
+    "count": 8,
+    "violations": [
+     "CL-001",
+     "CL-016",
+     "CL-017",
+     "INT-015"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "record_key": 3,
+     "rows/[]/text": 2,
+     "evidentiary_strength": 1,
+     "element_grids/<key>/[]/evidence/[]": 1,
+     "probative_chain": 1
+    },
+    "occurrences": [
+     "occ-e0d48aad77",
+     "occ-c69325a874",
+     "occ-2167343d11",
+     "occ-ed7330ca9b",
+     "occ-d39e4f73b2",
+     "occ-e93be8fbc7",
+     "occ-b1b476259a",
+     "occ-41c11836a4"
+    ]
+   },
+   "LATAM-24": {
+    "count": 2,
+    "violations": [
+     "BR-018",
+     "CL-031"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "record_key": 2
+    },
+    "occurrences": [
+     "occ-7ab6f40cea",
+     "occ-40fa8a5df0"
+    ]
+   },
+   "LATAM-25": {
+    "count": 1,
+    "violations": [
+     "BR-020"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "record_key": 1
+    },
+    "occurrences": [
+     "occ-3a9b3d7d04"
+    ]
+   },
+   "LATAM-3": {
+    "count": 1,
+    "violations": [
+     "CL-018"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "record_key": 1
+    },
+    "occurrences": [
+     "occ-609ff8ea87"
+    ]
+   },
+   "LATAM-5": {
+    "count": 1,
+    "violations": [
+     "CL-025"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "record_key": 1
+    },
+    "occurrences": [
+     "occ-15819b318f"
+    ]
+   },
+   "LATAM-6": {
+    "count": 1,
+    "violations": [
+     "CL-026"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "record_key": 1
+    },
+    "occurrences": [
+     "occ-0d5b52a918"
+    ]
+   },
+   "LATAM-7": {
+    "count": 1,
+    "violations": [
+     "CL-027"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "record_key": 1
+    },
+    "occurrences": [
+     "occ-365bce536e"
+    ]
+   },
+   "STG-1": {
+    "count": 2,
+    "violations": [
+     "CL-014",
+     "CL-021"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "record_key": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-38b5bba6a8",
+     "occ-d74f89552b"
+    ]
+   },
+   "STG-12": {
+    "count": 2,
+    "violations": [
+     "CL-006",
+     "CL-023"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "record_key": 2
+    },
+    "occurrences": [
+     "occ-551d043a07",
+     "occ-9fa17565bb"
+    ]
+   },
+   "STG-19": {
+    "count": 1,
+    "violations": [
+     "CL-007"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "record_key": 1
+    },
+    "occurrences": [
+     "occ-73ca1cb742"
+    ]
+   },
+   "STG-22": {
+    "count": 2,
+    "violations": [
+     "CL-008",
+     "CL-009"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "record_key": 2
+    },
+    "occurrences": [
+     "occ-b0af728c29",
+     "occ-dcbeb6c540"
+    ]
+   },
+   "STG-26": {
+    "count": 1,
+    "violations": [
+     "CL-010"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "record_key": 1
+    },
+    "occurrences": [
+     "occ-b9ad1e8077"
+    ]
+   },
+   "STG-29": {
+    "count": 3,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "evidentiary_strength": 1,
+     "element_grids/<key>/[]/evidence/[]": 1,
+     "probative_chain": 1
+    },
+    "occurrences": [
+     "occ-2c0beef458",
+     "occ-3b1ceb77fb",
+     "occ-ab5d3d547f"
+    ]
+   },
+   "STG-5": {
+    "count": 12,
+    "violations": [
+     "CL-001",
+     "CL-011",
+     "CL-015",
+     "CL-021",
+     "CL-033",
+     "CL-034",
+     "CL-035"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "record_key": 7,
+     "rows/[]/text": 2,
+     "evidentiary_strength": 1,
+     "probative_chain": 1,
+     "title": 1
+    },
+    "occurrences": [
+     "occ-6903617632",
+     "occ-4bce08aba7",
+     "occ-f030aa307c",
+     "occ-9ce17f586f",
+     "occ-b451362492",
+     "occ-7515ddbaf4",
+     "occ-ddddf5f7ea",
+     "occ-5ea62577f0",
+     "occ-a8a678ab7c",
+     "occ-a7e3f77005",
+     "occ-9685e9a386",
+     "occ-2c12548b91"
+    ]
+   },
+   "STG-6": {
+    "count": 10,
+    "violations": [
+     "CL-002",
+     "CL-003",
+     "CL-013",
+     "CL-019",
+     "CL-020",
+     "CL-036",
+     "CL-037",
+     "CL-040"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "record_key": 8,
+     "rows/[]/text": 2
+    },
+    "occurrences": [
+     "occ-1cae9b18e5",
+     "occ-503a39cd57",
+     "occ-8fcb355f6c",
+     "occ-492935661a",
+     "occ-c14dcf1ed4",
+     "occ-7d06eb3c34",
+     "occ-a06641e91b",
+     "occ-9b63e61b5b",
+     "occ-47048f86f1",
+     "occ-38a652dba5"
+    ]
+   },
+   "STG-7": {
+    "count": 9,
+    "violations": [
+     "CL-001",
+     "CL-004",
+     "CL-005",
+     "CL-012"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "element_grids/<key>/[]/evidence/[]": 3,
+     "record_key": 3,
+     "allegation_summary": 1,
+     "evidentiary_strength": 1,
+     "probative_chain": 1
+    },
+    "occurrences": [
+     "occ-c35be33e6a",
+     "occ-01cb4a0eb4",
+     "occ-cf241f1f67",
+     "occ-a1089c9665",
+     "occ-e2f8b0c8d0",
+     "occ-510072a427",
+     "occ-acce8383a8",
+     "occ-4ca29fad79",
+     "occ-9e33df3f35"
+    ]
+   }
+  },
+  "validation_check": {
+   "V01": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "validation/results/[]/check": 1
+    },
+    "occurrences": [
+     "occ-ee3541a9e9"
+    ]
+   },
+   "V02": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "validation/results/[]/check": 1
+    },
+    "occurrences": [
+     "occ-67ceb4fa66"
+    ]
+   },
+   "V03": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "validation/results/[]/check": 1
+    },
+    "occurrences": [
+     "occ-20eaf30093"
+    ]
+   },
+   "V04": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "validation/results/[]/check": 1
+    },
+    "occurrences": [
+     "occ-154a3128d9"
+    ]
+   },
+   "V05": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "validation/results/[]/check": 1
+    },
+    "occurrences": [
+     "occ-195ca53645"
+    ]
+   },
+   "V06": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "validation/results/[]/check": 1
+    },
+    "occurrences": [
+     "occ-d2093e9f6c"
+    ]
+   },
+   "V07": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "validation/results/[]/check": 1
+    },
+    "occurrences": [
+     "occ-69ce7a8d70"
+    ]
+   },
+   "V08": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "validation/results/[]/check": 1
+    },
+    "occurrences": [
+     "occ-9ff3b71ea8"
+    ]
+   },
+   "V09": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "validation/results/[]/check": 1
+    },
+    "occurrences": [
+     "occ-af603f8620"
+    ]
+   },
+   "V10": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "validation/results/[]/check": 1
+    },
+    "occurrences": [
+     "occ-68004f536a"
+    ]
+   },
+   "V11": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "validation/results/[]/check": 1
+    },
+    "occurrences": [
+     "occ-f73ba9edfe"
+    ]
+   }
+  },
+  "violation": {
+   "BR-001": {
+    "count": 2,
+    "violations": [
+     "BR-001"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-ddb3ef8905",
+     "occ-5dba86f570"
+    ]
+   },
+   "BR-002": {
+    "count": 2,
+    "violations": [
+     "BR-002"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-42f2c5c1ca",
+     "occ-105734d941"
+    ]
+   },
+   "BR-003": {
+    "count": 2,
+    "violations": [
+     "BR-003"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-cb5b2296fe",
+     "occ-614bfb28be"
+    ]
+   },
+   "BR-004": {
+    "count": 2,
+    "violations": [
+     "BR-004"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-62b574a1dd",
+     "occ-c71cbfb7a9"
+    ]
+   },
+   "BR-005": {
+    "count": 2,
+    "violations": [
+     "BR-005"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-ff655d8e5d",
+     "occ-b088bbeb95"
+    ]
+   },
+   "BR-006": {
+    "count": 2,
+    "violations": [
+     "BR-006"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-9b5aaa5336",
+     "occ-eac9d6fed5"
+    ]
+   },
+   "BR-007": {
+    "count": 2,
+    "violations": [
+     "BR-007"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-8a00223a0e",
+     "occ-c1d52152fa"
+    ]
+   },
+   "BR-008": {
+    "count": 2,
+    "violations": [
+     "BR-008"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-75a980107a",
+     "occ-6a2594431a"
+    ]
+   },
+   "BR-009": {
+    "count": 2,
+    "violations": [
+     "BR-009"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-0b3b0f2e22",
+     "occ-15a154e57a"
+    ]
+   },
+   "BR-010": {
+    "count": 2,
+    "violations": [
+     "BR-010"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-4c0b7ebdf4",
+     "occ-9a749ed281"
+    ]
+   },
+   "BR-011": {
+    "count": 2,
+    "violations": [
+     "BR-011"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-ca12bb6cbb",
+     "occ-7ee82066e5"
+    ]
+   },
+   "BR-012": {
+    "count": 2,
+    "violations": [
+     "BR-012"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-073d8c6dbb",
+     "occ-5099e0edc6"
+    ]
+   },
+   "BR-013": {
+    "count": 2,
+    "violations": [
+     "BR-013"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-ea0d64a0fb",
+     "occ-c16499cd72"
+    ]
+   },
+   "BR-014": {
+    "count": 2,
+    "violations": [
+     "BR-014"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-3e18fd5408",
+     "occ-34f9ba987a"
+    ]
+   },
+   "BR-015": {
+    "count": 2,
+    "violations": [
+     "BR-015"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-7c1bda1422",
+     "occ-1774724135"
+    ]
+   },
+   "BR-016": {
+    "count": 2,
+    "violations": [
+     "BR-016"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-0efee0cff6",
+     "occ-9a387ffd1c"
+    ]
+   },
+   "BR-017": {
+    "count": 2,
+    "violations": [
+     "BR-017"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-1e203542b2",
+     "occ-961d681b05"
+    ]
+   },
+   "BR-018": {
+    "count": 2,
+    "violations": [
+     "BR-018"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-20b569e400",
+     "occ-1bfa61630b"
+    ]
+   },
+   "BR-019": {
+    "count": 2,
+    "violations": [
+     "BR-019"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-5ad920db49",
+     "occ-a231e3ce6a"
+    ]
+   },
+   "BR-020": {
+    "count": 2,
+    "violations": [
+     "BR-020"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-9fef27b3a0",
+     "occ-5ca1dc0cbc"
+    ]
+   },
+   "CL-001": {
+    "count": 8,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "aliases/[]": 2,
+     "violation_id": 1,
+     "legal_basis/[]/reclassification_note": 1,
+     "provenance/source_path": 1,
+     "validation/pack": 1,
+     "recommendation_9_3_log/[]/rationale": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-afb6718556",
+     "occ-b8c06ca883",
+     "occ-91fcafb32f",
+     "occ-b7ed703902",
+     "occ-5857e5431c",
+     "occ-9db2687f85",
+     "occ-16b92c65ab",
+     "occ-638044163b"
+    ]
+   },
+   "CL-002": {
+    "count": 3,
+    "violations": [
+     "CL-001",
+     "CL-002"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "cross_references/[]": 1,
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-85edcd9a85",
+     "occ-e904566d1b",
+     "occ-d74ce0e2e6"
+    ]
+   },
+   "CL-003": {
+    "count": 2,
+    "violations": [
+     "CL-003"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-3a79c2f8d2",
+     "occ-e3acfae651"
+    ]
+   },
+   "CL-004": {
+    "count": 2,
+    "violations": [
+     "CL-004"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-c01b1ba0a6",
+     "occ-073e2a700f"
+    ]
+   },
+   "CL-005": {
+    "count": 3,
+    "violations": [
+     "CL-001",
+     "CL-005"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "cross_references/[]": 1,
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-1d2a0455ee",
+     "occ-66d3ca1853",
+     "occ-b7e2b07c2e"
+    ]
+   },
+   "CL-006": {
+    "count": 3,
+    "violations": [
+     "CL-001",
+     "CL-006"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "cross_references/[]": 1,
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-3750c310d0",
+     "occ-95543f61c0",
+     "occ-a9ed5b92f4"
+    ]
+   },
+   "CL-007": {
+    "count": 3,
+    "violations": [
+     "CL-001",
+     "CL-007"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "cross_references/[]": 1,
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-f9d6b31d72",
+     "occ-6663d9c87a",
+     "occ-7f345fed73"
+    ]
+   },
+   "CL-008": {
+    "count": 2,
+    "violations": [
+     "CL-008"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-b3092fb945",
+     "occ-e00a8d9942"
+    ]
+   },
+   "CL-009": {
+    "count": 2,
+    "violations": [
+     "CL-009"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-5a53131a09",
+     "occ-8d25ecf7cf"
+    ]
+   },
+   "CL-010": {
+    "count": 2,
+    "violations": [
+     "CL-010"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-dd56663142",
+     "occ-6cf99e7a98"
+    ]
+   },
+   "CL-011": {
+    "count": 3,
+    "violations": [
+     "CL-001",
+     "CL-011"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "cross_references/[]": 1,
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-6d48cada73",
+     "occ-5698f8985e",
+     "occ-834c58ad40"
+    ]
+   },
+   "CL-012": {
+    "count": 2,
+    "violations": [
+     "CL-012"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-d724f1beee",
+     "occ-e228c7c2a2"
+    ]
+   },
+   "CL-013": {
+    "count": 2,
+    "violations": [
+     "CL-013"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-1b4a654855",
+     "occ-672e430942"
+    ]
+   },
+   "CL-014": {
+    "count": 2,
+    "violations": [
+     "CL-014"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-3fe187bbe0",
+     "occ-1e4f125570"
+    ]
+   },
+   "CL-015": {
+    "count": 2,
+    "violations": [
+     "CL-015"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-c96c3c54d4",
+     "occ-4b389f1f12"
+    ]
+   },
+   "CL-016": {
+    "count": 3,
+    "violations": [
+     "CL-001",
+     "CL-016"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "cross_references/[]": 1,
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-271e898a97",
+     "occ-65ed726c9f",
+     "occ-129bd284e2"
+    ]
+   },
+   "CL-017": {
+    "count": 3,
+    "violations": [
+     "CL-001",
+     "CL-017"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "cross_references/[]": 1,
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-a047ed56f8",
+     "occ-7f2e408dcb",
+     "occ-dd6c8735f8"
+    ]
+   },
+   "CL-018": {
+    "count": 2,
+    "violations": [
+     "CL-018"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-6230a65526",
+     "occ-ff8f22116b"
+    ]
+   },
+   "CL-019": {
+    "count": 2,
+    "violations": [
+     "CL-019"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-d63eb6f455",
+     "occ-e296bcbbb1"
+    ]
+   },
+   "CL-020": {
+    "count": 2,
+    "violations": [
+     "CL-020"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-048a2d7614",
+     "occ-ec70b0dc6c"
+    ]
+   },
+   "CL-021": {
+    "count": 2,
+    "violations": [
+     "CL-021"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-5532df5697",
+     "occ-78769559d6"
+    ]
+   },
+   "CL-022": {
+    "count": 2,
+    "violations": [
+     "CL-022"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-4d1d89116a",
+     "occ-008ebf4b9c"
+    ]
+   },
+   "CL-023": {
+    "count": 2,
+    "violations": [
+     "CL-023"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-905efd15dc",
+     "occ-576d88259a"
+    ]
+   },
+   "CL-024": {
+    "count": 2,
+    "violations": [
+     "CL-024"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-ee19fc5f25",
+     "occ-c66a33eb80"
+    ]
+   },
+   "CL-025": {
+    "count": 2,
+    "violations": [
+     "CL-025"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-77a32a83e8",
+     "occ-dcd7e84f81"
+    ]
+   },
+   "CL-026": {
+    "count": 2,
+    "violations": [
+     "CL-026"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-1db917027c",
+     "occ-5157d00c10"
+    ]
+   },
+   "CL-027": {
+    "count": 2,
+    "violations": [
+     "CL-027"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-055e8aba81",
+     "occ-d84745f898"
+    ]
+   },
+   "CL-028": {
+    "count": 2,
+    "violations": [
+     "CL-028"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-bf6b100471",
+     "occ-d56b4fc012"
+    ]
+   },
+   "CL-029": {
+    "count": 2,
+    "violations": [
+     "CL-029"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-521a18cfb8",
+     "occ-25eaffd626"
+    ]
+   },
+   "CL-030": {
+    "count": 2,
+    "violations": [
+     "CL-030"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-ab0c7c847b",
+     "occ-d693b921ac"
+    ]
+   },
+   "CL-031": {
+    "count": 2,
+    "violations": [
+     "CL-031"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-18a8c9112d",
+     "occ-deebffc4ee"
+    ]
+   },
+   "CL-032": {
+    "count": 2,
+    "violations": [
+     "CL-032"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-e61a5c64b2",
+     "occ-d0a73381c4"
+    ]
+   },
+   "CL-033": {
+    "count": 2,
+    "violations": [
+     "CL-033"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-b4d8d98d0c",
+     "occ-6f71498f2c"
+    ]
+   },
+   "CL-034": {
+    "count": 2,
+    "violations": [
+     "CL-034"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-1f84d1a96c",
+     "occ-9ac768c55b"
+    ]
+   },
+   "CL-035": {
+    "count": 2,
+    "violations": [
+     "CL-035"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-12e7b05fd3",
+     "occ-dfff2419bc"
+    ]
+   },
+   "CL-036": {
+    "count": 2,
+    "violations": [
+     "CL-036"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-328a7fe7e0",
+     "occ-3be71bee37"
+    ]
+   },
+   "CL-037": {
+    "count": 2,
+    "violations": [
+     "CL-037"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-8fed8631f1",
+     "occ-6b1983bb31"
+    ]
+   },
+   "CL-038": {
+    "count": 2,
+    "violations": [
+     "CL-038"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-252193d0c9",
+     "occ-ec0cf260a6"
+    ]
+   },
+   "CL-039": {
+    "count": 2,
+    "violations": [
+     "CL-039"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-20ac4b8008",
+     "occ-862863c4c6"
+    ]
+   },
+   "CL-040": {
+    "count": 2,
+    "violations": [
+     "CL-040"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-1eb38086ee",
+     "occ-a6be48a922"
+    ]
+   },
+   "CL-041": {
+    "count": 2,
+    "violations": [
+     "CL-041"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-00592a3c9d",
+     "occ-a0e8555440"
+    ]
+   },
+   "INT-001": {
+    "count": 3,
+    "violations": [
+     "INT-001"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "record_key": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-da4713749c",
+     "occ-578fabf2cb",
+     "occ-d9dcf0bca3"
+    ]
+   },
+   "INT-002": {
+    "count": 3,
+    "violations": [
+     "INT-002"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "record_key": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-dabb4f6a8b",
+     "occ-bd307a2ba8",
+     "occ-eec398ff1a"
+    ]
+   },
+   "INT-003": {
+    "count": 3,
+    "violations": [
+     "INT-003"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "record_key": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-27caf722d6",
+     "occ-cf6498186e",
+     "occ-11c515f96c"
+    ]
+   },
+   "INT-004": {
+    "count": 3,
+    "violations": [
+     "INT-004"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "record_key": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-9eff1d9c8c",
+     "occ-e4ee014f81",
+     "occ-b6ab0bd6b1"
+    ]
+   },
+   "INT-005": {
+    "count": 3,
+    "violations": [
+     "INT-005"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "record_key": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-c4d0e47076",
+     "occ-f5732f01f2",
+     "occ-e8da511fb5"
+    ]
+   },
+   "INT-006": {
+    "count": 3,
+    "violations": [
+     "INT-006"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "record_key": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-c0598bd384",
+     "occ-3867b4dc4c",
+     "occ-37b8c9b3ce"
+    ]
+   },
+   "INT-007": {
+    "count": 3,
+    "violations": [
+     "INT-007"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "record_key": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-824dacd0eb",
+     "occ-45c71d5f8c",
+     "occ-a1a0440c47"
+    ]
+   },
+   "INT-008": {
+    "count": 3,
+    "violations": [
+     "INT-008"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "record_key": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-384eee51e8",
+     "occ-df6ce24813",
+     "occ-73d5afee44"
+    ]
+   },
+   "INT-009": {
+    "count": 3,
+    "violations": [
+     "INT-009"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "record_key": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-a0da4cbe98",
+     "occ-99a49c38aa",
+     "occ-74c95b0184"
+    ]
+   },
+   "INT-010": {
+    "count": 3,
+    "violations": [
+     "INT-010"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "record_key": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-43d40d8c1e",
+     "occ-dda509ba46",
+     "occ-8aba01c186"
+    ]
+   },
+   "INT-011": {
+    "count": 3,
+    "violations": [
+     "INT-011"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "record_key": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-37a23294ea",
+     "occ-d0a6cff014",
+     "occ-fd79364fbe"
+    ]
+   },
+   "INT-012": {
+    "count": 3,
+    "violations": [
+     "INT-012"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "record_key": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-c2eeb9d4fb",
+     "occ-921973a427",
+     "occ-2484d6a5d2"
+    ]
+   },
+   "INT-013": {
+    "count": 3,
+    "violations": [
+     "INT-013"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "record_key": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-546a25826f",
+     "occ-9b6614ad80",
+     "occ-a756f2909f"
+    ]
+   },
+   "INT-014": {
+    "count": 3,
+    "violations": [
+     "INT-014"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "record_key": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-3511e3bd58",
+     "occ-0c09732176",
+     "occ-833c3b56fa"
+    ]
+   },
+   "INT-015": {
+    "count": 2,
+    "violations": [
+     "INT-015"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-0788ccbe70",
+     "occ-97addd0fce"
+    ]
+   },
+   "INT-016": {
+    "count": 3,
+    "violations": [
+     "INT-016"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "record_key": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-65ad807b2b",
+     "occ-7591e6b62d",
+     "occ-aacb179e13"
+    ]
+   },
+   "INT-017": {
+    "count": 3,
+    "violations": [
+     "INT-017"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "record_key": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-eb94335bc5",
+     "occ-a95c918039",
+     "occ-11411dbbaf"
+    ]
+   },
+   "INT-018": {
+    "count": 3,
+    "violations": [
+     "INT-018"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "record_key": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-b27e8c6093",
+     "occ-927a5b754a",
+     "occ-be373cbf1a"
+    ]
+   },
+   "INT-019": {
+    "count": 3,
+    "violations": [
+     "INT-019"
+    ],
+    "files": [
+     "index.json",
+     "script.csv"
+    ],
+    "fields": {
+     "violation_id": 1,
+     "record_key": 1,
+     "rows/[]/text": 1
+    },
+    "occurrences": [
+     "occ-93cb70cb4e",
+     "occ-8e5ed4357e",
+     "occ-8487e1f56e"
+    ]
+   }
+  },
+  "wikilink": {
+   "I-002_03_NAR-05_STG_5_aircraft_removal": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "transcripts/[]": 1
+    },
+    "occurrences": [
+     "occ-d0dbd78b2a"
+    ]
+   },
+   "I-002_05_NAR-07_STG_7_post_removal_investigation": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "transcripts/[]": 1
+    },
+    "occurrences": [
+     "occ-f49fae4d9c"
+    ]
+   },
+   "I-002_17_NAR-21_STG_29": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "transcripts/[]": 1
+    },
+    "occurrences": [
+     "occ-7c6a263dae"
+    ]
+   },
+   "I-002_18_NAR_LATAM_STG_2": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "transcripts/[]": 1
+    },
+    "occurrences": [
+     "occ-fcfc85cf07"
+    ]
+   },
+   "I-002_20_NAR_LATAM_STG_4": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "transcripts/[]": 1
+    },
+    "occurrences": [
+     "occ-4ee4ab0bb6"
+    ]
+   },
+   "I-002_transcript_rendered_html_X-0030": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "evidence_links/[]": 1
+    },
+    "occurrences": [
+     "occ-782e7abca3"
+    ]
+   },
+   "I-002_transcript_rendered_html_X-0035": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "evidence_links/[]": 1
+    },
+    "occurrences": [
+     "occ-03db6a587b"
+    ]
+   },
+   "I-002_transcript_rendered_html_X-0041": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "evidence_links/[]": 1
+    },
+    "occurrences": [
+     "occ-c59b867411"
+    ]
+   },
+   "I-002_transcript_rendered_html_X-0054": {
+    "count": 1,
+    "violations": [
+     "CL-001"
+    ],
+    "files": [
+     "index.json"
+    ],
+    "fields": {
+     "evidence_links/[]": 1
+    },
+    "occurrences": [
+     "occ-f6b83c3c71"
+    ]
+   }
+  }
+ },
+ "graph": {
+  "BR-001": {
+   "actor": [
+    "SPK-passenger-leandro"
+   ],
+   "framework_agent": [
+    "BR_ANAC_R400",
+    "BR_CBA",
+    "BR_CC",
+    "BR_CDC"
+   ],
+   "law": [
+    "BR.CDC.Art.14"
+   ]
+  },
+  "BR-002": {
+   "framework_agent": [
+    "BR_CBA",
+    "BR_CDC"
+   ],
+   "law": [
+    "BR.CDC.Art.1"
+   ]
+  },
+  "BR-003": {
+   "actor": [
+    "SPK-passenger-leandro"
+   ],
+   "framework_agent": [
+    "BR_CBA",
+    "BR_CDC"
+   ],
+   "law": [
+    "BR.CDC.Art.6"
+   ]
+  },
+  "BR-004": {
+   "actor": [
+    "SPK-passenger-leandro"
+   ],
+   "framework_agent": [
+    "BR_ANAC_R400",
+    "BR_CDC"
+   ],
+   "law": [
+    "BR.CDC.Art.6"
+   ]
+  },
+  "BR-005": {
+   "actor": [
+    "SPK-passenger-leandro"
+   ],
+   "framework_agent": [
+    "BR_CDC"
+   ],
+   "law": [
+    "BR.CDC.Art.39"
+   ]
+  },
+  "BR-006": {
+   "actor": [
+    "SPK-passenger-leandro"
+   ],
+   "framework_agent": [
+    "BR_CC",
+    "BR_CDC"
+   ],
+   "law": [
+    "BR.CDC.Art.42"
+   ]
+  },
+  "BR-007": {
+   "actor": [
+    "SPK-passenger-leandro"
+   ],
+   "framework_agent": [
+    "BR_ANAC_R400",
+    "BR_CDC"
+   ],
+   "law": [
+    "BR.ANAC.Art.20"
+   ]
+  },
+  "BR-008": {
+   "actor": [
+    "SPK-passenger-leandro"
+   ],
+   "framework_agent": [
+    "BR_ANAC_R400",
+    "BR_CDC"
+   ],
+   "law": [
+    "BR.ANAC.Art.26"
+   ]
+  },
+  "BR-009": {
+   "framework_agent": [
+    "BR_CDC"
+   ],
+   "law": [
+    "BR.CDC.Art.14",
+    "BR.CDC.Art.20"
+   ]
+  },
+  "BR-010": {
+   "actor": [
+    "SPK-passenger-leandro"
+   ],
+   "framework_agent": [
+    "BR_CDC"
+   ],
+   "law": [
+    "BR.CDC.Art.39"
+   ]
+  },
+  "BR-011": {
+   "actor": [
+    "SPK-passenger-leandro"
+   ],
+   "framework_agent": [
+    "BR_CDC"
+   ],
+   "law": [
+    "BR.CDC.Art.6"
+   ]
+  },
+  "BR-012": {
+   "actor": [
+    "SPK-passenger-leandro"
+   ],
+   "framework_agent": [
+    "BR_ANAC_R400",
+    "BR_CDC"
+   ],
+   "law": [
+    "BR.CDC.Art.14"
+   ]
+  },
+  "BR-013": {
+   "actor": [
+    "SPK-passenger-leandro"
+   ],
+   "framework_agent": [
+    "BR_ANAC_R400",
+    "BR_CBA",
+    "BR_CF88",
+    "BR_LEI9784"
+   ],
+   "law": [
+    "BR.CBA.Art.1"
+   ]
+  },
+  "BR-014": {
+   "framework_agent": [
+    "BR_ABEAR_PLUS",
+    "BR_CF88",
+    "BR_CONFLITO_INTERESSES",
+    "BR_LEI9784",
+    "META_RevolvingDoor"
+   ],
+   "law": [
+    "?.Art.37"
+   ]
+  },
+  "BR-015": {
+   "framework_agent": [
+    "BR_CBA",
+    "INT_SOFTLAW"
+   ],
+   "law": [
+    "?.Art.4"
+   ]
+  },
+  "BR-016": {
+   "actor": [
+    "SPK-passenger-leandro"
+   ],
+   "framework_agent": [
+    "BR_CC",
+    "BR_CDC",
+    "BR_CP"
+   ],
+   "law": [
+    "BR.CP.Art.140",
+    "BR.CP.Art.147"
+   ]
+  },
+  "BR-017": {
+   "framework_agent": [
+    "BR_CF88",
+    "BR_LEI9784"
+   ],
+   "law": [
+    "BR.CDC.Art.4"
+   ]
+  },
+  "BR-018": {
+   "framework_agent": [
+    "BR_ABEAR_PLUS",
+    "BR_CDC",
+    "BR_SDC_PROCON_SENACON"
+   ],
+   "law": [
+    "BR.CDC.Art.39"
+   ],
+   "transcript": [
+    "LATAM-24"
+   ]
+  },
+  "BR-019": {
+   "framework_agent": [
+    "BR_CF88",
+    "BR_LAI_TRANSPARENCY",
+    "BR_LEI9784",
+    "META_Institutional_Silence"
+   ],
+   "law": [
+    "?.Art.5"
+   ]
+  },
+  "BR-020": {
+   "framework_agent": [
+    "BR_ABEAR_PLUS",
+    "BR_ANTICORRUPCAO",
+    "BR_CF88",
+    "BR_OAB_DISCIPLINA",
+    "META_Personnel_Accountability"
+   ],
+   "transcript": [
+    "LATAM-25"
+   ]
+  },
+  "CL-001": {
+   "actor": [
+    "SPK-antonela-latam-agent",
+    "SPK-diego-latam-supervisor",
+    "SPK-stewardess-accuser"
+   ],
+   "authority": [
+    "AUTH-CACH133-CAUSA-FALSA-JURI",
+    "AUTH-CACH133-DENEGACION-JURI",
+    "AUTH-CACH133-REGISTRO-FALSO-JURI",
+    "AUTH-CALUMNIA-CIVIL-JURI",
+    "AUTH-COMPARATIVE-EU-DENEGACION",
+    "AUTH-COMPARATIVE-IATA-CONDUCTA-PASAJERO",
+    "AUTH-DOCTRINA-DENEGACION-EMBARQUE-CL",
+    "AUTH-DOCTRINA-ELEMENTO-SUBJETIVO-INFRACCION",
+    "AUTH-ELEMENTO-SUBJETIVO-CONOCIMIENTO-JURI",
+    "AUTH-LEY19628-DATOS-REGISTRO",
+    "AUTH-REGLAMENTO-DENEGACION-EMBARQUE-CL",
+    "AUTH-RESPONSABILIDAD-CIVIL-AEROLINEA-JURI"
+   ],
+   "element": [
+    "CL.CACH.Art.133.1.elem.acto_denegacion_embarque",
+    "CL.CACH.Art.133.1.elem.causa_invocada_falsa",
+    "CL.CACH.Art.133.1.elem.elemento_subjetivo_conocimiento_falsedad",
+    "CL.CACH.Art.133.1.elem.modalidad_omision_opciones_pasajero",
+    "CL.CACH.Art.133.1.elem.persistencia_registro_falso",
+    "CL.CACH.Art.133.1.elem.sujeto_activo_transportador",
+    "CL.CACH.Art.133.1.elem.sujeto_pasivo_pasajero",
+    "CL.CACH.Art.133.2.elem.omision_compensacion",
+    "CL.CC.Art.2314.elem.comision_delito_cuasidelito",
+    "CL.CC.Art.2314.elem.dano_inferido",
+    "CL.CC.Art.2314.elem.nexo_causal",
+    "CL.CC.Art.2314.elem.responsabilidad_vicaria",
+    "CL.CP.Art.211.elem.elemento_subjetivo",
+    "CL.CP.Art.211.elem.hecha_ante_autoridad",
+    "CL.CP.Art.211.elem.imputacion_falsa",
+    "CL.CP.Art.412.elem.delito_perseguible_oficio",
+    "CL.CP.Art.412.elem.falsedad_imputacion",
+    "CL.CP.Art.412.elem.imputacion_delito_determinado",
+    "acto_denegacion",
+    "acto_denegacion_embarque",
+    "causa_invocada_falsa",
+    "conocimiento_falsedad",
+    "elemento_subjetivo_conocimiento_falsedad",
+    "omision_compensacion",
+    "omision_opciones",
+    "persistencia_registro_falso",
+    "sujeto_pasivo_pasajero"
+   ],
+   "evidence": [
+    "EVID-CL-001-01",
+    "EVID-CL-001-02",
+    "EVID-CL-001-03",
+    "EVID-CL-001-04"
+   ],
+   "incident": [
+    "I-002"
+   ],
+   "law": [
+    "CL.CACH.Art.133",
+    "CL.CACH.Art.134",
+    "CL.CACH.Art.171",
+    "CL.CC.Art.2314",
+    "CL.CC.Art.2320",
+    "CL.CC.Art.2329",
+    "CL.CC.Art.2331",
+    "CL.CP.Art.211",
+    "CL.CP.Art.412",
+    "CL.CPR.Art.19",
+    "CL.LPDC.Art.12",
+    "CL.LPDC.Art.23",
+    "CL.LPDC.Art.3"
+   ],
+   "open_question": [
+    "OQ-001-BILLETE-RESERVA",
+    "OQ-001-CCTV-CUSTODIA",
+    "OQ-001-COMPENSACION-POSTERIOR",
+    "OQ-001-COMUNICACION-PDI-[[SPK-antonela-latam-agent]]",
+    "OQ-001-DOLO-AZAFATA",
+    "OQ-001-IDENTIDAD-LATAMBOSS",
+    "OQ-001-OPCIONES-POSTVUELO",
+    "OQ-001-VETO-DOCUMENTADO",
+    "OQ-CL001-9.3-CC2331-DANO-MORAL",
+    "OQ-CL001-9.3-CP211-CONCURRENCIA",
+    "OQ-CL001-9.3-CP412-IMPUTACION-VERBAL",
+    "OQ-CL001-9.3-CP412-VIGENCIA"
+   ],
+   "segment": [
+    "LATAM-2.seg-3",
+    "LATAM-2.seg-4",
+    "STG-29.seg-19",
+    "STG-29.seg-68",
+    "STG-5.seg-1",
+    "STG-5.seg-28",
+    "STG-7.seg-44",
+    "STG-7.seg-47",
+    "STG-7.seg-55",
+    "STG-7.seg-61"
+   ],
+   "source_file": [
+    "timeline_aeropuerto_arturo_merino_benitez_29.html",
+    "timeline_aeropuerto_arturo_merino_benitez_5.html",
+    "timeline_aeropuerto_arturo_merino_benitez_7.html",
+    "timeline_latam_stg_2.html"
+   ],
+   "timestamp_cue": [
+    "100.01s",
+    "2.87s"
+   ],
+   "transcript": [
+    "LATAM-2",
+    "STG-29",
+    "STG-5",
+    "STG-7"
+   ],
+   "validation_check": [
+    "V01",
+    "V02",
+    "V03",
+    "V04",
+    "V05",
+    "V06",
+    "V07",
+    "V08",
+    "V09",
+    "V10",
+    "V11"
+   ],
+   "violation": [
+    "CL-002",
+    "CL-005",
+    "CL-006",
+    "CL-007",
+    "CL-011",
+    "CL-016",
+    "CL-017"
+   ],
+   "wikilink": [
+    "I-002_03_NAR-05_STG_5_aircraft_removal",
+    "I-002_05_NAR-07_STG_7_post_removal_investigation",
+    "I-002_17_NAR-21_STG_29",
+    "I-002_18_NAR_LATAM_STG_2",
+    "I-002_20_NAR_LATAM_STG_4",
+    "I-002_transcript_rendered_html_X-0030",
+    "I-002_transcript_rendered_html_X-0035",
+    "I-002_transcript_rendered_html_X-0041",
+    "I-002_transcript_rendered_html_X-0054"
+   ]
+  },
+  "CL-002": {
+   "actor": [
+    "SPK-passenger-leandro",
+    "SPK-stewardess-accuser"
+   ],
+   "framework_agent": [
+    "CL_CPCL",
+    "CL_LPDC"
+   ],
+   "law": [
+    "CL.CPCL.Art.19"
+   ],
+   "transcript": [
+    "STG-6"
+   ]
+  },
+  "CL-003": {
+   "framework_agent": [
+    "CL_CPCL"
+   ],
+   "law": [
+    "CL.CPCL.Art.193"
+   ],
+   "transcript": [
+    "STG-6"
+   ]
+  },
+  "CL-004": {
+   "framework_agent": [
+    "CL_CPCL"
+   ],
+   "law": [
+    "CL.CP.Art.193"
+   ],
+   "segment": [
+    "STG-7.seg-55"
+   ],
+   "transcript": [
+    "STG-7"
+   ]
+  },
+  "CL-005": {
+   "framework_agent": [
+    "CL_CPCL"
+   ],
+   "law": [
+    "CL.CP.Art.193"
+   ],
+   "segment": [
+    "STG-7.seg-55"
+   ],
+   "transcript": [
+    "STG-7"
+   ]
+  },
+  "CL-006": {
+   "framework_agent": [
+    "CL_CACH",
+    "CL_CPCL",
+    "CL_LPDC"
+   ],
+   "law": [
+    "CL.CACH.Art.133"
+   ],
+   "transcript": [
+    "STG-12"
+   ]
+  },
+  "CL-007": {
+   "framework_agent": [
+    "CL_CACH",
+    "CL_CPCL"
+   ],
+   "law": [
+    "CL.CACH.Art.133"
+   ],
+   "transcript": [
+    "STG-19"
+   ]
+  },
+  "CL-008": {
+   "framework_agent": [
+    "CL_CONST",
+    "CL_DGAC_L16752"
+   ],
+   "law": [
+    "CL.DGAC.Art.1"
+   ],
+   "transcript": [
+    "STG-22"
+   ]
+  },
+  "CL-009": {
+   "framework_agent": [
+    "CL_CACH",
+    "INT_CHICAGO_VCLT"
+   ],
+   "law": [
+    "CL.CACH.Art.133"
+   ],
+   "transcript": [
+    "STG-22"
+   ]
+  },
+  "CL-010": {
+   "framework_agent": [
+    "CL_CONST",
+    "CL_LPDC"
+   ],
+   "law": [
+    "CL.CONST.Art.1",
+    "CL.CPR.Art.1"
+   ],
+   "transcript": [
+    "STG-26"
+   ]
+  },
+  "CL-011": {
+   "framework_agent": [
+    "CL_CACH",
+    "CL_CONST"
+   ],
+   "law": [
+    "CL.CACH.Art.133"
+   ],
+   "transcript": [
+    "STG-5"
+   ]
+  },
+  "CL-012": {
+   "framework_agent": [
+    "CL_CPCL"
+   ],
+   "law": [
+    "CL.CP.Art.193"
+   ],
+   "transcript": [
+    "STG-7"
+   ]
+  },
+  "CL-013": {
+   "actor": [
+    "SPK-stewardess-accuser"
+   ],
+   "framework_agent": [
+    "CL_CPCL"
+   ],
+   "law": [
+    "CL.CP.Art.412"
+   ],
+   "transcript": [
+    "STG-6"
+   ]
+  },
+  "CL-014": {
+   "framework_agent": [
+    "CL_CACH",
+    "CL_CPCL",
+    "CL_LPDC"
+   ],
+   "law": [
+    "CL.CACH.Art.133"
+   ],
+   "transcript": [
+    "STG-1"
+   ]
+  },
+  "CL-015": {
+   "actor": [
+    "SPK-stewardess-accuser"
+   ],
+   "framework_agent": [
+    "CL_CPCL"
+   ],
+   "law": [
+    "CL.CP.Art.194"
+   ],
+   "transcript": [
+    "STG-5"
+   ]
+  },
+  "CL-016": {
+   "actor": [
+    "SPK-antonela-latam-agent"
+   ],
+   "framework_agent": [
+    "CL_CACH",
+    "CL_LPDC"
+   ],
+   "law": [
+    "CL.CACH.Art.133"
+   ],
+   "transcript": [
+    "LATAM-2"
+   ]
+  },
+  "CL-017": {
+   "framework_agent": [
+    "CL_CPCL",
+    "CL_LPDC"
+   ],
+   "law": [
+    "CL.CP.Art.412"
+   ],
+   "transcript": [
+    "LATAM-2"
+   ]
+  },
+  "CL-018": {
+   "framework_agent": [
+    "CL_CACH"
+   ],
+   "law": [
+    "CL.CACH.Art.133"
+   ],
+   "transcript": [
+    "LATAM-3"
+   ]
+  },
+  "CL-019": {
+   "framework_agent": [
+    "CL_CPCL"
+   ],
+   "law": [
+    "CL.CP.Art.211"
+   ],
+   "transcript": [
+    "STG-6"
+   ]
+  },
+  "CL-020": {
+   "framework_agent": [
+    "CL_CPCL"
+   ],
+   "law": [
+    "CL.CP.Art.211"
+   ],
+   "transcript": [
+    "STG-6"
+   ]
+  },
+  "CL-021": {
+   "actor": [
+    "SPK-passenger-leandro",
+    "SPK-stewardess-accuser"
+   ],
+   "framework_agent": [
+    "CL_CPCL"
+   ],
+   "law": [
+    "CL.CP.Art.211"
+   ],
+   "transcript": [
+    "STG-1",
+    "STG-5"
+   ]
+  },
+  "CL-022": {
+   "framework_agent": [
+    "CL_CACH",
+    "CL_DGAC_L16752"
+   ],
+   "law": [
+    "CL.CACH.Art.133"
+   ]
+  },
+  "CL-023": {
+   "framework_agent": [
+    "CL_CPCL"
+   ],
+   "law": [
+    "CL.CP.Art.412"
+   ],
+   "transcript": [
+    "STG-12"
+   ]
+  },
+  "CL-024": {
+   "framework_agent": [
+    "CL_CPCL"
+   ],
+   "law": [
+    "CL.CP.Art.211"
+   ]
+  },
+  "CL-025": {
+   "actor": [
+    "SPK-passenger-leandro"
+   ],
+   "framework_agent": [
+    "CL_CPCL",
+    "CL_LPDC"
+   ],
+   "law": [
+    "CL.CP.Art.412"
+   ],
+   "transcript": [
+    "LATAM-5"
+   ]
+  },
+  "CL-026": {
+   "framework_agent": [
+    "CL_LPDC"
+   ],
+   "law": [
+    "CL.LPDC.Art.6"
+   ],
+   "transcript": [
+    "LATAM-6"
+   ]
+  },
+  "CL-027": {
+   "actor": [
+    "SPK-passenger-leandro"
+   ],
+   "framework_agent": [
+    "CL_LPDC"
+   ],
+   "law": [
+    "CL.LPDC.Art.6"
+   ],
+   "transcript": [
+    "LATAM-7"
+   ]
+  },
+  "CL-028": {
+   "actor": [
+    "SPK-passenger-leandro"
+   ],
+   "framework_agent": [
+    "BR_CP",
+    "CL_CPCL"
+   ],
+   "law": [
+    "CL.CPCL.Art.6"
+   ]
+  },
+  "CL-029": {
+   "framework_agent": [
+    "CL_DGAC_L16752"
+   ]
+  },
+  "CL-030": {
+   "framework_agent": [
+    "CL_CPCL"
+   ]
+  },
+  "CL-031": {
+   "framework_agent": [
+    "CL_LPDC"
+   ],
+   "transcript": [
+    "LATAM-24"
+   ]
+  },
+  "CL-032": {
+   "framework_agent": [
+    "CL_DGAC_L16752",
+    "CL_TRANSPARENCY_L20285"
+   ]
+  },
+  "CL-033": {
+   "law": [
+    "CL.CP.Art.197"
+   ],
+   "segment": [
+    "STG-29.seg-36",
+    "STG-29.seg-41"
+   ],
+   "transcript": [
+    "STG-5"
+   ]
+  },
+  "CL-034": {
+   "law": [
+    "CL.CP.Art.197"
+   ],
+   "segment": [
+    "STG-29.seg-39"
+   ],
+   "transcript": [
+    "STG-5"
+   ]
+  },
+  "CL-035": {
+   "actor": [
+    "SPK-diego-latam-supervisor"
+   ],
+   "law": [
+    "CL.CP.Art.197"
+   ],
+   "segment": [
+    "STG-29.seg-63"
+   ],
+   "transcript": [
+    "STG-5"
+   ]
+  },
+  "CL-036": {
+   "law": [
+    "CL.CP.Art.211"
+   ],
+   "segment": [
+    "STG-29.seg-44",
+    "STG-29.seg-45",
+    "STG-29.seg-46",
+    "STG-29.seg-47"
+   ],
+   "transcript": [
+    "STG-6"
+   ]
+  },
+  "CL-037": {
+   "law": [
+    "CL.CP.Art.494",
+    "CL.LPDC.Art.23"
+   ],
+   "segment": [
+    "STG-29.seg-41",
+    "STG-29.seg-66",
+    "STG-29.seg-67",
+    "STG-29.seg-68",
+    "STG-29.seg-69",
+    "STG-29.seg-70"
+   ],
+   "transcript": [
+    "STG-6"
+   ]
+  },
+  "CL-038": {
+   "law": [
+    "CL.LPDC.Art.23"
+   ]
+  },
+  "CL-039": {
+   "law": [
+    "CL.CACH.Art.133"
+   ]
+  },
+  "CL-040": {
+   "actor": [
+    "SPK-antonela-latam-agent"
+   ],
+   "law": [
+    "CL.CP.Art.211"
+   ],
+   "segment": [
+    "LATAM-4.seg-22",
+    "LATAM-4.seg-27",
+    "LATAM-4.seg-99"
+   ],
+   "transcript": [
+    "STG-6"
+   ]
+  },
+  "CL-041": {
+   "law": [
+    "CL.CACH.Art.133"
+   ],
+   "segment": [
+    "LATAM-2.seg-16",
+    "STG-29.seg-122"
+   ]
+  },
+  "INT-001": {
+   "framework_agent": [
+    "INT_CHICAGO_VCLT",
+    "INT_ICAO_AN9"
+   ],
+   "law": [
+    "?.Art.37"
+   ]
+  },
+  "INT-002": {
+   "actor": [
+    "SPK-passenger-leandro"
+   ],
+   "framework_agent": [
+    "INT_ICAO_AN9"
+   ],
+   "law": [
+    "INT.ICAO.Art.37"
+   ]
+  },
+  "INT-003": {
+   "actor": [
+    "SPK-passenger-leandro"
+   ],
+   "framework_agent": [
+    "INT_ICAO_AN9"
+   ],
+   "law": [
+    "INT.ICAO.Art.37"
+   ]
+  },
+  "INT-004": {
+   "actor": [
+    "SPK-passenger-leandro"
+   ],
+   "framework_agent": [
+    "INT_ACHR",
+    "INT_MC99"
+   ],
+   "law": [
+    "INT.MC99.Art.17"
+   ]
+  },
+  "INT-005": {
+   "framework_agent": [
+    "INT_MC99"
+   ],
+   "law": [
+    "INT.MC99.Art.19"
+   ]
+  },
+  "INT-006": {
+   "framework_agent": [
+    "INT_ICAO_AN9",
+    "INT_MC99"
+   ],
+   "law": [
+    "INT.MC99.Art.22"
+   ]
+  },
+  "INT-007": {
+   "framework_agent": [
+    "INT_MC99"
+   ],
+   "law": [
+    "INT.MC99.Art.33"
+   ]
+  },
+  "INT-008": {
+   "actor": [
+    "SPK-passenger-leandro"
+   ],
+   "framework_agent": [
+    "INT_ACHR"
+   ],
+   "law": [
+    "INT.ACHR.Art.5"
+   ]
+  },
+  "INT-009": {
+   "framework_agent": [
+    "INT_ACHR"
+   ],
+   "law": [
+    "INT.ACHR.Art.7"
+   ]
+  },
+  "INT-010": {
+   "framework_agent": [
+    "INT_ACHR"
+   ],
+   "law": [
+    "INT.ACHR.Art.8"
+   ]
+  },
+  "INT-011": {
+   "actor": [
+    "SPK-passenger-leandro"
+   ],
+   "framework_agent": [
+    "INT_IATA_GC",
+    "INT_MC99"
+   ],
+   "law": [
+    "INT.IATA.Art.8"
+   ]
+  },
+  "INT-012": {
+   "framework_agent": [
+    "INT_CHICAGO_VCLT",
+    "INT_ICAO_AN17"
+   ],
+   "law": [
+    "?.Art.2"
+   ]
+  },
+  "INT-013": {
+   "actor": [
+    "SPK-passenger-leandro"
+   ],
+   "framework_agent": [
+    "BR_CDC",
+    "CL_LPDC",
+    "INT_MC99",
+    "INT_SOFTLAW"
+   ],
+   "law": [
+    "INT.MC99.Art.33"
+   ]
+  },
+  "INT-014": {
+   "framework_agent": [
+    "INT_ACHR"
+   ],
+   "law": [
+    "INT.ACHR.Art.1"
+   ]
+  },
+  "INT-015": {
+   "framework_agent": [
+    "CL_CONST",
+    "CL_CPCL",
+    "INT_ACHR"
+   ],
+   "transcript": [
+    "LATAM-2"
+   ]
+  },
+  "INT-016": {
+   "framework_agent": [
+    "INT_ACHR",
+    "INT_UNCRC_HAGUE"
+   ]
+  },
+  "INT-017": {
+   "framework_agent": [
+    "INT_VCCR"
+   ],
+   "law": [
+    "INT.VCCR.Art.36"
+   ]
+  },
+  "INT-018": {
+   "framework_agent": [
+    "INT_SOFTLAW"
+   ]
+  },
+  "INT-019": {
+   "framework_agent": [
+    "INT_CHICAGO_VCLT",
+    "INT_ICAO_AN6_AN13"
+   ]
+  }
+ },
+ "reverse": {
+  "actor": {
+   "SPK-antonela-latam-agent": [
+    "CL-001",
+    "CL-016",
+    "CL-040"
+   ],
+   "SPK-diego-latam-supervisor": [
+    "CL-001",
+    "CL-035"
+   ],
+   "SPK-passenger-leandro": [
+    "BR-001",
+    "BR-003",
+    "BR-004",
+    "BR-005",
+    "BR-006",
+    "BR-007",
+    "BR-008",
+    "BR-010",
+    "BR-011",
+    "BR-012",
+    "BR-013",
+    "BR-016",
+    "CL-002",
+    "CL-021",
+    "CL-025",
+    "CL-027",
+    "CL-028",
+    "INT-002",
+    "INT-003",
+    "INT-004",
+    "INT-008",
+    "INT-011",
+    "INT-013"
+   ],
+   "SPK-stewardess-accuser": [
+    "CL-001",
+    "CL-002",
+    "CL-013",
+    "CL-015",
+    "CL-021"
+   ]
+  },
+  "authority": {
+   "AUTH-CACH133-CAUSA-FALSA-JURI": [
+    "CL-001"
+   ],
+   "AUTH-CACH133-DENEGACION-JURI": [
+    "CL-001"
+   ],
+   "AUTH-CACH133-REGISTRO-FALSO-JURI": [
+    "CL-001"
+   ],
+   "AUTH-CALUMNIA-CIVIL-JURI": [
+    "CL-001"
+   ],
+   "AUTH-COMPARATIVE-EU-DENEGACION": [
+    "CL-001"
+   ],
+   "AUTH-COMPARATIVE-IATA-CONDUCTA-PASAJERO": [
+    "CL-001"
+   ],
+   "AUTH-DOCTRINA-DENEGACION-EMBARQUE-CL": [
+    "CL-001"
+   ],
+   "AUTH-DOCTRINA-ELEMENTO-SUBJETIVO-INFRACCION": [
+    "CL-001"
+   ],
+   "AUTH-ELEMENTO-SUBJETIVO-CONOCIMIENTO-JURI": [
+    "CL-001"
+   ],
+   "AUTH-LEY19628-DATOS-REGISTRO": [
+    "CL-001"
+   ],
+   "AUTH-REGLAMENTO-DENEGACION-EMBARQUE-CL": [
+    "CL-001"
+   ],
+   "AUTH-RESPONSABILIDAD-CIVIL-AEROLINEA-JURI": [
+    "CL-001"
+   ]
+  },
+  "element": {
+   "CL.CACH.Art.133.1.elem.acto_denegacion_embarque": [
+    "CL-001"
+   ],
+   "CL.CACH.Art.133.1.elem.causa_invocada_falsa": [
+    "CL-001"
+   ],
+   "CL.CACH.Art.133.1.elem.elemento_subjetivo_conocimiento_falsedad": [
+    "CL-001"
+   ],
+   "CL.CACH.Art.133.1.elem.modalidad_omision_opciones_pasajero": [
+    "CL-001"
+   ],
+   "CL.CACH.Art.133.1.elem.persistencia_registro_falso": [
+    "CL-001"
+   ],
+   "CL.CACH.Art.133.1.elem.sujeto_activo_transportador": [
+    "CL-001"
+   ],
+   "CL.CACH.Art.133.1.elem.sujeto_pasivo_pasajero": [
+    "CL-001"
+   ],
+   "CL.CACH.Art.133.2.elem.omision_compensacion": [
+    "CL-001"
+   ],
+   "CL.CC.Art.2314.elem.comision_delito_cuasidelito": [
+    "CL-001"
+   ],
+   "CL.CC.Art.2314.elem.dano_inferido": [
+    "CL-001"
+   ],
+   "CL.CC.Art.2314.elem.nexo_causal": [
+    "CL-001"
+   ],
+   "CL.CC.Art.2314.elem.responsabilidad_vicaria": [
+    "CL-001"
+   ],
+   "CL.CP.Art.211.elem.elemento_subjetivo": [
+    "CL-001"
+   ],
+   "CL.CP.Art.211.elem.hecha_ante_autoridad": [
+    "CL-001"
+   ],
+   "CL.CP.Art.211.elem.imputacion_falsa": [
+    "CL-001"
+   ],
+   "CL.CP.Art.412.elem.delito_perseguible_oficio": [
+    "CL-001"
+   ],
+   "CL.CP.Art.412.elem.falsedad_imputacion": [
+    "CL-001"
+   ],
+   "CL.CP.Art.412.elem.imputacion_delito_determinado": [
+    "CL-001"
+   ],
+   "acto_denegacion": [
+    "CL-001"
+   ],
+   "acto_denegacion_embarque": [
+    "CL-001"
+   ],
+   "causa_invocada_falsa": [
+    "CL-001"
+   ],
+   "conocimiento_falsedad": [
+    "CL-001"
+   ],
+   "elemento_subjetivo_conocimiento_falsedad": [
+    "CL-001"
+   ],
+   "omision_compensacion": [
+    "CL-001"
+   ],
+   "omision_opciones": [
+    "CL-001"
+   ],
+   "persistencia_registro_falso": [
+    "CL-001"
+   ],
+   "sujeto_pasivo_pasajero": [
+    "CL-001"
+   ]
+  },
+  "evidence": {
+   "EVID-CL-001-01": [
+    "CL-001"
+   ],
+   "EVID-CL-001-02": [
+    "CL-001"
+   ],
+   "EVID-CL-001-03": [
+    "CL-001"
+   ],
+   "EVID-CL-001-04": [
+    "CL-001"
+   ]
+  },
+  "framework_agent": {
+   "BR_ABEAR_PLUS": [
+    "BR-014",
+    "BR-018",
+    "BR-020"
+   ],
+   "BR_ANAC_R400": [
+    "BR-001",
+    "BR-004",
+    "BR-007",
+    "BR-008",
+    "BR-012",
+    "BR-013"
+   ],
+   "BR_ANTICORRUPCAO": [
+    "BR-020"
+   ],
+   "BR_CBA": [
+    "BR-001",
+    "BR-002",
+    "BR-003",
+    "BR-013",
+    "BR-015"
+   ],
+   "BR_CC": [
+    "BR-001",
+    "BR-006",
+    "BR-016"
+   ],
+   "BR_CDC": [
+    "BR-001",
+    "BR-002",
+    "BR-003",
+    "BR-004",
+    "BR-005",
+    "BR-006",
+    "BR-007",
+    "BR-008",
+    "BR-009",
+    "BR-010",
+    "BR-011",
+    "BR-012",
+    "BR-016",
+    "BR-018",
+    "INT-013"
+   ],
+   "BR_CF88": [
+    "BR-013",
+    "BR-014",
+    "BR-017",
+    "BR-019",
+    "BR-020"
+   ],
+   "BR_CONFLITO_INTERESSES": [
+    "BR-014"
+   ],
+   "BR_CP": [
+    "BR-016",
+    "CL-028"
+   ],
+   "BR_LAI_TRANSPARENCY": [
+    "BR-019"
+   ],
+   "BR_LEI9784": [
+    "BR-013",
+    "BR-014",
+    "BR-017",
+    "BR-019"
+   ],
+   "BR_OAB_DISCIPLINA": [
+    "BR-020"
+   ],
+   "BR_SDC_PROCON_SENACON": [
+    "BR-018"
+   ],
+   "CL_CACH": [
+    "CL-006",
+    "CL-007",
+    "CL-009",
+    "CL-011",
+    "CL-014",
+    "CL-016",
+    "CL-018",
+    "CL-022"
+   ],
+   "CL_CONST": [
+    "CL-008",
+    "CL-010",
+    "CL-011",
+    "INT-015"
+   ],
+   "CL_CPCL": [
+    "CL-002",
+    "CL-003",
+    "CL-004",
+    "CL-005",
+    "CL-006",
+    "CL-007",
+    "CL-012",
+    "CL-013",
+    "CL-014",
+    "CL-015",
+    "CL-017",
+    "CL-019",
+    "CL-020",
+    "CL-021",
+    "CL-023",
+    "CL-024",
+    "CL-025",
+    "CL-028",
+    "CL-030",
+    "INT-015"
+   ],
+   "CL_DGAC_L16752": [
+    "CL-008",
+    "CL-022",
+    "CL-029",
+    "CL-032"
+   ],
+   "CL_LPDC": [
+    "CL-002",
+    "CL-006",
+    "CL-010",
+    "CL-014",
+    "CL-016",
+    "CL-017",
+    "CL-025",
+    "CL-026",
+    "CL-027",
+    "CL-031",
+    "INT-013"
+   ],
+   "CL_TRANSPARENCY_L20285": [
+    "CL-032"
+   ],
+   "INT_ACHR": [
+    "INT-004",
+    "INT-008",
+    "INT-009",
+    "INT-010",
+    "INT-014",
+    "INT-015",
+    "INT-016"
+   ],
+   "INT_CHICAGO_VCLT": [
+    "CL-009",
+    "INT-001",
+    "INT-012",
+    "INT-019"
+   ],
+   "INT_IATA_GC": [
+    "INT-011"
+   ],
+   "INT_ICAO_AN17": [
+    "INT-012"
+   ],
+   "INT_ICAO_AN6_AN13": [
+    "INT-019"
+   ],
+   "INT_ICAO_AN9": [
+    "INT-001",
+    "INT-002",
+    "INT-003",
+    "INT-006"
+   ],
+   "INT_MC99": [
+    "INT-004",
+    "INT-005",
+    "INT-006",
+    "INT-007",
+    "INT-011",
+    "INT-013"
+   ],
+   "INT_SOFTLAW": [
+    "BR-015",
+    "INT-013",
+    "INT-018"
+   ],
+   "INT_UNCRC_HAGUE": [
+    "INT-016"
+   ],
+   "INT_VCCR": [
+    "INT-017"
+   ],
+   "META_Institutional_Silence": [
+    "BR-019"
+   ],
+   "META_Personnel_Accountability": [
+    "BR-020"
+   ],
+   "META_RevolvingDoor": [
+    "BR-014"
+   ]
+  },
+  "incident": {
+   "I-002": [
+    "CL-001"
+   ]
+  },
+  "law": {
+   "?.Art.2": [
+    "INT-012"
+   ],
+   "?.Art.37": [
+    "BR-014",
+    "INT-001"
+   ],
+   "?.Art.4": [
+    "BR-015"
+   ],
+   "?.Art.5": [
+    "BR-019"
+   ],
+   "BR.ANAC.Art.20": [
+    "BR-007"
+   ],
+   "BR.ANAC.Art.26": [
+    "BR-008"
+   ],
+   "BR.CBA.Art.1": [
+    "BR-013"
+   ],
+   "BR.CDC.Art.1": [
+    "BR-002"
+   ],
+   "BR.CDC.Art.14": [
+    "BR-001",
+    "BR-009",
+    "BR-012"
+   ],
+   "BR.CDC.Art.20": [
+    "BR-009"
+   ],
+   "BR.CDC.Art.39": [
+    "BR-005",
+    "BR-010",
+    "BR-018"
+   ],
+   "BR.CDC.Art.4": [
+    "BR-017"
+   ],
+   "BR.CDC.Art.42": [
+    "BR-006"
+   ],
+   "BR.CDC.Art.6": [
+    "BR-003",
+    "BR-004",
+    "BR-011"
+   ],
+   "BR.CP.Art.140": [
+    "BR-016"
+   ],
+   "BR.CP.Art.147": [
+    "BR-016"
+   ],
+   "CL.CACH.Art.133": [
+    "CL-001",
+    "CL-006",
+    "CL-007",
+    "CL-009",
+    "CL-011",
+    "CL-014",
+    "CL-016",
+    "CL-018",
+    "CL-022",
+    "CL-039",
+    "CL-041"
+   ],
+   "CL.CACH.Art.134": [
+    "CL-001"
+   ],
+   "CL.CACH.Art.171": [
+    "CL-001"
+   ],
+   "CL.CC.Art.2314": [
+    "CL-001"
+   ],
+   "CL.CC.Art.2320": [
+    "CL-001"
+   ],
+   "CL.CC.Art.2329": [
+    "CL-001"
+   ],
+   "CL.CC.Art.2331": [
+    "CL-001"
+   ],
+   "CL.CONST.Art.1": [
+    "CL-010"
+   ],
+   "CL.CP.Art.193": [
+    "CL-004",
+    "CL-005",
+    "CL-012"
+   ],
+   "CL.CP.Art.194": [
+    "CL-015"
+   ],
+   "CL.CP.Art.197": [
+    "CL-033",
+    "CL-034",
+    "CL-035"
+   ],
+   "CL.CP.Art.211": [
+    "CL-001",
+    "CL-019",
+    "CL-020",
+    "CL-021",
+    "CL-024",
+    "CL-036",
+    "CL-040"
+   ],
+   "CL.CP.Art.412": [
+    "CL-001",
+    "CL-013",
+    "CL-017",
+    "CL-023",
+    "CL-025"
+   ],
+   "CL.CP.Art.494": [
+    "CL-037"
+   ],
+   "CL.CPCL.Art.19": [
+    "CL-002"
+   ],
+   "CL.CPCL.Art.193": [
+    "CL-003"
+   ],
+   "CL.CPCL.Art.6": [
+    "CL-028"
+   ],
+   "CL.CPR.Art.1": [
+    "CL-010"
+   ],
+   "CL.CPR.Art.19": [
+    "CL-001"
+   ],
+   "CL.DGAC.Art.1": [
+    "CL-008"
+   ],
+   "CL.LPDC.Art.12": [
+    "CL-001"
+   ],
+   "CL.LPDC.Art.23": [
+    "CL-001",
+    "CL-037",
+    "CL-038"
+   ],
+   "CL.LPDC.Art.3": [
+    "CL-001"
+   ],
+   "CL.LPDC.Art.6": [
+    "CL-026",
+    "CL-027"
+   ],
+   "INT.ACHR.Art.1": [
+    "INT-014"
+   ],
+   "INT.ACHR.Art.5": [
+    "INT-008"
+   ],
+   "INT.ACHR.Art.7": [
+    "INT-009"
+   ],
+   "INT.ACHR.Art.8": [
+    "INT-010"
+   ],
+   "INT.IATA.Art.8": [
+    "INT-011"
+   ],
+   "INT.ICAO.Art.37": [
+    "INT-002",
+    "INT-003"
+   ],
+   "INT.MC99.Art.17": [
+    "INT-004"
+   ],
+   "INT.MC99.Art.19": [
+    "INT-005"
+   ],
+   "INT.MC99.Art.22": [
+    "INT-006"
+   ],
+   "INT.MC99.Art.33": [
+    "INT-007",
+    "INT-013"
+   ],
+   "INT.VCCR.Art.36": [
+    "INT-017"
+   ]
+  },
+  "open_question": {
+   "OQ-001-BILLETE-RESERVA": [
+    "CL-001"
+   ],
+   "OQ-001-CCTV-CUSTODIA": [
+    "CL-001"
+   ],
+   "OQ-001-COMPENSACION-POSTERIOR": [
+    "CL-001"
+   ],
+   "OQ-001-COMUNICACION-PDI-[[SPK-antonela-latam-agent]]": [
+    "CL-001"
+   ],
+   "OQ-001-DOLO-AZAFATA": [
+    "CL-001"
+   ],
+   "OQ-001-IDENTIDAD-LATAMBOSS": [
+    "CL-001"
+   ],
+   "OQ-001-OPCIONES-POSTVUELO": [
+    "CL-001"
+   ],
+   "OQ-001-VETO-DOCUMENTADO": [
+    "CL-001"
+   ],
+   "OQ-CL001-9.3-CC2331-DANO-MORAL": [
+    "CL-001"
+   ],
+   "OQ-CL001-9.3-CP211-CONCURRENCIA": [
+    "CL-001"
+   ],
+   "OQ-CL001-9.3-CP412-IMPUTACION-VERBAL": [
+    "CL-001"
+   ],
+   "OQ-CL001-9.3-CP412-VIGENCIA": [
+    "CL-001"
+   ]
+  },
+  "segment": {
+   "LATAM-2.seg-16": [
+    "CL-041"
+   ],
+   "LATAM-2.seg-3": [
+    "CL-001"
+   ],
+   "LATAM-2.seg-4": [
+    "CL-001"
+   ],
+   "LATAM-4.seg-22": [
+    "CL-040"
+   ],
+   "LATAM-4.seg-27": [
+    "CL-040"
+   ],
+   "LATAM-4.seg-99": [
+    "CL-040"
+   ],
+   "STG-29.seg-122": [
+    "CL-041"
+   ],
+   "STG-29.seg-19": [
+    "CL-001"
+   ],
+   "STG-29.seg-36": [
+    "CL-033"
+   ],
+   "STG-29.seg-39": [
+    "CL-034"
+   ],
+   "STG-29.seg-41": [
+    "CL-033",
+    "CL-037"
+   ],
+   "STG-29.seg-44": [
+    "CL-036"
+   ],
+   "STG-29.seg-45": [
+    "CL-036"
+   ],
+   "STG-29.seg-46": [
+    "CL-036"
+   ],
+   "STG-29.seg-47": [
+    "CL-036"
+   ],
+   "STG-29.seg-63": [
+    "CL-035"
+   ],
+   "STG-29.seg-66": [
+    "CL-037"
+   ],
+   "STG-29.seg-67": [
+    "CL-037"
+   ],
+   "STG-29.seg-68": [
+    "CL-001",
+    "CL-037"
+   ],
+   "STG-29.seg-69": [
+    "CL-037"
+   ],
+   "STG-29.seg-70": [
+    "CL-037"
+   ],
+   "STG-5.seg-1": [
+    "CL-001"
+   ],
+   "STG-5.seg-28": [
+    "CL-001"
+   ],
+   "STG-7.seg-44": [
+    "CL-001"
+   ],
+   "STG-7.seg-47": [
+    "CL-001"
+   ],
+   "STG-7.seg-55": [
+    "CL-001",
+    "CL-004",
+    "CL-005"
+   ],
+   "STG-7.seg-61": [
+    "CL-001"
+   ]
+  },
+  "source_file": {
+   "timeline_aeropuerto_arturo_merino_benitez_29.html": [
+    "CL-001"
+   ],
+   "timeline_aeropuerto_arturo_merino_benitez_5.html": [
+    "CL-001"
+   ],
+   "timeline_aeropuerto_arturo_merino_benitez_7.html": [
+    "CL-001"
+   ],
+   "timeline_latam_stg_2.html": [
+    "CL-001"
+   ]
+  },
+  "timestamp_cue": {
+   "100.01s": [
+    "CL-001"
+   ],
+   "2.87s": [
+    "CL-001"
+   ]
+  },
+  "transcript": {
+   "LATAM-2": [
+    "CL-001",
+    "CL-016",
+    "CL-017",
+    "INT-015"
+   ],
+   "LATAM-24": [
+    "BR-018",
+    "CL-031"
+   ],
+   "LATAM-25": [
+    "BR-020"
+   ],
+   "LATAM-3": [
+    "CL-018"
+   ],
+   "LATAM-5": [
+    "CL-025"
+   ],
+   "LATAM-6": [
+    "CL-026"
+   ],
+   "LATAM-7": [
+    "CL-027"
+   ],
+   "STG-1": [
+    "CL-014",
+    "CL-021"
+   ],
+   "STG-12": [
+    "CL-006",
+    "CL-023"
+   ],
+   "STG-19": [
+    "CL-007"
+   ],
+   "STG-22": [
+    "CL-008",
+    "CL-009"
+   ],
+   "STG-26": [
+    "CL-010"
+   ],
+   "STG-29": [
+    "CL-001"
+   ],
+   "STG-5": [
+    "CL-001",
+    "CL-011",
+    "CL-015",
+    "CL-021",
+    "CL-033",
+    "CL-034",
+    "CL-035"
+   ],
+   "STG-6": [
+    "CL-002",
+    "CL-003",
+    "CL-013",
+    "CL-019",
+    "CL-020",
+    "CL-036",
+    "CL-037",
+    "CL-040"
+   ],
+   "STG-7": [
+    "CL-001",
+    "CL-004",
+    "CL-005",
+    "CL-012"
+   ]
+  },
+  "validation_check": {
+   "V01": [
+    "CL-001"
+   ],
+   "V02": [
+    "CL-001"
+   ],
+   "V03": [
+    "CL-001"
+   ],
+   "V04": [
+    "CL-001"
+   ],
+   "V05": [
+    "CL-001"
+   ],
+   "V06": [
+    "CL-001"
+   ],
+   "V07": [
+    "CL-001"
+   ],
+   "V08": [
+    "CL-001"
+   ],
+   "V09": [
+    "CL-001"
+   ],
+   "V10": [
+    "CL-001"
+   ],
+   "V11": [
+    "CL-001"
+   ]
+  },
+  "violation": {
+   "CL-002": [
+    "CL-001"
+   ],
+   "CL-005": [
+    "CL-001"
+   ],
+   "CL-006": [
+    "CL-001"
+   ],
+   "CL-007": [
+    "CL-001"
+   ],
+   "CL-011": [
+    "CL-001"
+   ],
+   "CL-016": [
+    "CL-001"
+   ],
+   "CL-017": [
+    "CL-001"
+   ]
+  },
+  "wikilink": {
+   "I-002_03_NAR-05_STG_5_aircraft_removal": [
+    "CL-001"
+   ],
+   "I-002_05_NAR-07_STG_7_post_removal_investigation": [
+    "CL-001"
+   ],
+   "I-002_17_NAR-21_STG_29": [
+    "CL-001"
+   ],
+   "I-002_18_NAR_LATAM_STG_2": [
+    "CL-001"
+   ],
+   "I-002_20_NAR_LATAM_STG_4": [
+    "CL-001"
+   ],
+   "I-002_transcript_rendered_html_X-0030": [
+    "CL-001"
+   ],
+   "I-002_transcript_rendered_html_X-0035": [
+    "CL-001"
+   ],
+   "I-002_transcript_rendered_html_X-0041": [
+    "CL-001"
+   ],
+   "I-002_transcript_rendered_html_X-0054": [
+    "CL-001"
+   ]
+  }
+ },
+ "transcripts": {
+  "LATAM-2": [
+   "LATAM-2.seg-16",
+   "LATAM-2.seg-3",
+   "LATAM-2.seg-4"
+  ],
+  "LATAM-4": [
+   "LATAM-4.seg-22",
+   "LATAM-4.seg-27",
+   "LATAM-4.seg-99"
+  ],
+  "STG-29": [
+   "STG-29.seg-122",
+   "STG-29.seg-19",
+   "STG-29.seg-36",
+   "STG-29.seg-39",
+   "STG-29.seg-41",
+   "STG-29.seg-44",
+   "STG-29.seg-45",
+   "STG-29.seg-46",
+   "STG-29.seg-47",
+   "STG-29.seg-63",
+   "STG-29.seg-66",
+   "STG-29.seg-67",
+   "STG-29.seg-68",
+   "STG-29.seg-69",
+   "STG-29.seg-70"
+  ],
+  "STG-5": [
+   "STG-5.seg-1",
+   "STG-5.seg-28"
+  ],
+  "STG-7": [
+   "STG-7.seg-44",
+   "STG-7.seg-47",
+   "STG-7.seg-55",
+   "STG-7.seg-61"
+  ]
+ },
+ "law_elements": {
+  "CL.CACH.Art.133": [
+   "CL.CACH.Art.133.1.elem.acto_denegacion_embarque",
+   "CL.CACH.Art.133.1.elem.causa_invocada_falsa",
+   "CL.CACH.Art.133.1.elem.elemento_subjetivo_conocimiento_falsedad",
+   "CL.CACH.Art.133.1.elem.modalidad_omision_opciones_pasajero",
+   "CL.CACH.Art.133.1.elem.persistencia_registro_falso",
+   "CL.CACH.Art.133.1.elem.sujeto_activo_transportador",
+   "CL.CACH.Art.133.1.elem.sujeto_pasivo_pasajero",
+   "CL.CACH.Art.133.2.elem.omision_compensacion"
+  ],
+  "CL.CC.Art.2314": [
+   "CL.CC.Art.2314.elem.comision_delito_cuasidelito",
+   "CL.CC.Art.2314.elem.dano_inferido",
+   "CL.CC.Art.2314.elem.nexo_causal",
+   "CL.CC.Art.2314.elem.responsabilidad_vicaria"
+  ],
+  "CL.CP.Art.211": [
+   "CL.CP.Art.211.elem.elemento_subjetivo",
+   "CL.CP.Art.211.elem.hecha_ante_autoridad",
+   "CL.CP.Art.211.elem.imputacion_falsa"
+  ],
+  "CL.CP.Art.412": [
+   "CL.CP.Art.412.elem.delito_perseguible_oficio",
+   "CL.CP.Art.412.elem.falsedad_imputacion",
+   "CL.CP.Art.412.elem.imputacion_delito_determinado"
+  ]
+ }
+}

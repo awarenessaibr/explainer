@@ -269,7 +269,7 @@ def parse_law_file(path: str) -> dict:
         articles.append({
             "key": key,
             "num": num_m.group(0) if num_m else key,
-            "anchor": "article-" + re.sub(r"[^a-z0-9_.\-]", "-", key.lower()),
+            "anchor": "article-" + re.sub(r"[^a-z0-9_.\-]", "-", (canonical or key).lower()),
             "heading": (re.split(r"\s+[\u2014\u2013-]\s+", heading, 1)[0]).strip(),
             "raw_heading": heading,
             "title": "",  # filled below (needs body title)
@@ -357,7 +357,7 @@ def short_article_label(key: str) -> str:
 
 
 _BODY_PREFIX = re.compile(
-    r"^Art(?:[i\u00ed]culo|\.)?\s*\d+\s*(?:bis|ter|quater)?\s*[\u00b0\u00ba]?\s*(\.-|[-\u2013\u2014.])\s*", re.I)
+    r"^Art(?:[i\u00ed]culo|\.)?\s*\d+\s*(?:bis|ter|quater|(?-i:[A-Z])(?![a-z]))?\s*[\u00b0\u00ba]?\s*(\.-|[-\u2013\u2014.])\s*", re.I)
 
 
 def _split_body_prefix(body: str) -> tuple[str, str]:

@@ -1,0 +1,398 @@
+[
+ {
+  "transcript_id": "I-002_01_NAR-01_STG_1_pre_boarding",
+  "alias": "STG-1",
+  "folder": "STG_1",
+  "chronological_order": 1,
+  "prior_stage": "",
+  "next_stage": "I-002_02_NAR-02_STG_2_boarding_gate",
+  "segment_count": 9,
+  "segment_sha256": "750a0892fa4838b771955457e19cfdc3f5ea19602d098a294fca56524367d942",
+  "participant_ids": [
+   "SPK-passenger-leandro",
+   "SPK-pilot-ruiz"
+  ]
+ },
+ {
+  "transcript_id": "I-002_02_NAR-02_STG_2_boarding_gate",
+  "alias": "STG-2",
+  "folder": "STG_2",
+  "chronological_order": 2,
+  "prior_stage": "I-002_01_NAR-01_STG_1_pre_boarding",
+  "next_stage": "I-002_03_NAR-05_STG_5_aircraft_removal",
+  "segment_count": 60,
+  "segment_sha256": "dfdcd114b248f4e6e76fc0c3dd7bed8796f8f62a9c6eca42de9feb2efd15b1fc",
+  "participant_ids": [
+   "SPK-latam-gate-staff",
+   "SPK-latam-gate-staff-2",
+   "SPK-latam-gate-staff-acuser",
+   "SPK-passenger-leandro",
+   "SPK-pilot-ruiz"
+  ]
+ },
+ {
+  "transcript_id": "I-002_03_NAR-05_STG_5_aircraft_removal",
+  "alias": "STG-5",
+  "folder": "STG_5",
+  "chronological_order": 3,
+  "prior_stage": "I-002_02_NAR-02_STG_2_boarding_gate",
+  "next_stage": "I-002_04_NAR-06_STG_6_jetbridge_standoff",
+  "segment_count": 28,
+  "segment_sha256": "ea6f158b339885c17f3a253953cdf3b430921470e2021e00a023b88b5afc4bbb",
+  "participant_ids": [
+   "SPK-passenger-leandro",
+   "SPK-stewardess-accuser"
+  ]
+ },
+ {
+  "transcript_id": "I-002_04_NAR-06_STG_6_jetbridge_standoff",
+  "alias": "STG-6",
+  "folder": "STG_6",
+  "chronological_order": 4,
+  "prior_stage": "I-002_03_NAR-05_STG_5_aircraft_removal",
+  "next_stage": "I-002_05_NAR-07_STG_7_post_removal_investigation",
+  "segment_count": 418,
+  "segment_sha256": "2f9ddcfc20a721c699a22671b2b6a538b08af6e61a6a4d3910fa4f4660dd6588",
+  "participant_ids": [
+   "SPK-dgac",
+   "SPK-joaquin-barraza-latam-security",
+   "SPK-pasajeros-del-vuelo",
+   "SPK-passenger-leandro",
+   "SPK-pdi",
+   "SPK-pilot-ruiz",
+   "SPK-stewardess-accuser"
+  ]
+ },
+ {
+  "transcript_id": "I-002_05_NAR-07_STG_7_post_removal_investigation",
+  "alias": "STG-7",
+  "folder": "STG_7",
+  "chronological_order": 5,
+  "prior_stage": "I-002_04_NAR-06_STG_6_jetbridge_standoff",
+  "next_stage": "I-002_05B_NAR-11_STG_11_waiting_area",
+  "segment_count": 183,
+  "segment_sha256": "37bcf85ef395daffcd32909040385cd242af0904ebe5de0c302141a01aa6dbf8",
+  "participant_ids": [
+   "SPK-dgac",
+   "SPK-latam-boss",
+   "SPK-latam-staff-acuser",
+   "SPK-passenger-leandro",
+   "SPK-pdi"
+  ]
+ },
+ {
+  "transcript_id": "I-002_06_NAR-STG_8_pdi_identity_control",
+  "alias": "STG-8",
+  "folder": "STG_8",
+  "chronological_order": 7,
+  "prior_stage": "I-002_05B_NAR-11_STG_11_waiting_area",
+  "next_stage": "I-002_07_NAR-06_STG_13_post_PDI_corridor",
+  "segment_count": 127,
+  "segment_sha256": "102c37eb4ff541405e91b3825dc37e8959f80b38c203336bef3e769355fd7730",
+  "participant_ids": [
+   "SPK-background",
+   "SPK-chilean-officers",
+   "SPK-dgac",
+   "SPK-joaquin-barraza-latam-security",
+   "SPK-passenger-leandro",
+   "SPK-pdi",
+   "SPK-pdi-female",
+   "SPK-pdi-female-2"
+  ]
+ },
+ {
+  "transcript_id": "I-002_07_NAR-06_STG_13_post_PDI_corridor",
+  "alias": "STG-13",
+  "folder": "STG_13",
+  "chronological_order": 8,
+  "prior_stage": "I-002_06_NAR-STG_8_pdi_identity_control",
+  "next_stage": "I-002_08_NAR-09_STG_15_luggage_recovery",
+  "segment_count": 217,
+  "segment_sha256": "5f8e7a46766b0e056271515fdead22e1997fa13829cadac5a24103fd0a748df8",
+  "participant_ids": [
+   "SPK-joaquin-barraza-latam-security",
+   "SPK-passenger-leandro"
+  ]
+ },
+ {
+  "transcript_id": "I-002_08_NAR-09_STG_15_luggage_recovery",
+  "alias": "STG-15",
+  "folder": "STG_15",
+  "chronological_order": 9,
+  "prior_stage": "I-002_07_NAR-06_STG_13_post_PDI_corridor",
+  "next_stage": "I-002_09_NAR-10_STG_16_counter_confrontation",
+  "segment_count": 93,
+  "segment_sha256": "89a97352bc39d5947cae6cbbb9bdd467622f1f1645be94b2a74005e45a2d48fa",
+  "participant_ids": [
+   "SPK-latam-luggage-supervisor-dominika",
+   "SPK-passenger-leandro"
+  ]
+ },
+ {
+  "transcript_id": "I-002_09_NAR-10_STG_16_counter_confrontation",
+  "alias": "STG-16",
+  "folder": "STG_16",
+  "chronological_order": 10,
+  "prior_stage": "I-002_08_NAR-09_STG_15_luggage_recovery",
+  "next_stage": "I-002_10A_NAR-19_STG_19_counter_escalation",
+  "segment_count": 147,
+  "segment_sha256": "c3832cd2bf6819b2cbd1b46c862a3ddac50d19cc9f7f9b9e4f992ef303516ee6",
+  "participant_ids": [
+   "SPK-background",
+   "SPK-joaquin-barraza-latam-security",
+   "SPK-passenger-leandro"
+  ]
+ },
+ {
+  "transcript_id": "I-002_10A_NAR-19_STG_19_counter_escalation",
+  "alias": "STG-19",
+  "folder": "STG_19",
+  "chronological_order": 11,
+  "prior_stage": "I-002_09_NAR-10_STG_16_counter_confrontation",
+  "next_stage": "I-002_10_NAR-14_Terminal_Internacional_T2_counter",
+  "segment_count": 19,
+  "segment_sha256": "838bf739f0f58503d62ea5335ea427141ee99a50df01eab32e25b54e17ced1d5",
+  "participant_ids": [
+   "SPK-dgac-don-nicolas",
+   "SPK-passenger-leandro"
+  ]
+ },
+ {
+  "transcript_id": "I-002_10_NAR-14_Terminal_Internacional_T2_counter",
+  "alias": "STG-T2",
+  "folder": "STG_T2",
+  "chronological_order": 12,
+  "prior_stage": "I-002_10A_NAR-19_STG_19_counter_escalation",
+  "next_stage": "I-002_10B_NAR-18_STG_18_counter_fragment",
+  "segment_count": 183,
+  "segment_sha256": "f52d229cf8d3ca7262691a5d83e22972323436327a84cc06456e8b1d1da3fb5e",
+  "participant_ids": [
+   "SPK-dgac-don-nicolas",
+   "SPK-latam-staff-counter",
+   "SPK-latam-staff-counter-2",
+   "SPK-latam-staff-counter-female",
+   "SPK-passenger-leandro"
+  ]
+ },
+ {
+  "transcript_id": "I-002_10B_NAR-18_STG_18_counter_fragment",
+  "alias": "STG-18",
+  "folder": "STG_18",
+  "chronological_order": 13,
+  "prior_stage": "I-002_10_NAR-14_Terminal_Internacional_T2_counter",
+  "next_stage": "I-002_11_NAR-13_STG_20_barraza_counter",
+  "segment_count": 3,
+  "segment_sha256": "68b076685ecd47cd5fc71512d736b49322531d933f9ff66322d23d07109114a0",
+  "participant_ids": [
+   "SPK-passenger-leandro"
+  ]
+ },
+ {
+  "transcript_id": "I-002_11_NAR-13_STG_20_barraza_counter",
+  "alias": "STG-20",
+  "folder": "STG_20",
+  "chronological_order": 14,
+  "prior_stage": "I-002_10B_NAR-18_STG_18_counter_fragment",
+  "next_stage": "I-002_12_NAR-15_STG_22_DGAC_office",
+  "segment_count": 75,
+  "segment_sha256": "e5b0a3ea87a01085c4cd7f4c371fa936420d9321951b48e1c4d04686119ae782",
+  "participant_ids": [
+   "SPK-joaquin-barraza-latam-security",
+   "SPK-passenger-leandro"
+  ]
+ },
+ {
+  "transcript_id": "I-002_12_NAR-15_STG_22_DGAC_office",
+  "alias": "STG-22",
+  "folder": "STG_22",
+  "chronological_order": 15,
+  "prior_stage": "I-002_11_NAR-13_STG_20_barraza_counter",
+  "next_stage": "I-002_13_NAR-18_STG_26_self_narration",
+  "segment_count": 134,
+  "segment_sha256": "fd25ff9ee9a782a05fd3a68cfbf5c3bac2bf7ee9b18f9a84924b33ee98dd1c0f",
+  "participant_ids": [
+   "SPK-dgac-edgardo-ortiz",
+   "SPK-dgac-official-1",
+   "SPK-dgac-official-2",
+   "SPK-passenger-leandro"
+  ]
+ },
+ {
+  "transcript_id": "I-002_13_NAR-18_STG_26_self_narration",
+  "alias": "STG-26",
+  "folder": "STG_26",
+  "chronological_order": 16,
+  "prior_stage": "I-002_12_NAR-15_STG_22_DGAC_office",
+  "next_stage": "I-002_14_NAR-16_STG_23_DGAC_don_nicolas",
+  "segment_count": 23,
+  "segment_sha256": "2e5e7d7c3122be0b82c1f111c829955af0f8f7a07df0229139ddad700e45d6a4",
+  "participant_ids": [
+   "SPK-passenger-leandro"
+  ]
+ },
+ {
+  "transcript_id": "I-002_14_NAR-16_STG_23_DGAC_don_nicolas",
+  "alias": "STG-23",
+  "folder": "STG_23",
+  "chronological_order": 17,
+  "prior_stage": "I-002_13_NAR-18_STG_26_self_narration",
+  "next_stage": "I-002_15_NAR-19_STG_27_self_narration",
+  "segment_count": 375,
+  "segment_sha256": "ca48a2249d784d4c70bbc4674209752c400960e04861156fc390d8f867740e69",
+  "participant_ids": [
+   "SPK-dgac-don-nicolas",
+   "SPK-dgac-edgardo-ortiz",
+   "SPK-dgac-official-3",
+   "SPK-latam-staff-random",
+   "SPK-passenger-leandro"
+  ]
+ },
+ {
+  "transcript_id": "I-002_15_NAR-19_STG_27_self_narration",
+  "alias": "STG-27",
+  "folder": "STG_27",
+  "chronological_order": 18,
+  "prior_stage": "I-002_14_NAR-16_STG_23_DGAC_don_nicolas",
+  "next_stage": "I-002_16_NAR-20_STG_28",
+  "segment_count": 4,
+  "segment_sha256": "c4bb13516e919ea46e0259390983ef3fea4a5af5baeb3e7cf90f82aa367f679f",
+  "participant_ids": [
+   "SPK-passenger-leandro"
+  ]
+ },
+ {
+  "transcript_id": "I-002_16_NAR-20_STG_28",
+  "alias": "STG-28",
+  "folder": "STG_28",
+  "chronological_order": 19,
+  "prior_stage": "I-002_15_NAR-19_STG_27_self_narration",
+  "next_stage": "I-002_17_NAR-21_STG_29",
+  "segment_count": 25,
+  "segment_sha256": "ab23d0f0e8bdc3f40705d3754a5f3d49ff46dc7cd9de8f73764c06adae03451c",
+  "participant_ids": [
+   "SPK-passenger-leandro"
+  ]
+ },
+ {
+  "transcript_id": "I-002_17_NAR-21_STG_29",
+  "alias": "STG-29",
+  "folder": "STG_29",
+  "chronological_order": 20,
+  "prior_stage": "I-002_16_NAR-20_STG_28",
+  "next_stage": "I-002_18_NAR_LATAM_STG_2",
+  "segment_count": 115,
+  "segment_sha256": "840572497b19ba3c0fc0394a86da94cce9375bc5b7fd1c1db07bf2e108eb7018",
+  "participant_ids": [
+   "SPK-diego-latam-supervisor",
+   "SPK-passenger-leandro",
+   "SPK-unknown-stg-29-speaker-00",
+   "SPK-unknown-stg-29-speaker-01",
+   "SPK-unknown-stg-29-speaker-02"
+  ]
+ },
+ {
+  "transcript_id": "I-002_18_NAR_LATAM_STG_2",
+  "alias": "LATAM-2",
+  "folder": "Latam_2",
+  "chronological_order": 21,
+  "prior_stage": "I-002_17_NAR-21_STG_29",
+  "next_stage": "I-002_19_NAR_LATAM_STG_3",
+  "segment_count": 33,
+  "segment_sha256": "ac74bc44e0cc5c4a55bcae9b06cde335b2c6e1cc2fdf860b68da53e75a25904c",
+  "participant_ids": [
+   "SPK-antonela-latam-agent",
+   "SPK-passenger-leandro"
+  ]
+ },
+ {
+  "transcript_id": "I-002_19_NAR_LATAM_STG_3",
+  "alias": "LATAM-3",
+  "folder": "Latam_3",
+  "chronological_order": 22,
+  "prior_stage": "I-002_18_NAR_LATAM_STG_2",
+  "next_stage": "I-002_20_NAR_LATAM_STG_4",
+  "segment_count": 17,
+  "segment_sha256": "4348a5917be72b3ffe851fffff6cdfa6db361c57854759a078efa9f028248d56",
+  "participant_ids": [
+   "SPK-passenger-leandro"
+  ]
+ },
+ {
+  "transcript_id": "I-002_20_NAR_LATAM_STG_4",
+  "alias": "LATAM-4",
+  "folder": "Latam_4",
+  "chronological_order": 23,
+  "prior_stage": "I-002_19_NAR_LATAM_STG_3",
+  "next_stage": "I-002_21_NAR_CARABINEROS_1",
+  "segment_count": 142,
+  "segment_sha256": "1b5fad399875def9b4f1768f6666a4c359627a8578401f07c48419669adef063",
+  "participant_ids": [
+   "SPK-antonela-latam-agent",
+   "SPK-latam-staff-speaker-01",
+   "SPK-passenger-leandro"
+  ]
+ },
+ {
+  "transcript_id": "I-002_21_NAR_CARABINEROS_1",
+  "alias": "DARTNEL-1",
+  "folder": "Dartnell_1",
+  "chronological_order": 24,
+  "prior_stage": "I-002_20_NAR_LATAM_STG_4",
+  "next_stage": "I-002_22_NAR_CARABINEROS_2",
+  "segment_count": 163,
+  "segment_sha256": "bf515113c57b4991575f801c88cd303d861f6086ea2f540604774f4b2a7a8189",
+  "participant_ids": [
+   "SPK-carabinero-constancia",
+   "SPK-computer-officer",
+   "SPK-female-carabinero-2",
+   "SPK-passenger-leandro"
+  ]
+ },
+ {
+  "transcript_id": "I-002_22_NAR_CARABINEROS_2",
+  "alias": "DARTNEL-2",
+  "folder": "Dartnell_2",
+  "chronological_order": 25,
+  "prior_stage": "I-002_21_NAR_CARABINEROS_1",
+  "next_stage": "I-002_23_NAR_CARABINEROS_3",
+  "segment_count": 227,
+  "segment_sha256": "75b50c291cbb2826f647dff490142c492dc4965d1ee8bac74892ee7867afb84d",
+  "participant_ids": [
+   "SPK-computer-officer",
+   "SPK-female-carabinero-2",
+   "SPK-passenger-leandro"
+  ]
+ },
+ {
+  "transcript_id": "I-002_23_NAR_CARABINEROS_3",
+  "alias": "DARTNEL-3",
+  "folder": "Dartnell_3",
+  "chronological_order": 26,
+  "prior_stage": "I-002_22_NAR_CARABINEROS_2",
+  "next_stage": "I-002_24_NAR-19_STG_12",
+  "segment_count": 113,
+  "segment_sha256": "20c22e877edde04f9a00f07820648b8510815a2fb507117cc33cd7767989e066",
+  "participant_ids": [
+   "SPK-carabinero-speaker-00",
+   "SPK-female-carabinero-2",
+   "SPK-passenger-leandro"
+  ]
+ },
+ {
+  "transcript_id": "I-002_24_NAR-19_STG_12",
+  "alias": "STG-12",
+  "folder": "STG_12",
+  "chronological_order": 27,
+  "prior_stage": "I-002_23_NAR_CARABINEROS_3",
+  "next_stage": "",
+  "segment_count": 276,
+  "segment_sha256": "39bb7c06fefede9a605ae0c396ddcf27a96d4e21fd43e6f3c8f509793a4c38e0",
+  "participant_ids": [
+   "SPK-latam-official",
+   "SPK-latam-staff",
+   "SPK-latam-supervisora",
+   "SPK-passenger-leandro",
+   "SPK-unknown-stg-12-speaker-00"
+  ]
+ }
+]

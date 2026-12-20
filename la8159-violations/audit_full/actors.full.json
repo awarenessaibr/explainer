@@ -1,0 +1,648 @@
+{
+ "SPK-antonela-latam-agent": {
+  "name": "Antonela",
+  "aliases": [
+   "Supervisora Antonela"
+  ],
+  "role": "LATAM Supervisora",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_18_NAR_LATAM_STG_2",
+   "I-002_20_NAR_LATAM_STG_4"
+  ],
+  "segment_labels": [
+   "airline_supervisor",
+   "airline_supervisor_antonella"
+  ]
+ },
+ "SPK-background": {
+  "name": "background",
+  "aliases": [
+   "Background audio"
+  ],
+  "role": "LATAM Counter Staff — ticketing/logistics",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_06_NAR-STG_8_pdi_identity_control",
+   "I-002_09_NAR-10_STG_16_counter_confrontation"
+  ],
+  "segment_labels": [
+   "background_audio"
+  ]
+ },
+ "SPK-carabinero-constancia": {
+  "name": "Carabinero (Constancia)",
+  "aliases": [],
+  "role": "Carabinero Officer — initial constancia taker",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_21_NAR_CARABINEROS_1"
+  ],
+  "segment_labels": [
+   "carabinero_constancia"
+  ]
+ },
+ "SPK-carabinero-speaker-00": {
+  "name": "Carabinero (SPEAKER_00)",
+  "aliases": [],
+  "role": "Carabinero Officer — procedural assistance",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_23_NAR_CARABINEROS_3"
+  ],
+  "segment_labels": [
+   "carabinero_speaker_00"
+  ]
+ },
+ "SPK-chilean-officers": {
+  "name": "Chilean Officers",
+  "aliases": [],
+  "role": "Law enforcement / airport officials",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_06_NAR-STG_8_pdi_identity_control"
+  ],
+  "segment_labels": [
+   "Chilean Officers"
+  ]
+ },
+ "SPK-computer-officer": {
+  "name": "Computer Officer",
+  "aliases": [],
+  "role": "Carabinero Officer — computer terminal operator",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_21_NAR_CARABINEROS_1",
+   "I-002_22_NAR_CARABINEROS_2"
+  ],
+  "segment_labels": [
+   "carabinero_computer_officer"
+  ]
+ },
+ "SPK-dgac": {
+  "name": "DGAC",
+  "aliases": [],
+  "role": "DGAC Officials",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_04_NAR-06_STG_6_jetbridge_standoff",
+   "I-002_05_NAR-07_STG_7_post_removal_investigation",
+   "I-002_06_NAR-STG_8_pdi_identity_control"
+  ],
+  "segment_labels": [
+   "DGAC",
+   "dgac_official"
+  ]
+ },
+ "SPK-dgac-don-nicolas": {
+  "name": "DGAC Don Nicolas",
+  "aliases": [
+   "Don Nicolas"
+  ],
+  "role": "DGAC Official",
+  "organization": "DGAC (Dirección General de Aeronáutica Civil)",
+  "confirmed": false,
+  "identification_confidence": "partial",
+  "transcripts": [
+   "I-002_10A_NAR-19_STG_19_counter_escalation",
+   "I-002_10_NAR-14_Terminal_Internacional_T2_counter",
+   "I-002_14_NAR-16_STG_23_DGAC_don_nicolas"
+  ],
+  "segment_labels": [
+   "DGAC_higher_official_Nicolas",
+   "dgac_official",
+   "dgac_official_don_nicolas"
+  ]
+ },
+ "SPK-dgac-edgardo-ortiz": {
+  "name": "Edgardo Ortiz",
+  "aliases": [
+   "DGAC - Edgardo Ortiz"
+  ],
+  "role": "DGAC Official — defensive, uses deflection loop",
+  "organization": "DGAC (Dirección General de Aeronáutica Civil)",
+  "confirmed": false,
+  "identification_confidence": "partial",
+  "transcripts": [
+   "I-002_12_NAR-15_STG_22_DGAC_office",
+   "I-002_14_NAR-16_STG_23_DGAC_don_nicolas"
+  ],
+  "segment_labels": [
+   "dgac_EDGARDO",
+   "dgac_edgardo_ortiz",
+   "dgac_official",
+   "dgac_official 2",
+   "dgac_official_Edgardo"
+  ]
+ },
+ "SPK-dgac-official-1": {
+  "name": "DGAC Official 1",
+  "aliases": [],
+  "role": "DGAC Official — main explanatory speaker",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_12_NAR-15_STG_22_DGAC_office"
+  ],
+  "segment_labels": [
+   "dgac_official_1"
+  ]
+ },
+ "SPK-dgac-official-2": {
+  "name": "DGAC Official 2",
+  "aliases": [],
+  "role": "DGAC Official — insistent on procedure, acknowledges false accusation",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_12_NAR-15_STG_22_DGAC_office"
+  ],
+  "segment_labels": [
+   "dgac_official_2"
+  ]
+ },
+ "SPK-dgac-official-3": {
+  "name": "DGAC Official 3",
+  "aliases": [],
+  "role": "DGAC Official — supporting; confirms 24h ban info",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_14_NAR-16_STG_23_DGAC_don_nicolas"
+  ],
+  "segment_labels": [
+   "dgac_official 3"
+  ]
+ },
+ "SPK-diego-latam-supervisor": {
+  "name": "Diego",
+  "aliases": [
+   "Latam supervisor (Diego)"
+  ],
+  "role": "LATAM Supervisor",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_17_NAR-21_STG_29"
+  ],
+  "segment_labels": [
+   "NEW_SPEAKER",
+   "airline_staff_3",
+   "airline_staff_4",
+   "airline_staff_5",
+   "airline_supervisor"
+  ]
+ },
+ "SPK-female-carabinero-2": {
+  "name": "Female Carabinero #2",
+  "aliases": [],
+  "role": "Carabinero Officer — primary institutional speaker",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_21_NAR_CARABINEROS_1",
+   "I-002_22_NAR_CARABINEROS_2",
+   "I-002_23_NAR_CARABINEROS_3"
+  ],
+  "segment_labels": [
+   "carabinero_official"
+  ]
+ },
+ "SPK-joaquin-barraza-latam-security": {
+  "name": "Joaquín Barraza",
+  "aliases": [
+   "Latam Security (Joaquín Barraza)"
+  ],
+  "role": "LATAM Security Chief",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_04_NAR-06_STG_6_jetbridge_standoff",
+   "I-002_06_NAR-STG_8_pdi_identity_control",
+   "I-002_07_NAR-06_STG_13_post_PDI_corridor",
+   "I-002_09_NAR-10_STG_16_counter_confrontation",
+   "I-002_11_NAR-13_STG_20_barraza_counter"
+  ],
+  "segment_labels": [
+   "Joaquin Barraza",
+   "airline_luggage_staff",
+   "airline_security_official",
+   "airline_staff",
+   "dgac_official",
+   "pdi_official"
+  ]
+ },
+ "SPK-latam-boss": {
+  "name": "Latam BOSS",
+  "aliases": [],
+  "role": "LATAM Supervisor/Manager",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_05_NAR-07_STG_7_post_removal_investigation"
+  ],
+  "segment_labels": [
+   "airline_head_manager",
+   "airline_supervisor"
+  ]
+ },
+ "SPK-latam-gate-staff": {
+  "name": "Latam Gate Staff",
+  "aliases": [],
+  "role": "Latam Gate Staff — initial greeter",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_02_NAR-02_STG_2_boarding_gate"
+  ],
+  "segment_labels": [
+   "airline_staff"
+  ]
+ },
+ "SPK-latam-gate-staff-2": {
+  "name": "Latam Gate Staff 2",
+  "aliases": [],
+  "role": "Latam Gate Staff 2 — secondary staff, explains security crew delays",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_02_NAR-02_STG_2_boarding_gate"
+  ],
+  "segment_labels": [
+   "airline_staff_2"
+  ]
+ },
+ "SPK-latam-gate-staff-acuser": {
+  "name": "Latam Gate Staff (Acuser)",
+  "aliases": [],
+  "role": "Latam Gate Staff — primary disputant, later accuser",
+  "organization": "LATAM Airlines",
+  "confirmed": false,
+  "identification_confidence": "role-only",
+  "transcripts": [
+   "I-002_02_NAR-02_STG_2_boarding_gate"
+  ],
+  "segment_labels": [
+   "airline_staff (Acuser)",
+   "airline_staff_acuser"
+  ]
+ },
+ "SPK-latam-luggage-supervisor-dominika": {
+  "name": "Latam Luggage Supervisor (Dominika)",
+  "aliases": [],
+  "role": "Latam Luggage Supervisor",
+  "organization": "LATAM Airlines",
+  "confirmed": false,
+  "identification_confidence": "partial",
+  "transcripts": [
+   "I-002_08_NAR-09_STG_15_luggage_recovery"
+  ],
+  "segment_labels": [
+   "airline_luggage_staff"
+  ]
+ },
+ "SPK-latam-official": {
+  "name": "LATAM Official",
+  "aliases": [],
+  "role": "LATAM Official — dismissive, says '¡Cállate!', refers to constancia",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_24_NAR-19_STG_12"
+  ],
+  "segment_labels": [
+   "airline_official"
+  ]
+ },
+ "SPK-latam-staff": {
+  "name": "LATAM Staff",
+  "aliases": [],
+  "role": "LATAM Staff — says 'Gracias'",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_24_NAR-19_STG_12"
+  ],
+  "segment_labels": [
+   "airline_staff"
+  ]
+ },
+ "SPK-latam-staff-acuser": {
+  "name": "Latam Staff (ACUSER)",
+  "aliases": [],
+  "role": "LATAM Gate Staff — the accuser",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_05_NAR-07_STG_7_post_removal_investigation"
+  ],
+  "segment_labels": [
+   "airline_staff"
+  ]
+ },
+ "SPK-latam-staff-counter": {
+  "name": "Latam Staff Counter",
+  "aliases": [],
+  "role": "LATAM Counter Staff (Male 1)",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_10_NAR-14_Terminal_Internacional_T2_counter"
+  ],
+  "segment_labels": [
+   "airline_staff"
+  ]
+ },
+ "SPK-latam-staff-counter-2": {
+  "name": "Latam Staff Counter 2",
+  "aliases": [],
+  "role": "LATAM Counter Staff (Male 2)",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_10_NAR-14_Terminal_Internacional_T2_counter"
+  ],
+  "segment_labels": [
+   "airline_staff 2"
+  ]
+ },
+ "SPK-latam-staff-counter-female": {
+  "name": "Latam Staff Counter Female",
+  "aliases": [],
+  "role": "LATAM Counter Staff (Female)",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_10_NAR-14_Terminal_Internacional_T2_counter"
+  ],
+  "segment_labels": [
+   "airline_staff_female"
+  ]
+ },
+ "SPK-latam-staff-random": {
+  "name": "LATAM Staff (random)",
+  "aliases": [],
+  "role": "LATAM random employee — sympathetic but powerless",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_14_NAR-16_STG_23_DGAC_don_nicolas"
+  ],
+  "segment_labels": [
+   "latam_staff_random"
+  ]
+ },
+ "SPK-latam-staff-speaker-01": {
+  "name": "LATAM Staff (SPEAKER_01)",
+  "aliases": [],
+  "role": "LATAM Staff (additional)",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_20_NAR_LATAM_STG_4"
+  ],
+  "segment_labels": [
+   "airline_staff",
+   "airline_staff_5"
+  ]
+ },
+ "SPK-latam-supervisora": {
+  "name": "LATAM Supervisora",
+  "aliases": [],
+  "role": "LATAM Supervisor — shift change, initially confused, denies boarding",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_24_NAR-19_STG_12"
+  ],
+  "segment_labels": [
+   "airline_supervisor"
+  ]
+ },
+ "SPK-pasajeros-del-vuelo": {
+  "name": "Pasajeros del vuelo",
+  "aliases": [],
+  "role": "Fellow passengers — witnesses",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_04_NAR-06_STG_6_jetbridge_standoff"
+  ],
+  "segment_labels": [
+   "other_passenger",
+   "other_passengers"
+  ]
+ },
+ "SPK-passenger-leandro": {
+  "name": "Leandro Disconzi",
+  "aliases": [
+   "Leandro Disconzi (passenger)",
+   "Passenger (Leandro Disconzi)"
+  ],
+  "role": "Passenger / victim",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_01_NAR-01_STG_1_pre_boarding",
+   "I-002_02_NAR-02_STG_2_boarding_gate",
+   "I-002_03_NAR-05_STG_5_aircraft_removal",
+   "I-002_04_NAR-06_STG_6_jetbridge_standoff",
+   "I-002_05_NAR-07_STG_7_post_removal_investigation",
+   "I-002_06_NAR-STG_8_pdi_identity_control",
+   "I-002_07_NAR-06_STG_13_post_PDI_corridor",
+   "I-002_08_NAR-09_STG_15_luggage_recovery",
+   "I-002_09_NAR-10_STG_16_counter_confrontation",
+   "I-002_10A_NAR-19_STG_19_counter_escalation",
+   "I-002_10B_NAR-18_STG_18_counter_fragment",
+   "I-002_10_NAR-14_Terminal_Internacional_T2_counter",
+   "I-002_11_NAR-13_STG_20_barraza_counter",
+   "I-002_12_NAR-15_STG_22_DGAC_office",
+   "I-002_13_NAR-18_STG_26_self_narration",
+   "I-002_14_NAR-16_STG_23_DGAC_don_nicolas",
+   "I-002_15_NAR-19_STG_27_self_narration",
+   "I-002_16_NAR-20_STG_28",
+   "I-002_17_NAR-21_STG_29",
+   "I-002_18_NAR_LATAM_STG_2",
+   "I-002_19_NAR_LATAM_STG_3",
+   "I-002_20_NAR_LATAM_STG_4",
+   "I-002_21_NAR_CARABINEROS_1",
+   "I-002_22_NAR_CARABINEROS_2",
+   "I-002_23_NAR_CARABINEROS_3",
+   "I-002_24_NAR-19_STG_12"
+  ],
+  "segment_labels": [
+   "airline_supervisor",
+   "passanger",
+   "passenger",
+   "passengerairline_supervisor"
+  ]
+ },
+ "SPK-pdi": {
+  "name": "PDI",
+  "aliases": [],
+  "role": "PDI Officials",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_04_NAR-06_STG_6_jetbridge_standoff",
+   "I-002_05_NAR-07_STG_7_post_removal_investigation",
+   "I-002_06_NAR-STG_8_pdi_identity_control"
+  ],
+  "segment_labels": [
+   "PDI",
+   "pdi_official"
+  ]
+ },
+ "SPK-pdi-female": {
+  "name": "PDI Female",
+  "aliases": [],
+  "role": "PDI Female Officer",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_06_NAR-STG_8_pdi_identity_control"
+  ],
+  "segment_labels": [
+   "PDI-Female"
+  ]
+ },
+ "SPK-pdi-female-2": {
+  "name": "PDI Female 2",
+  "aliases": [],
+  "role": "PDI Female Officer",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_06_NAR-STG_8_pdi_identity_control"
+  ],
+  "segment_labels": [
+   "PDI-Female 2"
+  ]
+ },
+ "SPK-pilot-ruiz": {
+  "name": "Latam Pilot Ruiz",
+  "aliases": [
+   "Comandante (Piloto) Ruiz",
+   "Piloto (RUIZ)"
+  ],
+  "role": "LATAM Pilot / Aircraft Captain",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_01_NAR-01_STG_1_pre_boarding",
+   "I-002_02_NAR-02_STG_2_boarding_gate",
+   "I-002_04_NAR-06_STG_6_jetbridge_standoff"
+  ],
+  "segment_labels": [
+   "airline_cabin_crew",
+   "airline_pilot",
+   "airline_staff"
+  ]
+ },
+ "SPK-stewardess-accuser": {
+  "name": "Unknown",
+  "aliases": [
+   "Latam Stewardess",
+   "Stewardess (Latam)"
+  ],
+  "role": "Latam Stewardess — flight attendant demanding removal",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_03_NAR-05_STG_5_aircraft_removal",
+   "I-002_04_NAR-06_STG_6_jetbridge_standoff"
+  ],
+  "segment_labels": [
+   "airline_cabin_crew"
+  ]
+ },
+ "SPK-unknown-stg-12-speaker-00": {
+  "name": "SPEAKER_00 (English speaker)",
+  "aliases": [
+   "SPEAKER_00"
+  ],
+  "role": "Unidentified LATAM or airport staff — says 'Thank you' at end",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_24_NAR-19_STG_12"
+  ],
+  "segment_labels": []
+ },
+ "SPK-unknown-stg-29-speaker-00": {
+  "name": "SPEAKER_00",
+  "aliases": [],
+  "role": "LATAM Staff (Ventas/Sales)",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_17_NAR-21_STG_29"
+  ],
+  "segment_labels": []
+ },
+ "SPK-unknown-stg-29-speaker-01": {
+  "name": "SPEAKER_01",
+  "aliases": [],
+  "role": "Passenger / LATAM Staff (contextual)",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_17_NAR-21_STG_29"
+  ],
+  "segment_labels": []
+ },
+ "SPK-unknown-stg-29-speaker-02": {
+  "name": "SPEAKER_02",
+  "aliases": [],
+  "role": "LATAM Staff (additional)",
+  "organization": null,
+  "confirmed": false,
+  "identification_confidence": null,
+  "transcripts": [
+   "I-002_17_NAR-21_STG_29"
+  ],
+  "segment_labels": []
+ }
+}

@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>03-The Removal Order</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f3ec;--fg:#1d1b18;--mut:#5f594f;--card:#fffdf8;--line:#ddd5c6;--c:#1565c0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1116;--fg:#ecebe6;--mut:#a0a7af;--card:#161a21;--line:#29303a}}
+:root[data-theme=dark]{--bg:#0e1116;--fg:#ecebe6;--mut:#a0a7af;--card:#161a21;--line:#29303a}
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;display:grid;grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden;padding-top:env(safe-area-inset-top,0)}
+header{display:flex;align-items:center;gap:16px;padding:8px 16px 4px}
+.brand{font-weight:800;letter-spacing:.12em;font-size:14px;white-space:nowrap}.brand span{font-weight:500;letter-spacing:0;color:var(--mut);margin-left:8px}
+#rail{flex:1;min-width:0;display:flex;gap:6px;overflow-x:auto;padding:4px 0;scrollbar-width:none}
+#rail button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:99px;padding:5px 11px;font:600 12px system-ui;cursor:pointer}
+#rail button.on{background:var(--c);border-color:var(--c);color:#fff}#rail button.done{color:var(--fg);border-color:var(--c)}
+@media(max-width:760px){header{flex-direction:column;align-items:stretch;gap:2px}}
+main{position:relative;min-height:0}
+.stage{position:absolute;inset:0 8px 8px;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:22px 22px}
+#pf{flex:1;min-height:0;position:relative}#sv{position:absolute;inset:8px 14px 4px;width:calc(100% - 28px);height:calc(100% - 12px)}
+#cap{flex:none;max-height:46%;overflow:auto;border-top:1px solid var(--line);background:color-mix(in srgb,var(--bg) 60%,var(--card));padding:14px 22px 16px}
+#tx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1fr);gap:10px 32px;max-width:1800px;margin:auto}
+@media(max-width:900px){#tx{grid-template-columns:1fr}#cap{max-height:50%}}
+#tx>*{animation:in .5s both}@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.k{display:inline-block;font:700 11px system-ui;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--c);padding:3px 10px;border-radius:99px}
+h2{font-size:clamp(20px,2.3vw,30px);line-height:1.15;margin:10px 0 0;letter-spacing:-.01em}
+#tx p{color:var(--mut);margin:0 0 10px;font-size:15px}
+.pw{border:1px dashed var(--c);border-radius:10px;padding:8px 12px;font-size:14px}.pw b{display:block;font:700 11px system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--c)}
+.ob{margin-top:10px;border-radius:10px;padding:8px 12px;font-size:14px;background:color-mix(in srgb,var(--f) 12%,transparent);border-left:4px solid var(--f)}
+.ob b{display:block;font:700 11px system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--f)}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+li{border-left:3px solid var(--c);background:color-mix(in srgb,var(--c) 8%,transparent);border-radius:0 10px 10px 0;padding:6px 12px;font-size:14px}
+footer{display:flex;gap:10px;align-items:center;justify-content:center;padding:8px 16px calc(8px + env(safe-area-inset-bottom,0));border-top:1px solid var(--line);position:relative}
+footer button{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:12px;padding:8px 16px;font:600 14px system-ui;cursor:pointer}
+#pl{background:var(--c)!important;border-color:var(--c)!important;color:#fff!important;min-width:130px}
+#bar{width:min(260px,22vw);height:5px;background:var(--line);border-radius:9px;overflow:hidden}#bar i{display:block;height:100%;width:0;background:var(--c)}
+#bar i.go{animation:fill var(--dur) linear forwards}#bar i.pz{animation-play-state:paused}@keyframes fill{to{width:100%}}
+#ct{font:600 13px system-ui;color:var(--mut)}
+.a{opacity:0;animation:fadeup .6s var(--d,0s) both}@keyframes fadeup{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.t{font:600 13px system-ui;fill:var(--fg)}.t2{font:700 17px system-ui;fill:var(--fg)}.s{font:11.5px system-ui;fill:var(--mut)}.q{font:13px system-ui;fill:var(--fg)}.es{font:italic 12px system-ui;fill:var(--mut)}
+.tg{font:700 10.5px system-ui;letter-spacing:.1em}.w{font:700 12px system-ui;fill:#fff}.mn{font:11px ui-monospace,Menlo,monospace;fill:var(--mut)}.big{font:800 64px system-ui;fill:var(--fg)}
+@media(prefers-reduced-motion:reduce){.a,#tx>*{animation:none;opacity:1}}
+:root{--bg:#f6f3ec;--fg:#1d1b18;--mut:#5f594f;--card:#fffdf8;--line:#ddd5c6;--c:#1565c0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1116;--fg:#ecebe6;--mut:#a0a7af;--card:#161a21;--line:#29303a}}
+:root[data-theme=dark]{--bg:#0e1116;--fg:#ecebe6;--mut:#a0a7af;--card:#161a21;--line:#29303a}
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;display:grid;grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden;padding-top:env(safe-area-inset-top,0)}
+header{display:flex;align-items:center;gap:16px;padding:8px 60px 4px 16px}
+.brand{font-weight:800;letter-spacing:.12em;font-size:14px;white-space:nowrap}.brand span{font-weight:500;letter-spacing:0;color:var(--mut);margin-left:8px}
+#rail{flex:1;min-width:0;display:flex;gap:6px;overflow-x:auto;padding:4px 0;scrollbar-width:none}
+#rail button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:99px;padding:5px 11px;font:600 12px system-ui;cursor:pointer}
+#rail button.on{background:var(--c);border-color:var(--c);color:#fff}#rail button.done{color:var(--fg);border-color:var(--c)}
+@media(max-width:760px){header{flex-direction:column;align-items:stretch;gap:2px}}
+main{position:relative;min-height:0}
+.stage{position:absolute;inset:0 8px 8px;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:22px 22px}
+#pf{flex:1;min-height:0;position:relative}#sv{position:absolute;inset:8px 14px 4px;width:calc(100% - 28px);height:calc(100% - 12px)}
+#cap{flex:none;max-height:46%;overflow:auto;border-top:1px solid var(--line);background:color-mix(in srgb,var(--bg) 60%,var(--card));padding:14px 22px 16px}
+#tx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1fr);gap:10px 32px;max-width:1800px;margin:auto}
+@media(max-width:900px){#tx{grid-template-columns:1fr}#cap{max-height:50%}}
+#tx>*{animation:in .5s both}@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.k{display:inline-block;font:700 11px system-ui;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--c);padding:3px 10px;border-radius:99px}
+h2{font-size:clamp(20px,2.3vw,30px);line-height:1.15;margin:10px 0 0;letter-spacing:-.01em}
+#tx p{color:var(--mut);margin:0 0 10px;font-size:15px}
+.pw{border:1px dashed var(--c);border-radius:10px;padding:8px 12px;font-size:14px}.pw b{display:block;font:700 11px system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--c)}
+.ob{margin-top:10px;border-radius:10px;padding:8px 12px;font-size:14px;background:color-mix(in srgb,var(--f) 12%,transparent);border-left:4px solid var(--f)}
+.ob b{display:block;font:700 11px system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--f)}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+li{border-left:3px solid var(--c);background:color-mix(in srgb,var(--c) 8%,transparent);border-radius:0 10px 10px 0;padding:6px 12px;font-size:14px}
+footer{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;padding:8px 16px calc(8px + env(safe-area-inset-bottom,0));border-top:1px solid var(--line);position:relative}
+footer button{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:12px;padding:8px 16px;font:600 14px system-ui;cursor:pointer}
+#pl{background:var(--c)!important;border-color:var(--c)!important;color:#fff!important;min-width:130px}
+#bar{width:min(260px,22vw);height:5px;background:var(--line);border-radius:9px;overflow:hidden}#bar i{display:block;height:100%;width:0;background:var(--c)}
+#bar i.go{animation:fill var(--dur) linear forwards}#bar i.pz{animation-play-state:paused}@keyframes fill{to{width:100%}}
+#ct{font:600 13px system-ui;color:var(--mut);min-width:44px}
+.a{opacity:0;animation:fadeup .6s var(--d,0s) both}@keyframes fadeup{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.t{font:600 13px system-ui;fill:var(--fg)}.t2{font:700 17px system-ui;fill:var(--fg)}.s{font:11.5px system-ui;fill:var(--mut)}.q{font:13px system-ui;fill:var(--fg)}.es{font:italic 12px system-ui;fill:var(--mut)}
+.tg{font:700 10.5px system-ui;letter-spacing:.1em}.w{font:700 12px system-ui;fill:#fff}.mn{font:11px ui-monospace,Menlo,monospace;fill:var(--mut)}.big{font:800 64px system-ui;fill:var(--fg)}
+@media(prefers-reduced-motion:reduce){.a,#tx>*{animation:none;opacity:1}}
+:root{--aw:clamp(96px,7vw,134px);--pop:color-mix(in srgb,var(--card) 88%,var(--fg) 12%)}
+#gd{position:absolute;left:0;top:0;z-index:20;width:var(--aw);transition:transform 1.15s cubic-bezier(.45,.05,.25,1);will-change:transform}
+#gd.drag{transition:none}#gd.inst{transition:none}
+#bw{position:relative}#gd.walk #bw{animation:hop .29s ease-in-out 4}
+@keyframes hop{50%{transform:translateY(-9px) rotate(-1.5deg)}}
+#av{position:relative;width:100%;aspect-ratio:348/546;transform-origin:50% 100%;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;outline-offset:4px;border-radius:12px}#gd.drag #av{cursor:grabbing}#av:focus-visible{outline:2px solid var(--c)}
+#av .g{position:absolute;inset:0}#av .rl{position:absolute;pointer-events:none;user-select:none}#av img.fb{width:100%;height:100%;object-fit:contain;position:absolute;inset:0;pointer-events:none}
+#tip{position:absolute;left:50%;bottom:calc(100% + 6px);transform:translateX(calc(-50% + var(--dx,0px)));white-space:nowrap;background:var(--fg);color:var(--bg);font:600 12px system-ui;padding:5px 10px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .18s .25s}
+#gd.tipdn #tip{bottom:auto;top:calc(100% + 6px)}
+#gd:hover:not(.drag):not(.talk) #tip,#av:focus-visible~#tip{opacity:1}
+#bub{position:absolute;left:50%;bottom:calc(100% + 14px);width:max-content;min-width:160px;max-width:min(380px,calc(100vw - 48px));transform:translateX(calc(-50% + var(--dx,0px)));background:var(--pop);border:1.5px solid var(--c);border-radius:16px;padding:12px 15px;font-size:15px;line-height:1.45;box-shadow:0 14px 36px rgba(0,0,0,.34);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+#bub.on{opacity:1;visibility:visible}#bub.ask{max-width:min(430px,calc(100vw - 48px));width:min(430px,calc(100vw - 48px))}
+#bub:after{content:"";position:absolute;left:calc(50% - var(--dx,0px));bottom:-8px;width:13px;height:13px;background:var(--pop);border-right:1.5px solid var(--c);border-bottom:1.5px solid var(--c);transform:translateX(-50%) rotate(45deg)}
+#gd.side-r #bub,#gd.side-l #bub{bottom:auto;top:0;transform:translateY(var(--dy,0px))}
+#gd.side-r #bub{left:calc(100% + 16px)}#gd.side-l #bub{left:auto;right:calc(100% + 16px)}
+#gd.side-r #bub:after,#gd.side-l #bub:after{bottom:auto;top:min(calc(50px - var(--dy,0px)),calc(100% - 24px));border:0;transform:rotate(45deg)}
+#gd.side-r #bub:after{left:-7px;border-left:1.5px solid var(--c);border-bottom:1.5px solid var(--c)}
+#gd.side-l #bub:after{left:auto;right:-7px;border-right:1.5px solid var(--c);border-top:1.5px solid var(--c)}
+#bt{cursor:pointer}#bt .gh{visibility:hidden}
+#bq{display:none;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}#bub.ask #bq{display:block}
+#qc{display:flex;flex-wrap:wrap;gap:6px;max-height:176px;overflow:auto}#qc button{border:1px solid var(--c);background:transparent;color:var(--fg);border-radius:99px;padding:5px 11px;font:600 12.5px system-ui;cursor:pointer}#qc button:hover{background:var(--c);color:#fff}#qc .ct{background:var(--c);color:#fff}
+#qf{display:flex;gap:6px;margin-top:10px}#qf input{flex:1;min-width:0;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:10px;padding:8px 11px;font:14px system-ui}#qf button{border:0;background:var(--c);color:#fff;border-radius:10px;padding:0 14px;font:700 13px system-ui;cursor:pointer}
+#qm{display:flex;justify-content:space-between;margin-top:8px}#qm button{border:0;background:none;color:var(--mut);font:600 12px system-ui;cursor:pointer;padding:2px 0}#qm button:hover{color:var(--fg)}
+@media(prefers-reduced-motion:reduce){#gd{transition:none}#gd.walk #bw{animation:none}}
+#cfg-zone{position:fixed;top:0;right:0;z-index:60;width:44px;height:44px;display:flex;align-items:flex-start;justify-content:flex-end;padding:8px}
+#cfg-btn{width:24px;height:24px;border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:99px;display:grid;place-items:center;cursor:pointer;padding:0;opacity:0;transform:scale(.92);transition:opacity .2s ease,transform .25s ease,color .2s ease,border-color .2s ease}
+#cfg-zone:hover #cfg-btn,#cfg-btn:focus-visible,body.cfg-open #cfg-btn{opacity:1;transform:scale(1)}
+#cfg-btn:hover{color:var(--fg);border-color:var(--c)}#cfg-btn svg{width:13px;height:13px;display:block;transition:transform .3s ease}#cfg-btn:hover svg{transform:rotate(45deg)}
+#cfg-bg{position:fixed;inset:0;z-index:65;background:rgba(0,0,0,.22);opacity:0;visibility:hidden;transition:opacity .22s,visibility .22s}
+body.cfg-open #cfg-bg{opacity:1;visibility:visible}
+#cfg-side{position:fixed;top:0;right:0;bottom:0;z-index:70;width:min(320px,90vw);background:var(--card);border-left:1px solid var(--line);box-shadow:-12px 0 36px rgba(0,0,0,.22);transform:translateX(100%);transition:transform .24s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;padding:18px;gap:14px;overflow:auto}
+body.cfg-open #cfg-side{transform:translateX(0)}
+.cfg-hd{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:10px}
+.cfg-hd h3{margin:0;font:700 15px system-ui}.cfg-x{border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;width:28px;height:28px;cursor:pointer;font:600 16px system-ui;line-height:1}
+.cfg-modes{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.cfg-modes button{border:1px solid var(--line);background:var(--bg);color:var(--mut);border-radius:10px;padding:7px 6px;font:600 12px system-ui;cursor:pointer;transition:.2s}
+.cfg-modes button.on{background:var(--c);border-color:var(--c);color:#fff}
+.cfg-field{display:grid;gap:6px;font:600 13px system-ui}.cfg-field.off{opacity:.45;pointer-events:none}
+.cfg-row{display:flex;align-items:center;gap:10px}.cfg-row input[type=range]{flex:1;accent-color:var(--c)}
+.cfg-num{width:70px;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;padding:5px 8px;font:600 13px system-ui;text-align:right}
+.cfg-info{background:color-mix(in srgb,var(--bg) 70%,var(--card));border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:13px/1.45 system-ui;color:var(--mut);display:grid;gap:4px}
+.cfg-info strong{color:var(--fg)}
+.cfg-track-group{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.cfg-track-group>summary{list-style:none;cursor:pointer;padding:9px 11px;font:700 13px system-ui;color:var(--fg);background:color-mix(in srgb,var(--bg) 55%,var(--card))}
+.cfg-track-group>summary::-webkit-details-marker,.cfg-track>summary::-webkit-details-marker{display:none}
+.cfg-track-group[open]>summary{border-bottom:1px solid var(--line)}
+.cfg-track-list{display:grid;max-height:min(52vh,460px);overflow-y:auto;overscroll-behavior:contain}
+.cfg-track{padding:8px 10px;border-bottom:1px solid var(--line)}
+.cfg-track:last-child{border-bottom:0}
+.cfg-track>summary{cursor:pointer;font:600 12px/1.4 system-ui;color:var(--fg)}
+.cfg-track-body{display:grid;gap:7px;padding-top:8px}
+.cfg-track-body label{font:600 11px/1.35 system-ui;color:var(--mut)}
+.cfg-track-text{width:100%;min-height:76px;resize:vertical;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:7px;padding:7px;font:12px/1.45 system-ui}
+.cfg-track-seconds{width:82px;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:7px;padding:5px 7px;font:600 12px system-ui}
+.cfg-track-file{width:100%;font:11px system-ui;color:var(--mut)}
+.cfg-track-status{font:11px/1.35 system-ui;color:var(--mut);overflow-wrap:anywhere}
+.cfg-track-status.err{color:#c62828}
+.cfg-track-hint{margin:0;padding:7px 10px;font:11px/1.4 system-ui;color:var(--mut);border-bottom:1px solid var(--line)}
+.cfg-track-file:disabled{opacity:.5}
+.cfg-foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding-top:10px;border-top:1px solid var(--line)}
+.cfg-rst{border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:10px;padding:7px 12px;font:600 12.5px system-ui;cursor:pointer}
+.cfg-char{display:grid;gap:8px}
+.cfg-char label{font:600 11px/1.35 system-ui;color:var(--mut);display:flex;flex-direction:column;gap:4px}
+.cfg-char select{width:100%;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:7px;padding:5px 8px;font:12px system-ui}
+.cfg-char select option{background:var(--bg);color:var(--fg)}
+.cfg-char-size{display:flex;align-items:center;gap:10px}
+.cfg-char-size input[type=range]{flex:1;accent-color:var(--c)}
+.cfg-char-row{display:flex;align-items:center;gap:10px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+.cfg-char-row label{font:600 11px/1.35 system-ui;color:var(--mut);margin:0;flex:1}
+.cfg-char-sel{width:150px;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:7px;padding:4px 7px;font:11px system-ui}
+.cfg-char-beat-list{display:grid;gap:6px;max-height:260px;overflow-y:auto;overscroll-behavior:contain;padding-right:4px}
+.cfg-char-config{display:grid;gap:6px;border-top:1px solid var(--line);padding-top:8px}
+.cfg-char-config input,.cfg-char-config select{width:100%;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:7px;padding:5px 8px;font:12px system-ui}
+.cfg-char-actions{display:flex;gap:6px}
+.cfg-char-actions button{flex:1;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;padding:6px;font:600 11px system-ui;cursor:pointer}
+
+/* ---- wiring for the Jetbridge layout ---- */
+footer .rt{position:absolute;right:16px;display:flex;gap:8px}footer .rt button{padding:8px 12px;font-size:13px}footer .rt button[aria-pressed=false]{color:var(--mut)}
+@media(max-width:900px){footer .rt{position:static}}
+#cap.off{display:none}
+#cfg-zone{top:calc(env(safe-area-inset-top,0px) + 6px);right:12px;width:36px;height:36px;padding:0}
+#cfg-btn{width:32px;height:32px;opacity:1;transform:none}#cfg-btn svg{width:16px;height:16px}
+@keyframes wv{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(14deg)}}
+#gd.talk .arm{animation:wv .7s ease-in-out infinite}.arm{transform-box:fill-box;transform-origin:50% 8%}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}.eye{transform-box:fill-box;transform-origin:center;animation:blink 4.5s infinite}
+#av svg{width:100%;height:100%;display:block;overflow:visible;pointer-events:none}
+#gd.side-r #bub,#gd.side-l #bub{top:auto;bottom:20px;transform:none}
+#gd.side-r #bub:after,#gd.side-l #bub:after{top:auto;bottom:30px}
+#gd.side-r #bub:after{left:-7px}#gd.side-l #bub:after{right:-7px}
+#bub{max-width:min(320px,calc(100vw - 48px));padding:10px 13px}#bt{font-size:13px;line-height:1.4}
+#qc button.more{border-style:dashed}
+@media(prefers-reduced-motion:reduce){.eye,#gd.talk .arm{animation:none}}
+</style>
+</head>
+<body>
+<div id="cfg-zone"><button id="cfg-btn" aria-label="Narration timing settings" aria-expanded="false" aria-controls="cfg-side" title="Narration timing"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></div>
+<div id="cfg-bg"></div>
+<aside id="cfg-side" aria-label="Narration timing settings">
+<div class="cfg-hd"><h3>Narration timing</h3><button id="cfg-x" class="cfg-x" aria-label="Close settings">×</button></div>
+<p style="margin:0;font-size:13px;color:var(--mut)">Define how long the story narration runs during playback.</p>
+<div class="cfg-modes" role="group" aria-label="Timing mode">
+<button data-tm="auto" class="on">Auto</button><button data-tm="beat">Per beat</button><button data-tm="total">Total story</button>
+</div>
+<label class="cfg-field" id="cfg-f-beat"><span>Seconds per beat</span><div class="cfg-row"><input id="cfg-beat-r" type="range" min="4" max="60" step="1"><input id="cfg-beat-n" class="cfg-num" type="number" min="4" max="120" step="1"></div></label>
+<label class="cfg-field" id="cfg-f-total"><span>Total narration length (seconds)</span><div class="cfg-row"><input id="cfg-tot-r" type="range" min="45" max="600" step="5"><input id="cfg-tot-n" class="cfg-num" type="number" min="30" max="1800" step="5"></div></label>
+<div class="cfg-info" id="cfg-info"></div>
+<details class="cfg-track-group" id="cfg-story-tracks"><summary>Story narrations</summary><div class="cfg-track-list" id="cfg-story-list"><p class="cfg-track-hint">A custom duration overrides the global timing mode for that beat. Blank uses the global mode; audio plays at its natural speed.</p></div></details>
+<details class="cfg-track-group" id="cfg-qa-tracks"><summary>Q&amp;A narrations</summary><div class="cfg-track-list" id="cfg-qa-list"><p class="cfg-track-hint">Custom seconds control answer text and lip-sync timing. Uploaded audio plays at its natural speed.</p></div></details>
+<details class="cfg-track-group" id="cfg-char-tracks"><summary>Character animations</summary><div class="cfg-track-list" id="cfg-char-list"><p class="cfg-track-hint">Choose which animation/expression Beards uses on each beat, and set his overall size for all beats.</p><div class="cfg-char-size"><label for="cfg-char-size">Character size <span id="cfg-char-size-val">100%</span></label><input id="cfg-char-size" name="character-size" type="range" min="50" max="200" step="5" value="100"></div><div class="cfg-char"><label for="cfg-char-default">Default animation <span id="cfg-char-default-val">Random per beat</span></label><select id="cfg-char-default" name="character-default-animation"></select></div><div class="cfg-char-config"><label for="cfg-char-config-name">Saved configuration name</label><input id="cfg-char-config-name" name="character-config-name" type="text" maxlength="60" placeholder="e.g. Natural flow"><label for="cfg-char-config-select">Saved configurations</label><select id="cfg-char-config-select" name="character-config-select"></select><div class="cfg-char-actions"><button id="cfg-char-config-save" type="button">Save current</button><button id="cfg-char-config-load" type="button">Load selected</button><button id="cfg-char-config-delete" type="button">Delete</button></div></div><div class="cfg-char-beat-list" id="cfg-char-beat-list"></div></div></details>
+<div class="cfg-foot"><button id="cfg-rst" class="cfg-rst">Reset all timing</button><span id="cfg-save-status" role="status" style="font-size:12px;color:var(--mut)">Narration settings saved locally</span></div>
+</aside>
+<header><div class="brand">DISCONZI v. LATAM<span>03-The Removal Order</span></div><nav id="rail" aria-label="Story beats"></nav></header>
+<main><section class="stage"><div id="pf"><svg id="sv" viewBox="0 0 800 420" role="img" aria-label="Animated diagram"><g id="st"></g></svg>
+<div id="gd"><div id="bw"><div id="av" role="button" tabindex="0" aria-haspopup="true" aria-label="Your guide. Press Enter to ask a question."></div></div>
+<div id="tip">Click me to ask a question</div>
+<div id="bub" role="status" aria-live="polite"><div id="bt" title="Click to skip the typing"><span id="ty"></span><span class="gh" id="gh"></span></div>
+<div id="bq"><div id="qc"></div><div id="qf"><input id="qi" placeholder="Ask about this story…" aria-label="Ask a question"><button id="qb">Ask</button></div><div id="qm"><button id="qx">Close</button></div></div></div></div></div><div id="cap"><div id="tx"></div></div></section></main>
+<footer><button id="pv" aria-label="Previous">←</button><button id="pl">▶ Play story</button><button id="nx" aria-label="Next">→</button><div id="bar"><i></i></div><span id="ct"></span><div class="rt"><button id="pc" title="Narration pace">Pace: normal</button><button id="sd" aria-pressed="false" title="Turn Beards’ voice on or off (M)">🔇 Sound off</button><button id="tg" aria-pressed="true" title="Show or hide the text (T)">Text</button></div></footer>
+<script src="stg-runtime.js"></script>
+<script>
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const RIG=window.STG_RIG||[],BASE='beards/',av=$('#av');
+function buildRig(){RIG.forEach(r=>{const im=new Image();im.src=BASE+(r[0].startsWith('poses/')?r[0]:'assets/'+r[0]);im.className='rl';im.alt='';im.draggable=false;const s=im.style;s.left=r[1]+'%';s.top=r[2]+'%';s.width=r[3]+'%';s.height=r[4]+'%';s.zIndex=Math.round(r[5]*100);s.opacity=r[9];av.appendChild(im)})}
+const probe=new Image();probe.onload=buildRig;probe.onerror=()=>{};probe.src=BASE+'assets/face-base.png';
+const PAX='#1565c0',CREW='#c9443f',OK='#1b7f5c',WARN='#b8741a',RED='#a3262a',GR='#7a7468';
+// Flag types: what the reader must watch for in each beat
+const FL={obs:['OBSERVE',OK],cmp:['COMPLIANCE ISSUE',WARN],vio:['POSSIBLE VIOLATION',RED],wr:['POSSIBLE WRONGDOING (THEORY)',RED],cav:['CAVEAT · VERIFY',GR]};
+const A=(d,h)=>`<g class="a" style="--d:${d}s">${h}</g>`,T=(x,y,s,c='t',an='middle',e='')=>`<text x="${x}" y="${y}" class="${c}" text-anchor="${an}" ${e}>${s}</text>`;
+const R=(x,y,w,h,c,o=.1,rx=10,sw=1.5)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${c}" fill-opacity="${o}" stroke="${c}" stroke-width="${sw}"/>`;
+const wrapL=(s,n)=>{const o=[];let l='';String(s).split(' ').forEach(w=>{if(l&&(l+' '+w).length>n){o.push(l);l=w}else l=l?l+' '+w:w});if(l)o.push(l);return o};
+const W=(x,y,s,n,c='q',lh=15,an='middle')=>wrapL(s,n).map((t,i)=>T(x,y+i*lh,esc(t),c,an)).join('');
+const Q=(x,y,w,who,col,pt,en,d=0,hi=0)=>{const a=wrapL(pt,Math.floor((w-26)/6.4)),b=wrapL(en,Math.floor((w-26)/5.8)),h=34+a.length*15+b.length*14+8;
+let s=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" fill="var(--card)" stroke="${col}" stroke-width="${hi?3:1.5}"/><rect x="${x}" y="${y}" width="6" height="${h}" rx="3" fill="${col}"/>`+T(x+16,y+17,esc(who.toUpperCase()),'tg','start',`fill="${col}"`);
+let yy=y+34;a.forEach(l=>{s+=T(x+16,yy,esc(l),'q','start');yy+=15});b.forEach(l=>{s+=T(x+16,yy,esc(l),'es','start');yy+=14});return A(d,s)};
+const Pill=(cx,y,w,t,c,d=0)=>A(d,`<rect x="${cx-w/2}" y="${y}" width="${w}" height="26" rx="13" fill="${c}"/>`+T(cx,y+17,esc(t),'w'));
+const Person=(x,y,c,s=1)=>`<g transform="translate(${x},${y}) scale(${s})"><circle cy="-26" r="10" fill="${c}"/><path d="M-16 14Q-16-10 0-12Q16-10 16 14Z" fill="${c}" fill-opacity=".88"/></g>`;
+const num=(x,y,n,sfx='',st='')=>`<text x="${x}" y="${y}" class="big" text-anchor="middle" style="${st}"><tspan data-n="${n}">0</tspan>${sfx}</text>`;
+const SEG=[[0.4,1.03,"p"],[1.0,4.0,"s"],[4.37,6.0,"p"],[8.5,9.11,"p"],[11.3,11.76,"p"],[12.8,14.1,"s"],[14.43,22.73,"p"],[23.52,25.93,"p"],[25.99,30.2,"s"],[30.2,41.0,"p"],[40.0,47.5,"s"],[50.0,52.0,"s"],[52.0,61.0,"p"],[62.1,64.6,"s"],[64.6,70.1,"p"],[67.1,67.5,"s"],[67.4,75.0,"p"],[75.1,79.0,"s"],[79.05,84.0,"p"],[84.2,85.1,"s"],[85.0,86.8,"p"],[86.75,87.5,"s"],[87.7,89.9,"p"],[89.95,91.5,"s"],[91.6,93.5,"p"],[93.2,93.7,"s"],[93.7,102.0,"p"],[102.0,104.8,"s"]];
+const card=(x,y,w,h,c,tag,title,body,d)=>A(d,R(x,y,w,h,c,.07,12)+T(x+14,y+22,esc(tag),'tg','start',`fill="${c}"`)+T(x+14,y+46,esc(title),'t2','start')+W(x+14,y+70,body,Math.floor((w-24)/6.2),'s',14,'start'));
+
+const qH=(w,pt,en)=>34+wrapL(pt,Math.floor((w-26)/6.4)).length*15+wrapL(en,Math.floor((w-26)/5.8)).length*14+8;
+const QS=(items,y0,gap=9,d0=.2,dd=.5)=>{let y=y0;const o=items.map((it,i)=>{const[x,w,who,col,pt,en,hi]=it;const h=qH(w,pt,en);const s=Q(x,y,w,who,col,pt,en,d0+i*dd,hi);y+=h+gap;return s}).join('');QS.end=y-gap;return o};
+const ST=CREW;
+const row=(y,c,a,b,d,rt)=>A(d,R(30,y,740,44,c,.07,8)+T(46,y+19,esc(a),'tg','start',`fill="${c}"`)+T(46,y+36,esc(b),'q','start')+(rt?`<rect x="${770-rt.length*8-26}" y="${y+10}" width="${rt.length*8+16}" height="22" rx="11" fill="${c}"/>`+T(770-rt.length*4-18,y+25,rt,'w'):''));
+const M=[
+{k:'Start',h:'An order on board',c:PAX,f:'obs',
+ p:'The third recording in the chain (STG 5): the passenger is seated on the aircraft before pushback when a stewardess tells him to get off. The file’s own title for it is “Baseless Allegations”.',
+ pw:'Twenty minutes after the gate dispute, the question changes. It is no longer what “boarding” means. It is why he is being removed.',
+ ul:['Case I-002 · stage 5 · previous: boarding gate (STG 2) · next: jetbridge standoff (STG 6)','Language: Spanish, with Portuguese in the passenger’s and the stewardess’s speech','One violation code is cited: CL-008'],
+ ob:'Hold one question while you read: what reason is the passenger given, and what does the crew do when he asks for proof?',
+ v:()=>A(0,R(30,26,360,330,PAX,.06,12,2))+A(.2,T(60,120,'STG 5','t2','start','style="font-size:40px;font-weight:800"')+T(60,148,'aircraft removal · before pushback','s','start'))+A(.4,W(60,180,'Aboard the LATAM aircraft to Brasília, Arturo Merino Benítez International Airport (SCL), Santiago de Chile. Friday 5 July 2024, around 13:30–13:34.',40,'s',15,'start'))+[[186,'seconds','3 min 06 s of audio'],[28,'segments','indexed 0–27'],[2,'speakers','passenger · stewardess'],[1,'CL code','CL-008 cited']].map((d,i)=>{const x=410+(i%2)*190,y=26+Math.floor(i/2)*170;return A(.4+i*.15,R(x,y,180,160,PAX,.06,12)+num(x+90,y+80,d[0],'','font-size:48px')+T(x+90,y+108,d[1],'t2')+T(x+90,y+130,d[2],'s'))}).join('')+Pill(400,376,640,'The question on the tape: on what ground is a passenger ordered off?',CREW,1.3)},
+{k:'How to read',h:'Heard, read, argued',c:OK,f:'cav',
+ p:'Same method as stories 01 and 02: what is on the tape is kept apart from what is built on it. This tape carries the heaviest claims so far (aggression, touching, forced removal), so each finding is re-checked against the exact words.',
+ pw:'Green = you can hear it. Amber = a reading of it. Red = a theory, or a finding that stretches the tape.',
+ ul:['Quotes, times and speakers come from the transcript (28 segments)','The record’s seven findings are rated one by one in beat 12','The page narrative adds scene detail (“jetway retracted, cabin sealed”) that the transcript does not contain'],
+ ob:'Tone, volume and the stewardess’s non-verbal behaviour are not in a transcript. Statements such as “he did not raise his voice” need the audio.',
+ v:()=>card(22,28,240,230,OK,'1 · ON THE TAPE','Verifiable','The order, the three “why?”, the allegations, the camera offer, the reversal.',.1)+card(280,28,240,230,WARN,'2 · A READING','Interpretation','Whether the allegations were a pretext, whether his refusal was fair, what the Portuguese line shows.',.5)+card(538,28,240,230,RED,'3 · A THEORY','Pattern or overreach','F-003 “manufactured pretext”, implied consent to recording, “baseless”. Plausible, not proven by this tape alone.',.9)+Pill(400,290,640,'Each beat carries a flag: Observe · Compliance · Possible violation · Caveat',GR,1.6)},
+{k:'Cast',h:'Two voices, others offstage',c:CREW,f:'cav',
+ p:'Only the passenger and one stewardess speak. The people the dispute is about, a colleague and security, never do.',
+ pw:'The person ordering him off is cabin crew. The captain is not mentioned.',
+ ul:['Passenger: Leandro Disconzi','Stewardess: “Unknown” in the file, labelled the accuser','Colleague: said to be “outside” and said to have been touched','Security: “activated” at 50 s; the captain does not appear'],
+ ob:'Who decided on removal? A flight attendant gives the order here, with no reference to the captain’s decision. Whether she had authority, and on whose instruction, is not on the tape.',
+ v:()=>[['The passenger','Leandro Disconzi',PAX,'Says “sí, acá”, asks why three times, offers to leave if shown proof.'],['The stewardess','Cabin crew · unnamed',CREW,'Gives the order and both allegations. No name is recorded in the file.'],['The colleague','Offstage',GR,'Said to have been outside. Said to have been touched. Never heard.'],['Security · captain','Offstage',GR,'Security is “activated” at 50 s. The captain is not named or heard.']].map((a,i)=>{const x=14+i*196;return A(.2+i*.4,R(x,28,186,270,a[2],.07,12)+Person(x+93,96,a[2],1.8)+W(x+93,142,a[0],18,'t',16)+T(x+93,176,esc(a[1]),'s')+W(x+93,208,a[3],24,'q',15))}).join('')+A(1.9,T(400,330,'Speaker labels come from the transcript metadata. “Acuser” and “accuser” are case-file labels, not words spoken on the tape.','s'))},
+{k:'Timeline',h:'Twenty-eight turns in 105 seconds',c:GR,f:'obs',
+ p:'The text covers 0.4 s to 104.8 s of a 185.9 s recording. The passenger holds the floor for roughly two-thirds of the spoken time.',
+ pw:'Look at the shape: short orders from the stewardess, long replies from the passenger, and a fast exchange at the end.',
+ ul:['Spoken time: passenger about 66 s · stewardess about 31 s','Untranscribed: the last 81 s, after “avisen cuando llegue seguridad”','Segment 15 overlaps segment 14 and 16 (a talk-over at 67 s)'],
+ ob:'Clocks: the file title says 1:30 pm and the recording stamp 13:30:02, but segment times start at 13:33:00. A three-minute anchor difference. Also, the page says the recording runs another “minute and a half” after the text: it is 81 s.',
+ v:()=>{const x=t=>40+t/185.9*720,L=[[110,'p',PAX,'PASSENGER'],[170,'s',CREW,'STEWARDESS']];return A(0,L.map(l=>`<rect x="40" y="${l[0]}" width="720" height="44" rx="6" fill="var(--line)"/>`+T(40,l[0]-10,l[3],'tg','start',`fill="${l[2]}"`)).join('')+`<rect x="${x(104.8)}" y="104" width="${760-x(104.8)}" height="116" fill="${GR}" fill-opacity=".18"/>`+T((x(104.8)+760)/2,238,'no text · 81 s','mn'))+SEG.map((s,i)=>A(.2+i*.05,`<rect x="${x(s[0])}" y="${s[2]=='p'?110:170}" width="${Math.max(2,x(s[1])-x(s[0]))}" height="44" rx="2" fill="${s[2]=='p'?PAX:CREW}"/>`)).join('')+[0,30,60,90,120,150].map(t=>T(x(t),262,t+' s','mn')).join('')+T(x(185.9),262,'185.9 s','mn')+A(2.4,R(60,284,680,60,WARN,.1,8)+T(400,308,'Transcribed 0.4–104.8 s · the last words are “avisen cuando llegue seguridad”','t')+T(400,328,'What happened between that line and the end of the audio is outside the text.','s'))}},
+{k:'The order',h:'“Tiene que bajar”… “¿Por qué?”',c:CREW,f:'vio',seg:'0 · 1 · 2 · 3 · 4 · 5',
+ p:'The stewardess says he must leave the aircraft. He asks why three times. Nothing is said for about nine seconds, then she gives a reason.',
+ pw:'He is told to go. He is not told why until he has asked three times.',
+ ul:['1.0 s · “Tiene que salir del avión, tiene que bajar”','4.4 s · 8.5 s · 11.3 s · “¿Por qué?”','12.8 s · “Por qué fue agresivo y”, an unfinished sentence'],
+ ob:'Possible violation: a removal order with no reason given until pressed. The file cites CL-008 for this tape, but its title and legal basis are not in the files provided, so I cannot say which rule it is. Ask for the register entry before relying on it.',
+ v:()=>QS([[20,560,'Stewardess · seg 1 · 1.00 s',CREW,'Tiene que salir del avión, tiene que bajar','You have to get out of the plane, you have to get down.'],[220,560,'Passenger · seg 2 · 4.37 s',PAX,'¿Por qué? Vengame a explicar el por qué','Why? Come and explain to me why.']],10,8,.2,.6)+(()=>{const x=t=>40+t/16*720;return A(1.4,`<rect x="${x(4)}" y="236" width="${x(12.8)-x(4)}" height="34" fill="${GR}" fill-opacity=".18"/>`+`<rect x="${x(1)}" y="236" width="${x(4)-x(1)}" height="34" rx="3" fill="${CREW}"/><rect x="${x(12.8)}" y="236" width="${x(14.1)-x(12.8)}" height="34" rx="3" fill="${CREW}"/>`+[[4.37,6],[8.5,9.11],[11.3,11.76]].map(w=>`<rect x="${x(w[0])}" y="236" width="${Math.max(4,x(w[1])-x(w[0]))}" height="34" rx="3" fill="${PAX}"/>`).join('')+T(x(2.5),230,'order','tg','middle',`fill="${CREW}"`)+T(x(5.2),230,'why?','tg','middle',`fill="${PAX}"`)+T(x(8.8),230,'why?','tg','middle',`fill="${PAX}"`)+T(x(11.5),230,'why?','tg','middle',`fill="${PAX}"`)+T(x(13.4),230,'reason','tg','middle',`fill="${CREW}"`)+[0,4,8,12,16].map(t=>T(x(t),290,t+' s','mn')).join(''))})()+A(2.4,T(400,326,'4.0 s (end of the order) to 12.8 s (first reason): 8.8 seconds','t'))+Pill(400,350,620,'The reason, when it comes, is a single word and an unfinished sentence',CREW,3)},
+{k:'The reason',h:'“Por qué fue agresivo”',c:RED,f:'wr',seg:'5 · 6 · 7 · 8',
+ p:'The stewardess’s reason is that he was aggressive. He asks where the proof is, twice. Her answer is to repeat the order and mention a colleague outside.',
+ pw:'The allegation is stated. Evidence is requested. Evidence is not given on this tape.',
+ ul:['12.8 s · “Por qué fue agresivo y”','14.4 s · “¿dónde está la prueba?”','23.5 s · “Me muestran dónde fui agresivo. ¿Tiene prueba?”','26.0 s · “Tiene que salir. Estaba mi compañero allí igual afuera”'],
+ ob:'Possible wrongdoing (theory): the record reads the allegation as a manufactured pretext (F-003). On the tape, what you can say is that no act, time or witness is described. “Mi compañero estaba afuera” hints at a source, but she does not claim to have seen anything herself.',
+ v:()=>QS([[14,382,'Passenger · seg 6 · 14.43 s',PAX,'ya ¿dónde está la prueba? porque yo no fui agresivo, entonces de verdad vengan y me expliquen, me saquen de acá y me expliquen por qué','Okay, where is the proof? Because I wasn’t aggressive, so truly, come and explain, take me out of here and explain why.'],[14,382,'Passenger · seg 7 · 23.52 s',PAX,'Me muestran dónde fui agresivo. ¿Tiene prueba?','Show me where I was aggressive. Do you have proof?']],10,8,.6,.8)+QS([[404,382,'Stewardess · seg 5 · 12.80 s',CREW,'Por qué fue agresivo y','Because you were aggressive, and…',1],[404,382,'Stewardess · seg 8 · 25.99 s',CREW,'Tiene que salir. Estaba mi compañero allí igual afuera. Tiene que salir','You have to leave. My colleague was there too, outside. You have to leave.']],10,8,.2,.8)+Pill(400,330,640,'Allegation: aggression · Evidence offered on the tape: none',RED,2.8)},
+{k:'The refusal',h:'“Si tiene una prueba, salgo”',c:WARN,f:'cav',seg:'9 · 10 · 11 · 12',
+ p:'He refuses to leave without a reason and offers to go if shown proof. The stewardess tells a colleague he will not move and says security has been activated.',
+ pw:'He does not say no to leaving for ever. He says no until he is shown a reason.',
+ ul:['30.2 s · “Yo no voy a salir… porque yo no tengo motivo”','40.0 s · “el pasajero no se quiere mover… no sé lo que va a pasar”','50.0 s · “Ya activamos seguridad”','52.0 s · “yo bajo de acá si tengo una prueba”'],
+ ob:'Caution. This is the airline’s strongest ground: a passenger declining a crew instruction on board. Whether the instruction was lawful, and whether he was owed a reason first, is a question for counsel. His line “Usted cree que puede hacer todo, ¿no?” can also be read as sarcasm.',
+ v:()=>QS([[14,382,'Passenger · seg 9 · 30.20 s',PAX,'Yo no voy a salir, simple, porque yo no tengo motivo. Si usted tiene una prueba y yo salgo de acá, si no, no. Mira, yo estoy por acá con ustedes. Usted cree que puede hacer todo, ¿no?','I’m not leaving, simple, because I have no reason. If you have proof I’ll leave, if not, no. Look, I’m around here with you. You think you can do anything, right?',1],[14,382,'Passenger · seg 12 · 52.00 s',PAX,'Mira, yo bajo de acá si tengo una prueba o algo que demuestra que tengo que salir, porque está un absurdo todo','Look, I’ll get off if I have proof or something showing I must leave, because it’s all absurd.']],10,8,.2,.8)+QS([[404,382,'Stewardess · seg 10 · 40.00 s',CREW,'Oye, el pasajero no se quiere mover, no quiere bajar y no sé lo que va a pasar','Hey, the passenger doesn’t want to move, doesn’t want to get off, and I don’t know what will happen.'],[404,382,'Stewardess · seg 11 · 50.00 s',CREW,'Ya activamos seguridad. Igual va a tener que bajar','We’ve already activated security. You’ll have to get off anyway.']],10,8,.6,.8)+Pill(400,352,640,'Both are on the tape: a conditional refusal, and a crew instruction not followed',WARN,2.6)},
+{k:'The link',h:'“Dijo que el vuelo estaba tarde”',c:RED,f:'wr',seg:'13 · 14 · 16',
+ p:'The stewardess now gives a different ground: from the start he was saying the flight was late. He says he only asked questions, and that boarding took 15 minutes.',
+ pw:'This is the tie back to stories 01 and 02: what he said about the delay is now offered as a reason for removal.',
+ ul:['62.1 s · “Usted empezó desde un comienzo a decir que el vuelo estaba tarde”','64.6 s · “Yo pregunté, yo hice preguntas”','67.4 s · “tengo eso grabado… lo embarque duró 15 minutos”'],
+ ob:'Possible wrongdoing (theory): retaliation for a legitimate complaint (CL-021 in story 01). Be exact: on tapes 1 and 2 he did state that the flight was late (“está atrasado”, “llegó atrasado”), so “only questions” is not fully accurate. The better point is that saying so is not misconduct, and the pilot himself said “no horário ainda”.',
+ v:()=>QS([[404,382,'Stewardess · seg 13 · 62.10 s',CREW,'Usted empezó desde un comienzo a decir que el vuelo estaba tarde','From the very beginning you started saying the flight was late.',1]],10,8,.2)+QS([[14,382,'Passenger · seg 14 · 64.60 s',PAX,'Yo pregunté, yo hice preguntas','I asked, I asked questions.'],[14,382,'Passenger · seg 16 · 67.40 s',PAX,'yo pregunté y también tengo eso grabado acá, ya. ... Lo embarque duró, lo embarque duró 15 minutos','I asked, and I also have that recorded here. … The boarding lasted, the boarding lasted 15 minutes.']],10,8,.6,.8)+card(22,226,240,120,PAX,'STG 1 · 12:56','“Porque está atrasado”','He states the delay. Pilot: “no horário ainda”.',1.8)+card(280,226,240,120,WARN,'STG 2 · 13:09','“Llegó atrasado”','He states the late arrival. Staff: “sí”, then “estamos bien”.',2.2)+card(538,226,240,120,CREW,'STG 5 · 13:34','“Dijo que estaba tarde”','Offered as the ground for removal.',2.6)},
+{k:'The touch',h:'“Tocar a mi compañero”',c:ST,f:'cav',seg:'17 · 18 · 19',
+ p:'A second allegation appears: touching a colleague. The passenger says it was by accident and a cultural habit. The stewardess answers that it was not like that.',
+ pw:'He admits contact, calls it accidental, and the crew member denies his version without saying what happened.',
+ ul:['75.1 s · “Usted no tiene el derecho de tocar a mi compañero ni haber sido…”','79.1 s · “Yo toqué sin querer, yo soy de Brasil, nosotros nos tocamos”','84.2 s · “No fue así”'],
+ ob:'Caution. This is an admission of contact on a recording. The incident itself is on none of the tapes provided, so where, when and who saw it are unknown. “Second allegation after the first failed” (record) and “a detail of the same incident” (the stewardess) are both possible. The page’s claim that it was never mentioned before cannot be checked from these tapes.',
+ v:()=>QS([[20,560,'Stewardess · seg 17 · 75.10 s',CREW,'... Usted no tiene el derecho de tocar a mi compañero ni haber sido...','… You have no right to touch my colleague, nor to have been…',1],[220,560,'Passenger · seg 18 · 79.05 s',PAX,'Y yo toqué sin querer, yo soy de Brasil, nosotros nos tocamos, y yo dije, ya, chao, y como así.','And I touched by accident, I’m from Brazil, we touch each other, and I said, okay, bye, and how so?',1],[20,560,'Stewardess · seg 19 · 84.20 s',CREW,'No fue así.','It wasn’t like that.']],10,8,.2,.8)+Pill(400,330,700,'Contact admitted as accidental · where, when and who saw it: not on any tape provided',WARN,2.8)},
+{k:'The cameras',h:'Offered, then withdrawn',c:OK,f:'cmp',seg:'20–25',
+ p:'He points to cameras. After a back-and-forth the stewardess says the airport cameras can be requested. He accepts. Less than two seconds later she says, in Portuguese, that he will have to get off.',
+ pw:'The one cooperative moment lasts under two seconds.',
+ ul:['89.95 s · “Podemos pedir las cámaras del aeropuerto”','91.6 s · “muy bien… después de eso sí”','93.2 s · “Vai ter que bajar”, 1.7 s after the offer ended'],
+ ob:'Compliance issue: preserving footage. Airport camera recordings are kept for limited periods, so a request should be made quickly and in writing. Nothing on the tape shows it was ever made. “Después de eso sí” is ambiguous: he means he would leave once the cameras were checked, but that is not a condition she accepted.',
+ v:()=>[['seg 20 · 85.0 s','Passenger: “si tiene cámara…”',PAX,'1'],['seg 21 · 86.8 s','Stewardess: “Tiene que bajar.”',CREW,'2'],['seg 22 · 87.7 s','Passenger: “No voy a bajar, mira, si la policía…”',PAX,'3'],['seg 23 · 89.95 s','Stewardess: “Podemos pedir las cámaras del aeropuerto.”',OK,'4'],['seg 24 · 91.6 s','Passenger: “muy bien, muy bien. despues deso si.”',PAX,'5'],['seg 25 · 93.2 s','Stewardess: “Vai ter que bajar.”: Portuguese, 1.7 s later',RED,'6']].map((r,i)=>row(14+i*56,r[2],r[0],r[1],.2+i*.5,r[3])).join('')+Pill(400,356,640,'Offer to reversal: 1.7 seconds · request made on the tape: none',OK,3.6)},
+{k:'The warning',h:'“Más algo para un proceso”',c:PAX,f:'cav',seg:'26 · 27',
+ p:'He says he will not go, and that a forced removal would give him more for a case against LATAM. The stewardess turns to colleagues and asks them to say when security arrives.',
+ pw:'He tells them on tape what removal by force would mean. They carry on.',
+ ul:['93.7 s · “No, no voy. punto.”','“me saquen da ca a fuerza y dai tenemos mas algo para un processo contra a latam”','102.0 s · “avise, avisen cuando llegue seguridad”'],
+ ob:'This line cuts two ways, so listen to how it is said. For him: a calm statement of consequence. For the airline: an announced legal motive could be read as defiance, or as setting up a record. It also shows he knew he was being recorded and recording.',
+ v:()=>QS([[20,760,'Passenger · seg 26 · 93.70 s',PAX,'No, no voy. punto. Mira, me saquen da ca a fuerza y dai tenemos mas algo para un processo contra a latam','No, I’m not going. Period. Look, if you take me out of here by force, then we have something more for a case against LATAM.',1],[20,760,'Stewardess · seg 27 · 102.00 s',CREW,'el pasajero no quiere bajar, así que avise, avisen cuando llegue seguridad','The passenger doesn’t want to get off, so notify, notify when security arrives.']],10,8,.2,.8)+A(1.6,R(40,196,350,130,OK,.08,12)+T(215,222,'Reading A · for the passenger','tg','middle',`fill="${OK}"`)+W(215,248,'A calm statement of consequence, made after being refused a reason, proof and the cameras.',44,'q',15))+A(2.2,R(410,196,350,130,RED,.08,12)+T(585,222,'Reading B · the airline’s risk','tg','middle',`fill="${RED}"`)+W(585,248,'A refusal paired with an announced lawsuit: crew may say it shows intent to provoke.',44,'q',15))},
+{k:'The findings',h:'How firm are the seven?',c:RED,f:'wr',
+ p:'The record lists seven findings, six rated “High”. Re-read against the words, four are on the tape, one is a reading, and two are weak.',
+ pw:'Not every “High” finding is something the tape proves.',
+ ul:['S5-1, S5-3 and S5-4 are solid on the tape','S5-2 and S5-5 depend on interpretation','S5-6 and S5-7 rest on little: one Portuguese line, and a quote that is not in the transcript'],
+ ob:'Possible wrongdoing (theory): an unproven allegation used to remove a passenger who complained (F-003). The tape shows an unexplained order and an unsupported allegation. It does not show why the crew did it.',
+ v:()=>[['S5-1','Aggression stated as fact, no proof given','HEARD',OK],['S5-2','Touching raised only after aggression failed','READING',WARN],['S5-3','Conditional offer to leave; she never engages','HEARD',OK],['S5-4','Camera agreement lasted about 2 seconds','HEARD',OK],['S5-5','Warning that force would strengthen the case','2-EDGED',WARN],['S5-6','Portuguese = stress or lost composure','WEAK',RED],['S5-7','“Yo estoy grabando” → implied consent','WEAK',RED]].map((r,i)=>A(.2+i*.3,R(30,14+i*49,740,42,r[3],.07,8)+T(46,40+i*49,r[0],'tg','start',`fill="${r[3]}"`)+T(100,40+i*49,esc(r[1]),'q','start')+`<rect x="${680-r[2].length*3.4}" y="${22+i*49}" width="${r[2].length*7+24}" height="22" rx="11" fill="${r[3]}"/>`+T(692,37+i*49,r[2],'w'))).join('')+Pill(400,368,640,'My reading of the ratings: three solid, two readings, two weak',GR,2.6)},
+{k:'Check before citing',h:'What still has to be verified',c:WARN,f:'cav',
+ p:'Four groups of checks before this tape is put in a complaint.',
+ pw:'The order and the allegations are clear. The record around them has gaps.',
+ ul:['Listen to the full 185.9 s, including the last 81 s','Obtain the CL-008 register entry and the legal basis for removal','Find who decided on removal, who the colleague is, and request the cameras','Fix the segment numbers and clock anchors'],
+ ob:'Records: finding S5-7 quotes “yo estoy grabando también”, but the word “grabando” is in no segment (segment 9 says “yo estoy por acá con ustedes”; only “tengo eso grabado” appears, at segment 16). Several findings cite segment 24 for lines now at 25 and 26. The clusters quote “Llamen a la ventas. No hay caso”, which is absent from segment 27. The record also puts the silence at about 10 s from 2.87 s; the text shows 8.8 s. Also, the header time is again 3 h off the verified time and the file was modified on 2025-07-06.',
+ v:()=>[['Audio','Tone · “estoy por acá” · the last 81 s',PAX],['Records','CL-008 not described · stale segment numbers · S5-7 quote',WARN],['Facts','Who ordered removal · the colleague · camera request',RED],['Data','Clock anchors 13:30 / 13:33 · +3 h header · 2025 edit',GR]].map((c,i)=>{const x=22+(i%2)*388,y=26+Math.floor(i/2)*150;return card(x,y,370,130,c[2],String(i+1)+' · '+c[0].toUpperCase(),c[0],c[1],.2+i*.4)}).join('')+Pill(400,340,640,'The order is on the tape. The reason for it is not.',OK,2)}
+];
+M.forEach((m,i)=>{m.i=i});
+/* ===== Guide content: one spoken line per beat (n), his expression (e), suggested questions (ch), short rail label (r) ===== */
+const NARR=[
+{r:'Start',e:'happy',ch:['what','length','codes'],n:'Hi, I’m Beards. This is the third recording, the removal order. The passenger is seated on the aircraft before pushback when a stewardess tells him to get off. The file’s own title for it is “Baseless Allegations”. The question is no longer what boarding means. It is why he is being removed. What reason is he given, and what does the crew do when he asks for proof?'},
+{r:'How to read',e:'think',ch:['flags','tone','scene'],n:'Same method as the first two stories: what is on the tape is kept apart from what is built on it. This tape carries the heaviest claims so far: aggression, touching, forced removal. So each finding is re-checked against the exact words. Tone, volume and the stewardess’s body language are not in a transcript, so anything about them needs the audio.'},
+{r:'Cast',e:'neutral',ch:['who','captain','colleague'],n:'Two voices, others offstage. The passenger, and one stewardess, unnamed in the file and labelled the accuser. The people the dispute is about, her colleague and security, never speak. And who decided on removal? A flight attendant gives the order, with no reference to the captain’s decision. Whether she had authority, and on whose instruction, is not on the tape.'},
+{r:'Timeline',e:'think',ch:['coverage','gap','clocks'],n:'Twenty-eight turns in 105 seconds. The text covers the first 104.8 seconds of a 185.9 second recording, and the passenger holds the floor for roughly two thirds of the spoken time. The last 81 seconds, after “avisen cuando llegue seguridad”, have no text. And watch the clocks: the file title, the recording stamp and the segment times give different anchors.'},
+{r:'The order',e:'angry',ch:['order','nine'],n:'The stewardess says he must leave the aircraft. He asks why, three times. Nothing is said for about nine seconds, then she begins a reason, and breaks off. He is told to go, and he is not told why until he has asked three times. The file cites CL-008 for this tape, but its title and legal basis are not in the files provided, so ask for the register entry.'},
+{r:'The reason',e:'angry',ch:['reason','proof','pretext'],n:'The reason is that he was aggressive. He asks where the proof is, twice. Her answer is to repeat the order and mention a colleague outside. The allegation is stated. Evidence is requested. Evidence is not given on this tape. No act, time or witness is described, and she does not claim to have seen anything herself.'},
+{r:'The refusal',e:'think',ch:['refusal','strongest'],n:'He refuses to leave without a reason, and offers to go if shown proof. The stewardess tells a colleague he will not move and says security has been activated. A caution here: this is the airline’s strongest ground, a passenger declining a crew instruction on board. Whether the instruction was lawful, and whether he was owed a reason first, is for counsel.'},
+{r:'The link',e:'angry',ch:['link','late','cl021'],n:'Now she gives a different ground: from the start, he said the flight was late. This is the tie back to stories one and two. What he said about the delay is now offered as a reason for removal. But be exact. He did state the delay on both earlier tapes, so “only questions” is not fully accurate. The better point is that saying so is not misconduct, and the pilot himself said “no horário ainda”.'},
+{r:'The touch',e:'surprised',ch:['touch','contact'],n:'A second allegation appears: touching a colleague. He says it was by accident, and a cultural habit: he is from Brazil, and they touch each other. She answers, it was not like that. This is an admission of contact on a recording. But the incident itself is on none of the tapes, so where, when and who saw it are unknown.'},
+{r:'The cameras',e:'surprised',ch:['cameras','request'],n:'The one cooperative moment. After a back-and-forth she says the airport cameras can be requested, and he accepts. Less than two seconds later she says, in Portuguese, that he will have to get off. Offer to reversal: 1.7 seconds. Camera recordings are kept for limited periods, and nothing on the tape shows a request was ever made.'},
+{r:'The warning',e:'think',ch:['warning','readings'],n:'He says he is not going, period, and that a forced removal would give him more for a case against LATAM. The stewardess turns to colleagues and asks them to say when security arrives. It cuts two ways. For him, a calm statement of consequence. For the airline, an announced legal motive, possibly read as defiance. Listen to how it is said.'},
+{r:'Findings',e:'sad',ch:['findings','weak','quote'],n:'The record lists seven findings, six rated High. Re-read against the words: three are solid on the tape, two depend on interpretation, and two are weak. Not every High finding is something the tape proves. The tape shows an unexplained order and an unsupported allegation. It does not show why the crew did it.'},
+{r:'Verify',e:'neutral',ch:['verify','data'],n:'Four groups of checks before citing. Listen to the full 185.9 seconds, including the last 81. Obtain the CL-008 register entry and the legal basis for removal. Find who decided on removal, who the colleague is, and request the cameras. And fix the segment numbers and clock anchors. The order is on the tape. The reason for it is not.'}
+];
+M.forEach((m,i)=>Object.assign(m,NARR[i]));
+
+/* ===== Prepared answers. k = keywords matched against typed questions. Every answer is drawn from this page’s own content. ===== */
+const QA=[
+{id:'what',q:'What is this tape?',k:['what is','this','tape','stg 5','stg5','removal','removal order','about','recording','baseless'],a:'It is STG 5, the third recording in case I-002. The passenger is seated on the aircraft to Brasília before pushback, around 13:30 to 13:34 on Friday 5 July 2024, when a stewardess tells him to get off. The file’s own title for it is “Baseless Allegations”. The previous tape is the boarding gate (STG 2) and the next is the jetbridge standoff (STG 6).',e:'happy'},
+{id:'length',q:'How long is it?',k:['long','length','duration','seconds','segments','how long','minutes'],a:'The audio is 3 min 06 s (185.9 s) with 28 segments, indexed 0 to 27. The text covers only 0.4 s to 104.8 s.',e:'neutral'},
+{id:'codes',q:'Which violation code is cited?',k:['code','codes','cl-008','cl008','008','violation','register','legal basis','rule','article'],a:'One code is cited: CL-008. Its title and legal basis are not in the files provided, so I cannot say which rule it is. The page advises asking for the register entry before relying on it.',e:'think'},
+{id:'flags',q:'What do the colours and flags mean?',k:['flag','flags','colour','color','green','amber','red','theory','legend','observe','compliance','caveat','mean'],a:'Green is what you can hear: the order, the three “why?”, the allegations, the camera offer and the reversal. Amber is a reading, such as whether the allegations were a pretext. Red is a theory or pattern, such as F-003 “manufactured pretext”, implied consent to recording, or “baseless”. Each beat also carries a flag: Observe, Compliance issue, Possible violation, Possible wrongdoing (theory) or Caveat.',e:'think'},
+{id:'tone',q:'Can the transcript show tone or volume?',k:['tone','volume','voice','raised','shout','shouting','audio','listen','body language','non-verbal','calm'],a:'No. Tone, volume and the stewardess’s non-verbal behaviour are not in a transcript. A statement such as “he did not raise his voice” needs the audio.',e:'think'},
+{id:'scene',q:'Is the scene description on the tape?',k:['scene','jetway','retracted','cabin','sealed','narrative','page narrative','description','detail'],a:'Not all of it. The page narrative adds scene detail, such as “jetway retracted, cabin sealed”, that the transcript does not contain. Quotes, times and speakers on this page come from the 28 transcript segments.',e:'think'},
+{id:'who',q:'Who speaks on this tape?',k:['who','speak','speaks','cast','voices','people','involved','speakers','labels','accuser','acuser'],a:'Only two people: the passenger, Leandro Disconzi, and one stewardess, recorded as “Unknown” in the file and labelled the accuser. “Acuser” and “accuser” are case-file labels, not words spoken on the tape. Her colleague and security never speak.',e:'neutral'},
+{id:'captain',q:'Who decided to remove him?',k:['captain','capitán','capitan','decided','decision','authority','instruction','ordered','who ordered','commander'],a:'The tape does not say. A flight attendant gives the order here, with no reference to the captain’s decision, and the captain does not appear. Whether she had authority, and on whose instruction, is not on the tape. It is one of the things to find out.',e:'think'},
+{id:'colleague',q:'Who is the colleague?',k:['colleague','compañero','companero','outside','offstage','touched','security','activated'],a:'Unknown. The colleague is said to have been outside and said to have been touched, but never speaks. Security is “activated” at 50 s and does not speak either. Finding out who the colleague is, is one of the checks before citing.',e:'neutral'},
+{id:'coverage',q:'How much of the audio has text?',k:['coverage','transcribed','text','span','spoken time','66','31','how much','two-thirds','floor','talk over'],a:'The text covers 0.4 s to 104.8 s of the 185.9 s recording. Of the spoken time, the passenger has about 66 s and the stewardess about 31 s. Segment 15 overlaps segments 14 and 16, a talk-over at about 67 s.',e:'think'},
+{id:'gap',q:'What is in the last 81 seconds?',k:['gap','last','81','end','untranscribed','minute and a half','after','missing','no text','seguridad'],a:'Not known from the text. The text stops at “avisen cuando llegue seguridad”, and the last 81 s are untranscribed. The page says the recording runs another “minute and a half” after the text; it is 81 s. What happened in that stretch is outside the transcript and has to be heard.',e:'think'},
+{id:'clocks',q:'Why do the clocks disagree?',k:['clock','clocks','time','13:30','13:33','13:34','anchor','anchors','stamp','1:30','title','three minutes'],a:'The file title says 1:30 pm and the recording stamp is 13:30:02, but segment times start at 13:33:00, a three-minute anchor difference. The header time is also 3 h off the verified time, and the file was modified on 2025-07-06. The clock anchors have to be fixed before the times are cited.',e:'think'},
+{id:'order',q:'How does the order begin?',k:['order','begin','begins','tiene que salir','tiene que bajar','get off','get out','1.0','1.00','why three times','por qué'],a:'At 1.0 s the stewardess says “Tiene que salir del avión, tiene que bajar”. He asks “¿Por qué?” at 4.4 s, 8.5 s and 11.3 s. At 12.8 s she begins “Por qué fue agresivo y”, an unfinished sentence. A removal order with no reason given until pressed is the possible violation the page flags.',e:'angry'},
+{id:'nine',q:'What happens in the nine seconds of silence?',k:['nine','nine seconds','silence','silent','pause','8.8','10 s','2.87','gap','nothing said'],a:'Between his questions and her reason, nothing is said for about nine seconds. The text shows 8.8 s. The record puts the silence at about 10 s from 2.87 s, which does not match the text.',e:'think'},
+{id:'reason',q:'What reason does she give?',k:['reason','aggressive','agresivo','aggression','allegation','why','fue agresivo','12.8','accused'],a:'At 12.8 s she says “Por qué fue agresivo y”, because he was aggressive. When he asks for proof she repeats the order, and at 26.0 s adds “Tiene que salir. Estaba mi compañero allí igual afuera”. No act, time or witness is described.',e:'angry'},
+{id:'proof',q:'Did he ask for proof?',k:['proof','prueba','evidence','show me','muestran','dónde fui agresivo','donde fui agresivo','asked for proof','14.4','23.5'],a:'Yes, twice. At 14.4 s he asks “¿dónde está la prueba?”, and at 23.5 s “Me muestran dónde fui agresivo. ¿Tiene prueba?”. No evidence is given on this tape. “Mi compañero estaba afuera” hints at a source, but she does not claim to have seen anything herself.',e:'angry'},
+{id:'pretext',q:'Was the allegation a pretext?',k:['pretext','manufactured','f-003','baseless','fabricated','invented','false','lie','lying','verdict'],a:'The record reads it as a manufactured pretext (F-003), but that is a theory. What the tape supports is narrower: no act, time or witness is described, and no proof is offered when he asks. The tape shows an unproven allegation used in an order. It does not show why the crew did it.',e:'think'},
+{id:'refusal',q:'Why does he refuse to leave?',k:['refuse','refusal','refuses','won’t leave','not leaving','no voy a salir','motivo','if you have proof','52','30.2'],a:'At 30.2 s he says “Yo no voy a salir… porque yo no tengo motivo”, and at 52.0 s “yo bajo de acá si tengo una prueba”. He does not say no to leaving for ever. He says no until he is shown a reason or proof. At 40.0 s the stewardess tells a colleague “el pasajero no se quiere mover” and at 50.0 s says “Ya activamos seguridad”.',e:'think'},
+{id:'strongest',q:'Is this the airline’s strongest ground?',k:['strongest','ground','lawful','lawfulness','instruction','crew instruction','sarcasm','todo','puede hacer','owed a reason'],a:'According to the page, yes: a passenger declining a crew instruction on board. Whether the instruction was lawful, and whether he was owed a reason first, is a question for counsel. His line “Usted cree que puede hacer todo, ¿no?” can also be read as sarcasm.',e:'think'},
+{id:'link',q:'How does it connect to the first two tapes?',k:['link','connect','connection','tarde','late','flight was late','stg 1','stg 2','story 01','story 02','from the start','62.1'],a:'At 62.1 s the stewardess says “Usted empezó desde un comienzo a decir que el vuelo estaba tarde”. That ties back to stories 01 and 02: what he said about the delay is now offered as a reason for removal. He replies at 64.6 s “Yo pregunté, yo hice preguntas” and at 67.4 s says the boarding lasted 15 minutes.',e:'angry'},
+{id:'late',q:'Did he say the flight was late?',k:['did he say','late','delay','atrasado','only questions','preguntas','15 minutes','accurate','pilot','horário','horario'],a:'Yes, on both earlier tapes: “está atrasado” in STG 1 and “llegó atrasado” in STG 2. So “only questions” is not fully accurate. The better point is that saying so is not misconduct, and the pilot himself said “no horário ainda” at 12:56.',e:'think'},
+{id:'cl021',q:'Is this the retaliation theory?',k:['cl-021','cl021','retaliation','retaliate','complaint','legitimate','story 01','theory','punished'],a:'It is the other half of it. The record’s CL-021, in story 01, is retaliation for a legitimate complaint. Here the delay talk is offered as a ground for removal. It stays a theory: on the tape, the order, the allegation and the offered ground are visible, but the reason behind them is not.',e:'think'},
+{id:'touch',q:'What is the second allegation?',k:['touch','touching','tocar','touched','second allegation','second','colleague','75.1','tocar a mi compañero','derecho'],a:'At 75.1 s she says “Usted no tiene el derecho de tocar a mi compañero ni haber sido…”: touching a colleague. The record calls it a second allegation after the first failed, while the stewardess may mean a detail of the same incident. Both are possible. The page’s claim that it was never mentioned before cannot be checked from these tapes.',e:'surprised'},
+{id:'contact',q:'Did he admit touching someone?',k:['admit','admission','accidental','accident','sin querer','brasil','brazil','toqué','toque','cultural','no fue así','contact'],a:'On the recording, yes, as accidental. At 79.1 s he says “Yo toqué sin querer, yo soy de Brasil, nosotros nos tocamos”, and at 84.2 s she says “No fue así”. But the incident itself is on none of the tapes, so where, when and who saw it are unknown.',e:'surprised'},
+{id:'cameras',q:'What happened with the cameras?',k:['camera','cameras','cámara','cámaras','camaras','footage','airport cameras','offer','offered','withdrawn','1.7','89.95'],a:'At 89.95 s she says “Podemos pedir las cámaras del aeropuerto”, and at 91.6 s he answers “muy bien… después de eso sí”. At 93.2 s she says “Vai ter que bajar”, in Portuguese, 1.7 s after the offer ended. “Después de eso sí” is ambiguous: he means he would leave once the cameras were checked, but that is not a condition she accepted.',e:'surprised'},
+{id:'request',q:'Was a camera request ever made?',k:['request','requested','preserve','preserving','retention','kept','limited','writing','quickly','recordings'],a:'Nothing on the tape shows it was. Preserving footage is the compliance issue: airport camera recordings are kept for limited periods, so a request should be made quickly and in writing. Obtaining the camera request is one of the checks before citing.',e:'think'},
+{id:'warning',q:'What does “un proceso contra LATAM” mean?',k:['warning','proceso','case','lawsuit','sue','force','by force','a fuerza','93.7','no voy','legal case','motive'],a:'At 93.7 s he says “No, no voy. punto.” and that if they take him out by force “tenemos mas algo para un processo contra a latam”. At 102.0 s the stewardess asks colleagues to say when security arrives. The line also shows he knew he was being recorded and recording.',e:'think'},
+{id:'readings',q:'Is the warning a threat or a statement?',k:['threat','defiance','statement','reading','readings','intent','provoke','set up','record','consequence','two ways'],a:'The page gives two readings. For him: a calm statement of consequence, made after being refused a reason, proof and the cameras. For the airline: a refusal paired with an announced lawsuit, which crew may say shows intent to provoke, or to set up a record. Listen to how it is said.',e:'think'},
+{id:'findings',q:'How firm are the seven findings?',k:['finding','findings','seven','six','high','rated','firm','s5','ratings','solid','how firm'],a:'Six of the seven are rated High. Re-read against the words: S5-1, S5-3 and S5-4 are solid on the tape, S5-2 and S5-5 depend on interpretation, and S5-6 and S5-7 are weak. Not every High finding is something the tape proves.',e:'think'},
+{id:'weak',q:'Which findings are weak?',k:['weak','weakest','s5-6','s5-7','portuguese','stress','composure','consent','implied consent','grabando'],a:'S5-6 and S5-7. S5-6 reads the Portuguese line as stress or lost composure, and it rests on little: one Portuguese line. S5-7 reads “yo estoy grabando” as implied consent, and it rests on a quote that is not in the transcript.',e:'think'},
+{id:'quote',q:'Is the S5-7 quote on the tape?',k:['s5-7','quote','yo estoy grabando','grabando','grabado','segment 9','segment 16','estoy por acá','not in the transcript'],a:'No. S5-7 quotes “yo estoy grabando también”, but the word “grabando” is in no segment. Segment 9 says “yo estoy por acá con ustedes”, and only “tengo eso grabado” appears, at segment 16.',e:'surprised'},
+{id:'verify',q:'What must be checked before citing it?',k:['verify','check','before citing','cite','citing','to do','todo','missing','still'],a:'Four groups of checks. Audio: tone, “estoy por acá” and the last 81 s. Records: CL-008 not described, stale segment numbers and the S5-7 quote. Facts: who ordered removal, the colleague and a camera request. Data: clock anchors 13:30 / 13:33, the +3 h header and the 2025 edit.',e:'neutral'},
+{id:'data',q:'What is wrong with the record’s numbers?',k:['data','records','numbers','segment 24','segment 25','segment 26','llamen','ventas','no hay caso','stale','cluster','clusters','segment numbers','mismatch'],a:'Several findings cite segment 24 for lines now at 25 and 26. The clusters quote “Llamen a la ventas. No hay caso”, which is absent from segment 27. The record puts the silence at about 10 s from 2.87 s, where the text shows 8.8 s. The header time is again 3 h off the verified time, and the file was modified on 2025-07-06.',e:'think'}
+];
+
+
+
+const SYS={ask:'Do you have a question? Pick one below, or type your own.',nf:'I don’t have that on this page. Try one of these.'};
+const BEAT_SLUGS=['start','how-to-read','cast','timeline','the-order','the-reason','the-refusal','the-link','the-touch','the-cameras','the-warning','the-findings','verify'];
+function beatKey(i){return'beats/'+String(i+1).padStart(2,'0')+'-'+BEAT_SLUGS[i]}
+
+const rail=$('#rail');M.forEach((m,i)=>{const b=document.createElement('button');b.textContent=(i+1)+' · '+m.k;b.onclick=()=>show(i);rail.appendChild(b)});
+let cur=0,play=0,paused=0,tm,tmStart,tmLeft;
+function dur(m){return Math.max(11000,(m.p.length+m.ob.length+m.pw.length)*52)}
+function show(i){cur=(i+M.length)%M.length;const m=M[cur],[fl,fc]=FL[m.f];document.documentElement.style.setProperty('--c',m.c);
+$('#st').innerHTML=m.v();
+$('#tx').innerHTML=`<div><span class="k">${m.k}${m.seg?' · seg '+m.seg:''}</span><h2>${m.h}</h2></div><div><p>${m.p}</p><div class="pw"><b>In plain words</b>${m.pw}</div><div class="ob" style="--f:${fc}"><b>${fl}</b>${m.ob}</div></div><ul>${m.ul.map(f=>`<li>${f}</li>`).join('')}</ul>`;
+[...rail.children].forEach((b,j)=>{b.className=j==cur?'on':j<cur?'done':''});rail.children[cur].scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});
+$('#ct').textContent=(cur+1)+' / '+M.length;try{history.replaceState(null,'','#b'+(cur+1))}catch(e){}
+document.querySelectorAll('[data-n]').forEach(e=>{const n=+e.dataset.n,t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1500);e.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)});
+$('#cap').scrollTop=0;schedule(dur(m));if(window.STG_RUNTIME){STG_RUNTIME.roam(cur);STG_RUNTIME.say(m.n,beatKey(cur),BASE)}}
+function schedule(D){const b=$('#bar i');b.className='';void b.offsetWidth;clearTimeout(tm);tmLeft=D;if(play){b.style.setProperty('--dur',D+'ms');b.className='go'+(paused?' pz':'');if(!paused){tmStart=performance.now();tm=setTimeout(()=>show(cur+1<M.length?cur+1:(stop(),cur)),D)}}}
+function paint(){$('#pl').textContent=!play?'▶ Play story':paused?'▶ Resume':'❚❚ Pause'}
+function stop(){play=0;paused=0;clearTimeout(tm);$('#bar i').className='';if(window.STG_RUNTIME)STG_RUNTIME.stop();paint()}
+$('#pl').onclick=()=>{if(!play){play=1;paused=0;schedule(dur(M[cur]))}else if(!paused){paused=1;clearTimeout(tm);tmLeft-=performance.now()-tmStart;$('#bar i').classList.add('pz');if(window.STG_RUNTIME)STG_RUNTIME.pause()}else{paused=0;$('#bar i').classList.remove('pz');tmStart=performance.now();tm=setTimeout(()=>show(cur+1),tmLeft);if(window.STG_RUNTIME)STG_RUNTIME.resume()}paint()};
+$('#pv').onclick=()=>show(cur-1);$('#nx').onclick=()=>show(cur+1);
+addEventListener('keydown',e=>{if(e.key=='ArrowRight')show(cur+1);else if(e.key=='ArrowLeft')show(cur-1);else if(e.key==' '){e.preventDefault();$('#pl').click()}});
+if(window.STG_RUNTIME)STG_RUNTIME.init();show(Math.max(0,Math.min(M.length-1,(parseInt(location.hash.slice(2))||1)-1)));paint();
+
+  </script>
+  <script>window.M = M.map(o => { const a = [o.r, o.k, o.h, o.p, o.ul, o.c, o.pw, o.n, o.e, o.ch]; Object.defineProperty(a, 7, { get: () => o.n, set: v => { o.n = v }, enumerable: true }); return a }); window.QA = QA;</script>
+  <script src="../narration-editor.js"></script>
+</body>
+
+</html>
