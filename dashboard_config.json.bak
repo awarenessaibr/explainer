@@ -102,7 +102,7 @@
     },
     "what/z-LA8159/The_STG_7_ -The Post-Removal Investigation.html": {
       "character": "leandro",
-      "updated": "2026-12-20T16:58:02+00:00"
+      "updated": "2026-12-20T21:27:46+00:00"
     },
     "what/z-LA8159/The_STG_23_ -DGAC Don Nicolas.html": {
       "character": "accuser",
@@ -118,7 +118,7 @@
     },
     "what/z-LA8159/The_STG_T2_ – Labelled Disruptive at the Counter.html": {
       "character": "leandro",
-      "updated": "2026-12-20T16:39:50+00:00"
+      "updated": "2026-12-20T21:33:53+00:00"
     },
     "what/z-LA8159/The_STG_13_ -The_Post-PDI_Corridor.html": {
       "character": "beards",
@@ -131,6 +131,10 @@
     "what/z-LA8159/The_STG_16_ -The_Counter_Confrontation.html": {
       "character": "beards",
       "updated": "2026-12-20T17:11:36+00:00"
+    },
+    "what/z-LA8159-events-scene-segments/The_STG_T2_ The_Terminal_Confrontation_article_local.html": {
+      "character": "leandro",
+      "updated": "2026-12-20T19:55:49+00:00"
     }
   }
 }
