@@ -166,8 +166,8 @@
         "element_name": "Titularidad del derecho a la honra e imagen",
         "status": "strong",
         "evidence": [
-          "LATAM-3.seg-1",
-          "LATAM-4.seg-1"
+          "LATAM-3.seg-2",
+          "LATAM-4.seg-2"
         ],
         "argument": "El pasajero se identifica como afectado directo al manifestar que la situación lo deja 'como un idiota' y expresa su preocupación por la complejidad del trato recibido. Los segmentos muestran su interacción continua con el personal de LATAM.",
         "element_id": "BR.CONST.Art.5.X.elem.titularidad_derecho_honra",
@@ -180,9 +180,9 @@
         "element_name": "Conducta violatoria de honra o imagen por el agente",
         "status": "strong",
         "evidence": [
-          "LATAM-4.seg-12",
-          "STG-5.seg-1",
-          "STG-5.seg-12"
+          "LATAM-4.seg-13",
+          "STG-5.seg-2",
+          "STG-5.seg-13"
         ],
         "argument": "El personal de LATAM profiere un ultimátum despectivo ('la acceptas se quieres o no'), ordena el desalojo del avión sin justificación aparente y escala la situación activando seguridad, actitudes que objetivamente menoscaban la dignidad del pasajero.",
         "element_id": "BR.CONST.Art.5.X.elem.conducta_violatoria",
@@ -195,7 +195,7 @@
         "element_name": "Daño moral sufrido por la víctima",
         "status": "contested",
         "evidence": [
-          "LATAM-4.seg-1"
+          "LATAM-4.seg-2"
         ],
         "argument": "El pasajero afirma sentirse humillado: 'me están dejando como un idiota'. Sin embargo, el daño moral se sustenta exclusivamente en su declaración, sin respaldo de testigos independientes o pericia psicológica.",
         "element_id": "BR.CONST.Art.5.X.elem.dano_moral",
@@ -212,7 +212,7 @@
         "element_name": "Nexo causal entre conducta y daño",
         "status": "strong",
         "evidence": [
-          "LATAM-4.seg-1"
+          "LATAM-4.seg-2"
         ],
         "argument": "El pasajero establece directamente el vínculo causal al afirmar 'porque me están dejando como un idiota', atribuyendo su humillación a la conducta del personal de la aerolínea.",
         "element_id": "BR.CONST.Art.5.X.elem.nexo_causal",
@@ -225,7 +225,7 @@
         "element_name": "Culpa o dolo del agente",
         "status": "contested",
         "evidence": [
-          "STG-5.seg-12"
+          "STG-5.seg-13"
         ],
         "argument": "La activación de seguridad sin causa aparente indica una voluntad de intimidar o humillar, lo que sugiere dolo. No obstante, la tripulación podría alegar que siguió procedimientos internos, y no hay prueba directa de intencionalidad.",
         "element_id": "BR.CONST.Art.5.X.elem.culpa",
@@ -244,7 +244,7 @@
         "element_name": "Sujeto activo (cualquier persona)",
         "status": "established",
         "evidence": [
-          "LATAM-4.seg-12"
+          "LATAM-4.seg-13"
         ],
         "argument": "El segmento identifica a una supervisora de LATAM como hablante, constituyendo un sujeto activo idóneo.",
         "element_id": "CL.CPCL.Art.416.elem.sujeto_activo",
@@ -257,7 +257,7 @@
         "element_name": "Sujeto pasivo (persona ofendida)",
         "status": "established",
         "evidence": [
-          "LATAM-4.seg-1"
+          "LATAM-4.seg-2"
         ],
         "argument": "El pasajero Leandro Disconzi es el destinatario de las interacciones y manifiesta sentirse ofendido, lo que acredita su calidad de sujeto pasivo.",
         "element_id": "CL.CPCL.Art.416.elem.sujeto_pasivo",
@@ -270,7 +270,7 @@
         "element_name": "Proferir expresión o ejecutar acción",
         "status": "established",
         "evidence": [
-          "LATAM-4.seg-12"
+          "LATAM-4.seg-13"
         ],
         "argument": "La supervisora de LATAM profiere la expresión 'la acceptas se quieres o no', cumpliendo con la modalidad típica de proferir una expresión.",
         "element_id": "CL.CPCL.Art.416.elem.modalidad_tipica_expresion",
@@ -283,7 +283,7 @@
         "element_name": "Deshonra, descrédito o menosprecio",
         "status": "weak",
         "evidence": [
-          "LATAM-4.seg-1"
+          "LATAM-4.seg-2"
         ],
         "argument": "El pasajero afirma que lo están dejando 'como un idiota', lo que sugiere una percepción de menosprecio, pero no hay expresión directa del personal que contenga términos injuriosos. La frase 'la acceptas se quieres o no' podría interpretarse como despectiva, aunque de manera dudosa.",
         "element_id": "CL.CPCL.Art.416.elem.deshonra_descredito_menosprecio",
@@ -330,7 +330,7 @@
         "element_name": "Sujeto activo - Proveedor",
         "status": "established",
         "evidence": [
-          "STG-5.seg-1"
+          "STG-5.seg-2"
         ],
         "argument": "La interacción proviene de una azafata de LATAM, identificable como dependiente del proveedor del servicio aéreo.",
         "element_id": "CL.LPDC.Art.3.b.elem.sujeto_activo",
@@ -343,7 +343,7 @@
         "element_name": "Sujeto pasivo - Consumidor",
         "status": "established",
         "evidence": [
-          "LATAM-3.seg-1"
+          "LATAM-3.seg-2"
         ],
         "argument": "El señor Disconzi se expresa como pasajero, calidad que lo sitúa como consumidor según la LPDC.",
         "element_id": "CL.LPDC.Art.3.b.elem.sujeto_pasivo",
@@ -356,7 +356,7 @@
         "element_name": "Relación de consumo",
         "status": "established",
         "evidence": [
-          "STG-5.seg-1"
+          "STG-5.seg-2"
         ],
         "argument": "La orden ‘Tiene que salir del avion’ evidencia una relación de transporte aéreo preexistente.",
         "element_id": "CL.LPDC.Art.3.b.elem.relacion_consumo",
@@ -369,7 +369,7 @@
         "element_name": "Servicio de transporte aéreo",
         "status": "established",
         "evidence": [
-          "STG-5.seg-1"
+          "STG-5.seg-2"
         ],
         "argument": "La mención del avión indica que el servicio contratado fue el transporte aéreo de pasajeros.",
         "element_id": "CL.LPDC.Art.3.b.elem.servicio_transporte",
@@ -382,7 +382,7 @@
         "element_name": "Falta de información veraz y oportuna",
         "status": "contested",
         "evidence": [
-          "LATAM-4.seg-12"
+          "LATAM-4.seg-13"
         ],
         "argument": "La frase 'la acceptas se quieres o no', pronunciada por la supervisora, sugiere una imposición sin explicación de alternativas, omitiendo información veraz y oportuna sobre los derechos del consumidor.",
         "element_id": "CL.LPDC.Art.3.b.elem.falta_informacion_veraz_oportuna",
@@ -403,8 +403,8 @@
         "element_name": "Sujeto activo: proveedor",
         "status": "established",
         "evidence": [
-          "STG-5.seg-1",
-          "LATAM-4.seg-12"
+          "STG-5.seg-2",
+          "LATAM-4.seg-13"
         ],
         "argument": "Los segmentos muestran que los interlocutores son personal de LATAM (Azafata y Supervisora Antonela), acreditando la calidad de proveedor de la aerolínea.",
         "element_id": "CL.LPDC.Art.23.elem.sujeto_activo_proveedor",
@@ -417,7 +417,7 @@
         "element_name": "Contexto: venta de bien o prestación de servicio",
         "status": "established",
         "evidence": [
-          "STG-5.seg-1"
+          "STG-5.seg-2"
         ],
         "argument": "La azafata ordena al pasajero salir del avión, lo que evidencia un contrato de transporte aéreo vigente.",
         "element_id": "CL.LPDC.Art.23.elem.contexto_comercial",
@@ -430,8 +430,8 @@
         "element_name": "Deficiencia en la calidad del servicio",
         "status": "strong",
         "evidence": [
-          "LATAM-4.seg-12",
-          "STG-5.seg-12"
+          "LATAM-4.seg-13",
+          "STG-5.seg-13"
         ],
         "argument": "La atención displicente y la amenaza de seguridad sin justificación constituyen una clara deficiencia en la calidad del servicio de transporte aéreo.",
         "element_id": "CL.LPDC.Art.23.elem.deficiencia_calidad_servicio",
@@ -446,8 +446,8 @@
         "element_name": "Actuación negligente del proveedor",
         "status": "strong",
         "evidence": [
-          "LATAM-4.seg-12",
-          "STG-5.seg-12"
+          "LATAM-4.seg-13",
+          "STG-5.seg-13"
         ],
         "argument": "La respuesta displicente de la supervisora ('la acceptas se quieres o no') y la activación injustificada de seguridad ante un reclamo legítimo demuestran una falta de diligencia en la atención al consumidor.",
         "element_id": "CL.LPDC.Art.23.elem.negligencia",
@@ -464,8 +464,8 @@
         "element_name": "Menoscabo al consumidor",
         "status": "established",
         "evidence": [
-          "LATAM-4.seg-1",
-          "LATAM-3.seg-12"
+          "LATAM-4.seg-2",
+          "LATAM-3.seg-13"
         ],
         "argument": "El pasajero manifiesta sentirse denigrado ('me están dejando como un idiota') y sufre la espera indefinida ('yo estoy esperando a la firma'), lo que configura un menoscabo moral.",
         "element_id": "CL.LPDC.Art.23.elem.menoscabo_consumidor",
@@ -478,8 +478,8 @@
         "element_name": "Relación causal con falla del servicio",
         "status": "strong",
         "evidence": [
-          "LATAM-4.seg-1",
-          "LATAM-4.seg-12"
+          "LATAM-4.seg-2",
+          "LATAM-4.seg-13"
         ],
         "argument": "Inmediatamente después del ultimátum displicente, el pasajero exterioriza su malestar, evidenciando una conexión directa entre el trato deficiente y el menoscabo.",
         "element_id": "CL.LPDC.Art.23.elem.relacion_causal",
@@ -497,7 +497,7 @@
   "note": "Full JSON reconstruction from markdown – includes all key admissions, legal reasoning, candidate articles, and cross-references.",
   "full_segments": [
     {
-      "segment_id": "LATAM-3.seg-1",
+      "segment_id": "LATAM-3.seg-2",
       "role_in_argument": "passenger_procedural_concern",
       "audio_offset_start": 9.19,
       "audio_offset_end": 12.06,
@@ -506,12 +506,12 @@
       "verbatim_sha256": "a1151ebbe601decc3e1e6756545ee263005c539a8b212b217f3407af38474f8e",
       "translation_en": "I think this gets a bit complicated.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_3.html#seg-1",
+      "source_uri": "Transcripts/timeline_latam_STG_3.html#seg-2",
       "source_sha256": "cae14ce169dcf8d9146e74f032f3b1d9b39471509e43cf27d02951f3660a2025",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-3.seg-12",
+      "segment_id": "LATAM-3.seg-13",
       "role_in_argument": "passenger_bureaucratic_delay_observation",
       "audio_offset_start": 55.78,
       "audio_offset_end": 57.12,
@@ -520,12 +520,12 @@
       "verbatim_sha256": "b48de2168bdb4029435ee9650213b8de60563b357979560bd017b5a8bce0bde3",
       "translation_en": "and I am waiting for the signature.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_3.html#seg-12",
+      "source_uri": "Transcripts/timeline_latam_STG_3.html#seg-13",
       "source_sha256": "cae14ce169dcf8d9146e74f032f3b1d9b39471509e43cf27d02951f3660a2025",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-1",
+      "segment_id": "LATAM-4.seg-2",
       "role_in_argument": "passenger_indignity_allegation",
       "audio_offset_start": 23.12,
       "audio_offset_end": 27.87,
@@ -534,12 +534,12 @@
       "verbatim_sha256": "b53e5be6bd62a0b05d07e5330fa2679cfdb322005f451c2b54cdbf634398d1a6",
       "translation_en": "because they are making me look like an idiot.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-1",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-2",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-12",
+      "segment_id": "LATAM-4.seg-13",
       "role_in_argument": "staff_dismissive_ultimatum",
       "audio_offset_start": 62.23,
       "audio_offset_end": 63,
@@ -548,12 +548,12 @@
       "verbatim_sha256": "ac0199adbd5032e0f9ad5d047bf604b677a051977c53c91dfd5683182f9168fe",
       "translation_en": "you accept it whether you want to or not.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-12",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-13",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-40",
+      "segment_id": "LATAM-4.seg-41",
       "role_in_argument": "passenger_offhand_remark",
       "audio_offset_start": 137.33,
       "audio_offset_end": 141.35,
@@ -562,12 +562,12 @@
       "verbatim_sha256": "678d0ac8479ff897dbbc3a464b1f9c5ff866457adb15bc87f4c40f389948dbc9",
       "translation_en": "ah, that one has.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-40",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-41",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-5.seg-1",
+      "segment_id": "STG-5.seg-2",
       "role_in_argument": "staff_disembarkation_order",
       "audio_offset_start": 2.87,
       "audio_offset_end": 3.52,
@@ -576,12 +576,12 @@
       "verbatim_sha256": "97c0a1e2f91f83562cb175fdeed34c32c69e31b990b92fbdddf0f4517d74ec8f",
       "translation_en": "You have to leave the plane, you have to get off.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_5.html#seg-1",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_5.html#seg-2",
       "source_sha256": "88322947b6ce0c6461ab3571bafe058c055f5d99a9f5cc42365790fedfa744f3",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-5.seg-12",
+      "segment_id": "STG-5.seg-13",
       "role_in_argument": "staff_security_escalation",
       "audio_offset_start": 50,
       "audio_offset_end": 51.7,
@@ -590,12 +590,12 @@
       "verbatim_sha256": "43d8b8f8f52c43afad737350fd42a4f7adddfcba075d58a6e599c5c25b9aa349",
       "translation_en": "We've already called security. You still have to get off.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_5.html#seg-12",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_5.html#seg-13",
       "source_sha256": "88322947b6ce0c6461ab3571bafe058c055f5d99a9f5cc42365790fedfa744f3",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-3.seg-40",
+      "segment_id": "LATAM-3.seg-41",
       "role_in_argument": "empty_utterance",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -604,12 +604,12 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "legacy-unanchored",
-      "source_uri": "legacy://CL-028/LATAM-3.seg-40",
+      "source_uri": "legacy://CL-028/LATAM-3.seg-41",
       "source_sha256": "321443baa12e2c5f4dec0a1825e0128abee3ff89b95c421319ae7057b80d1378",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-5.seg-40",
+      "segment_id": "STG-5.seg-41",
       "role_in_argument": "empty_utterance",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -618,7 +618,7 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "legacy-unanchored",
-      "source_uri": "legacy://CL-028/STG-5.seg-40",
+      "source_uri": "legacy://CL-028/STG-5.seg-41",
       "source_sha256": "134e8eaf25428c0a7ab00322e98148cc73c7456965089be0916f404656f0424a",
       "audio_uri": null
     }

@@ -159,7 +159,7 @@
         "element_name": "Sujeto activo: empleado público",
         "status": "established",
         "evidence": [
-          "STG-7.seg-40"
+          "STG-7.seg-41"
         ],
         "argument": "El hablante identificado como 'DGAC - Of' es un funcionario de la Dirección General de Aeronáutica Civil, organismo público, por lo que ostenta la calidad de empleado público.",
         "element_id": "CL.CPCL.T4.Art.255.1.elem.sujeto_activo_empleado_publico",
@@ -172,7 +172,7 @@
         "element_name": "Acto del servicio",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-40"
+          "STG-7.seg-41"
         ],
         "argument": "El oficial de DGAC se dirige al pasajero en el contexto de un reclamo, actuando en ejercicio de sus funciones oficiales según su rol en el incidente.",
         "element_id": "CL.CPCL.T4.Art.255.1.elem.acto_del_servicio",
@@ -185,8 +185,8 @@
         "element_name": "Vejación injusta",
         "status": "contested",
         "evidence": [
-          "STG-7.seg-12",
-          "STG-7.seg-40"
+          "STG-7.seg-13",
+          "STG-7.seg-41"
         ],
         "argument": "La expresión 'En ese caso deve saber como son los procedimentos' del oficial de DGAC podría interpretarse como una vejación, pero no constituye una afrenta manifiesta. El pasajero manifestó sentirse humillado, pero la valoración definitiva depende de la interpretación judicial.",
         "element_id": "CL.CPCL.T4.Art.255.1.elem.vejacion_injusta",
@@ -203,7 +203,7 @@
         "element_name": "Sujeto pasivo: personas",
         "status": "established",
         "evidence": [
-          "STG-7.seg-12"
+          "STG-7.seg-13"
         ],
         "argument": "El pasajero Leandro Disconzi es una persona natural afectada por la interacción con el funcionario público.",
         "element_id": "CL.CPCL.T4.Art.255.1.elem.sujeto_pasivo_personas",
@@ -321,9 +321,9 @@
         "element_name": "Sujeto activo: proveedor",
         "status": "strong",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-5.seg-12",
-          "STG-6.seg-40"
+          "STG-5.seg-2",
+          "STG-5.seg-13",
+          "STG-6.seg-41"
         ],
         "argument": "Los segmentos muestran a personal de Latam actuando en funciones propias de la prestación de servicios de transporte aéreo, lo que permite inferir la calidad de proveedor de la aerolínea.",
         "element_id": "CL.LPDC.Art.23.1.elem.proveedor",
@@ -338,9 +338,9 @@
         "element_name": "Venta de bien o prestación de servicio",
         "status": "strong",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-6.seg-40",
-          "STG-7.seg-12"
+          "STG-5.seg-2",
+          "STG-6.seg-41",
+          "STG-7.seg-13"
         ],
         "argument": "La interacción ocurre en el contexto de abordaje y posterior remoción de un vuelo, lo que evidencia una relación de consumo por servicio de transporte aéreo.",
         "element_id": "CL.LPDC.Art.23.1.elem.venta_o_prestacion",
@@ -353,8 +353,8 @@
         "element_name": "Negligencia del proveedor",
         "status": "contested",
         "evidence": [
-          "STG-6.seg-12",
-          "STG-7.seg-40"
+          "STG-6.seg-13",
+          "STG-7.seg-41"
         ],
         "argument": "El pasajero alega que la remoción fue arbitraria, mientras que el oficial de DGAC sugiere que se siguieron procedimientos, lo que deja la existencia de negligencia en disputa.",
         "element_id": "CL.LPDC.Art.23.1.elem.negligencia",
@@ -372,7 +372,7 @@
         "element_name": "Menoscabo al consumidor",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-12"
+          "STG-7.seg-13"
         ],
         "argument": "El pasajero expresó haber perdido su vuelo y sentirse humillado, indicando un perjuicio cierto.",
         "element_id": "CL.LPDC.Art.23.1.elem.menoscabo",
@@ -387,7 +387,7 @@
         "element_name": "Falla o deficiencia en calidad, seguridad o condiciones del servicio",
         "status": "contested",
         "evidence": [
-          "STG-6.seg-12"
+          "STG-6.seg-13"
         ],
         "argument": "El pasajero afirma que la remoción fue por una pregunta que no gustó, lo que podría constituir una falla en la calidad del servicio. Sin embargo, no hay confirmación de que esa fuera la causa real.",
         "element_id": "CL.LPDC.Art.23.1.elem.falla_calidad",
@@ -408,7 +408,7 @@
   "note": "Full JSON reconstruction from markdown – includes all key admissions, legal reasoning, candidate articles, and cross-references.",
   "full_segments": [
     {
-      "segment_id": "STG-5.seg-1",
+      "segment_id": "STG-5.seg-2",
       "role_in_argument": "private_staff_removal_demand",
       "audio_offset_start": 2.87,
       "audio_offset_end": 3.52,
@@ -417,12 +417,12 @@
       "verbatim_sha256": "97c0a1e2f91f83562cb175fdeed34c32c69e31b990b92fbdddf0f4517d74ec8f",
       "translation_en": "You have to leave the plane, you have to get off.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_5.html#seg-1",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_5.html#seg-2",
       "source_sha256": "88322947b6ce0c6461ab3571bafe058c055f5d99a9f5cc42365790fedfa744f3",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-5.seg-12",
+      "segment_id": "STG-5.seg-13",
       "role_in_argument": "private_staff_security_activation_warning",
       "audio_offset_start": 50,
       "audio_offset_end": 51.7,
@@ -431,12 +431,12 @@
       "verbatim_sha256": "43d8b8f8f52c43afad737350fd42a4f7adddfcba075d58a6e599c5c25b9aa349",
       "translation_en": "We already activated security. You are still going to have to get off.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_5.html#seg-12",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_5.html#seg-13",
       "source_sha256": "88322947b6ce0c6461ab3571bafe058c055f5d99a9f5cc42365790fedfa744f3",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-6.seg-1",
+      "segment_id": "STG-6.seg-2",
       "role_in_argument": "passenger_seeks_confirmation",
       "audio_offset_start": 13,
       "audio_offset_end": 13.5,
@@ -445,12 +445,12 @@
       "verbatim_sha256": "9754246b4c9e01eb103c4eeada1d6e56323a2f802c3b593ab1f9c8963720bf8e",
       "translation_en": "Yes?",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_6.html#seg-1",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_6.html#seg-2",
       "source_sha256": "eb5c0de30326eac272186164fd04796e665a8152b85f857408a977774a6c140a",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-6.seg-12",
+      "segment_id": "STG-6.seg-13",
       "role_in_argument": "passenger_alleges_retaliatory_removal",
       "audio_offset_start": 46.6,
       "audio_offset_end": 54.4,
@@ -459,12 +459,12 @@
       "verbatim_sha256": "af95061994ba0702af2010510a56e755f27f3bb981365a317b0cde4c200e3f03",
       "translation_en": "I'll leave on my own. But prove that to me, because it's simply someone who didn't like the question I asked and is trying to do that. Simply, you understand?",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_6.html#seg-12",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_6.html#seg-13",
       "source_sha256": "eb5c0de30326eac272186164fd04796e665a8152b85f857408a977774a6c140a",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-6.seg-40",
+      "segment_id": "STG-6.seg-41",
       "role_in_argument": "security_staff_boarding_eligibility_remark",
       "audio_offset_start": 679.01,
       "audio_offset_end": 679.58,
@@ -473,12 +473,12 @@
       "verbatim_sha256": "0eacbecad9479ba928ff637d4a2e82e4bc3d68c7e289cca79b96be33f8149363",
       "translation_en": "could board.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_6.html#seg-40",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_6.html#seg-41",
       "source_sha256": "eb5c0de30326eac272186164fd04796e665a8152b85f857408a977774a6c140a",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-1",
+      "segment_id": "STG-7.seg-2",
       "role_in_argument": "passenger_seeks_target_identification",
       "audio_offset_start": 95.2,
       "audio_offset_end": 95.84,
@@ -487,12 +487,12 @@
       "verbatim_sha256": "9ddfe645de780cea07e59a43d69ee290e78309025673af740107ee7c89ee9b83",
       "translation_en": "To him?",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-1",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-2",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-12",
+      "segment_id": "STG-7.seg-13",
       "role_in_argument": "passenger_claims_humiliation_and_flight_loss",
       "audio_offset_start": 136.98,
       "audio_offset_end": 142.53,
@@ -501,12 +501,12 @@
       "verbatim_sha256": "b46dccc4cf0984ac0fee1143e9b8c5f7e226614e59820d2e472a6f0b220bbfcc",
       "translation_en": "I'm extremely calm because I'm very angry because I lost my flight, I was humiliated.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-12",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-13",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-40",
+      "segment_id": "STG-7.seg-41",
       "role_in_argument": "dgac_officer_dismisses_passenger_complaint",
       "audio_offset_start": 393.23,
       "audio_offset_end": 395.77,
@@ -515,12 +515,12 @@
       "verbatim_sha256": "522e6311e121960970cad020ccaf5c5b9fe04ed531da9f55a3dc732ed1450129",
       "translation_en": "In that case you must know how the procedures are.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-40",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-41",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-5.seg-40",
+      "segment_id": "STG-5.seg-41",
       "role_in_argument": "empty_segment",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -529,7 +529,7 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "legacy-unanchored",
-      "source_uri": "legacy://CL-030/STG-5.seg-40",
+      "source_uri": "legacy://CL-030/STG-5.seg-41",
       "source_sha256": "134e8eaf25428c0a7ab00322e98148cc73c7456965089be0916f404656f0424a",
       "audio_uri": null
     }

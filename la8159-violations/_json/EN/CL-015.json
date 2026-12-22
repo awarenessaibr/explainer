@@ -30,7 +30,7 @@
       "2026-05-12T07:07:15.805438+00:00: value=0.63"
     ],
     "validated": true,
-    "note": "V10 validated. 12/12 authorities pending verification. V01 warning: 3 segments unresolved (LATAM-2.seg-40, LATAM-3.seg-40, STG-5.seg-40). V11 warning: agent-misfit on CHIPENCOD 193 and CPCL 255 (public-official defendant required but LATAM is private)."
+    "note": "V10 validated. 12/12 authorities pending verification. V01 warning: 3 segments unresolved (LATAM-2.seg-41, LATAM-3.seg-41, STG-5.seg-41). V11 warning: agent-misfit on CHIPENCOD 193 and CPCL 255 (public-official defendant required but LATAM is private)."
   },
   "incident_timestamp": "2024-07-05T13:30:00-04:00",
   "incident_timestamp_display": "2024-07-05 (SCL, flight LA8159)",
@@ -156,8 +156,8 @@
         "element_name": "Sujeto activo: empleado público",
         "status": "contested",
         "evidence": [
-          "STG-5.seg-12",
-          "STG-29.seg-12"
+          "STG-5.seg-13",
+          "STG-29.seg-13"
         ],
         "argument": "Los supervisores y tripulantes de LATAM activaron protocolos de seguridad y redactaron documentos de contingencia con efectos jurídicos (denuncia, denegación de embarque). La calificación como empleado público depende de si se les reconoce función pública delegada conforme al art. 260 CP.",
         "element_id": "CL.CHIPENCOD.Art.193.1.elem.sujeto_activo_empleado_publico",
@@ -175,9 +175,9 @@
         "element_name": "Abuso del oficio",
         "status": "strong",
         "evidence": [
-          "STG-5.seg-12",
-          "STG-29.seg-12",
-          "LATAM-2.seg-12"
+          "STG-5.seg-13",
+          "STG-29.seg-13",
+          "LATAM-2.seg-13"
         ],
         "argument": "El personal de LATAM utilizó sus atribuciones operativas (activación de seguridad, redacción de carta de contingencia, derivación al área legal) para producir documentación que contenía imputaciones falsas contra el pasajero. El abuso se configura porque las facultades del cargo fueron el medio para materializar la falsedad.",
         "element_id": "CL.CHIPENCOD.Art.193.4.elem.abuso_del_oficio",
@@ -192,9 +192,9 @@
         "element_name": "Acto del oficio: documento público o auténtico",
         "status": "contested",
         "evidence": [
-          "STG-29.seg-12",
-          "LATAM-2.seg-1",
-          "LATAM-3.seg-12"
+          "STG-29.seg-13",
+          "LATAM-2.seg-2",
+          "LATAM-3.seg-13"
         ],
         "argument": "Existe evidencia de la redacción de una 'carta de contingencia' y de un documento que el pasajero esperaba le fuera firmado. Si estos documentos fueron presentados ante autoridades (PDI, fiscalía) como reportes oficiales de incidente, podrían calificar como documentos públicos o al menos como instrumentos con valor probatorio oficial.",
         "element_id": "CL.CHIPENCOD.Art.193.4.elem.acto_del_oficio",
@@ -212,8 +212,8 @@
         "element_name": "Modalidad típica N°4: faltar a la verdad en la narración de hechos sustanciales",
         "status": "strong",
         "evidence": [
-          "STG-29.seg-40",
-          "STG-5.seg-12"
+          "STG-29.seg-41",
+          "STG-5.seg-13"
         ],
         "argument": "El pasajero declara que fue acusado de agresión y de pasar solo por la puerta de embarque, hechos que la policía verificó mediante CCTV como falsos. Estas imputaciones falsas fueron la base para activar el protocolo de seguridad y presumiblemente quedaron consignadas en la documentación de contingencia. Son hechos sustanciales porque fundamentaron la denegación de embarque y la intervención policial.",
         "element_id": "CL.CHIPENCOD.Art.193.4.elem.modalidad_tipica_faltar_verdad_hechos_sustanciales",
@@ -230,7 +230,7 @@
         "element_name": "Modalidad típica N°2: suponer en un acto la intervención de personas que no la han tenido",
         "status": "weak",
         "evidence": [
-          "STG-29.seg-40"
+          "STG-29.seg-41"
         ],
         "argument": "El pasajero refiere acusaciones falsas atribuidas a una persona específica ('la misma persona que me acusó'), lo que podría implicar que en el documento se consignó la intervención de testigos o denunciantes que no presenciaron los hechos. Sin embargo, no hay evidencia directa en los segmentos de que el documento atribuya intervención a personas inexistentes o ausentes.",
         "element_id": "CL.CHIPENCOD.Art.193.2.elem.modalidad_tipica_suponer_intervencion_personas",
@@ -248,7 +248,7 @@
         "element_name": "Modalidad típica N°1: contrahacer o fingir letra, firma o rúbrica",
         "status": "weak",
         "evidence": [
-          "LATAM-3.seg-12"
+          "LATAM-3.seg-13"
         ],
         "argument": "El pasajero menciona estar 'esperando la firma', lo que sugiere que un documento requería suscripción. No obstante, no hay evidencia en los segmentos de que se haya contrahecho o fingido una firma ajena.",
         "element_id": "CL.CHIPENCOD.Art.193.1.elem.modalidad_tipica_contrahacer_firma",
@@ -266,9 +266,9 @@
         "element_name": "Objeto material: documento en que recae la falsedad",
         "status": "contested",
         "evidence": [
-          "STG-29.seg-12",
-          "LATAM-2.seg-1",
-          "LATAM-3.seg-12"
+          "STG-29.seg-13",
+          "LATAM-2.seg-2",
+          "LATAM-3.seg-13"
         ],
         "argument": "Se identifica al menos una 'carta de contingencia' cuyo contenido el supervisor de ventas propone 'ajustar', y un documento que el pasajero solicita ver y cuya firma espera. Estos constituyen el objeto material, pero su existencia física y contenido exacto no están plenamente acreditados en los segmentos disponibles.",
         "element_id": "CL.CHIPENCOD.Art.193.4.elem.objeto_material_documento",
@@ -286,9 +286,9 @@
         "element_name": "Resultado / perjuicio",
         "status": "strong",
         "evidence": [
-          "STG-29.seg-40",
-          "STG-5.seg-1",
-          "STG-5.seg-12"
+          "STG-29.seg-41",
+          "STG-5.seg-2",
+          "STG-5.seg-13"
         ],
         "argument": "El pasajero fue removido del avión, sometido a intervención policial y acusado falsamente de agresión, con el consiguiente perjuicio a su libertad ambulatoria, honra y derecho al transporte contratado. El perjuicio es concreto y directamente derivado de la documentación falsificada.",
         "element_id": "CL.CHIPENCOD.Art.193.4.elem.resultado_perjuicio",
@@ -301,9 +301,9 @@
         "element_name": "Tipicidad subjetiva: dolo de falsedad",
         "status": "strong",
         "evidence": [
-          "STG-29.seg-12",
-          "STG-29.seg-40",
-          "STG-5.seg-12"
+          "STG-29.seg-13",
+          "STG-29.seg-41",
+          "STG-5.seg-13"
         ],
         "argument": "El supervisor de ventas propone 'ajustar' el contenido de la carta de contingencia, lo que evidencia conocimiento de que el contenido no se correspondía con la realidad y voluntad de modificarlo. Además, la verificación policial por CCTV demostró que las acusaciones eran falsas, y el personal que las formuló necesariamente conocía su falsedad al ser testigo directo de los hechos.",
         "element_id": "CL.CHIPENCOD.Art.193.4.elem.tipicidad_subjetiva_dolo",
@@ -322,9 +322,9 @@
         "element_name": "Sujeto activo: particular (no funcionario público)",
         "status": "strong",
         "evidence": [
-          "STG-29.seg-12",
-          "STG-5.seg-12",
-          "LATAM-2.seg-12"
+          "STG-29.seg-13",
+          "STG-5.seg-13",
+          "LATAM-2.seg-13"
         ],
         "argument": "Los segmentos muestran que personal de LATAM (supervisores de ventas, tripulación) —quienes no son funcionarios públicos— participaron en la elaboración y uso de documentos. Diego (supervisor de ventas) interviene en la redacción de una 'carta de contingencia' y la tripulación activa protocolos de seguridad sobre la base de acusaciones que el pasajero afirma fueron probadas falsas. Estos sujetos actúan como particulares, no como empleados públicos.",
         "element_id": "CL.CHIPENCOD.Art.194.elem.sujeto_activo_particular",
@@ -341,9 +341,9 @@
         "element_name": "Sujeto pasivo: fe pública y perjudicado directo",
         "status": "strong",
         "evidence": [
-          "STG-29.seg-40",
-          "LATAM-2.seg-1",
-          "LATAM-3.seg-12"
+          "STG-29.seg-41",
+          "LATAM-2.seg-2",
+          "LATAM-3.seg-13"
         ],
         "argument": "El pasajero Leandro Disconzi aparece como perjudicado directo: solicita ver la carta que se le atribuye, espera una firma, y sufre consecuencias operativas (denegación de embarque, activación de seguridad) derivadas de documentos cuyo contenido impugna. La fe pública resulta afectada en cuanto los documentos producidos circulan ante autoridades policiales y aeroportuarias.",
         "element_id": "CL.CHIPENCOD.Art.194.elem.sujeto_pasivo",
@@ -358,9 +358,9 @@
         "element_name": "Objeto material: documento público o auténtico",
         "status": "contested",
         "evidence": [
-          "STG-29.seg-12",
-          "LATAM-2.seg-1",
-          "LATAM-3.seg-12"
+          "STG-29.seg-13",
+          "LATAM-2.seg-2",
+          "LATAM-3.seg-13"
         ],
         "argument": "Se hace referencia a una 'carta de contingencia' que el supervisor Diego solicita ajustar, y a una 'carta' que el pasajero pide ver y cuya firma espera. Si dicha carta constituye un acta de incidentes de seguridad aeronáutica o un informe oficial presentado ante la policía o la DGAC, podría calificar como documento público o auténtico. Sin embargo, los segmentos no permiten determinar con certeza la naturaleza jurídica del documento.",
         "element_id": "CL.CHIPENCOD.Art.194.elem.objeto_material_documento_publico_o_autentico",
@@ -379,9 +379,9 @@
         "element_name": "Modalidad típica: comisión de alguna de las falsedades del Art. 193",
         "status": "strong",
         "evidence": [
-          "STG-29.seg-40",
-          "STG-29.seg-12",
-          "STG-5.seg-12"
+          "STG-29.seg-41",
+          "STG-29.seg-13",
+          "STG-5.seg-13"
         ],
         "argument": "El pasajero declara que fue acusado de agresión y de pasar solo por la puerta de embarque, y que la policía verificó mediante cámaras que ambas acusaciones eran mentira. Si estas acusaciones falsas fueron plasmadas en la 'carta de contingencia' o en un informe de seguridad, se configuraría la modalidad del Art. 193 N° 4 (faltar a la verdad en la narración de hechos sustanciales). Además, el supervisor Diego solicita 'ajustar' el contenido de la carta, lo que sugiere manipulación deliberada del contenido documental.",
         "element_id": "CL.CHIPENCOD.Art.194.elem.modalidad_tipica_falsedad_art193",
@@ -400,9 +400,9 @@
         "element_name": "Mutatio veritatis: discordancia entre lo declarado y la realidad",
         "status": "strong",
         "evidence": [
-          "STG-29.seg-40"
+          "STG-29.seg-41"
         ],
-        "argument": "El segmento STG-29.seg-40 contiene la declaración del pasajero de que fue acusado de agresión y de pasar solo por el boarding gate, y que la policía comprobó mediante cámaras que ambas acusaciones eran falsas. Si estas acusaciones fueron incorporadas a un documento, la discordancia entre lo narrado documentalmente y la realidad verificada por CCTV constituiría la mutatio veritatis exigida por el tipo.",
+        "argument": "El segmento STG-29.seg-41 contiene la declaración del pasajero de que fue acusado de agresión y de pasar solo por el boarding gate, y que la policía comprobó mediante cámaras que ambas acusaciones eran falsas. Si estas acusaciones fueron incorporadas a un documento, la discordancia entre lo narrado documentalmente y la realidad verificada por CCTV constituiría la mutatio veritatis exigida por el tipo.",
         "element_id": "CL.CHIPENCOD.Art.194.elem.mutatio_veritatis",
         "doctrinal_basis": "La doctrina penal chilena (Etcheberry, Politoff/Matus/Ramírez) exige que la falsedad sea idónea, es decir, que la alteración de la verdad sea capaz de inducir a error y tenga relevancia jurídica. No basta una inexactitud inocua; debe existir una discordancia sustancial entre lo consignado en el documento y la realidad de los hechos.",
         "weaknesses": [
@@ -417,10 +417,10 @@
         "element_name": "Resultado / perjuicio: daño efectivo o potencial derivado de la falsedad",
         "status": "strong",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-5.seg-12",
-          "LATAM-2.seg-12",
-          "LATAM-3.seg-1"
+          "STG-5.seg-2",
+          "STG-5.seg-13",
+          "LATAM-2.seg-13",
+          "LATAM-3.seg-2"
         ],
         "argument": "El pasajero fue obligado a descender del avión ('Tiene que salir del avion, tiene que bajar'), se activó el protocolo de seguridad ('Ya activamos seguridad'), y se le derivó al área legal sin resolución inmediata. Estos hechos constituyen perjuicios concretos: privación del transporte contratado, estigmatización ante otros pasajeros, y sometimiento a procedimientos policiales, todo ello sobre la base de acusaciones que el pasajero afirma fueron probadas falsas.",
         "element_id": "CL.CHIPENCOD.Art.194.elem.resultado_perjuicio",
@@ -439,11 +439,11 @@
         "element_name": "Tipicidad subjetiva: dolo directo de falsificar",
         "status": "contested",
         "evidence": [
-          "STG-29.seg-12",
-          "STG-29.seg-40",
-          "STG-5.seg-12"
+          "STG-29.seg-13",
+          "STG-29.seg-41",
+          "STG-5.seg-13"
         ],
-        "argument": "El segmento STG-29.seg-12 muestra al supervisor Diego solicitando que se 'ajuste' la carta de contingencia, lo que sugiere intervención consciente y deliberada en el contenido del documento. La activación de seguridad basada en acusaciones que la policía habría desmentido mediante CCTV indica que los autores conocían o debían conocer la falsedad de los hechos imputados al pasajero. Sin embargo, el dolo directo requiere prueba más robusta de que los autores sabían que las acusaciones eran falsas al momento de plasmarlas en el documento.",
+        "argument": "El segmento STG-29.seg-13 muestra al supervisor Diego solicitando que se 'ajuste' la carta de contingencia, lo que sugiere intervención consciente y deliberada en el contenido del documento. La activación de seguridad basada en acusaciones que la policía habría desmentido mediante CCTV indica que los autores conocían o debían conocer la falsedad de los hechos imputados al pasajero. Sin embargo, el dolo directo requiere prueba más robusta de que los autores sabían que las acusaciones eran falsas al momento de plasmarlas en el documento.",
         "element_id": "CL.CHIPENCOD.Art.194.elem.tipicidad_subjetiva_dolo",
         "doctrinal_basis": "El delito de falsedad documental exige dolo directo: el autor debe tener conocimiento de que está consignando hechos falsos en un documento público o auténtico y voluntad de hacerlo. No se admite la comisión culposa. La doctrina mayoritaria (Garrido Montt, Etcheberry) exige además conciencia de la idoneidad lesiva de la falsedad.",
         "weaknesses": [
@@ -462,11 +462,11 @@
         "element_name": "Sujeto activo (autor de la falsedad)",
         "status": "contested",
         "evidence": [
-          "STG-29.seg-12",
-          "STG-5.seg-12",
-          "LATAM-2.seg-12"
+          "STG-29.seg-13",
+          "STG-5.seg-13",
+          "LATAM-2.seg-13"
         ],
-        "argument": "Los segmentos muestran que personal de LATAM (supervisor Diego, tripulación de cabina, supervisora Antonela) participó en la cadena de producción y uso de documentos cuestionados —carta de contingencia y acusaciones formales—. Sin embargo, no se identifica con precisión quién redactó materialmente el instrumento privado falsificado. La participación del departamento de ventas en el ajuste de la 'carta de contingencia' (STG-29.seg-12) sugiere autoría o coautoría funcional, pero requiere prueba adicional de individualización.",
+        "argument": "Los segmentos muestran que personal de LATAM (supervisor Diego, tripulación de cabina, supervisora Antonela) participó en la cadena de producción y uso de documentos cuestionados —carta de contingencia y acusaciones formales—. Sin embargo, no se identifica con precisión quién redactó materialmente el instrumento privado falsificado. La participación del departamento de ventas en el ajuste de la 'carta de contingencia' (STG-29.seg-13) sugiere autoría o coautoría funcional, pero requiere prueba adicional de individualización.",
         "element_id": "CL.CHIPENCOD.Art.197.elem.sujeto_activo",
         "doctrinal_basis": "Art. 197 CP emplea la fórmula 'El que…', por lo que el sujeto activo es común: cualquier persona natural. No se exige calidad especial, a diferencia del Art. 193 que requiere empleado público. La imputación debe individualizar a la(s) persona(s) que materialmente confeccionaron o participaron en la confección del instrumento privado falsificado.",
         "weaknesses": [
@@ -483,11 +483,11 @@
         "element_name": "Sujeto pasivo (tercero perjudicado)",
         "status": "strong",
         "evidence": [
-          "STG-29.seg-40",
-          "LATAM-2.seg-1",
-          "LATAM-3.seg-1"
+          "STG-29.seg-41",
+          "LATAM-2.seg-2",
+          "LATAM-3.seg-2"
         ],
-        "argument": "El pasajero Leandro Disconzi aparece claramente como el tercero afectado: solicita ver la carta (LATAM-2.seg-1), reconoce la complejidad del procedimiento (LATAM-3.seg-1) y fue objeto de acusaciones falsas documentadas. Su individualización como sujeto pasivo es suficiente, aunque la cuantificación del perjuicio requiere desarrollo adicional.",
+        "argument": "El pasajero Leandro Disconzi aparece claramente como el tercero afectado: solicita ver la carta (LATAM-2.seg-2), reconoce la complejidad del procedimiento (LATAM-3.seg-2) y fue objeto de acusaciones falsas documentadas. Su individualización como sujeto pasivo es suficiente, aunque la cuantificación del perjuicio requiere desarrollo adicional.",
         "element_id": "CL.CHIPENCOD.Art.197.elem.sujeto_pasivo",
         "doctrinal_basis": "El 'tercero' del Art. 197 es la persona natural o jurídica que sufre perjuicio patrimonial o extrapatrimonial derivado de la falsedad. La doctrina chilena (Garrido Montt, Etcheberry) exige que el perjuicio recaiga sobre persona determinada o determinable.",
         "weaknesses": [],
@@ -498,11 +498,11 @@
         "element_name": "Objeto material (instrumento privado)",
         "status": "strong",
         "evidence": [
-          "STG-29.seg-12",
-          "LATAM-2.seg-1",
-          "LATAM-3.seg-12"
+          "STG-29.seg-13",
+          "LATAM-2.seg-2",
+          "LATAM-3.seg-13"
         ],
-        "argument": "Se identifican al menos dos instrumentos privados relevantes: (1) la 'carta de contingencia' cuyo contenido el supervisor Diego propone ajustar (STG-29.seg-12), y (2) la carta o documento que el pasajero solicita ver y cuya firma espera (LATAM-2.seg-1, LATAM-3.seg-12). Ambos constituyen instrumentos privados con aptitud probatoria en el contexto del transporte aéreo y eventuales reclamaciones.",
+        "argument": "Se identifican al menos dos instrumentos privados relevantes: (1) la 'carta de contingencia' cuyo contenido el supervisor Diego propone ajustar (STG-29.seg-13), y (2) la carta o documento que el pasajero solicita ver y cuya firma espera (LATAM-2.seg-2, LATAM-3.seg-13). Ambos constituyen instrumentos privados con aptitud probatoria en el contexto del transporte aéreo y eventuales reclamaciones.",
         "element_id": "CL.CHIPENCOD.Art.197.elem.objeto_material",
         "doctrinal_basis": "Art. 197 exige que la falsedad recaiga sobre un 'instrumento privado', es decir, un documento no otorgado ante funcionario público competente pero que tiene aptitud probatoria en el tráfico jurídico. La doctrina (Politoff/Matus/Ramírez) incluye cartas, informes internos, actas de hechos y documentos corporativos que producen efectos jurídicos frente a terceros.",
         "weaknesses": [
@@ -519,11 +519,11 @@
         "element_name": "Modalidad típica (alguna de las falsedades del Art. 193 CP)",
         "status": "strong",
         "evidence": [
-          "STG-29.seg-40",
-          "STG-29.seg-12",
-          "STG-5.seg-12"
+          "STG-29.seg-41",
+          "STG-29.seg-13",
+          "STG-5.seg-13"
         ],
-        "argument": "La evidencia apunta principalmente a la modalidad del Art. 193 N°4 (faltar a la verdad en la narración de hechos sustanciales): el pasajero declara que fue acusado falsamente de agresión y de pasar solo por la puerta de embarque, hechos desmentidos por cámaras de seguridad (STG-29.seg-40). Adicionalmente, la propuesta de 'ajustar' la carta de contingencia (STG-29.seg-12) sugiere la modalidad del N°3 (atribuir declaraciones distintas) o N°6 (alterar documento cambiando su sentido). La activación de seguridad sobre bases falsificadas (STG-5.seg-12) corrobora que el contenido mendaz del instrumento tuvo efectos operativos.",
+        "argument": "La evidencia apunta principalmente a la modalidad del Art. 193 N°4 (faltar a la verdad en la narración de hechos sustanciales): el pasajero declara que fue acusado falsamente de agresión y de pasar solo por la puerta de embarque, hechos desmentidos por cámaras de seguridad (STG-29.seg-41). Adicionalmente, la propuesta de 'ajustar' la carta de contingencia (STG-29.seg-13) sugiere la modalidad del N°3 (atribuir declaraciones distintas) o N°6 (alterar documento cambiando su sentido). La activación de seguridad sobre bases falsificadas (STG-5.seg-13) corrobora que el contenido mendaz del instrumento tuvo efectos operativos.",
         "element_id": "CL.CHIPENCOD.Art.197.elem.modalidad_tipica",
         "doctrinal_basis": "Art. 197 remite a las modalidades falsarias del Art. 193 CP, que incluye: contrahaciendo o fingiendo firma (N°1), suponiendo intervención de personas que no la han tenido (N°2), atribuyendo declaraciones distintas de las hechas (N°3), faltando a la verdad en la narración de hechos sustanciales (N°4), alterando fechas verdaderas (N°5), haciendo alteración en documento que cambie su sentido (N°6), dando copia en forma fehaciente de documento supuesto (N°7), u ocultando en perjuicio del Estado o particular (N°8). Basta que se configure una de estas modalidades.",
         "weaknesses": [
@@ -540,10 +540,10 @@
         "element_name": "Naturaleza de la falsedad (material o ideológica en instrumento privado)",
         "status": "contested",
         "evidence": [
-          "STG-29.seg-40",
-          "STG-29.seg-12"
+          "STG-29.seg-41",
+          "STG-29.seg-13"
         ],
-        "argument": "La evidencia disponible sugiere falsedad ideológica: el contenido del instrumento (acusaciones de agresión y paso no autorizado) fue desmentido por verificación policial con cámaras (STG-29.seg-40). La propuesta de 'ajustar' la carta (STG-29.seg-12) podría también configurar falsedad material si implicó alteración de un documento preexistente. La calificación exacta es contestada y depende del examen pericial del instrumento.",
+        "argument": "La evidencia disponible sugiere falsedad ideológica: el contenido del instrumento (acusaciones de agresión y paso no autorizado) fue desmentido por verificación policial con cámaras (STG-29.seg-41). La propuesta de 'ajustar' la carta (STG-29.seg-13) podría también configurar falsedad material si implicó alteración de un documento preexistente. La calificación exacta es contestada y depende del examen pericial del instrumento.",
         "element_id": "CL.CHIPENCOD.Art.197.elem.falsedad_material_o_ideologica",
         "doctrinal_basis": "La doctrina mayoritaria chilena (Etcheberry, Garrido Montt) acepta que el Art. 197 abarca tanto la falsedad material (alteración física del documento) como la falsedad ideológica (consignar hechos falsos en documento formalmente genuino) cuando se trata de instrumento privado, a diferencia de la discusión más restrictiva en instrumentos públicos. La jurisprudencia reciente ha admitido la falsedad ideológica en instrumento privado cuando el documento tiene función probatoria relevante.",
         "weaknesses": [
@@ -560,12 +560,12 @@
         "element_name": "Perjuicio de tercero (resultado típico)",
         "status": "strong",
         "evidence": [
-          "STG-29.seg-40",
-          "STG-5.seg-1",
-          "STG-5.seg-12",
-          "LATAM-3.seg-1"
+          "STG-29.seg-41",
+          "STG-5.seg-2",
+          "STG-5.seg-13",
+          "LATAM-3.seg-2"
         ],
-        "argument": "El perjuicio se manifiesta en múltiples dimensiones: (1) el pasajero fue forzado a descender del avión mediante activación de protocolo de seguridad basado en acusaciones falsas (STG-5.seg-1, STG-5.seg-12), lo que constituye perjuicio patrimonial (pérdida del servicio de transporte contratado) y extrapatrimonial (afectación a la honra por acusación de agresión); (2) las acusaciones falsas fueron desmentidas por verificación policial con CCTV (STG-29.seg-40), confirmando que el perjuicio derivó directamente de la falsedad; (3) el pasajero reconoce la complejidad y gravedad de su situación (LATAM-3.seg-1).",
+        "argument": "El perjuicio se manifiesta en múltiples dimensiones: (1) el pasajero fue forzado a descender del avión mediante activación de protocolo de seguridad basado en acusaciones falsas (STG-5.seg-2, STG-5.seg-13), lo que constituye perjuicio patrimonial (pérdida del servicio de transporte contratado) y extrapatrimonial (afectación a la honra por acusación de agresión); (2) las acusaciones falsas fueron desmentidas por verificación policial con CCTV (STG-29.seg-41), confirmando que el perjuicio derivó directamente de la falsedad; (3) el pasajero reconoce la complejidad y gravedad de su situación (LATAM-3.seg-2).",
         "element_id": "CL.CHIPENCOD.Art.197.elem.perjuicio_de_tercero",
         "doctrinal_basis": "Art. 197 exige expresamente perjuicio de tercero como elemento del tipo, a diferencia del Art. 193 (instrumento público) donde el perjuicio no es requisito típico. La doctrina dominante (Politoff/Matus/Ramírez, Garrido Montt) entiende que el perjuicio puede ser patrimonial o extrapatrimonial, y debe tener relación causal con la falsedad. Debe ser efectivo, no meramente potencial.",
         "weaknesses": [
@@ -582,11 +582,11 @@
         "element_name": "Nexo causal entre falsedad y perjuicio",
         "status": "strong",
         "evidence": [
-          "STG-5.seg-12",
-          "STG-29.seg-40",
-          "STG-5.seg-1"
+          "STG-5.seg-13",
+          "STG-29.seg-41",
+          "STG-5.seg-2"
         ],
-        "argument": "La cadena causal se reconstruye así: (1) se confeccionaron acusaciones falsas contra el pasajero (agresión, paso no autorizado por puerta de embarque); (2) sobre la base de dichas acusaciones se activó el protocolo de seguridad (STG-5.seg-12: 'Ya activamos seguridad'); (3) se forzó el desembarque del pasajero (STG-5.seg-1); (4) la policía verificó mediante CCTV que las acusaciones eran falsas (STG-29.seg-40). El nexo causal entre la falsedad documental y el perjuicio (desembarque forzoso, acusación infundada) es directo y está corroborado por la verificación policial.",
+        "argument": "La cadena causal se reconstruye así: (1) se confeccionaron acusaciones falsas contra el pasajero (agresión, paso no autorizado por puerta de embarque); (2) sobre la base de dichas acusaciones se activó el protocolo de seguridad (STG-5.seg-13: 'Ya activamos seguridad'); (3) se forzó el desembarque del pasajero (STG-5.seg-2); (4) la policía verificó mediante CCTV que las acusaciones eran falsas (STG-29.seg-41). El nexo causal entre la falsedad documental y el perjuicio (desembarque forzoso, acusación infundada) es directo y está corroborado por la verificación policial.",
         "element_id": "CL.CHIPENCOD.Art.197.elem.nexo_causal",
         "doctrinal_basis": "La doctrina exige relación de causalidad directa entre el acto falsario y el perjuicio sufrido por el tercero. El perjuicio debe ser consecuencia del uso o existencia del instrumento falsificado, no de circunstancias independientes.",
         "weaknesses": [
@@ -601,11 +601,11 @@
         "element_name": "Tipicidad subjetiva / dolo (conocimiento y voluntad de falsificar con perjuicio)",
         "status": "contested",
         "evidence": [
-          "STG-29.seg-12",
-          "STG-29.seg-40",
-          "LATAM-2.seg-12"
+          "STG-29.seg-13",
+          "STG-29.seg-41",
+          "LATAM-2.seg-13"
         ],
-        "argument": "El dolo se infiere de indicios convergentes: (1) el supervisor Diego propone deliberadamente 'ajustar' el contenido de la carta de contingencia (STG-29.seg-12), lo que evidencia conocimiento y voluntad de modificar el contenido documental; (2) las acusaciones contenidas en el instrumento fueron probadamente falsas según verificación policial (STG-29.seg-40), y quien las formuló debía conocer su falsedad por haber presenciado los hechos; (3) la derivación al área legal (LATAM-2.seg-12) sugiere conciencia institucional de la irregularidad. Sin embargo, la prueba del dolo es siempre inferencial y la defensa podría alegar error de hecho.",
+        "argument": "El dolo se infiere de indicios convergentes: (1) el supervisor Diego propone deliberadamente 'ajustar' el contenido de la carta de contingencia (STG-29.seg-13), lo que evidencia conocimiento y voluntad de modificar el contenido documental; (2) las acusaciones contenidas en el instrumento fueron probadamente falsas según verificación policial (STG-29.seg-41), y quien las formuló debía conocer su falsedad por haber presenciado los hechos; (3) la derivación al área legal (LATAM-2.seg-13) sugiere conciencia institucional de la irregularidad. Sin embargo, la prueba del dolo es siempre inferencial y la defensa podría alegar error de hecho.",
         "element_id": "CL.CHIPENCOD.Art.197.elem.tipicidad_subjetiva_dolo",
         "doctrinal_basis": "Art. 197 exige dolo directo: el autor debe conocer la falsedad del contenido del instrumento privado y querer su confección o alteración, con conocimiento de que producirá perjuicio a tercero. La doctrina mayoritaria (Etcheberry, Garrido Montt) exige dolo respecto de ambos elementos: la falsedad y el perjuicio. No se admite comisión culposa.",
         "weaknesses": [
@@ -626,9 +626,9 @@
         "element_name": "Sujeto activo: empleado público",
         "status": "contested",
         "evidence": [
-          "STG-5.seg-12",
-          "STG-29.seg-12",
-          "LATAM-2.seg-12"
+          "STG-5.seg-13",
+          "STG-29.seg-13",
+          "LATAM-2.seg-13"
         ],
         "argument": "Los segmentos muestran actuaciones de personal de LATAM (supervisores, tripulación) que activan protocolos de seguridad y redactan documentos oficiales de contingencia. Sin embargo, la calidad de 'empleado público' de personal de una aerolínea privada es discutible; podría sostenerse delegación de funciones públicas de seguridad aeroportuaria, pero requiere verificación jurídica.",
         "element_id": "CL.CPCL.C1.Art.255.inc1.elem.sujeto_activo",
@@ -647,9 +647,9 @@
         "element_name": "Desempeñando un acto del servicio",
         "status": "strong",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-5.seg-12",
-          "STG-29.seg-12"
+          "STG-5.seg-2",
+          "STG-5.seg-13",
+          "STG-29.seg-13"
         ],
         "argument": "La activación del protocolo de seguridad ('Ya activamos seguridad'), la orden de desembarco y la redacción de la carta de contingencia son actos realizados en el marco del servicio aeronáutico. El nexo funcional entre la conducta y las funciones de la tripulación/supervisión es claro.",
         "element_id": "CL.CPCL.C1.Art.255.inc1.elem.acto_del_servicio",
@@ -662,9 +662,9 @@
         "element_name": "Modalidad típica: cometer vejación injusta contra las personas",
         "status": "strong",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-5.seg-12",
-          "STG-29.seg-40"
+          "STG-5.seg-2",
+          "STG-5.seg-13",
+          "STG-29.seg-41"
         ],
         "argument": "El pasajero fue obligado a descender del avión mediante activación de seguridad basada en acusaciones que la propia policía verificó como falsas (agresión inexistente, paso no autorizado desmentido por CCTV). La expulsión forzada bajo premisas mendaces constituye un trato vejatorio injusto.",
         "element_id": "CL.CPCL.C1.Art.255.inc1.elem.modalidad_tipica",
@@ -681,8 +681,8 @@
         "element_name": "Carácter injusto (ausencia de causa legal)",
         "status": "strong",
         "evidence": [
-          "STG-29.seg-40",
-          "STG-5.seg-12"
+          "STG-29.seg-41",
+          "STG-5.seg-13"
         ],
         "argument": "Las acusaciones de agresión y paso no autorizado fueron desmentidas por las cámaras de seguridad según verificación policial. Al fundarse la activación de seguridad en hechos probadamente falsos, no existía causa legal que justificara la expulsión, tornando la vejación injusta.",
         "element_id": "CL.CPCL.C1.Art.255.inc1.elem.injusticia_de_la_vejacion",
@@ -699,9 +699,9 @@
         "element_name": "Sujeto pasivo: persona afectada por la vejación",
         "status": "established",
         "evidence": [
-          "STG-29.seg-40",
-          "LATAM-2.seg-1",
-          "LATAM-3.seg-1"
+          "STG-29.seg-41",
+          "LATAM-2.seg-2",
+          "LATAM-3.seg-2"
         ],
         "argument": "El pasajero Leandro Disconzi es claramente identificado como la persona afectada: fue acusado falsamente, obligado a descender del avión y sometido a un procedimiento que él mismo describe como vejatorio. Su identidad y calidad de víctima no están en disputa.",
         "element_id": "CL.CPCL.C1.Art.255.inc1.elem.sujeto_pasivo",
@@ -714,9 +714,9 @@
         "element_name": "Objeto material: documentación falsificada como instrumento de la vejación",
         "status": "contested",
         "evidence": [
-          "STG-29.seg-12",
-          "LATAM-2.seg-1",
-          "LATAM-3.seg-12"
+          "STG-29.seg-13",
+          "LATAM-2.seg-2",
+          "LATAM-3.seg-13"
         ],
         "argument": "El supervisor Diego interviene en la redacción de una 'carta de contingencia' cuyo contenido se pretende ajustar ('podrá ajustar'). El pasajero solicita ver 'su carta' y espera una firma. Esto sugiere producción documental irregular, pero no se dispone del documento mismo para verificar su contenido falsificado.",
         "element_id": "CL.CPCL.C1.Art.255.inc1.elem.objeto_material",
@@ -735,9 +735,9 @@
         "element_name": "Resultado / perjuicio sufrido por la víctima",
         "status": "strong",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-29.seg-40",
-          "LATAM-3.seg-1"
+          "STG-5.seg-2",
+          "STG-29.seg-41",
+          "LATAM-3.seg-2"
         ],
         "argument": "El pasajero fue expulsado del avión, acusado públicamente de agresión (hecho desmentido por CCTV), sometido a intervención policial y privado de su transporte. El perjuicio material (pérdida del vuelo) y moral (acusación pública falsa) están acreditados por los segmentos.",
         "element_id": "CL.CPCL.C1.Art.255.inc1.elem.resultado_perjuicio",
@@ -752,9 +752,9 @@
         "element_name": "Tipicidad subjetiva: dolo (conocimiento y voluntad de vejar injustamente)",
         "status": "contested",
         "evidence": [
-          "STG-29.seg-12",
-          "STG-5.seg-12",
-          "LATAM-2.seg-12"
+          "STG-29.seg-13",
+          "STG-5.seg-13",
+          "LATAM-2.seg-13"
         ],
         "argument": "La intervención del supervisor en el 'ajuste' de la carta de contingencia y la deflexión al área legal sugieren conciencia de irregularidad. La activación de seguridad basada en acusaciones no verificadas podría configurar dolo eventual. Sin embargo, no hay confesión explícita de intención vejatoria.",
         "element_id": "CL.CPCL.C1.Art.255.inc1.elem.tipicidad_subjetiva_dolo",
@@ -775,9 +775,9 @@
         "element_name": "Sujeto obligado: proveedor profesional",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-12",
-          "STG-29.seg-1",
-          "STG-29.seg-12"
+          "LATAM-2.seg-13",
+          "STG-29.seg-2",
+          "STG-29.seg-13"
         ],
         "argument": "LATAM Airlines actúa como proveedor de servicios de transporte aéreo. Los segmentos muestran a supervisores de LATAM (Antonela, Diego) interactuando directamente con el pasajero en calidad de representantes del proveedor, gestionando documentos y protocolos de contingencia.",
         "element_id": "CL.LPDC.Art.3.b.elem.sujeto_obligado_proveedor",
@@ -790,9 +790,9 @@
         "element_name": "Sujeto titular: consumidor",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-1",
-          "LATAM-3.seg-1",
-          "STG-29.seg-40"
+          "LATAM-2.seg-2",
+          "LATAM-3.seg-2",
+          "STG-29.seg-41"
         ],
         "argument": "Leandro Disconzi es pasajero que adquirió un servicio de transporte aéreo para uso personal, calificando como consumidor. Los segmentos lo muestran solicitando documentación y reclamando información sobre su situación contractual.",
         "element_id": "CL.LPDC.Art.3.b.elem.sujeto_titular_consumidor",
@@ -805,9 +805,9 @@
         "element_name": "Existencia de relación de consumo vigente",
         "status": "strong",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-5.seg-12",
-          "LATAM-3.seg-12"
+          "STG-5.seg-2",
+          "STG-5.seg-13",
+          "LATAM-3.seg-13"
         ],
         "argument": "El pasajero se encontraba a bordo de la aeronave o en proceso de embarque, lo que demuestra la existencia de un contrato de transporte en ejecución. La tripulación le ordena descender y activa protocolos de seguridad, todo dentro de la prestación del servicio contratado.",
         "element_id": "CL.LPDC.Art.3.b.elem.existencia_relacion_consumo",
@@ -822,9 +822,9 @@
         "element_name": "Deber de entregar información veraz (no falsa ni engañosa)",
         "status": "strong",
         "evidence": [
-          "STG-29.seg-40",
-          "STG-5.seg-12",
-          "STG-29.seg-12"
+          "STG-29.seg-41",
+          "STG-5.seg-13",
+          "STG-29.seg-13"
         ],
         "argument": "El pasajero declara que fue acusado de agresión y de pasar solo por la puerta de embarque, hechos que la policía verificó mediante CCTV como falsos. La activación de seguridad y la producción de una 'carta de contingencia' se basaron en información no veraz generada por personal de LATAM, vulnerando el deber de veracidad informativa hacia el consumidor.",
         "element_id": "CL.LPDC.Art.3.b.elem.deber_informacion_veraz",
@@ -841,9 +841,9 @@
         "element_name": "Deber de entregar información oportuna",
         "status": "strong",
         "evidence": [
-          "LATAM-2.seg-1",
-          "LATAM-2.seg-12",
-          "LATAM-3.seg-12"
+          "LATAM-2.seg-2",
+          "LATAM-2.seg-13",
+          "LATAM-3.seg-13"
         ],
         "argument": "El pasajero solicita ver su carta y espera una firma, pero la supervisora Antonela difiere toda explicación al 'área legal' sin entregar información en el momento relevante. La dilación y derivación impiden al consumidor conocer oportunamente los fundamentos de la decisión que lo afecta (denegación de embarque/desembarco forzado).",
         "element_id": "CL.LPDC.Art.3.b.elem.deber_informacion_oportuna",
@@ -858,10 +858,10 @@
         "element_name": "Objeto de la información: condiciones de contratación y características relevantes del servicio",
         "status": "strong",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-5.seg-12",
-          "LATAM-2.seg-12",
-          "STG-29.seg-12"
+          "STG-5.seg-2",
+          "STG-5.seg-13",
+          "LATAM-2.seg-13",
+          "STG-29.seg-13"
         ],
         "argument": "La información omitida o falseada se refiere a las razones del desembarco forzado y al contenido de la carta de contingencia, ambas características relevantes del servicio de transporte que el consumidor tenía derecho a conocer veraz y oportunamente. El supervisor Diego participa en la redacción de la carta sin transparentar su contenido al pasajero.",
         "element_id": "CL.LPDC.Art.3.b.elem.objeto_informacion_condiciones_servicio",
@@ -878,9 +878,9 @@
         "element_name": "Perjuicio derivado de la infracción informativa",
         "status": "contested",
         "evidence": [
-          "STG-29.seg-40",
-          "STG-5.seg-1",
-          "LATAM-3.seg-1"
+          "STG-29.seg-41",
+          "STG-5.seg-2",
+          "LATAM-3.seg-2"
         ],
         "argument": "El pasajero fue desembarcado con base en acusaciones falsas, sufrió la activación de un protocolo de seguridad y la complejidad procesal que él mismo reconoce. Sin embargo, la cuantificación precisa del perjuicio (pérdida de vuelo, daño moral, gastos) no se desprende directamente de los segmentos disponibles.",
         "element_id": "CL.LPDC.Art.3.b.elem.perjuicio_al_consumidor",
@@ -899,9 +899,9 @@
         "element_name": "Nexo causal entre la información falsa/omitida y la afectación del consumidor",
         "status": "strong",
         "evidence": [
-          "STG-5.seg-12",
-          "STG-29.seg-40",
-          "LATAM-2.seg-12"
+          "STG-5.seg-13",
+          "STG-29.seg-41",
+          "LATAM-2.seg-13"
         ],
         "argument": "La secuencia causal es clara: personal de LATAM genera acusaciones falsas (verificadas como mentira por CCTV policial), activa seguridad con base en ellas, y luego niega al consumidor información oportuna sobre los fundamentos, derivándolo al área legal. La desinformación impidió al pasajero defenderse en tiempo real y ejercer sus derechos contractuales.",
         "element_id": "CL.LPDC.Art.3.b.elem.nexo_causal_informacion_decision",
@@ -920,9 +920,9 @@
         "element_name": "Sujeto activo: proveedor de un bien o servicio",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-12",
-          "STG-29.seg-12",
-          "STG-5.seg-12"
+          "LATAM-2.seg-13",
+          "STG-29.seg-13",
+          "STG-5.seg-13"
         ],
         "argument": "LATAM Airlines actúa como proveedor de servicios de transporte aéreo. Los segmentos muestran a personal de LATAM (supervisora Antonela, supervisor Diego, tripulación) actuando en representación de la aerolínea en la prestación del servicio contratado por el pasajero.",
         "element_id": "CL.LPDC.Art.23.inciso1.elem.sujeto_activo_proveedor",
@@ -935,9 +935,9 @@
         "element_name": "Sujeto pasivo: consumidor final",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-1",
-          "LATAM-3.seg-1",
-          "STG-29.seg-40"
+          "LATAM-2.seg-2",
+          "LATAM-3.seg-2",
+          "STG-29.seg-41"
         ],
         "argument": "Leandro Disconzi es un pasajero que contrató un servicio de transporte aéreo con LATAM, actuando como consumidor final. Los segmentos lo identifican solicitando documentos relativos a su servicio y esperando resolución de su situación como cliente.",
         "element_id": "CL.LPDC.Art.23.inciso1.elem.sujeto_pasivo_consumidor",
@@ -950,9 +950,9 @@
         "element_name": "Contexto: venta de un bien o prestación de un servicio",
         "status": "established",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-5.seg-12",
-          "STG-29.seg-12"
+          "STG-5.seg-2",
+          "STG-5.seg-13",
+          "STG-29.seg-13"
         ],
         "argument": "Los hechos ocurren durante la prestación del servicio de transporte aéreo: el pasajero se encontraba a bordo del avión o en proceso de embarque cuando se activaron protocolos de seguridad y se le exigió descender. La carta de contingencia y la intervención de supervisores de ventas confirman el contexto de prestación de servicio.",
         "element_id": "CL.LPDC.Art.23.inciso1.elem.contexto_prestacion_servicio",
@@ -965,9 +965,9 @@
         "element_name": "Elemento subjetivo: actuación con negligencia",
         "status": "strong",
         "evidence": [
-          "STG-29.seg-40",
-          "STG-5.seg-12",
-          "STG-29.seg-12"
+          "STG-29.seg-41",
+          "STG-5.seg-13",
+          "STG-29.seg-13"
         ],
         "argument": "La negligencia se configura por la activación de protocolos de seguridad basados en acusaciones que resultaron ser falsas (agresión, paso no autorizado por boarding gate), sin verificación previa adecuada. Además, el departamento de ventas participó en la redacción de una carta de contingencia, sugiriendo ajustes a su contenido, lo que evidencia falta de diligencia en los procedimientos internos de control de calidad del servicio.",
         "element_id": "CL.LPDC.Art.23.inciso1.elem.negligencia",
@@ -984,9 +984,9 @@
         "element_name": "Modalidad típica: fallas o deficiencias en calidad, seguridad o identidad del servicio",
         "status": "strong",
         "evidence": [
-          "STG-5.seg-12",
-          "STG-29.seg-40",
-          "STG-29.seg-12"
+          "STG-5.seg-13",
+          "STG-29.seg-41",
+          "STG-29.seg-13"
         ],
         "argument": "La deficiencia se manifiesta en dos dimensiones: (1) en la seguridad del servicio, al activar un protocolo de desembarque forzoso basado en acusaciones falsificadas que la policía desmintió mediante revisión de cámaras; y (2) en la calidad del servicio, al involucrar al departamento de ventas en la redacción de documentos de contingencia con posibles ajustes indebidos a su contenido, comprometiendo la veracidad documental.",
         "element_id": "CL.LPDC.Art.23.inciso1.elem.falla_deficiencia_servicio",
@@ -1003,9 +1003,9 @@
         "element_name": "Resultado: menoscabo causado al consumidor",
         "status": "strong",
         "evidence": [
-          "STG-29.seg-40",
-          "STG-5.seg-1",
-          "LATAM-3.seg-1"
+          "STG-29.seg-41",
+          "STG-5.seg-2",
+          "LATAM-3.seg-2"
         ],
         "argument": "El pasajero fue desembarcado del avión bajo acusaciones falsas de agresión, sufriendo menoscabo consistente en: privación del servicio de transporte contratado, afectación a su honra por acusaciones infundadas ante otros pasajeros y autoridades, y la complejidad procedimental que él mismo reconoce. Las acusaciones fueron desmentidas por la policía mediante CCTV, confirmando que el menoscabo fue injustificado.",
         "element_id": "CL.LPDC.Art.23.inciso1.elem.menoscabo_consumidor",
@@ -1023,9 +1023,9 @@
         "element_name": "Nexo causal entre la negligencia del proveedor y el menoscabo",
         "status": "strong",
         "evidence": [
-          "STG-5.seg-12",
-          "STG-29.seg-40",
-          "STG-5.seg-1"
+          "STG-5.seg-13",
+          "STG-29.seg-41",
+          "STG-5.seg-2"
         ],
         "argument": "El nexo causal es directo: la tripulación de LATAM activó seguridad y ordenó el desembarque del pasajero (causa) basándose en acusaciones que la policía verificó como falsas mediante CCTV (negligencia en la verificación), lo que produjo la privación del servicio y el daño al pasajero (efecto). Sin la activación negligente del protocolo, el pasajero habría completado su vuelo normalmente.",
         "element_id": "CL.LPDC.Art.23.inciso1.elem.nexo_causal",
@@ -1042,15 +1042,15 @@
         "element_name": "Circunstancia agravante: producción de documentos con contenido falso",
         "status": "contested",
         "evidence": [
-          "STG-29.seg-12",
-          "STG-29.seg-40",
-          "LATAM-3.seg-12"
+          "STG-29.seg-13",
+          "STG-29.seg-41",
+          "LATAM-3.seg-13"
         ],
         "argument": "El supervisor de ventas Diego solicita 'ajustar' el contenido de la carta de contingencia, lo que sugiere manipulación documental. El pasajero denuncia que las acusaciones de agresión fueron comprobadas como mentira por la policía mediante CCTV. Sin embargo, no se cuenta con la carta de contingencia final ni con el informe policial como prueba documental directa en los segmentos.",
         "element_id": "CL.LPDC.Art.23.inciso1.elem.documento_falsificado",
         "doctrinal_basis": "Si bien no es un elemento típico autónomo del Art. 23, la producción de documentos con contenido falsificado (carta de contingencia ajustada por ventas, acusaciones desmentidas por CCTV) refuerza la negligencia y puede constituir una infracción agravada conforme al Art. 24 LPDC para efectos de determinación de multa.",
         "weaknesses": [
-          "El segmento STG-29.seg-12 es ambiguo respecto al alcance del 'ajuste' solicitado.",
+          "El segmento STG-29.seg-13 es ambiguo respecto al alcance del 'ajuste' solicitado.",
           "No se dispone del documento final para comparar con los hechos verificados por CCTV."
         ],
         "open_questions": [
@@ -1143,7 +1143,7 @@
   "note": "Full JSON reconstruction from markdown – includes all key admissions, legal reasoning, candidate articles, and cross-references.",
   "full_segments": [
     {
-      "segment_id": "LATAM-2.seg-1",
+      "segment_id": "LATAM-2.seg-2",
       "role_in_argument": "document_production_request",
       "audio_offset_start": 11.43,
       "audio_offset_end": 13.47,
@@ -1152,12 +1152,12 @@
       "verbatim_sha256": "f41b518296af0ca97417972f45f299609a028e434a63a17ddec69db665b74dce",
       "translation_en": "Is there my letter? Let me see it.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-1",
+      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-2",
       "source_sha256": "781f3f1267a4474986366f4f81bb3ce37ccd5d26e335b485023b5bd3e5f6d178",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-2.seg-12",
+      "segment_id": "LATAM-2.seg-13",
       "role_in_argument": "sales_deflection_to_legal",
       "audio_offset_start": 81.49,
       "audio_offset_end": 90.69,
@@ -1166,12 +1166,12 @@
       "verbatim_sha256": "a7a0119396747b10d8585f34d18596df29104fed422a897d5690201c28227eae",
       "translation_en": "That has to be reviewed later with the legal department when they contact you. We don't handle that; the legal department handles it.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-12",
+      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-13",
       "source_sha256": "781f3f1267a4474986366f4f81bb3ce37ccd5d26e335b485023b5bd3e5f6d178",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-3.seg-1",
+      "segment_id": "LATAM-3.seg-2",
       "role_in_argument": "passenger_acknowledges_procedural_complexity",
       "audio_offset_start": 9.19,
       "audio_offset_end": 12.06,
@@ -1180,12 +1180,12 @@
       "verbatim_sha256": "a1151ebbe601decc3e1e6756545ee263005c539a8b212b217f3407af38474f8e",
       "translation_en": "I think this is getting a bit complicated.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_3.html#seg-1",
+      "source_uri": "Transcripts/timeline_latam_STG_3.html#seg-2",
       "source_sha256": "cae14ce169dcf8d9146e74f032f3b1d9b39471509e43cf27d02951f3660a2025",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-3.seg-12",
+      "segment_id": "LATAM-3.seg-13",
       "role_in_argument": "passenger_awaiting_document_signature",
       "audio_offset_start": 55.78,
       "audio_offset_end": 57.12,
@@ -1194,12 +1194,12 @@
       "verbatim_sha256": "b48de2168bdb4029435ee9650213b8de60563b357979560bd017b5a8bce0bde3",
       "translation_en": "And I am waiting for the signature.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_3.html#seg-12",
+      "source_uri": "Transcripts/timeline_latam_STG_3.html#seg-13",
       "source_sha256": "cae14ce169dcf8d9146e74f032f3b1d9b39471509e43cf27d02951f3660a2025",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-29.seg-1",
+      "segment_id": "STG-29.seg-2",
       "role_in_argument": "sales_supervisor_initiates_contact",
       "audio_offset_start": 6.32,
       "audio_offset_end": 7.17,
@@ -1208,12 +1208,12 @@
       "verbatim_sha256": "7c8ce78b03b029a547484f6b0daadb7db1ebf496bd49dda4cbc28afe6dd0ef7e",
       "translation_en": "Hello, sir.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-1",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-2",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-29.seg-12",
+      "segment_id": "STG-29.seg-13",
       "role_in_argument": "sales_involvement_in_contingency_letter_drafting",
       "audio_offset_start": 86.29,
       "audio_offset_end": 92.54,
@@ -1222,12 +1222,12 @@
       "verbatim_sha256": "1745f9057ad71117cf50ee6db4c1edccfb77497d406086a95241104a68e3e4d0",
       "translation_en": "And in that contingency letter, could you adjust it so that — let me tell you?",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-12",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-13",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-29.seg-40",
+      "segment_id": "STG-29.seg-41",
       "role_in_argument": "falsified_accusations_rebutted_by_cctv",
       "audio_offset_start": 254,
       "audio_offset_end": 276.97,
@@ -1236,12 +1236,12 @@
       "verbatim_sha256": "bdd3fcb8e55b5647f783d9847ad8d6b15d28bbb4bc7ffcfab2454dff01327186",
       "translation_en": "Put yourself in my place, put yourself in my place. I was accused of aggression — that didn't happen. I was accused of passing alone through the boarding gate. The same person who accused me of aggression — that also didn't happen. The police verified it on camera; it was proven to be a lie.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-40",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-41",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-5.seg-1",
+      "segment_id": "STG-5.seg-2",
       "role_in_argument": "security_protocol_enforcement_by_crew",
       "audio_offset_start": 2.87,
       "audio_offset_end": 3.52,
@@ -1250,12 +1250,12 @@
       "verbatim_sha256": "97c0a1e2f91f83562cb175fdeed34c32c69e31b990b92fbdddf0f4517d74ec8f",
       "translation_en": "You have to leave the aircraft; you have to get off.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_5.html#seg-1",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_5.html#seg-2",
       "source_sha256": "88322947b6ce0c6461ab3571bafe058c055f5d99a9f5cc42365790fedfa744f3",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-5.seg-12",
+      "segment_id": "STG-5.seg-13",
       "role_in_argument": "security_activation_based_on_falsified_grounds",
       "audio_offset_start": 50,
       "audio_offset_end": 51.7,
@@ -1264,12 +1264,12 @@
       "verbatim_sha256": "43d8b8f8f52c43afad737350fd42a4f7adddfcba075d58a6e599c5c25b9aa349",
       "translation_en": "We've already activated security. You're still going to have to get off.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_5.html#seg-12",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_5.html#seg-13",
       "source_sha256": "88322947b6ce0c6461ab3571bafe058c055f5d99a9f5cc42365790fedfa744f3",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-2.seg-40",
+      "segment_id": "LATAM-2.seg-41",
       "role_in_argument": "unidentified_segment",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -1278,12 +1278,12 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "Empty verbatim; no content to translate.",
-      "source_uri": "legacy://CL-015/LATAM-2.seg-40",
+      "source_uri": "legacy://CL-015/LATAM-2.seg-41",
       "source_sha256": "047bde2be5034314634616b8a7b2c36aec5773ebdf92436f668f63ef0377e3e5",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-3.seg-40",
+      "segment_id": "LATAM-3.seg-41",
       "role_in_argument": "unidentified_segment",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -1292,12 +1292,12 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "Empty verbatim; no content to translate.",
-      "source_uri": "legacy://CL-015/LATAM-3.seg-40",
+      "source_uri": "legacy://CL-015/LATAM-3.seg-41",
       "source_sha256": "321443baa12e2c5f4dec0a1825e0128abee3ff89b95c421319ae7057b80d1378",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-5.seg-40",
+      "segment_id": "STG-5.seg-41",
       "role_in_argument": "unidentified_segment",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -1306,7 +1306,7 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "Empty verbatim; no content to translate.",
-      "source_uri": "legacy://CL-015/STG-5.seg-40",
+      "source_uri": "legacy://CL-015/STG-5.seg-41",
       "source_sha256": "134e8eaf25428c0a7ab00322e98148cc73c7456965089be0916f404656f0424a",
       "audio_uri": null
     }
@@ -1391,7 +1391,7 @@
         "Confirm whether internal 'contingency letters' drafted by sales staff with adjusted content could constitute abusive contractual stipulations imposed on the consumer"
       ],
       "preliminary_view": "If the 'contingency letter' that the sales supervisor (Diego) sought to adjust constitutes a contractual document or waiver presented to the passenger, Art. 12 may render abusive clauses therein void. Requires verification of the letter's legal character.",
-      "history_note": "New candidate — not previously analyzed. Arises from STG-29.seg-12 where sales supervisor requests adjustments to a contingency letter."
+      "history_note": "New candidate — not previously analyzed. Arises from STG-29.seg-13 where sales supervisor requests adjustments to a contingency letter."
     },
     {
       "candidate_article_id": "CL.LPDC.Art.16.g",
@@ -1402,7 +1402,7 @@
         "Assess whether the contingency letter or any document produced by LATAM staff attempted to limit the airline's liability for the denied boarding or falsified accusations"
       ],
       "preliminary_view": "Art. 16 g declares abusive any clause that limits the provider's liability to the detriment of the consumer. If the drafted contingency letter contained liability-limiting language, this provision is directly applicable.",
-      "history_note": "New candidate. Motivated by the sales department's involvement in drafting/adjusting the contingency letter (STG-29.seg-12)."
+      "history_note": "New candidate. Motivated by the sales department's involvement in drafting/adjusting the contingency letter (STG-29.seg-13)."
     },
     {
       "candidate_article_id": "CL.LPDC.Art.3.a",
@@ -1421,7 +1421,7 @@
       "framework_cache_status": "not_in_bundle",
       "verification_required": [
         "Fetch verbatim text for CL.LPDC.Art.3 letra e from bcn.cl/leychile (Ley 19.496)",
-        "Confirm that the deflection to 'legal department' (LATAM-2.seg-12) without immediate remedy engages this right"
+        "Confirm that the deflection to 'legal department' (LATAM-2.seg-13) without immediate remedy engages this right"
       ],
       "preliminary_view": "Supervisora Antonela's deflection to the legal department without offering any immediate reparation may violate the consumer's right to adequate and timely redress under Art. 3 e.",
       "history_note": "New candidate. Distinct from Art. 3.b (information) already in the bundle."
@@ -1566,7 +1566,7 @@
         "Fetch verbatim text for CL.CP.Art.296 from bcn.cl/leychile (Código Penal)",
         "Assess whether the activation of security and forced removal under threat ('Ya activamos seguridad. Igual va a tener que bajar') based on fabricated grounds constitutes criminal threats"
       ],
-      "preliminary_view": "The statement 'Ya activamos seguridad. Igual va a tener que bajar' (STG-5.seg-12), made on the basis of accusations later proven false, could constitute an implicit threat of coercive action. However, applicability depends on whether the crew's conduct exceeds legitimate authority. This is a weaker candidate requiring careful analysis.",
+      "preliminary_view": "The statement 'Ya activamos seguridad. Igual va a tener que bajar' (STG-5.seg-13), made on the basis of accusations later proven false, could constitute an implicit threat of coercive action. However, applicability depends on whether the crew's conduct exceeds legitimate authority. This is a weaker candidate requiring careful analysis.",
       "history_note": "New candidate. Weaker applicability — included for completeness given the coercive nature of the removal."
     },
     {
@@ -1583,7 +1583,7 @@
   ],
   "nexus_matrix": [
     {
-      "fact_id": "STG-29.seg-40",
+      "fact_id": "STG-29.seg-41",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.modalidad_tipica_faltar_verdad_hechos_sustanciales",
       "nexus_type": "direct_admission",
@@ -1591,7 +1591,7 @@
       "rationale_oneline": "Passenger states accusations of aggression were proven false by CCTV, establishing falsity in narration of material facts."
     },
     {
-      "fact_id": "STG-29.seg-40",
+      "fact_id": "STG-29.seg-41",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.2.elem.modalidad_tipica_suponer_intervencion_personas",
       "nexus_type": "system_state_corroboration",
@@ -1599,7 +1599,7 @@
       "rationale_oneline": "False accusation of passenger passing alone through boarding gate implies fabricated participation attributed to him in official record."
     },
     {
-      "fact_id": "STG-5.seg-12",
+      "fact_id": "STG-5.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.1.elem.sujeto_activo_empleado_publico",
       "nexus_type": "functional_context",
@@ -1607,7 +1607,7 @@
       "rationale_oneline": "Crew activating security exercises delegated public-safety authority, potentially qualifying as functional public employee."
     },
     {
-      "fact_id": "STG-5.seg-12",
+      "fact_id": "STG-5.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.abuso_del_oficio",
       "nexus_type": "active_concealment_directive",
@@ -1615,7 +1615,7 @@
       "rationale_oneline": "Security activation based on fabricated aggression charge constitutes abuse of official function to enforce unlawful removal."
     },
     {
-      "fact_id": "STG-5.seg-12",
+      "fact_id": "STG-5.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.acto_del_oficio",
       "nexus_type": "functional_context",
@@ -1623,7 +1623,7 @@
       "rationale_oneline": "Security activation and resulting incident report constitute an official act within crew's delegated authority."
     },
     {
-      "fact_id": "STG-29.seg-12",
+      "fact_id": "STG-29.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.objeto_material_documento",
       "nexus_type": "system_state_corroboration",
@@ -1631,7 +1631,7 @@
       "rationale_oneline": "Reference to 'contingency letter' with adjustable content identifies the document bearing the falsity."
     },
     {
-      "fact_id": "STG-29.seg-40",
+      "fact_id": "STG-29.seg-41",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.resultado_perjuicio",
       "nexus_type": "harm_crystallization",
@@ -1639,7 +1639,7 @@
       "rationale_oneline": "Passenger was forcibly removed from aircraft and subjected to police investigation based on proven lies."
     },
     {
-      "fact_id": "STG-29.seg-12",
+      "fact_id": "STG-29.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.tipicidad_subjetiva_dolo",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -1647,7 +1647,7 @@
       "rationale_oneline": "Request to 'adjust' contingency letter content reveals deliberate intent to craft false narrative."
     },
     {
-      "fact_id": "LATAM-3.seg-12",
+      "fact_id": "LATAM-3.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.1.elem.modalidad_tipica_contrahacer_firma",
       "nexus_type": "circumstantial_omission",
@@ -1655,7 +1655,7 @@
       "rationale_oneline": "Passenger waiting for a signature suggests document requires authentication that may be fabricated or withheld."
     },
     {
-      "fact_id": "STG-29.seg-40",
+      "fact_id": "STG-29.seg-41",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.194",
       "element_id": "CL.CHIPENCOD.Art.194.elem.mutatio_veritatis",
       "nexus_type": "direct_admission",
@@ -1663,7 +1663,7 @@
       "rationale_oneline": "CCTV-verified proof that aggression accusation was a lie establishes discordance between declaration and reality."
     },
     {
-      "fact_id": "STG-29.seg-40",
+      "fact_id": "STG-29.seg-41",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.194",
       "element_id": "CL.CHIPENCOD.Art.194.elem.sujeto_activo_particular",
       "nexus_type": "speaker_identification",
@@ -1671,7 +1671,7 @@
       "rationale_oneline": "The accusing crew member or ground staff acts as a private individual committing falsity in a public-facing document."
     },
     {
-      "fact_id": "STG-29.seg-40",
+      "fact_id": "STG-29.seg-41",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.194",
       "element_id": "CL.CHIPENCOD.Art.194.elem.sujeto_pasivo",
       "nexus_type": "harm_crystallization",
@@ -1679,7 +1679,7 @@
       "rationale_oneline": "Passenger is the direct victim whose rights and public faith were injured by the false accusations."
     },
     {
-      "fact_id": "STG-29.seg-12",
+      "fact_id": "STG-29.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.194",
       "element_id": "CL.CHIPENCOD.Art.194.elem.objeto_material_documento_publico_o_autentico",
       "nexus_type": "system_state_corroboration",
@@ -1687,7 +1687,7 @@
       "rationale_oneline": "Contingency letter discussed for adjustment constitutes the authentic document bearing the falsity."
     },
     {
-      "fact_id": "STG-29.seg-40",
+      "fact_id": "STG-29.seg-41",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.194",
       "element_id": "CL.CHIPENCOD.Art.194.elem.modalidad_tipica_falsedad_art193",
       "nexus_type": "direct_admission",
@@ -1695,7 +1695,7 @@
       "rationale_oneline": "False narration of aggression and unauthorized boarding gate passage maps to Art. 193 N°4 falsity modality."
     },
     {
-      "fact_id": "STG-29.seg-40",
+      "fact_id": "STG-29.seg-41",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.194",
       "element_id": "CL.CHIPENCOD.Art.194.elem.resultado_perjuicio",
       "nexus_type": "harm_crystallization",
@@ -1703,7 +1703,7 @@
       "rationale_oneline": "Forced deboarding, police investigation, and reputational harm constitute effective damage from the falsity."
     },
     {
-      "fact_id": "STG-29.seg-12",
+      "fact_id": "STG-29.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.194",
       "element_id": "CL.CHIPENCOD.Art.194.elem.tipicidad_subjetiva_dolo",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -1711,7 +1711,7 @@
       "rationale_oneline": "Deliberate request to adjust contingency letter wording demonstrates direct intent to falsify."
     },
     {
-      "fact_id": "STG-29.seg-12",
+      "fact_id": "STG-29.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.197",
       "element_id": "CL.CHIPENCOD.Art.197.elem.objeto_material",
       "nexus_type": "system_state_corroboration",
@@ -1719,7 +1719,7 @@
       "rationale_oneline": "The 'contingency letter' whose content is being adjusted is a private instrument used against the passenger."
     },
     {
-      "fact_id": "STG-29.seg-12",
+      "fact_id": "STG-29.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.197",
       "element_id": "CL.CHIPENCOD.Art.197.elem.sujeto_activo",
       "nexus_type": "speaker_identification",
@@ -1727,7 +1727,7 @@
       "rationale_oneline": "Sales supervisor requesting letter adjustment identifies as participant in the falsification chain."
     },
     {
-      "fact_id": "STG-29.seg-40",
+      "fact_id": "STG-29.seg-41",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.197",
       "element_id": "CL.CHIPENCOD.Art.197.elem.sujeto_pasivo",
       "nexus_type": "harm_crystallization",
@@ -1735,7 +1735,7 @@
       "rationale_oneline": "Passenger explicitly identifies himself as the third party harmed by the proven false accusations."
     },
     {
-      "fact_id": "STG-29.seg-12",
+      "fact_id": "STG-29.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.197",
       "element_id": "CL.CHIPENCOD.Art.197.elem.modalidad_tipica",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -1743,7 +1743,7 @@
       "rationale_oneline": "Request to adjust letter content mirrors Art. 193 N°4 falsity — altering truth in narration of material facts."
     },
     {
-      "fact_id": "STG-29.seg-40",
+      "fact_id": "STG-29.seg-41",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.197",
       "element_id": "CL.CHIPENCOD.Art.197.elem.falsedad_material_o_ideologica",
       "nexus_type": "direct_admission",
@@ -1751,7 +1751,7 @@
       "rationale_oneline": "CCTV disproof of aggression confirms ideological falsity — document states facts that never occurred."
     },
     {
-      "fact_id": "STG-29.seg-40",
+      "fact_id": "STG-29.seg-41",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.197",
       "element_id": "CL.CHIPENCOD.Art.197.elem.perjuicio_de_tercero",
       "nexus_type": "harm_crystallization",
@@ -1759,7 +1759,7 @@
       "rationale_oneline": "Forced removal, police intervention, and denial of transport constitute concrete third-party harm."
     },
     {
-      "fact_id": "STG-5.seg-12",
+      "fact_id": "STG-5.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.197",
       "element_id": "CL.CHIPENCOD.Art.197.elem.nexo_causal",
       "nexus_type": "system_state_corroboration",
@@ -1767,7 +1767,7 @@
       "rationale_oneline": "Security activation directly caused by the false report demonstrates causal link between falsity and harm."
     },
     {
-      "fact_id": "STG-29.seg-12",
+      "fact_id": "STG-29.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.197",
       "element_id": "CL.CHIPENCOD.Art.197.elem.tipicidad_subjetiva_dolo",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -1775,7 +1775,7 @@
       "rationale_oneline": "Deliberate negotiation of letter wording shows knowledge and will to produce a false instrument causing harm."
     },
     {
-      "fact_id": "STG-5.seg-1",
+      "fact_id": "STG-5.seg-2",
       "norm_id": "CL.CPCL.C1.Art.255",
       "element_id": "CL.CPCL.C1.Art.255.inc1.elem.modalidad_tipica",
       "nexus_type": "direct_admission",
@@ -1783,7 +1783,7 @@
       "rationale_oneline": "Ordering passenger off aircraft based on fabricated grounds constitutes an unjust vexation against a person."
     },
     {
-      "fact_id": "STG-5.seg-12",
+      "fact_id": "STG-5.seg-13",
       "norm_id": "CL.CPCL.C1.Art.255",
       "element_id": "CL.CPCL.C1.Art.255.inc1.elem.sujeto_activo",
       "nexus_type": "functional_context",
@@ -1791,7 +1791,7 @@
       "rationale_oneline": "Crew member activating security exercises delegated public authority over aircraft safety."
     },
     {
-      "fact_id": "STG-5.seg-12",
+      "fact_id": "STG-5.seg-13",
       "norm_id": "CL.CPCL.C1.Art.255",
       "element_id": "CL.CPCL.C1.Art.255.inc1.elem.acto_del_servicio",
       "nexus_type": "functional_context",
@@ -1799,7 +1799,7 @@
       "rationale_oneline": "Security activation and forced deboarding occur during performance of official crew duties aboard aircraft."
     },
     {
-      "fact_id": "STG-29.seg-40",
+      "fact_id": "STG-29.seg-41",
       "norm_id": "CL.CPCL.C1.Art.255",
       "element_id": "CL.CPCL.C1.Art.255.inc1.elem.injusticia_de_la_vejacion",
       "nexus_type": "direct_admission",
@@ -1807,7 +1807,7 @@
       "rationale_oneline": "CCTV proof that accusations were lies eliminates any legal cause for the forced removal."
     },
     {
-      "fact_id": "STG-29.seg-40",
+      "fact_id": "STG-29.seg-41",
       "norm_id": "CL.CPCL.C1.Art.255",
       "element_id": "CL.CPCL.C1.Art.255.inc1.elem.sujeto_pasivo",
       "nexus_type": "speaker_identification",
@@ -1815,7 +1815,7 @@
       "rationale_oneline": "Passenger speaking identifies himself as the person subjected to the unjust vexation."
     },
     {
-      "fact_id": "STG-29.seg-12",
+      "fact_id": "STG-29.seg-13",
       "norm_id": "CL.CPCL.C1.Art.255",
       "element_id": "CL.CPCL.C1.Art.255.inc1.elem.objeto_material",
       "nexus_type": "system_state_corroboration",
@@ -1823,7 +1823,7 @@
       "rationale_oneline": "Contingency letter with adjustable false content serves as the documentary instrument enabling the vexation."
     },
     {
-      "fact_id": "STG-29.seg-40",
+      "fact_id": "STG-29.seg-41",
       "norm_id": "CL.CPCL.C1.Art.255",
       "element_id": "CL.CPCL.C1.Art.255.inc1.elem.resultado_perjuicio",
       "nexus_type": "harm_crystallization",
@@ -1831,7 +1831,7 @@
       "rationale_oneline": "Passenger suffered forced removal, police investigation, and public humiliation based on proven false accusations."
     },
     {
-      "fact_id": "STG-5.seg-12",
+      "fact_id": "STG-5.seg-13",
       "norm_id": "CL.CPCL.C1.Art.255",
       "element_id": "CL.CPCL.C1.Art.255.inc1.elem.tipicidad_subjetiva_dolo",
       "nexus_type": "active_concealment_directive",
@@ -1839,7 +1839,7 @@
       "rationale_oneline": "Pre-emptive security activation before passenger can contest shows deliberate intent to enforce unjust removal."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.deber_informacion_veraz",
       "nexus_type": "active_concealment_directive",
@@ -1847,7 +1847,7 @@
       "rationale_oneline": "Deflecting passenger to legal department prevents delivery of truthful information about service conditions."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.deber_informacion_oportuna",
       "nexus_type": "circumstantial_omission",
@@ -1855,7 +1855,7 @@
       "rationale_oneline": "Deferral to unspecified future legal contact denies timely information when consumer needs it most."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.sujeto_obligado_proveedor",
       "nexus_type": "speaker_identification",
@@ -1863,7 +1863,7 @@
       "rationale_oneline": "LATAM sales representative speaking is the professional provider obligated under consumer protection law."
     },
     {
-      "fact_id": "LATAM-2.seg-1",
+      "fact_id": "LATAM-2.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.sujeto_titular_consumidor",
       "nexus_type": "speaker_identification",
@@ -1871,7 +1871,7 @@
       "rationale_oneline": "Passenger requesting his letter identifies himself as the consumer exercising information rights."
     },
     {
-      "fact_id": "LATAM-2.seg-1",
+      "fact_id": "LATAM-2.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.existencia_relacion_consumo",
       "nexus_type": "functional_context",
@@ -1879,7 +1879,7 @@
       "rationale_oneline": "Passenger requesting airline documentation confirms active consumer-provider relationship."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.objeto_informacion_condiciones_servicio",
       "nexus_type": "active_concealment_directive",
@@ -1887,7 +1887,7 @@
       "rationale_oneline": "Information about legal consequences and service conditions is withheld by redirecting to another department."
     },
     {
-      "fact_id": "LATAM-3.seg-1",
+      "fact_id": "LATAM-3.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.perjuicio_al_consumidor",
       "nexus_type": "harm_crystallization",
@@ -1895,7 +1895,7 @@
       "rationale_oneline": "Consumer acknowledges procedural complexity resulting from lack of clear, timely information."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.nexo_causal_informacion_decision",
       "nexus_type": "circumstantial_omission",
@@ -1903,7 +1903,7 @@
       "rationale_oneline": "Deflection to legal department directly causes consumer's inability to make informed decisions about his rights."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.inciso1.elem.sujeto_activo_proveedor",
       "nexus_type": "speaker_identification",
@@ -1911,7 +1911,7 @@
       "rationale_oneline": "LATAM representative speaking confirms airline as the provider of the transport service."
     },
     {
-      "fact_id": "STG-29.seg-40",
+      "fact_id": "STG-29.seg-41",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.inciso1.elem.sujeto_pasivo_consumidor",
       "nexus_type": "speaker_identification",
@@ -1919,7 +1919,7 @@
       "rationale_oneline": "Passenger narrating his experience identifies himself as the final consumer harmed by the service."
     },
     {
-      "fact_id": "STG-5.seg-1",
+      "fact_id": "STG-5.seg-2",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.inciso1.elem.contexto_prestacion_servicio",
       "nexus_type": "functional_context",
@@ -1927,7 +1927,7 @@
       "rationale_oneline": "Forced removal from aircraft occurs during provision of contracted air transport service."
     },
     {
-      "fact_id": "STG-5.seg-12",
+      "fact_id": "STG-5.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.inciso1.elem.negligencia",
       "nexus_type": "system_state_corroboration",
@@ -1935,7 +1935,7 @@
       "rationale_oneline": "Activating security without verifying accusations demonstrates negligent disregard for passenger's rights."
     },
     {
-      "fact_id": "STG-29.seg-40",
+      "fact_id": "STG-29.seg-41",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.inciso1.elem.falla_deficiencia_servicio",
       "nexus_type": "direct_admission",
@@ -1943,7 +1943,7 @@
       "rationale_oneline": "Removal based on CCTV-disproven lies constitutes a fundamental deficiency in service quality and security."
     },
     {
-      "fact_id": "STG-29.seg-40",
+      "fact_id": "STG-29.seg-41",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.inciso1.elem.menoscabo_consumidor",
       "nexus_type": "harm_crystallization",
@@ -1951,7 +1951,7 @@
       "rationale_oneline": "Forced deboarding, police involvement, and denial of contracted transport constitute severe consumer harm."
     },
     {
-      "fact_id": "STG-5.seg-12",
+      "fact_id": "STG-5.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.inciso1.elem.nexo_causal",
       "nexus_type": "system_state_corroboration",
@@ -1959,7 +1959,7 @@
       "rationale_oneline": "Security activation based on false report directly caused the consumer's forced removal and resulting harm."
     },
     {
-      "fact_id": "STG-29.seg-12",
+      "fact_id": "STG-29.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.inciso1.elem.documento_falsificado",
       "nexus_type": "contemporaneous_admission_of_intent",

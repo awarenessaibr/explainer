@@ -1,0 +1,694 @@
+{
+  "schema_version": "1.2",
+  "generated_at": "2026-12-22T08:09:14.447244+00:00",
+  "violation_id": "CL-039",
+  "title": "Failure to Offer CACH Art. 133(2) Compensation (10–20 UF) for Denied Boarding on SCL→BSB",
+  "severity": "CRITICAL",
+  "category": "Aviation Code — Compensation Failure",
+  "jurisdiction": "CL",
+  "incident_id": "I-002",
+  "aliases": [
+    "VIOL_CL039CACH",
+    "VIOL_CL039DOCFAB"
+  ],
+  "classification": "Attorney Work Product — Privileged and Confidential",
+  "tags": [
+    "violation",
+    "severity/critical",
+    "jurisdiction/CL",
+    "incident/I-002",
+    "status/open"
+  ],
+  "confidence": {
+    "value": 0.68,
+    "derived_at": "2026-05-12T15:01:11.984727Z",
+    "validated": false
+  },
+  "incident_meta": {
+    "date": "July 5, 2024 (Santiago, Chile)",
+    "location": "Santiago Airport (SCL), Chile",
+    "flight": "LA8159",
+    "operator": "LATAM Airlines",
+    "clock_time_estimate": "2024-07-05T13:30:00-04:00",
+    "clock_time_confidence": "unknown"
+  },
+  "allegation_summary": "CACH Art. 133(2) sets a minimum monetary compensation for denied boarding scaled by route distance. SCL (Santiago) → BSB (Brasilia) is approximately 2,950 km, placing it in the 15 UF tier (1,000–8,000 km bracket). LATAM never offered any compensation. STG-29 SEG 122–123 records SPEAKER_02 offering only a re-routing on a different airline 'para que no siga entrando aca' — framed as an exit incentive, not as the statutory compensation. The passenger's refund request (SEG 124) was treated as a discretionary courtesy. None of the statutory options (rebook / refund / return) were offered at the moment of denial as required by CACH Art. 133(1).",
+  "legal_theory": "Aviation Code — Compensation Failure",
+  "evidentiary_strength": "Two adjacent on-tape segments.",
+  "legal_reasoning": "**Applicable Framework**: CACH Art. 133(1) + 133(2) + LPDC Art. 23 bis.\n\n**Factual Subsumption**: SPEAKER_02 offers re-routing 'para que no siga entrando aca'. Passenger requests refund. No statutory option is offered under Art. 133(1) at moment of denial.\n\n**Nexus Fact Norm**: The carrier's statutory duty is non-discretionary; offering an alternative airline as a courtesy does not satisfy it.\n\n**Evidentiary Strength**: Two adjacent on-tape segments.\n\n**Severity Assessment**: CRITICAL.\n\n**Procedural Integrity**: Compliant with Ontology Invariant I-1.",
+  "index": {
+    "transcripts": {
+      "declared_transcript_ids": [
+        "I-002_17_NAR-21_STG_29"
+      ],
+      "segment_prefixes": [
+        "STG-29"
+      ]
+    },
+    "segments": [
+      "STG-29.seg-123",
+      "STG-29.seg-124",
+      "STG-29.seg-125"
+    ],
+    "speakers": [
+      {
+        "speaker_id": null,
+        "canonical_name": "unknown",
+        "role": null,
+        "organisation": null,
+        "confidence": null,
+        "source": "segment_speaker"
+      }
+    ],
+    "related_violations": [
+      {
+        "violation_id": "CL-006",
+        "relation": null,
+        "source": "related_violations"
+      },
+      {
+        "violation_id": "CL-016",
+        "relation": null,
+        "source": "related_violations"
+      },
+      {
+        "violation_id": "CL-038",
+        "relation": null,
+        "source": "related_violations"
+      },
+      {
+        "violation_id": "CL-040",
+        "relation": null,
+        "source": "related_violations"
+      },
+      {
+        "violation_id": "CL-019",
+        "relation": "intimidation_prevented_compensation_claim",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-020",
+        "relation": "denial_of_compensation_part_of_shifting_narrative",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-021",
+        "relation": "retaliation_included_denial_of_compensation",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-022",
+        "relation": "dgac_failure_to_enforce_compensation",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-023",
+        "relation": "false_narrative_used_to_deny_compensation",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-024",
+        "relation": "exoneration_evidence_ignored_in_compensation_denial",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-025",
+        "relation": "deception_included_hiding_compensation_rights",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-026",
+        "relation": "ticket_splitting_obscured_denied_boarding_record",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-027",
+        "relation": "communication_block_prevented_compensation_request",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-028",
+        "relation": "staff_misconduct_included_refusal_to_compensate",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-029",
+        "relation": "dgac_violations_included_failure_to_require_compensation",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-030",
+        "relation": "obstruction_of_justice_included_denial_of_compensation",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-031",
+        "relation": "non_response_prevented_compensation_resolution",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-032",
+        "relation": "non_response_left_passenger_without_compensation_remedy",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-033",
+        "relation": "fabricated_document_used_to_deny_compensation",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-034",
+        "relation": "off_book_documents_concealed_compensation_duty",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-035",
+        "relation": "admission_proves_compensation_owed",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-036",
+        "relation": "false_imputation_used_to_justify_non_compensation",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-037",
+        "relation": "coercion_to_prevent_compensation_claim",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-038",
+        "relation": "compensation_obligation_tied_to_mandatory_notice",
+        "source": "cross_references"
+      }
+    ],
+    "evidence_links": [
+      "I-002_transcript_rendered_html_X-0030"
+    ],
+    "event_ids": [],
+    "legal_articles": [
+      "CL.CACH.Art.133.2"
+    ],
+    "candidate_article_ids": [
+      "CL.CACH.Art.133.1",
+      "CL.LPC.Art.12",
+      "CL.LPC.Art.25",
+      "CL.CC.Art.2314"
+    ],
+    "files_touched": [
+      "I-002_transcript_rendered_html_X-0030",
+      "legacy://CL-039/STG-29.seg-123",
+      "legacy://CL-039/STG-29.seg-124",
+      "legacy://CL-039/STG-29.seg-125"
+    ]
+  },
+  "legal_basis": [
+    {
+      "article_id": "CL.CACH.Art.133.2",
+      "article_name": "Codigo Aeronautico de Chile, Art. 133(2) — Compensacion Monetaria",
+      "framework_code": "CACH",
+      "framework_cache_status": "verified_in_bundle",
+      "norm_type": "definition",
+      "duty_bearer": "state",
+      "verbatim_text": "2. Sin perjuicio de lo anterior, el transportador debera ofrecer una compensacion al pasajero afectado con la denegacion de embarque, cuyo monto sera determinado conforme a la siguiente tabla:\n\n- 2 unidades de fomento para vuelos de menos de 500 kilometros\n- 3 unidades de fomento para vuelos de entre 500 y 1.000 kilometros\n- 4 unidades de fomento para vuelos de entre 1.000 y 2.500 kilometros\n- 10 unidades de fomento para vuelos de entre 2.500 y 4.000 kilometros\n- 15 unidades de fomento para vuelos de entre 4.000 y 8.000 kilometros\n- 20 unidades de fomento para vuelos de mas de 8.000 kilometros\n\nEl pasajero que acepte esas compensaciones no podra posteriormente ejercer acciones contra el transportador por el mismo hecho, sin perjuicio de las infracciones e indemnizaciones consagradas en la Ley 19.496.",
+      "applicability_rationale": "SCL → BSB is approximately 2,950 km, placing it in the 15 UF tier. No compensation was offered at any point; only a rebooking-on-other-airline 'exit incentive' was proposed at STG-29 SEG 122–123. | legacy paraphrase: Compensacion monetaria minima por denegacion de embarque: 2 UF para vuelos hasta 500 km, 4 UF hasta 1000 km, 10 UF hasta 2500 km, 15 UF hasta 8000 km y 20 UF para vuelos de mayor distancia.",
+      "status": null
+    }
+  ],
+  "candidate_articles": [
+    {
+      "article_id": "CL.CACH.Art.133.1",
+      "name": "Código Aeronáutico de Chile, Art. 133(1) — Deber de ofrecer transporte alternativo o reembolso",
+      "framework_cache_status": "not_in_bundle",
+      "preliminary_view": "Art. 133(1) impone al transportador la obligación de ofrecer al pasajero la opción entre transporte alternativo o la devolución del precio del billete. Si LATAM no ofreció estas alternativas de manera clara, podría constituir una infracción adicional a la compensación del numeral 2.",
+      "verification_required": [
+        "Fetch verbatim text for CL.CACH.Art.133.1 from bcn.cl/leychile"
+      ],
+      "history_note": ""
+    },
+    {
+      "article_id": "CL.LPC.Art.12",
+      "name": "Ley 19.496 (LPC), Art. 12 — Información falsa o engañosa",
+      "framework_cache_status": "not_in_bundle",
+      "preliminary_view": "Si LATAM proporcionó información falsa o engañosa sobre los derechos del pasajero (por ejemplo, al afirmar que un 'incentivo de salida' sustituía la compensación obligatoria), podría constituir una infracción a la Ley del Consumidor.",
+      "verification_required": [
+        "Fetch verbatim text for CL.LPC.Art.12 from bcn.cl/leychile"
+      ],
+      "history_note": ""
+    },
+    {
+      "article_id": "CL.LPC.Art.25",
+      "name": "Ley 19.496 (LPC), Art. 25 — Incumplimiento en la prestación del servicio",
+      "framework_cache_status": "not_in_bundle",
+      "preliminary_view": "La denegación de embarque sin compensación ni alternativas adecuadas podría configurar un incumplimiento contractual, facultando al consumidor a exigir el cumplimiento forzado o la resolución del contrato con indemnización de perjuicios.",
+      "verification_required": [
+        "Fetch verbatim text for CL.LPC.Art.25 from bcn.cl/leychile"
+      ],
+      "history_note": ""
+    },
+    {
+      "article_id": "CL.CC.Art.2314",
+      "name": "Código Civil, Art. 2314 — Responsabilidad extracontractual por hecho propio",
+      "framework_cache_status": "not_in_bundle",
+      "preliminary_view": "El pasajero podría reclamar una indemnización de perjuicios por el daño moral y material sufrido a causa de la denegación de embarque, fundada en la responsabilidad extracontractual del transportador.",
+      "verification_required": [
+        "Fetch verbatim text for CL.CC.Art.2314 from bcn.cl/leychile"
+      ],
+      "history_note": ""
+    }
+  ],
+  "element_analysis": [
+    {
+      "article_id": "CL.CACH.Art.133.2",
+      "counts": {
+        "established": 0,
+        "contested": 0,
+        "missing": 0,
+        "other": 5
+      },
+      "elements": [
+        {
+          "element_id": "CL.CACH.Art.133.2.elem.sujeto_activo_transportador",
+          "element_name": "Sujeto activo: transportador aéreo",
+          "status": "not_developed",
+          "evidence": [],
+          "argument": "No se presentan segmentos que identifiquen explícitamente al transportador, aunque normalmente es un hecho no controvertido en estos casos.",
+          "weaknesses": [
+            "Identidad del transportador no acreditada con segmentos"
+          ],
+          "open_questions": [],
+          "doctrinal_basis": "El art. 133 se aplica al 'transportador' en el marco de un contrato de transporte aéreo."
+        },
+        {
+          "element_id": "CL.CACH.Art.133.2.elem.existencia_contrato_transporte",
+          "element_name": "Existencia de contrato de transporte aéreo",
+          "status": "not_developed",
+          "evidence": [],
+          "argument": "Los segmentos disponibles no hacen referencia a la existencia de un contrato de transporte.",
+          "weaknesses": [
+            "Sin evidencia del contrato"
+          ],
+          "open_questions": [
+            "¿Se presentó comprobante de reserva o billete?"
+          ],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "CL.CACH.Art.133.2.elem.denegacion_embarque",
+          "element_name": "Denegación de embarque al pasajero",
+          "status": "not_developed",
+          "evidence": [],
+          "argument": "Aunque la denegación de embarque es presupuesto de la compensación, ningún segmento la menciona expresamente.",
+          "weaknesses": [
+            "Denegación no explicitada en los segmentos"
+          ],
+          "open_questions": [
+            "¿Hay evidencia de denegación en otras partes del expediente?"
+          ],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "CL.CACH.Art.133.2.elem.distancia_vuelo_rango_compensacion",
+          "element_name": "Distancia del vuelo dentro del rango que activa la compensación",
+          "status": "not_developed",
+          "evidence": [],
+          "argument": "Los segmentos no mencionan la ruta ni la distancia; el título de la violación indica SCL→BSB (~2.950 km, rango 2.500–4.000 km), pero sin segmento que lo respalde.",
+          "weaknesses": [
+            "Falta de prueba de la distancia"
+          ],
+          "open_questions": [
+            "¿Se aportó evidencia de la ruta y kilometraje?"
+          ],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "CL.CACH.Art.133.2.elem.incumplimiento_ofrecimiento_compensacion",
+          "element_name": "El transportador no ofreció la compensación monetaria exigida",
+          "status": "strong",
+          "evidence": [
+            "STG-29.seg-123",
+            "STG-29.seg-124",
+            "STG-29.seg-125"
+          ],
+          "argument": "Los segmentos STG-29.seg-123 a 124 muestran que el transportador ofreció una alternativa (reubicación en otra aerolínea) pero no consta que haya ofrecido la compensación monetaria de la tabla del art. 133(2). La existencia de una oferta alternativa refuerza que la compensación reglada no fue ofrecida.",
+          "weaknesses": [
+            "La oferta alternativa podría interpretarse como un ofrecimiento de compensación en especie; sin embargo, la ley exige suma de dinero determinada."
+          ],
+          "open_questions": [
+            "¿Se consideró esa alternativa como compensación suficiente por el pasajero?"
+          ],
+          "doctrinal_basis": ""
+        }
+      ]
+    }
+  ],
+  "segment_mapping": {
+    "by_transcript": {
+      "STG-29": [
+        "STG-29.seg-123",
+        "STG-29.seg-124",
+        "STG-29.seg-125"
+      ]
+    },
+    "details": {
+      "STG-29.seg-123": {
+        "speaker": "unknown",
+        "verbatim_es": "",
+        "translation_en": "",
+        "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "audio_offset_start": 0,
+        "audio_offset_end": 0,
+        "role_in_argument": "alternative_offer_evidence",
+        "source_uri": "legacy://CL-039/STG-29.seg-123",
+        "source_sha256": "fd2c0b19147f9b816ae2375287c0ccd0e3c979d378b3dfeb0eb7c2a9b448f1b3",
+        "transcription_notes": "legacy-unanchored",
+        "element_ids": [
+          "CL.CACH.Art.133.2.elem.incumplimiento_ofrecimiento_compensacion"
+        ],
+        "nexus": [
+          {
+            "element_id": "CL.CACH.Art.133.2.elem.sujeto_activo_transportador",
+            "nexus_type": "direct_admission",
+            "strength": "high",
+            "rationale": "Alternative offer by carrier directly identifies it as the active subject."
+          },
+          {
+            "element_id": "CL.CACH.Art.133.2.elem.existencia_contrato_transporte",
+            "nexus_type": "functional_context",
+            "strength": "high",
+            "rationale": "Alternative offer presupposes existence of a transportation contract."
+          },
+          {
+            "element_id": "CL.CACH.Art.133.2.elem.incumplimiento_ofrecimiento_compensacion",
+            "nexus_type": "direct_admission",
+            "strength": "high",
+            "rationale": "Offering an alternative instead of monetary compensation shows failure to comply."
+          }
+        ],
+        "has_verbatim": false,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "STG-29.seg-124": {
+        "speaker": "unknown",
+        "verbatim_es": "",
+        "translation_en": "",
+        "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "audio_offset_start": 0,
+        "audio_offset_end": 0,
+        "role_in_argument": "alternative_offer_evidence",
+        "source_uri": "legacy://CL-039/STG-29.seg-124",
+        "source_sha256": "8c0a2b93c93bda1c08f1a579b15e1238c18653361815351c4a939338ee7a7957",
+        "transcription_notes": "legacy-unanchored",
+        "element_ids": [
+          "CL.CACH.Art.133.2.elem.incumplimiento_ofrecimiento_compensacion"
+        ],
+        "nexus": [
+          {
+            "element_id": "CL.CACH.Art.133.2.elem.denegacion_embarque",
+            "nexus_type": "contemporaneous_admission_of_intent",
+            "strength": "high",
+            "rationale": "Evidence of alternative offer indicates that boarding was previously denied."
+          },
+          {
+            "element_id": "CL.CACH.Art.133.2.elem.incumplimiento_ofrecimiento_compensacion",
+            "nexus_type": "corroborating_admission",
+            "strength": "medium",
+            "rationale": "Repeated alternative offers corroborate that monetary compensation was not provided."
+          }
+        ],
+        "has_verbatim": false,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "STG-29.seg-125": {
+        "speaker": "unknown",
+        "verbatim_es": "",
+        "translation_en": "",
+        "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "audio_offset_start": 0,
+        "audio_offset_end": 0,
+        "role_in_argument": "alternative_offer_evidence",
+        "source_uri": "legacy://CL-039/STG-29.seg-125",
+        "source_sha256": "acaee30df462c573eb819b740e812289dd5584ffaae406466eccbf8197761e62",
+        "transcription_notes": "legacy-unanchored",
+        "element_ids": [
+          "CL.CACH.Art.133.2.elem.incumplimiento_ofrecimiento_compensacion"
+        ],
+        "nexus": [
+          {
+            "element_id": "CL.CACH.Art.133.2.elem.distancia_vuelo_rango_compensacion",
+            "nexus_type": "functional_context",
+            "strength": "medium",
+            "rationale": "Alternative offer may reference flight details, implying distance within compensation range."
+          },
+          {
+            "element_id": "CL.CACH.Art.133.2.elem.denegacion_embarque",
+            "nexus_type": "circumstantial_omission",
+            "strength": "low",
+            "rationale": "Alternative offer indirectly confirms prior denial of boarding."
+          }
+        ],
+        "has_verbatim": false,
+        "has_speaker": true,
+        "has_source": true
+      }
+    }
+  },
+  "nexus_matrix": [
+    {
+      "fact_id": "STG-29.seg-123",
+      "norm_id": "CL.CACH.Art.133.2",
+      "element_id": "CL.CACH.Art.133.2.elem.sujeto_activo_transportador",
+      "nexus_type": "direct_admission",
+      "strength": "high",
+      "rationale_oneline": "Alternative offer by carrier directly identifies it as the active subject."
+    },
+    {
+      "fact_id": "STG-29.seg-123",
+      "norm_id": "CL.CACH.Art.133.2",
+      "element_id": "CL.CACH.Art.133.2.elem.existencia_contrato_transporte",
+      "nexus_type": "functional_context",
+      "strength": "high",
+      "rationale_oneline": "Alternative offer presupposes existence of a transportation contract."
+    },
+    {
+      "fact_id": "STG-29.seg-124",
+      "norm_id": "CL.CACH.Art.133.2",
+      "element_id": "CL.CACH.Art.133.2.elem.denegacion_embarque",
+      "nexus_type": "contemporaneous_admission_of_intent",
+      "strength": "high",
+      "rationale_oneline": "Evidence of alternative offer indicates that boarding was previously denied."
+    },
+    {
+      "fact_id": "STG-29.seg-125",
+      "norm_id": "CL.CACH.Art.133.2",
+      "element_id": "CL.CACH.Art.133.2.elem.distancia_vuelo_rango_compensacion",
+      "nexus_type": "functional_context",
+      "strength": "medium",
+      "rationale_oneline": "Alternative offer may reference flight details, implying distance within compensation range."
+    },
+    {
+      "fact_id": "STG-29.seg-123",
+      "norm_id": "CL.CACH.Art.133.2",
+      "element_id": "CL.CACH.Art.133.2.elem.incumplimiento_ofrecimiento_compensacion",
+      "nexus_type": "direct_admission",
+      "strength": "high",
+      "rationale_oneline": "Offering an alternative instead of monetary compensation shows failure to comply."
+    },
+    {
+      "fact_id": "STG-29.seg-124",
+      "norm_id": "CL.CACH.Art.133.2",
+      "element_id": "CL.CACH.Art.133.2.elem.incumplimiento_ofrecimiento_compensacion",
+      "nexus_type": "corroborating_admission",
+      "strength": "medium",
+      "rationale_oneline": "Repeated alternative offers corroborate that monetary compensation was not provided."
+    },
+    {
+      "fact_id": "STG-29.seg-125",
+      "norm_id": "CL.CACH.Art.133.2",
+      "element_id": "CL.CACH.Art.133.2.elem.denegacion_embarque",
+      "nexus_type": "circumstantial_omission",
+      "strength": "low",
+      "rationale_oneline": "Alternative offer indirectly confirms prior denial of boarding."
+    }
+  ],
+  "cross_references": [
+    {
+      "ref": "CL-019",
+      "relation": "intimidation_prevented_compensation_claim"
+    },
+    {
+      "ref": "CL-020",
+      "relation": "denial_of_compensation_part_of_shifting_narrative"
+    },
+    {
+      "ref": "CL-021",
+      "relation": "retaliation_included_denial_of_compensation"
+    },
+    {
+      "ref": "CL-022",
+      "relation": "dgac_failure_to_enforce_compensation"
+    },
+    {
+      "ref": "CL-023",
+      "relation": "false_narrative_used_to_deny_compensation"
+    },
+    {
+      "ref": "CL-024",
+      "relation": "exoneration_evidence_ignored_in_compensation_denial"
+    },
+    {
+      "ref": "CL-025",
+      "relation": "deception_included_hiding_compensation_rights"
+    },
+    {
+      "ref": "CL-026",
+      "relation": "ticket_splitting_obscured_denied_boarding_record"
+    },
+    {
+      "ref": "CL-027",
+      "relation": "communication_block_prevented_compensation_request"
+    },
+    {
+      "ref": "CL-028",
+      "relation": "staff_misconduct_included_refusal_to_compensate"
+    },
+    {
+      "ref": "CL-029",
+      "relation": "dgac_violations_included_failure_to_require_compensation"
+    },
+    {
+      "ref": "CL-030",
+      "relation": "obstruction_of_justice_included_denial_of_compensation"
+    },
+    {
+      "ref": "CL-031",
+      "relation": "non_response_prevented_compensation_resolution"
+    },
+    {
+      "ref": "CL-032",
+      "relation": "non_response_left_passenger_without_compensation_remedy"
+    },
+    {
+      "ref": "CL-033",
+      "relation": "fabricated_document_used_to_deny_compensation"
+    },
+    {
+      "ref": "CL-034",
+      "relation": "off_book_documents_concealed_compensation_duty"
+    },
+    {
+      "ref": "CL-035",
+      "relation": "admission_proves_compensation_owed"
+    },
+    {
+      "ref": "CL-036",
+      "relation": "false_imputation_used_to_justify_non_compensation"
+    },
+    {
+      "ref": "CL-037",
+      "relation": "coercion_to_prevent_compensation_claim"
+    },
+    {
+      "ref": "CL-038",
+      "relation": "compensation_obligation_tied_to_mandatory_notice"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "OQ-039-TRANSPORTADOR",
+      "question": "¿Quién es el transportador aéreo y cómo se vincula con el contrato de transporte?",
+      "blocks_element": "CL.CACH.Art.133.2.elem.sujeto_activo_transportador",
+      "priority": "critical",
+      "obtaining_method": "Examinar el contrato, boleto o reserva para identificar al transportador."
+    },
+    {
+      "id": "OQ-039-CONTRATO",
+      "question": "¿Se presentó comprobante de reserva o billete que acredite la existencia del contrato de transporte?",
+      "blocks_element": "CL.CACH.Art.133.2.elem.existencia_contrato_transporte",
+      "priority": "critical",
+      "obtaining_method": "Revisar el expediente en busca del comprobante de reserva, billete electrónico o confirmación de compra."
+    },
+    {
+      "id": "OQ-039-DENEGACION",
+      "question": "¿Hay evidencia de la denegación de embarque en alguna parte del expediente?",
+      "blocks_element": "CL.CACH.Art.133.2.elem.denegacion_embarque",
+      "priority": "critical",
+      "obtaining_method": "Revisar declaraciones del pasajero, registros de la aerolínea o cualquier documento que mencione la denegación."
+    },
+    {
+      "id": "OQ-039-DISTANCIA",
+      "question": "¿Se aportó evidencia de la ruta SCL→BSB y su distancia en kilómetros?",
+      "blocks_element": "CL.CACH.Art.133.2.elem.distancia_vuelo_rango_compensacion",
+      "priority": "critical",
+      "obtaining_method": "Aportar itinerario oficial, herramienta de medición de distancia o documento de la aerolínea que indique la ruta y kilometraje."
+    },
+    {
+      "id": "OQ-039-OFERTA-ALT",
+      "question": "¿Consideró el pasajero la oferta de reubicación como compensación suficiente, liberando al transportador de la obligación monetaria?",
+      "blocks_element": "CL.CACH.Art.133.2.elem.incumplimiento_ofrecimiento_compensacion",
+      "priority": "medium",
+      "obtaining_method": "Solicitar declaración del pasajero o revisar comunicaciones donde manifieste su aceptación o rechazo de la alternativa ofrecida."
+    }
+  ],
+  "key_admissions": [],
+  "provenance": [
+    {
+      "timestamp": "2026-05-20T20:53:27.054061+00:00",
+      "actor": "manual_ingestion",
+      "operation": "ingest_v1",
+      "layer": 0,
+      "note": "From v1 _provenance"
+    },
+    {
+      "timestamp": "2026-05-12T14:54:37.037737Z",
+      "actor": "layers.add_element_grid",
+      "operation": "add_or_replace_element_grid",
+      "layer": 3,
+      "note": "Grid for CL.CACH.Art.133.2: 5 elements; weighted score 0.80."
+    },
+    {
+      "timestamp": "2026-05-12T14:56:06.447337Z",
+      "actor": "layers.build_nexus_layer",
+      "operation": "add_or_replace_nexus_entries",
+      "layer": 4,
+      "note": "Upserted 7 nexus entries."
+    },
+    {
+      "timestamp": "2026-05-12T14:58:28.065329Z",
+      "actor": "layers.add_authority_stub",
+      "operation": "add_authority_stub",
+      "layer": 5,
+      "note": "Stubbed authority AUTH-CACH-133-DOCTRINE-TRANSPORTADOR (verified=False)."
+    },
+    {
+      "timestamp": "2026-05-12T14:58:28.065586Z",
+      "actor": "layers.add_authority_stub",
+      "operation": "add_authority_stub",
+      "layer": 5,
+      "note": "Stubbed authority AUTH-CACH-133-JURIS-CONTRATO (verified=False)."
+    },
+    {
+      "timestamp": "2026-05-12T14:58:28.065635Z",
+      "actor": "layers.add_authority_stub",
+      "operation": "add_authority_stub",
+      "layer": 5,
+      "note": "Stubbed authority AUTH-CACH-133-JURIS-DENEGACION (verified=False)."
+    },
+    {
+      "timestamp": "2026-05-12T14:58:28.065662Z",
+      "actor": "layers.add_authority_stub",
+      "operation": "add_authority_stub",
+      "layer": 5,
+      "note": "Stubbed authority AUTH-CACH-133-COMPARATIVE-EU261 (verified=False)."
+    },
+    {
+      "timestamp": "2026-05-12T14:58:28.065685Z",
+      "actor": "layers.add_authority_stub",
+      "operation": "add_authority_stub",
+      "layer": 5,
+      "note": "Stubbed authority AUTH-CACH-133-JURIS-OFRECIMIENTO (verified=False)."
+    }
+  ]
+}

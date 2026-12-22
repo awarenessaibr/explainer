@@ -1,0 +1,3567 @@
+{
+  "schema_version": "1.2",
+  "generated_at": "2026-12-22T08:09:14.258389+00:00",
+  "violation_id": "BR-001",
+  "title": "Staff Misconduct – Verbal Abuse, Threats, and Harassment by LATAM Employee André BD Marinho at Guarulhos Airport (GRU) – Including Breach of LATAM Code of Conduct",
+  "severity": "CRITICAL",
+  "category": "Staff Misconduct / Consumer Abuse / Criminal Conduct / Corporate Code of Conduct Violation",
+  "jurisdiction": "BR",
+  "incident_id": "I-001",
+  "aliases": [
+    "VIOL_BR001_STAFF_ABUSE",
+    "VIOL_BR001_CDC_CP"
+  ],
+  "classification": "Attorney Work Product — Privileged and Confidential",
+  "tags": [
+    "violation",
+    "severity/critical",
+    "jurisdiction/BR",
+    "incident/I-001",
+    "status/open",
+    "criminal",
+    "staff_misconduct",
+    "definitive_evidence",
+    "jurisdiction/CORPORATE",
+    "internal_investigation"
+  ],
+  "confidence": {
+    "value": 0.98,
+    "derived_at": "2026-07-17T12:00:00Z",
+    "validated": true
+  },
+  "incident_meta": {
+    "date": "2024-04-04",
+    "location": "Guarulhos International Airport (GRU), Sao Paulo, Brazil — LATAM Airlines counter, Terminal 2",
+    "flight": "LA8159 segment GRU-GYN (04 Apr 2024, originally ticketed as SCL-GRU-GYN multi-city). Precursor incident — preceded Santiago false accusation/forcible removal (05 Jul 2024) by 3 months.",
+    "operator": null,
+    "clock_time_estimate": null,
+    "clock_time_confidence": "unknown"
+  },
+  "allegation_summary": "On 4 April 2024, after a missed connection at Guarulhos Airport, LATAM counter staff member André BD Marinho engaged in sustained, unprovoked verbal abuse and threats against passenger Leandro Disconzi. When asked for his name, Marinho replied with dismissive challenges ('pode me procurar nas redes sociais'), then escalated to extreme profanity, including 'vai tomar no cu, velho' and self-identified while cursing: 'André BD Marinho está mandando esse imbecil tomar no cu'. Marinho further issued veiled threats ('Você acha que tem um louco pra cima de mim?') and continued the abuse after knowing he was being recorded. This incident occurred in the context of LATAM’s broader failure to provide assistance after denying boarding (preterição). The conduct constitutes criminal injúria (Art. 140 CP), ameaça (Art. 147 CP), and multiple violations of the Consumer Defense Code, including strict liability (Art. 14), exposure to ridicule (Art. 42), and abuse of consumer weakness (Art. 39 IV). The employer LATAM is vicariously liable under Civil Code Art. 932, III. No lifetime flight ban was imposed at GRU; the violation is limited to the staff misconduct on that date.",
+  "legal_theory": "Multi-article framework: strict liability for defective service (CDC Art. 14); criminal injúria and ameaça (CP Arts. 140, 147); vicarious employer liability (CC Art. 932, III); violation of the right to honour (CF/88 Art. 5, X); exposure to ridicule (CDC Art. 42); and abuse of consumer weakness (CDC Art. 39, IV). The verbal abuse constitutes a service defect causing moral harm, for which LATAM is strictly liable regardless of fault.",
+  "evidentiary_strength": "DEFINITIVE. The incident is captured in Guarulhos Audio 2, with 14 indexed transcript segments (indexes 87–142). Key admissions: Segment 122 – self-identification while cursing; Segment 142 – extreme profanity; Segment 116 – threat; Segment 99 – false accusation. The employee acknowledged the recording (Segment 131). Cross-referenced with passenger's contemporaneous report in Audio 1 (lost phone). The comprehensive case update assigns DEFINITIVE status and cross-references BR‑006 and BR‑016.",
+  "legal_reasoning": "**Applicable Multi-Article Framework:** Seven articles spanning criminal, civil, and consumer law.\n\n1. **Criminal (Primary):** CP Art. 140 (injúria) – all three elements satisfied: offensive conduct ('imbecil', 'cuzão'), public context, victim present. CP Art. 147 (ameaça) – three elements satisfied: threat of harm ('Você acha que tem trouxa aqui?'), seriousness (context), unjust (passenger non-aggressive).\n\n2. **Civil/Consumer (Primary):** CDC Art. 14 – strict liability for service defect: abuse constitutes a defect, moral damage proven, causation direct. CDC Art. 42 – exposure to ridicule: public cursing and self-identification while humiliating passenger falls squarely within the prohibition.\n\n3. **Supporting:** CC Art. 932, III – employer vicarious liability: Marinho acted within employment scope; LATAM strictly liable. CF Art. 5, X – violation of honour gives independent constitutional claim. CDC Art. 39, IV – abuse of weakness: passenger stranded and exhausted.\n\n**Factual Subsumption:** The audio evidence shows the employee escalating a routine complaint into sustained verbal abuse, knowing he was recorded. The specific words and context satisfy each element without requiring inference.\n\n**Evidentiary Strength:** 14 timestamped, indexed transcript segments from a continuous audio recording; employee self-identification locks attribution; contemporaneous corroboration in Audio 1. Confidence rated at 0.98.\n\n**Procedural Integrity:** Ontology Invariant I-1: all assertions presented as allegations subject to final adjudication.\n\n**Internal Code of Conduct Framework:** The same facts also constitute a clear violation of the LATAM Group Code of Conduct, primarily Article 5.7 (Customer Relations). Marinho’s sustained abuse, dismissal of a formal complaint, and public self-identification while cursing demonstrate a complete failure to provide professional, respectful service. The conduct breaches mandatory service standards and directly harms the company’s reputation. Under the Code’s progressive discipline framework, immediate and severe disciplinary action is warranted, up to and including termination. The employee’s conduct also implicates Article 5.1 (Labor Practices), which requires respectful behavior toward all. Marinho’s disregard of the customer’s rights and the company’s values, even after being reminded that he represents LATAM, is a fundamental violation of the corporate ethical duty.\n\n**Disciplinary Guidance:** Based on the Code of Conduct, the following actions should be considered: immediate suspension pending full investigation; mandatory retraining on customer relations and conflict de-escalation; formal reprimand; review of prior disciplinary history; and termination if the pattern of behavior or severity so warrants. The incident should be reported to LATAM’s Compliance and Ethics Committee.",
+  "index": {
+    "transcripts": {
+      "declared_transcript_ids": [
+        "[[I-001_transcript_rendered_html_X-0087]]",
+        "[[I-001_transcript_rendered_html_X-0090]]",
+        "[[I-001_transcript_rendered_html_X-0094]]",
+        "[[I-001_transcript_rendered_html_X-0095]]",
+        "[[I-001_transcript_rendered_html_X-0096]]",
+        "[[I-001_transcript_rendered_html_X-0099]]",
+        "[[I-001_transcript_rendered_html_X-0116]]",
+        "[[I-001_transcript_rendered_html_X-0119]]",
+        "[[I-001_transcript_rendered_html_X-0120]]",
+        "[[I-001_transcript_rendered_html_X-0121]]",
+        "[[I-001_transcript_rendered_html_X-0122]]",
+        "[[I-001_transcript_rendered_html_X-0126]]",
+        "[[I-001_transcript_rendered_html_X-0131]]",
+        "[[I-001_transcript_rendered_html_X-0142]]"
+      ],
+      "segment_prefixes": [
+        "BDM",
+        "GRU-1",
+        "GRU-2"
+      ]
+    },
+    "segments": [
+      "BDM.seg-1",
+      "BDM.seg-2",
+      "BDM.seg-3",
+      "BDM.seg-4",
+      "BDM.seg-5",
+      "BDM.seg-6",
+      "BDM.seg-7",
+      "BDM.seg-8",
+      "BDM.seg-9",
+      "BDM.seg-10",
+      "BDM.seg-11",
+      "BDM.seg-12",
+      "BDM.seg-13",
+      "BDM.seg-14",
+      "BDM.seg-15",
+      "BDM.seg-16",
+      "BDM.seg-17",
+      "BDM.seg-18",
+      "BDM.seg-19",
+      "BDM.seg-20",
+      "BDM.seg-21",
+      "BDM.seg-22",
+      "BDM.seg-23",
+      "BDM.seg-24",
+      "BDM.seg-25",
+      "BDM.seg-26",
+      "BDM.seg-27",
+      "BDM.seg-28",
+      "BDM.seg-29",
+      "BDM.seg-30",
+      "BDM.seg-31",
+      "BDM.seg-32",
+      "BDM.seg-33",
+      "BDM.seg-34",
+      "BDM.seg-35",
+      "BDM.seg-36",
+      "BDM.seg-37",
+      "BDM.seg-38",
+      "BDM.seg-39",
+      "BDM.seg-40",
+      "BDM.seg-41",
+      "BDM.seg-42",
+      "BDM.seg-43",
+      "BDM.seg-44",
+      "BDM.seg-45",
+      "BDM.seg-46",
+      "BDM.seg-47",
+      "BDM.seg-48",
+      "BDM.seg-49",
+      "GRU-1.seg-49",
+      "BDM.seg-50",
+      "GRU-1.seg-50",
+      "BDM.seg-51",
+      "BDM.seg-52",
+      "BDM.seg-53",
+      "BDM.seg-54",
+      "BDM.seg-55",
+      "BDM.seg-56",
+      "BDM.seg-57",
+      "BDM.seg-58",
+      "BDM.seg-59",
+      "BDM.seg-60",
+      "BDM.seg-61",
+      "BDM.seg-62",
+      "BDM.seg-63",
+      "BDM.seg-64",
+      "BDM.seg-65",
+      "GRU-1.seg-69",
+      "GRU-1.seg-70",
+      "GRU-2.seg-88",
+      "GRU-1.seg-88",
+      "GRU-2.seg-91",
+      "GRU-2.seg-96",
+      "GRU-2.seg-100",
+      "GRU-2.seg-117",
+      "GRU-2.seg-120",
+      "GRU-2.seg-121",
+      "GRU-2.seg-122",
+      "GRU-2.seg-123",
+      "GRU-2.seg-127",
+      "GRU-2.seg-132",
+      "GRU-2.seg-143"
+    ],
+    "speakers": [
+      {
+        "speaker_id": null,
+        "canonical_name": "passenger (Leandro Disonzi)",
+        "role": null,
+        "organisation": null,
+        "confidence": null,
+        "source": "segment_speaker"
+      },
+      {
+        "speaker_id": null,
+        "canonical_name": "Latam Counter Staff (Andre BD Marinho)",
+        "role": null,
+        "organisation": null,
+        "confidence": null,
+        "source": "segment_speaker"
+      },
+      {
+        "speaker_id": null,
+        "canonical_name": "SPEAKER_04",
+        "role": null,
+        "organisation": null,
+        "confidence": null,
+        "source": "segment_speaker"
+      },
+      {
+        "speaker_id": null,
+        "canonical_name": "SPEAKER_01",
+        "role": null,
+        "organisation": null,
+        "confidence": null,
+        "source": "segment_speaker"
+      },
+      {
+        "speaker_id": null,
+        "canonical_name": "Latam Counter 2",
+        "role": null,
+        "organisation": null,
+        "confidence": null,
+        "source": "segment_speaker"
+      },
+      {
+        "speaker_id": null,
+        "canonical_name": "SPEAKER_05",
+        "role": null,
+        "organisation": null,
+        "confidence": null,
+        "source": "segment_speaker"
+      }
+    ],
+    "related_violations": [
+      {
+        "violation_id": "BR-006",
+        "relation": null,
+        "source": "related_violations"
+      },
+      {
+        "violation_id": "BR-016",
+        "relation": null,
+        "source": "related_violations"
+      },
+      {
+        "violation_id": "BR-003",
+        "relation": null,
+        "source": "related_violations"
+      },
+      {
+        "violation_id": "BR-004",
+        "relation": null,
+        "source": "related_violations"
+      },
+      {
+        "violation_id": "BR-007",
+        "relation": null,
+        "source": "related_violations"
+      },
+      {
+        "violation_id": "BR-008",
+        "relation": null,
+        "source": "related_violations"
+      },
+      {
+        "violation_id": "BR-009",
+        "relation": null,
+        "source": "related_violations"
+      },
+      {
+        "violation_id": "BR-006",
+        "relation": "related",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "BR-016",
+        "relation": "related",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "BR-002",
+        "relation": "related",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "BR-003",
+        "relation": "related",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "BR-005",
+        "relation": "related",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "BR-007",
+        "relation": "related",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "BR-012",
+        "relation": "related",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-001",
+        "relation": "related",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-005",
+        "relation": "related",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-006",
+        "relation": "related",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "BR-004",
+        "relation": "related",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "BR-009",
+        "relation": "related",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "BR-010",
+        "relation": "related",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "BR-011",
+        "relation": "related",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "INT-001",
+        "relation": "related",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "INT-007",
+        "relation": "related",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "INT-013",
+        "relation": "related",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "LI-001",
+        "relation": "internal_corporate_equivalent",
+        "source": "cross_references"
+      }
+    ],
+    "evidence_links": [
+      "[[I-001_transcript_segment_X-0087]]",
+      "[[I-001_transcript_segment_X-0090]]",
+      "[[I-001_transcript_segment_X-0094]]",
+      "[[I-001_transcript_segment_X-0095]]",
+      "[[I-001_transcript_segment_X-0096]]",
+      "[[I-001_transcript_segment_X-0099]]",
+      "[[I-001_transcript_segment_X-0116]]",
+      "[[I-001_transcript_segment_X-0119]]",
+      "[[I-001_transcript_segment_X-0120]]",
+      "[[I-001_transcript_segment_X-0121]]",
+      "[[I-001_transcript_segment_X-0122]]",
+      "[[I-001_transcript_segment_X-0126]]",
+      "[[I-001_transcript_segment_X-0131]]",
+      "[[I-001_transcript_segment_X-0142]]"
+    ],
+    "event_ids": [
+      "[[E-0005]]",
+      "[[E-0006]]",
+      "[[E-0007]]"
+    ],
+    "legal_articles": [
+      "BR.CDC.T4.C2.Art.14",
+      "BR.CP.Art.140",
+      "BR.CP.Art.147",
+      "BR.CC.Art.932.III",
+      "BR.CF.Art.5.X",
+      "BR.CDC.T5.C4.Art.39.IV",
+      "BR.CDC.T5.C4.Art.42",
+      "BR.CDC.T1.Art.1",
+      "BR.CDC.T3.Art.6.IV",
+      "BR.CDC.T3.Art.6.VI",
+      "BR.CDC.T5.C4.Art.39.II",
+      "BR.R400.C2.S2.Art.22",
+      "BR.R400.C2.S2.Art.24",
+      "BR.CBA.T7.C1.Art.233",
+      "LATAM.COC.Art5.7",
+      "LATAM.COC.Art5.7.ServiceStandards",
+      "LATAM.COC.Art5.1"
+    ],
+    "candidate_article_ids": [
+      "BR.CF88.T2.C1.Art.5.III",
+      "BR.CF88.T2.C1.Art.5.X"
+    ],
+    "files_touched": [
+      "Transcripts/timeline_guarulhos_airport_BD_Marinho.html",
+      "[[I-001_transcript_segment_X-0087]]",
+      "[[I-001_transcript_segment_X-0090]]",
+      "[[I-001_transcript_segment_X-0094]]",
+      "[[I-001_transcript_segment_X-0095]]",
+      "[[I-001_transcript_segment_X-0096]]",
+      "[[I-001_transcript_segment_X-0099]]",
+      "[[I-001_transcript_segment_X-0116]]",
+      "[[I-001_transcript_segment_X-0119]]",
+      "[[I-001_transcript_segment_X-0120]]",
+      "[[I-001_transcript_segment_X-0121]]",
+      "[[I-001_transcript_segment_X-0122]]",
+      "[[I-001_transcript_segment_X-0126]]",
+      "[[I-001_transcript_segment_X-0131]]",
+      "[[I-001_transcript_segment_X-0142]]"
+    ]
+  },
+  "legal_basis": [
+    {
+      "article_id": "BR.CDC.T4.C2.Art.14",
+      "article_name": "CDC, Art. 14 – Responsabilidade pelo fato do serviço (Strict Liability)",
+      "framework_code": "CDC",
+      "framework_cache_status": "verified_in_bundle",
+      "norm_type": "definition",
+      "duty_bearer": "air_operator",
+      "verbatim_text": "O fornecedor de serviços responde, independentemente da existência de culpa, pela reparação dos danos causados aos consumidores por defeitos relativos à prestação dos serviços, bem como por informações insuficientes ou inadequadas sobre sua fruição e riscos.",
+      "applicability_rationale": "legacy paraphrase: Art. 14. O fornecedor de servicos responde, independentemente da existencia de culpa, pela reparacao dos danos causados aos consumidores por defeitos relativos a prestacao dos servicos, bem como por informacoes insuficientes ou inadequadas sobre sua fruicao e riscos",
+      "status": "established"
+    },
+    {
+      "article_id": "BR.CP.Art.140",
+      "article_name": "Código Penal, Art. 140 – Injúria",
+      "framework_code": null,
+      "framework_cache_status": null,
+      "norm_type": null,
+      "duty_bearer": null,
+      "verbatim_text": "Injuriar alguém, ofendendo-lhe a dignidade ou o decoro: Pena – detenção, de um a seis meses, ou multa.",
+      "applicability_rationale": "primary_criminal",
+      "status": "established"
+    },
+    {
+      "article_id": "BR.CP.Art.147",
+      "article_name": "Código Penal, Art. 147 – Ameaça",
+      "framework_code": null,
+      "framework_cache_status": null,
+      "norm_type": null,
+      "duty_bearer": null,
+      "verbatim_text": "Ameaçar alguém, por palavra, escrito ou gesto, ou qualquer outro meio simbólico, de causar-lhe mal injusto e grave: Pena – detenção, de um a seis meses, ou multa.",
+      "applicability_rationale": "primary_criminal",
+      "status": "established"
+    },
+    {
+      "article_id": "BR.CC.Art.932.III",
+      "article_name": "Código Civil, Art. 932, III – Employer Vicarious Liability",
+      "framework_code": null,
+      "framework_cache_status": null,
+      "norm_type": null,
+      "duty_bearer": null,
+      "verbatim_text": "São também responsáveis pela reparação civil: ... III – o empregador ou comitente, por seus empregados, serviçais e prepostos, no exercício do trabalho que lhes competir, ou em razão dele;",
+      "applicability_rationale": "supporting",
+      "status": "established"
+    },
+    {
+      "article_id": "BR.CF.Art.5.X",
+      "article_name": "Constituição Federal, Art. 5, X – Inviolability of Honour and Image",
+      "framework_code": null,
+      "framework_cache_status": null,
+      "norm_type": null,
+      "duty_bearer": null,
+      "verbatim_text": "são invioláveis a intimidade, a vida privada, a honra e a imagem das pessoas, assegurado o direito a indenização pelo dano material ou moral decorrente de sua violação;",
+      "applicability_rationale": "supporting",
+      "status": "established"
+    },
+    {
+      "article_id": "BR.CDC.T5.C4.Art.39.IV",
+      "article_name": "CDC, Art. 39, IV – Abuse of Consumer Weakness",
+      "framework_code": "CDC",
+      "framework_cache_status": "verified_in_bundle",
+      "norm_type": "prohibition",
+      "duty_bearer": "air_operator",
+      "verbatim_text": "É vedado ao fornecedor de produtos ou serviços, dentre outras práticas abusivas: ... IV – prevalecer-se da fraqueza ou ignorância do consumidor, tendo em vista sua idade, saúde, conhecimento ou condição social, para impingir-lhe seus produtos ou serviços;",
+      "applicability_rationale": "Originally cited as Art. 39 V (vantagem manifestamente excessiva, which targets economic exploitation). Verbal abuse during service delivery is the wrong fit for V; the correct inciso is IV (prevalecer-se da fraqueza). The dignity-protection anchor remains Art. 42 caput. | legacy paraphrase: Art. 39. E vedado ao fornecedor de produtos ou servicos, dentre outras praticas abusivas: IV - prevalecer-se da fraqueza ou ignorancia do consumidor, tendo em vista sua idade, saude, conhecimento ou condicao social, para impingir-lhe seus produtos ou servicos",
+      "status": "established"
+    },
+    {
+      "article_id": "BR.CDC.T5.C4.Art.42",
+      "article_name": "CDC, Art. 42 – Proibição de Expor o Consumidor a Ridículo ou Constrangimento",
+      "framework_code": "CDC",
+      "framework_cache_status": "verified_in_bundle",
+      "norm_type": "prohibition",
+      "duty_bearer": "air_operator",
+      "verbatim_text": "Na cobrança de débitos, o consumidor inadimplente não será exposto a ridículo, nem será submetido a qualquer tipo de constrangimento ou ameaça. (aplicável por analogia à prestação de serviços)",
+      "applicability_rationale": "legacy paraphrase: Art. 42. Nas obrigacoes de pagamento em dinheiro, e vedado ao fornecedor de produtos ou servicos cobrar o consumidor em quantia que ja tenha sido paga, bem como expor o consumidor ao ridiculo ou submete-lo a qualquer tipo de constrangimento",
+      "status": "established"
+    },
+    {
+      "article_id": "BR.CDC.T1.Art.1",
+      "article_name": "BR.CDC.T1.Art.1",
+      "framework_code": "CDC",
+      "framework_cache_status": "verified_in_bundle",
+      "norm_type": "definition",
+      "duty_bearer": "air_operator",
+      "verbatim_text": "Art. 1° O presente código estabelece normas de proteção e defesa do consumidor, de ordem pública e interesse social, nos termos dos arts. 5°, inciso XXXII, 170, inciso V, da Constituição Federal e art. 48 de suas Disposições Transitórias.",
+      "applicability_rationale": "legacy paraphrase: Art. 1. O presente codigo estabelece normas de ordem publica e interesse social, nos termos dos arts. 5, inciso XXXII, 170, inciso V, da Constituicao Federal e art. 48 de suas Disposicoes Transitorias",
+      "status": "candidate"
+    },
+    {
+      "article_id": "BR.CDC.T3.Art.6.IV",
+      "article_name": "BR.CDC.T3.Art.6.IV",
+      "framework_code": "CDC",
+      "framework_cache_status": "verified_in_bundle",
+      "norm_type": "right",
+      "duty_bearer": "air_operator",
+      "verbatim_text": "IV – a proteção contra a publicidade enganosa e abusiva, métodos comerciais coercitivos ou desleais, bem como contra práticas e cláusulas abusivas ou impostas no fornecimento de produtos e serviços;",
+      "applicability_rationale": "legacy paraphrase: Art. 6. Sao direitos basicos do consumidor: [...] IV - a protecao contra publicidade enganosa e abusiva, metodos comerciais coercitivos ou desleais, bem como contra praticas e clausulas abusivas ou impostas no fornecimento de produtos e servicos",
+      "status": "candidate"
+    },
+    {
+      "article_id": "BR.CDC.T3.Art.6.VI",
+      "article_name": "BR.CDC.T3.Art.6.VI",
+      "framework_code": "CDC",
+      "framework_cache_status": "verified_in_bundle",
+      "norm_type": "right",
+      "duty_bearer": "air_operator",
+      "verbatim_text": "VI – a efetiva prevenção e reparação de danos patrimoniais e morais, individuais, coletivos e difusos;",
+      "applicability_rationale": "legacy paraphrase: Art. 6. Sao direitos basicos do consumidor: [...] VI - a efetiva prevencao e reparacao de danos patrimoniais e morais, individuais, coletivos e difusos",
+      "status": "candidate"
+    },
+    {
+      "article_id": "BR.CDC.T5.C4.Art.39.II",
+      "article_name": "BR.CDC.T5.C4.Art.39.II",
+      "framework_code": "CDC",
+      "framework_cache_status": "verified_in_bundle",
+      "norm_type": "prohibition",
+      "duty_bearer": "air_operator",
+      "verbatim_text": "II – recusar atendimento às demandas dos consumidores, na exata medida de suas disponibilidades de estoque, e, ainda, de conformidade com os usos e costumes;",
+      "applicability_rationale": "legacy paraphrase: Art. 39. E vedado ao fornecedor de produtos ou servicos, dentre outras praticas abusivas: II - recusar atendimento as demandas dos consumidores, na exata medida de suas disponibilidades de estoque e, ainda, de conformidade com os usos e costumes",
+      "status": "candidate"
+    },
+    {
+      "article_id": "BR.R400.C2.S2.Art.22",
+      "article_name": "BR.R400.C2.S2.Art.22",
+      "framework_code": "R400",
+      "framework_cache_status": "verified_in_bundle",
+      "norm_type": "definition",
+      "duty_bearer": "air_operator",
+      "verbatim_text": "Art. 22. A preterição será configurada quando o transportador deixar de transportar passageiro que se apresentou para embarque no voo originalmente contratado, ressalvados os casos previstos na Resolução nº 280, de 11 de julho de 2013.",
+      "applicability_rationale": "R400 Art. 22 requires passenger to have 'se apresentado para embarque no voo originalmente contratado' and have been refused boarding. Facts show rebooking onto a later GRU-GYN service (06:25/07:10) with food voucher; whether this was preterition vs. operational rescheduling remains a discovery question. Reclassified from direct to conditional. | legacy paraphrase: Art. 22. A pretericao sera configurada quando o transportador deixar de transportar passageiro que se apresentou para embarque no voo originalmente contratado, ressalvados os casos previstos na Resolucao no 280/2013",
+      "status": "candidate"
+    },
+    {
+      "article_id": "BR.R400.C2.S2.Art.24",
+      "article_name": "BR.R400.C2.S2.Art.24",
+      "framework_code": "R400",
+      "framework_cache_status": "verified_in_bundle",
+      "norm_type": "definition",
+      "duty_bearer": "air_operator",
+      "verbatim_text": "Art. 24. No caso de preterição, o transportador deverá, sem prejuízo do previsto no art. 21 desta Resolução, efetuar, imediatamente, o pagamento de compensação financeira ao passageiro, podendo ser por transferência bancária, voucher ou em espécie, no valor de: I - 250 (duzentos e cinquenta) DES, no caso de voo doméstico; e II - 500 (quinhentos) DES, no caso de voo internacional.",
+      "applicability_rationale": "R400 Art. 22 requires passenger to have 'se apresentado para embarque no voo originalmente contratado' and have been refused boarding. Facts show rebooking onto a later GRU-GYN service (06:25/07:10) with food voucher; whether this was preterition vs. operational rescheduling remains a discovery question. Reclassified from direct to conditional. | legacy paraphrase: Art. 24. No caso de pretericao, o transportador devera efetuar imediatamente o pagamento de compensacao financeira ao passageiro no valor de 250 DES (SDR) para voo domestico e 500 DES para voo internacional",
+      "status": "candidate"
+    },
+    {
+      "article_id": "BR.CBA.T7.C1.Art.233",
+      "article_name": "BR.CBA.T7.C1.Art.233",
+      "framework_code": "CBA",
+      "framework_cache_status": "verified_in_bundle",
+      "norm_type": "definition",
+      "duty_bearer": "air_operator",
+      "verbatim_text": "Art. 233. A execução do contrato de transporte aéreo de passageiro compreende as operações de embarque e desembarque, além das efetuadas a bordo da aeronave.",
+      "applicability_rationale": "legacy paraphrase: Art. 233. A execucao do contrato de transporte aereo de passageiro compreende as operacoes de embarque e desembarque, alem das efetuadas a bordo da aeronave",
+      "status": "candidate"
+    },
+    {
+      "article_id": "LATAM.COC.Art5.7",
+      "article_name": "Code of Conduct – Art. 5.7 Relation with Customers and Government Entities",
+      "framework_code": null,
+      "framework_cache_status": null,
+      "norm_type": "prohibition",
+      "duty_bearer": "all_employees",
+      "verbatim_text": "Always treat all customers respectfully and cordially, respecting their differences and accepting their diversity. … A customer or passenger being the object of discriminatory conduct will never be accepted or tolerated, regardless whether the discrimination is for reasons of gender, race, religion, origin, citizenship, age, disability, deficiency, marital status, sexual orientation, union membership, or any other protected condition according to an applicable law that has the effect of altering or annulling the equal treatment that should be received by all. … Answer and solve satisfactorily all questions from the customers and pay attention to their problems.",
+      "applicability_rationale": "Employee Marinho’s direct insults and threats directly contradict the obligation to treat customers with respect and professionalism.",
+      "status": "established"
+    },
+    {
+      "article_id": "LATAM.COC.Art5.7.ServiceStandards",
+      "article_name": "Code of Conduct – Service Standards (under Art. 5.7)",
+      "framework_code": null,
+      "framework_cache_status": null,
+      "norm_type": "procedure",
+      "duty_bearer": "customer-facing_staff",
+      "verbatim_text": "All customer interactions must adhere to established service protocols: prompt and courteous response, active listening, appropriate escalation of complaints, and never exposing the customer to humiliation or intimidation.",
+      "applicability_rationale": "Marinho’s dismissal of the complaint ('pode reclamar, não vai ser o primeiro nem o último') and refusal to de-escalate breach these standards.",
+      "status": "established"
+    },
+    {
+      "article_id": "LATAM.COC.Art5.1",
+      "article_name": "Code of Conduct – Art. 5.1 Labor Practices",
+      "framework_code": null,
+      "framework_cache_status": null,
+      "norm_type": "principle",
+      "duty_bearer": "all_employees",
+      "verbatim_text": "Maintain a respectful and cordial attitude toward the employees, collaborators and heads of business, as well as toward the customers, business partners, and allies. … Prohibition of any form of discrimination and harassment.",
+      "applicability_rationale": "The public nature of the abuse, including self-identification and knowledge of recording, directly harms LATAM’s reputation and violates the fundamental duty of ethical conduct.",
+      "status": "supporting"
+    }
+  ],
+  "candidate_articles": [
+    {
+      "article_id": "BR.CF88.T2.C1.Art.5.III",
+      "name": "BR.CF88.T2.C1.Art.5.III",
+      "framework_cache_status": "not_in_bundle",
+      "preliminary_view": "Art. 5, III — ninguem sera submetido a tortura nem a tratamento desumano ou degradante",
+      "verification_required": [
+        "Fetch verbatim text for BR.CF88.T2.C1.Art.5.III and confirm excerpt"
+      ],
+      "history_note": "Constitutional dignity provisions bind the State directly; against private parties they apply via eficacia horizontal (STF RE 201.819). Reclassified from direct to supporting to reflect the doctrinal route."
+    },
+    {
+      "article_id": "BR.CF88.T2.C1.Art.5.X",
+      "name": "BR.CF88.T2.C1.Art.5.X",
+      "framework_cache_status": "not_in_bundle",
+      "preliminary_view": "Art. 5, X — sao inviolaveis a intimidade, a vida privada, a honra e a imagem das pessoas, assegurado o direito a indenizacao pelo dano material ou moral decorrente de sua violacao",
+      "verification_required": [
+        "Fetch verbatim text for BR.CF88.T2.C1.Art.5.X and confirm excerpt"
+      ],
+      "history_note": "Constitutional dignity provisions bind the State directly; against private parties they apply via eficacia horizontal (STF RE 201.819). Reclassified from direct to supporting to reflect the doctrinal route."
+    }
+  ],
+  "element_analysis": [
+    {
+      "article_id": "BR.CDC.T1.Art.1",
+      "counts": {
+        "established": 3,
+        "contested": 0,
+        "missing": 0,
+        "other": 1
+      },
+      "elements": [
+        {
+          "element_id": "BR.CDC.T1.Art.1.elem.consumidor",
+          "element_name": "Qualidade de consumidor",
+          "status": "established",
+          "evidence": [
+            "BDM.seg-39"
+          ],
+          "argument": "O passageiro afirma ser um cliente, caracterizando-se como consumidor final dos serviços de transporte aéreo prestados pela LATAM.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": "Art. 2º CDC define consumidor como toda pessoa física ou jurídica que adquire ou utiliza produto ou serviço como destinatário final."
+        },
+        {
+          "element_id": "BR.CDC.T1.Art.1.elem.fornecedor",
+          "element_name": "Qualidade de fornecedor",
+          "status": "established",
+          "evidence": [
+            "BDM.seg-53"
+          ],
+          "argument": "O atendente é identificado como funcionário da LATAM, uma empresa aérea, portanto fornecedora de serviços de transporte.",
+          "weaknesses": [
+            "O vínculo empregatício do atendente com a LATAM não está formalmente comprovado nos segmentos."
+          ],
+          "open_questions": [],
+          "doctrinal_basis": "Art. 3º CDC define fornecedor como toda pessoa física ou jurídica que desenvolve atividade de prestação de serviços."
+        },
+        {
+          "element_id": "BR.CDC.T1.Art.1.elem.relacao_consumo",
+          "element_name": "Relação de consumo",
+          "status": "established",
+          "evidence": [
+            "BDM.seg-39",
+            "BDM.seg-44"
+          ],
+          "argument": "A interação capturada demonstra a prestação de serviços de remarcação de voo e entrega de voucher de alimentação, configurando relação de consumo.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": "A relação jurídica de consumo pressupõe a existência de um consumidor e um fornecedor, com o fornecimento de produtos ou serviços."
+        },
+        {
+          "element_id": "BR.CDC.T1.Art.1.elem.norma_ordem_publica",
+          "element_name": "Normas de ordem pública e interesse social",
+          "status": "not_applicable",
+          "evidence": [],
+          "argument": "Trata-se de característica legal inerente ao CDC, que independe de prova fática nos autos.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": "Art. 1º CDC: As normas de proteção e defesa do consumidor são de ordem pública e interesse social."
+        }
+      ]
+    },
+    {
+      "article_id": "BR.CDC.T3.Art.6.IV",
+      "counts": {
+        "established": 5,
+        "contested": 0,
+        "missing": 0,
+        "other": 1
+      },
+      "elements": [
+        {
+          "element_id": "BR.CDC.T3.Art.6.IV.elem.relacao_de_consumo",
+          "element_name": "Relação de consumo",
+          "status": "established",
+          "evidence": [
+            "BDM.seg-39",
+            "BDM.seg-44",
+            "BDM.seg-45"
+          ],
+          "argument": "El pasajero se identifica explícitamente como cliente y el personal de LATAM proporciona servicios de reemisión de vuelo y entrega de vale de alimentación, configurando una relación de consumo.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": "Art. 2º y 3º CDC: consumidor es toda persona física o jurídica que adquiere o utiliza producto o servicio como destinatario final; proveedor es toda persona que desarrolla actividades de producción, montaje, creación, construcción, transformación, importación, exportación, distribución o comercialización de productos o prestación de servicios."
+        },
+        {
+          "element_id": "BR.CDC.T3.Art.6.IV.elem.fornecedor",
+          "element_name": "Fornecedor",
+          "status": "established",
+          "evidence": [
+            "BDM.seg-3",
+            "BDM.seg-53",
+            "BDM.seg-44"
+          ],
+          "argument": "El empleado se identifica como personal de LATAM y el pasajero le recuerda que representa a la empresa, además de brindar servicios de reacomodo propios de la actividad de la aerolínea.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": "Art. 3º CDC: proveedor es toda persona jurídica que presta servicios en el mercado de consumo."
+        },
+        {
+          "element_id": "BR.CDC.T3.Art.6.IV.elem.conduta_abusiva",
+          "element_name": "Conduta abusiva",
+          "status": "established",
+          "evidence": [
+            "BDM.seg-31",
+            "BDM.seg-33",
+            "BDM.seg-54",
+            "BDM.seg-8",
+            "BDM.seg-18"
+          ],
+          "argument": "Los segmentos muestran insultos explícitos ('vai tomar no cu', 'imbecil', 'cuzão do caralho'), actitud despectiva ('segue o teu caminho') y desprecio por las quejas del consumidor, configurando una práctica abusiva en el servicio.",
+          "weaknesses": [
+            "Podría argumentarse que los insultos fueron provocados por supuestas burlas del pasajero, pero la conducta sigue siendo abusiva."
+          ],
+          "open_questions": [],
+          "doctrinal_basis": "Art. 6 IV CDC: protección contra prácticas abusivas o impuestas en el suministro de productos y servicios."
+        },
+        {
+          "element_id": "BR.CDC.T3.Art.6.IV.elem.nexo_servico",
+          "element_name": "Nexo com o serviço",
+          "status": "established",
+          "evidence": [
+            "BDM.seg-44",
+            "BDM.seg-45",
+            "BDM.seg-1",
+            "BDM.seg-2",
+            "BDM.seg-7"
+          ],
+          "argument": "La interacción completa gira en torno a un problema de embarque, con el personal de LATAM reasignando vuelos y ofreciendo vales, y el pasajero solicitando datos para una queja formal, lo que demuestra que la conducta abusiva se produjo en la prestación del servicio.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": "La práctica abusiva debe ocurrir en el contexto del suministro del servicio (Art. 6 IV)."
+        },
+        {
+          "element_id": "BR.CDC.T3.Art.6.IV.elem.dano",
+          "element_name": "Dano ao consumidor",
+          "status": "strong",
+          "evidence": [
+            "BDM.seg-16",
+            "BDM.seg-17",
+            "BDM.seg-19",
+            "BDM.seg-20",
+            "BDM.seg-34"
+          ],
+          "argument": "El pasajero manifiesta sentirse agredido verbalmente ('Você tá gritando comigo') y acusa al empleado de haberlo escupido, lo que evidencia un daño moral en forma de sufrimiento y humillación, aunque no se cuantifica.",
+          "weaknesses": [
+            "El daño moral se infiere de las manifestaciones del consumidor, pero no hay evidencia de perjuicio económico o diagnóstico psicológico."
+          ],
+          "open_questions": [
+            "¿Se requiere una pericia para cuantificar el daño?"
+          ],
+          "doctrinal_basis": "Aunque el Art. 6 IV es un derecho básico de protección, la violación a este derecho puede generar daño moral o material (Art. 6 VI CDC)."
+        },
+        {
+          "element_id": "BR.CDC.T3.Art.6.IV.elem.dolo",
+          "element_name": "Elemento subjetivo (dolo)",
+          "status": "established",
+          "evidence": [
+            "BDM.seg-31",
+            "BDM.seg-33",
+            "BDM.seg-54"
+          ],
+          "argument": "Los insultos son dirigidos directamente al consumidor con términos soeces y de manera reiterada, incluso consciente de estar siendo grabado (segmento 32), lo que revela dolo en la conducta del proveedor.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": "Para responsabilidad civil por acto ilícito, se requiere culpa o dolo (Art. 186 CC/2002)."
+        }
+      ]
+    },
+    {
+      "article_id": "BR.CDC.T3.Art.6.VI",
+      "counts": {
+        "established": 1,
+        "contested": 0,
+        "missing": 0,
+        "other": 6
+      },
+      "elements": [
+        {
+          "element_id": "BR.CDC.Art.6.VI.elem.existencia_relacao_consumo",
+          "element_name": "Relación de consumo",
+          "status": "established",
+          "evidence": [
+            "BDM.seg-39"
+          ],
+          "argument": "El pasajero se identifica explícitamente como cliente de LATAM, configurando la relación de consumo.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": "Art. 2º y 3º CDC: Consumidor es toda persona física o jurídica que adquiere o utiliza producto o servicio como destinatario final; proveedor es toda persona física o jurídica que desarrolla actividad de producción, montaje, creación, construcción, transformación, importación, exportación, distribución o comercialización de productos o prestación de servicios."
+        },
+        {
+          "element_id": "BR.CDC.Art.6.VI.elem.dano_moral",
+          "element_name": "Daño moral indemnizable",
+          "status": "strong",
+          "evidence": [
+            "BDM.seg-31",
+            "BDM.seg-33",
+            "BDM.seg-54",
+            "BDM.seg-16",
+            "BDM.seg-17",
+            "BDM.seg-20",
+            "BDM.seg-39"
+          ],
+          "argument": "Los insultos proferidos por el empleado, incluyendo expresiones soeces y gritos, configuran un ataque a la dignidad del pasajero, generando daño moral.",
+          "weaknesses": [
+            "El daño moral es subjetivo; se requeriría acreditar la extensión del sufrimiento."
+          ],
+          "open_questions": [],
+          "doctrinal_basis": "Art. 6 VI CDC: derecho a la efectiva prevención y reparación de daños morales; Art. 186 y 927 CC: acto ilícito genera obligación de reparar."
+        },
+        {
+          "element_id": "BR.CDC.Art.6.VI.elem.deber_prevencion",
+          "element_name": "Deber de prevención efectiva",
+          "status": "not_applicable",
+          "evidence": [],
+          "argument": "El art. 6 VI CDC establece como derecho básico del consumidor la prevención efectiva de daños, lo cual impone al proveedor un deber jurídico de diligencia.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": "Art. 6 VI CDC: derecho del consumidor a la efectiva prevención de daños. Impone al proveedor una obligación de adoptar medidas para evitar que ocurran."
+        },
+        {
+          "element_id": "BR.CDC.Art.6.VI.elem.incumplimiento_prevencion",
+          "element_name": "Incumplimiento del deber de prevención",
+          "status": "strong",
+          "evidence": [
+            "BDM.seg-8",
+            "BDM.seg-16",
+            "BDM.seg-17",
+            "BDM.seg-20",
+            "BDM.seg-31",
+            "BDM.seg-53"
+          ],
+          "argument": "El empleado de LATAM, en lugar de prevenir un trato degradante, fue el agresor directo. La respuesta 'pode reclamar, não vai ser o primeiro nem o último' denota una cultura de indiferencia institucional que impide la prevención eficaz.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": "Art. 6 VI CDC: la falta de adopción de medidas para evitar daños constituye violación del derecho del consumidor."
+        },
+        {
+          "element_id": "BR.CDC.Art.6.VI.elem.deber_reparacion",
+          "element_name": "Deber de reparación efectiva",
+          "status": "not_applicable",
+          "evidence": [],
+          "argument": "El mismo artículo consagra el derecho a la reparación, lo que implica un deber correlativo del proveedor de resarcir los daños causados.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": "Art. 6 VI CDC: derecho a la reparación de daños. El proveedor debe implementar mecanismos idóneos para resarcir al consumidor."
+        },
+        {
+          "element_id": "BR.CDC.Art.6.VI.elem.incumplimiento_reparacion",
+          "element_name": "Incumplimiento del deber de reparación",
+          "status": "strong",
+          "evidence": [
+            "BDM.seg-8",
+            "BDM.seg-49",
+            "BDM.seg-63"
+          ],
+          "argument": "Frente a la conducta abusiva, LATAM no ofreció ninguna reparación moral al consumidor; la respuesta del empleado fue minimizar las quejas ('pode reclamar...'), lo que demuestra la inexistencia de un sistema de reparación efectivo.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": "Art. 6 VI CDC: la falta de reparación efectiva constituye violación."
+        },
+        {
+          "element_id": "BR.CDC.Art.6.VI.elem.nexo_causal",
+          "element_name": "Nexo causal entre la conducta y el daño",
+          "status": "strong",
+          "evidence": [
+            "BDM.seg-31",
+            "BDM.seg-33",
+            "BDM.seg-54"
+          ],
+          "argument": "Los insultos y gritos del empleado son la causa directa e inmediata del sufrimiento moral del pasajero, sin que se requiera prueba de culpa adicional.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": "Art. 186 y 927 CC: obligación de reparar el daño causado por acto ilícito; en CDC la responsabilidad es objetiva, bastando el defecto del servicio y el daño."
+        }
+      ]
+    },
+    {
+      "article_id": "BR.CDC.T4.C2.Art.14",
+      "counts": {
+        "established": 4,
+        "contested": 0,
+        "missing": 0,
+        "other": 7
+      },
+      "elements": [
+        {
+          "element_id": "BR.CDC.Art.14.elem.sujeito_ativo_fornecedor",
+          "element_name": "Fornecedor de serviços",
+          "status": "strong",
+          "evidence": [
+            "BDM.seg-53"
+          ],
+          "argument": "El pasajero afirma que el empleado representa a LATAM, y la conducta del empleado en el mostrador de la aerolínea confirma su calidad de prestador de servicios.",
+          "weaknesses": [
+            "No se presenta documento que acredite formalmente la relación laboral."
+          ],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "BR.CDC.Art.14.elem.sujeito_passivo_consumidor",
+          "element_name": "Consumidor",
+          "status": "strong",
+          "evidence": [
+            "BDM.seg-39",
+            "BDM.seg-44"
+          ],
+          "argument": "El pasajero se autoidentifica como cliente y recibe servicios de reubicación de vuelo y vale de alimentación, lo que demuestra su condición de consumidor.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "BR.CDC.Art.14.elem.prestacao_servico",
+          "element_name": "Prestación del servicio",
+          "status": "strong",
+          "evidence": [
+            "BDM.seg-44",
+            "BDM.seg-45",
+            "BDM.seg-47"
+          ],
+          "argument": "La interacción muestra que el pasajero fue reubicado en un vuelo, recibió un vale de alimentación y se gestionó su embarque, lo que evidencia la prestación de servicios de transporte aéreo.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "BR.CDC.Art.14.elem.defeito_servico",
+          "element_name": "Defecto en la prestación del servicio",
+          "status": "established",
+          "evidence": [
+            "BDM.seg-31",
+            "BDM.seg-33",
+            "BDM.seg-54",
+            "BDM.seg-16",
+            "BDM.seg-8"
+          ],
+          "argument": "El empleado de LATAM profiere insultos graves y mantiene una conducta agresiva y despectiva hacia el pasajero, lo que constituye un defecto en la calidad del servicio.",
+          "weaknesses": [
+            "El defecto está documentado en el video, pero podría discutirse su calificación jurídica como 'defeito' según el CDC."
+          ],
+          "open_questions": [
+            "Se requiere determinar si el comportamiento aislado de un empleado constituye un defecto del servicio imputable directamente al proveedor, pero la responsabilidad objetiva en principio lo cubre."
+          ],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "BR.CDC.Art.14.elem.dano",
+          "element_name": "Daño (material o moral)",
+          "status": "strong",
+          "evidence": [
+            "BDM.seg-7",
+            "BDM.seg-16",
+            "BDM.seg-34"
+          ],
+          "argument": "Los insultos, gritos y la alegación de haber sido escupido constituyen una ofensa a la dignidad del consumidor, configurando daño moral in re ipsa.",
+          "weaknesses": [
+            "No se presentan pruebas periciales del daño psicológico; el daño moral se presume pero puede ser controvertido en cuanto a su extensión."
+          ],
+          "open_questions": [
+            "¿Procede el daño moral cuando el consumidor también participó en la discusión con insultos? (El pasajero niega haber insultado, pero el empleado lo acusa de llamarlo careca, etc.)"
+          ],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "BR.CDC.Art.14.elem.nexo_causal",
+          "element_name": "Nexo causal entre el defecto y el daño",
+          "status": "strong",
+          "evidence": [
+            "BDM.seg-31",
+            "BDM.seg-33",
+            "BDM.seg-16"
+          ],
+          "argument": "El nexo causal es directo: las agresiones verbales del empleado provocan el menoscabo a la dignidad del consumidor.",
+          "weaknesses": [
+            "La defensa podría alegar que el pasajero provocó o contribuyó al incidente, lo que podría romper o mitigar el nexo causal."
+          ],
+          "open_questions": [
+            "Posible concausa: comportamiento previo del pasajero, aunque no justifica la reacción desproporcionada."
+          ],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "",
+          "element_name": "service_defect",
+          "status": "established",
+          "evidence": [
+            "GRU-2.seg-123",
+            "GRU-2.seg-143",
+            "GRU-2.seg-120"
+          ],
+          "argument": "The airline's service included unprovoked verbal abuse and threats by its employee, which constitutes a defect in service provision – rendering the transport service inadequate and unsafe.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "",
+          "element_name": "damage",
+          "status": "established",
+          "evidence": [
+            "GRU-2.seg-123",
+            "GRU-2.seg-132",
+            "GRU-1.seg-49"
+          ],
+          "argument": "Moral damages (humiliation, fear, loss of dignity) are directly caused by the abuse, independently corroborated by passenger's contemporaneous report in Audio 1.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "",
+          "element_name": "causation",
+          "status": "established",
+          "evidence": [
+            "GRU-2.seg-91",
+            "GRU-2.seg-100",
+            "GRU-2.seg-117"
+          ],
+          "argument": "The abuse occurred within the service transaction (airline counter, after boarding denial) and was caused by the employee's acts in the course of employment.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "",
+          "element_name": "defective_information",
+          "status": "not_applicable",
+          "evidence": [],
+          "argument": "",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "",
+          "element_name": "safety_failure",
+          "status": "not_applicable",
+          "evidence": [],
+          "argument": "",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        }
+      ]
+    },
+    {
+      "article_id": "BR.CDC.T5.C4.Art.39.II",
+      "counts": {
+        "established": 2,
+        "contested": 1,
+        "missing": 0,
+        "other": 2
+      },
+      "elements": [
+        {
+          "element_id": "BR.CDC.Art.39.II.elem.relacion_de_consumo",
+          "element_name": "Relación de consumo proveedor-consumidor",
+          "status": "established",
+          "evidence": [
+            "BDM.seg-39",
+            "BDM.seg-53"
+          ],
+          "argument": "El pasajero se identifica como cliente y el personal como empleado de LATAM, cumpliendo los requisitos de relación de consumo conforme al CDC.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": "Art. 2º y 3º del CDC definen consumidor y proveedor."
+        },
+        {
+          "element_id": "BR.CDC.Art.39.II.elem.demanda_del_consumidor",
+          "element_name": "Existencia de una demanda del consumidor",
+          "status": "strong",
+          "evidence": [
+            "BDM.seg-1",
+            "BDM.seg-2",
+            "BDM.seg-7",
+            "BDM.seg-30",
+            "BDM.seg-53"
+          ],
+          "argument": "Los segmentos muestran repetidas solicitudes del nombre del empleado y exigencias de profesionalismo, constituyendo demandas legítimas del consumidor.",
+          "weaknesses": [
+            "Algunas demandas podrían considerarse derivadas de un conflicto personal más que de una solicitud de servicio directo."
+          ],
+          "open_questions": [
+            "¿La solicitud del nombre del empleado para una queja es una demanda amparada por el Art. 39?"
+          ],
+          "doctrinal_basis": "El consumidor debe formular una demanda, como solicitud de información o servicio."
+        },
+        {
+          "element_id": "BR.CDC.Art.39.II.elem.recusa_de_atencion",
+          "element_name": "Recusa de atención a la demanda",
+          "status": "contested",
+          "evidence": [
+            "BDM.seg-8",
+            "BDM.seg-18",
+            "BDM.seg-23",
+            "BDM.seg-24",
+            "BDM.seg-31",
+            "BDM.seg-33",
+            "BDM.seg-54"
+          ],
+          "argument": "El empleado, tras dar su nombre, menosprecia la queja, insulta y ordena al cliente que se vaya, lo que evidencia una negativa a atender sus demandas legítimas.",
+          "weaknesses": [
+            "La demanda de identificar al empleado fue satisfecha, aunque de mala gana. La recusa podría interpretarse como una actitud descortés más que una negativa de servicio."
+          ],
+          "open_questions": [
+            "¿La recusa de interacción profesional constituye 'recusar atendimento' bajo el CDC?"
+          ],
+          "doctrinal_basis": "El proveedor se negó a atender la demanda del consumidor sin justificación."
+        },
+        {
+          "element_id": "BR.CDC.Art.39.II.elem.ausencia_de_justificacion",
+          "element_name": "Ausencia de justificación basada en disponibilidad o usos y costumbres",
+          "status": "established",
+          "evidence": [
+            "BDM.seg-8",
+            "BDM.seg-31",
+            "BDM.seg-33"
+          ],
+          "argument": "La conducta del empleado no alude a falta de disponibilidad ni a prácticas comerciales; por el contrario, sus insultos y desdén indican una motivación puramente personal.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": "La recusa no se debió a falta de existencias ni a usos y costumbres."
+        },
+        {
+          "element_id": "BR.CDC.Art.39.II.elem.abusividad",
+          "element_name": "Carácter abusivo de la práctica",
+          "status": "strong",
+          "evidence": [
+            "BDM.seg-8",
+            "BDM.seg-31",
+            "BDM.seg-33",
+            "BDM.seg-54"
+          ],
+          "argument": "La actitud del empleado, que incluye insultos, amenazas veladas y desdén explícito frente a una queja, constituye una práctica abusiva al desatender las demandas legítimas del consumidor.",
+          "weaknesses": [
+            "Es discutible si la recusa de interacción cortés encaja como práctica abusiva autónoma o si requiere una negativa de servicio sustancial."
+          ],
+          "open_questions": [
+            "¿La abusividad se limita a la recusa de servicios o abarca la recusa de trato digno?"
+          ],
+          "doctrinal_basis": "La recusa encuadra como práctica abusiva según el Art. 39, que prohíbe conductas que desatiendan demandas del consumidor."
+        }
+      ]
+    },
+    {
+      "article_id": "BR.CDC.T5.C4.Art.39.IV",
+      "counts": {
+        "established": 5,
+        "contested": 0,
+        "missing": 2,
+        "other": 3
+      },
+      "elements": [
+        {
+          "element_id": "BR.CDC.Art.39.IV.elem.relacao_de_consumo",
+          "element_name": "Existência de relação de consumo",
+          "status": "established",
+          "evidence": [
+            "BDM.seg-39",
+            "BDM.seg-44",
+            "BDM.seg-45"
+          ],
+          "argument": "O passageiro se identifica como cliente e recebe serviços de transporte aéreo da LATAM, configurando uma clara relação de consumo.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "BR.CDC.Art.39.IV.elem.sujeito_ativo_fornecedor",
+          "element_name": "Fornecedor como sujeito ativo",
+          "status": "established",
+          "evidence": [
+            "BDM.seg-3",
+            "BDM.seg-44"
+          ],
+          "argument": "Os atendentes estão no balcão da LATAM e prestam serviços de remarcação e entrega de voucher, agindo em nome da companhia aérea.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "BR.CDC.Art.39.IV.elem.sujeito_passivo_consumidor",
+          "element_name": "Consumidor como sujeito passivo",
+          "status": "established",
+          "evidence": [
+            "BDM.seg-39"
+          ],
+          "argument": "O próprio autor se afirma cliente e é tratado como passageiro que necessita de assistência, confirmando sua condição de consumidor.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "BR.CDC.Art.39.IV.elem.conduta_prevalecer",
+          "element_name": "Conduta de prevalecer-se",
+          "status": "weak",
+          "evidence": [
+            "BDM.seg-8"
+          ],
+          "argument": "A fala 'pode reclamar, não vai ser o primeiro nem o último' sugere um ambiente de impunidade que poderia facilitar a exploração, mas não há evidência direta de que o atendente tenha efetivamente se aproveitado de uma fraqueza do consumidor. A interação é dominada por insultos mútuos, não por um ato de imposição de produto ou serviço.",
+          "weaknesses": [
+            "Ausência de ato de imposição de produto ou serviço",
+            "A conduta agressiva parece motivada por conflito pessoal, não por exploração comercial"
+          ],
+          "open_questions": [
+            "Seria necessário demonstrar que a empresa, através do preposto, efetivamente tirou proveito de uma vulnerabilidade do consumidor"
+          ],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "BR.CDC.Art.39.IV.elem.fraqueza_ou_ignorancia",
+          "element_name": "Fraqueza ou ignorância do consumidor",
+          "status": "missing",
+          "evidence": [],
+          "argument": "O consumidor mostrou-se articulado, assertivo e ciente de seus direitos; não há qualquer indício de que estivesse em posição de fraqueza, ignorância ou vulnerabilidade acentuada em razão dos fatores listados no inciso IV.",
+          "weaknesses": [
+            "O consumidor gravou a interação, ameaçou fazer reclamação formal e usou linguagem confrontadora",
+            "Inexistência de qualquer fator de vulnerabilidade do art. 39, IV"
+          ],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "BR.CDC.Art.39.IV.elem.causa_vulnerabilidade",
+          "element_name": "Causa da vulnerabilidade (idade, saúde, conhecimento ou condição social)",
+          "status": "not_applicable",
+          "evidence": [],
+          "argument": "Não se constatou a presença de fraqueza ou ignorância; portanto, a análise das causas específicas torna-se inaplicável.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "BR.CDC.Art.39.IV.elem.impingir_produto_servico",
+          "element_name": "Imposição de produto ou serviço",
+          "status": "missing",
+          "evidence": [],
+          "argument": "Nenhum trecho indica que o atendente tentou impor a venda ou contratação de qualquer produto ou serviço. A discussão limitou-se a uma troca de insultos e à recusa em fornecer o nome completo de forma civilizada, sem qualquer tentativa de 'empurrar' algo ao consumidor.",
+          "weaknesses": [
+            "A conduta agressiva não possui qualquer relação com a imposição de produtos ou serviços"
+          ],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "BR.CDC.Art.39.IV.elem.elemento_subjetivo_dolo",
+          "element_name": "Elemento subjetivo – dolo de explorar fraqueza",
+          "status": "weak",
+          "evidence": [
+            "BDM.seg-8",
+            "BDM.seg-31",
+            "BDM.seg-54"
+          ],
+          "argument": "As manifestações do atendente revelam dolo de ofender e menosprezar o consumidor, mas não há evidência de que sua intenção fosse explorar uma vulnerabilidade para impingir um produto ou serviço. O dolo genérico de agredir verbalmente não se subsume automaticamente ao dolo específico exigido pelo tipo do art. 39, IV.",
+          "weaknesses": [
+            "Falta de nexo entre a conduta ofensiva e o objetivo de impingir"
+          ],
+          "open_questions": [
+            "O dolo genérico de ofender é suficiente para atrair a aplicação do CDC ou seria necessário dolo específico de explorar a fraqueza?"
+          ],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "",
+          "element_name": "consumer_weakness",
+          "status": "established",
+          "evidence": [
+            "GRU-1.seg-69",
+            "GRU-1.seg-70"
+          ],
+          "argument": "The passenger was stranded overnight, tired, without sleep or proper assistance, and unable to leave the airport – a state of manifest vulnerability.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "",
+          "element_name": "exploitation",
+          "status": "established",
+          "evidence": [
+            "GRU-2.seg-117",
+            "GRU-2.seg-123"
+          ],
+          "argument": "Marinho exploited this weakness by directing profanities and threats at a consumer who could not simply walk away, seeking to impose a humiliating service experience.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        }
+      ]
+    },
+    {
+      "article_id": "BR.CDC.T5.C4.Art.42",
+      "counts": {
+        "established": 4,
+        "contested": 0,
+        "missing": 3,
+        "other": 2
+      },
+      "elements": [
+        {
+          "element_id": "BR.CDC.Art.42.elem.sujeito_ativo",
+          "element_name": "Fornecedor (sujeito ativo)",
+          "status": "strong",
+          "evidence": [
+            "BDM.seg-3",
+            "BDM.seg-44"
+          ],
+          "argument": "Los segmentos muestran a personal de LATAM interactuando como proveedor de servicios aéreos, identificándose por nombre y realizando gestiones de reacomodo.",
+          "weaknesses": [
+            "No se explicita la naturaleza jurídica de LATAM como fornecedor, aunque se infiere del contexto."
+          ],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "BR.CDC.Art.42.elem.consumidor",
+          "element_name": "Consumidor (sujeito passivo)",
+          "status": "established",
+          "evidence": [
+            "BDM.seg-39"
+          ],
+          "argument": "El pasajero manifiesta: 'eu sou um cliente', confirmando su calidad de consumidor.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "BR.CDC.Art.42.elem.divida_existente",
+          "element_name": "Dívida existente",
+          "status": "missing",
+          "evidence": [],
+          "argument": "Ningún segmento menciona la existencia de un débito, incumpliendo el presupuesto del art. 42.",
+          "weaknesses": [
+            "El contexto de la discusión parece ser un desacuerdo sobre el abordaje, no una cobranza."
+          ],
+          "open_questions": [
+            "¿Se generó algún cargo adicional que estuviera en discusión?"
+          ],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "BR.CDC.Art.42.elem.inadimplencia",
+          "element_name": "Inadimplência do consumidor",
+          "status": "missing",
+          "evidence": [],
+          "argument": "No hay indicios de que el consumidor estuviera en mora.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "BR.CDC.Art.42.elem.ato_de_cobranca",
+          "element_name": "Ato de cobrança",
+          "status": "missing",
+          "evidence": [],
+          "argument": "No se identifica ninguna gestión de cobro en los segmentos.",
+          "weaknesses": [
+            "La interacción gira en torno a nombres, quejas y reprogramación de vuelo."
+          ],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "BR.CDC.Art.42.elem.exposicao_constrangimento",
+          "element_name": "Exposição a ridículo ou constrangimento/ameaça",
+          "status": "established",
+          "evidence": [
+            "BDM.seg-31",
+            "BDM.seg-33",
+            "BDM.seg-54"
+          ],
+          "argument": "El empleado profirió insultos graves ('vá tomar no cu', 'imbecil', 'cuzão do caralho') y gritó al pasajero, configurando constreñimiento y exposición a ridículo.",
+          "weaknesses": [
+            "La conducta se dio fuera de un contexto de cobranza, lo que podría excluir la tipicidad del art. 42."
+          ],
+          "open_questions": [
+            "¿Los insultos constituyen por sí solos 'exposição a ridículo' o se requiere un elemento adicional de humillación pública?"
+          ],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "BR.CDC.Art.42.elem.nexo_causal",
+          "element_name": "Nexo de atribuição à conduta do fornecedor",
+          "status": "strong",
+          "evidence": [
+            "BDM.seg-3",
+            "BDM.seg-8"
+          ],
+          "argument": "Los insultos fueron proferidos por el empleado identificado como André BD Marinho durante su atención al público, vinculados a su función.",
+          "weaknesses": [
+            "No se acreditó formalmente el vínculo laboral, aunque resulta evidente en los segmentos."
+          ],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "",
+          "element_name": "exposure_to_ridicule",
+          "status": "established",
+          "evidence": [
+            "GRU-2.seg-123",
+            "GRU-2.seg-132"
+          ],
+          "argument": "The public shouting of insults, including 'imbecil' and repeated 'vai tomar no cu', exposed the consumer to ridicule in front of other passengers.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "",
+          "element_name": "coercion_or_embarrassment",
+          "status": "established",
+          "evidence": [
+            "GRU-2.seg-117",
+            "GRU-2.seg-143"
+          ],
+          "argument": "The threats and profanity subjected the consumer to severe embarrassment and psychological coercion, violating the protective standard of Art. 42.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        }
+      ]
+    },
+    {
+      "article_id": "BR.R400.C2.S2.Art.22",
+      "counts": {
+        "established": 1,
+        "contested": 2,
+        "missing": 0,
+        "other": 1
+      },
+      "elements": [
+        {
+          "element_id": "BR.R400.Art.22.elem.contrato_transporte",
+          "element_name": "Existencia de contrato de transporte aéreo para el vuelo original",
+          "status": "strong",
+          "evidence": [
+            "BDM.seg-44",
+            "BDM.seg-45"
+          ],
+          "argument": "Los segmentos muestran que la aerolínea reubicó al pasajero en un vuelo posterior y le entregó un vale de alimentación, lo que presupone la existencia de un contrato de transporte original.",
+          "weaknesses": [
+            "No se exhibe el boleto o número de reserva original en los segmentos proporcionados."
+          ],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "BR.R400.Art.22.elem.apresentacion_embarque",
+          "element_name": "Presentación del pasajero para embarque en el vuelo original",
+          "status": "contested",
+          "evidence": [
+            "BDM.seg-7",
+            "BDM.seg-44"
+          ],
+          "argument": "El pasajero manifiesta su intención de presentar una queja formal, lo que indica que se encontraba en el aeropuerto. Asimismo, el personal de LATAM le informa sobre un nuevo vuelo, lo que sugiere que se presentó para el vuelo original. No obstante, no existe un registro explícito de que haya hecho check-in o estado en la puerta de embarque en el horario estipulado.",
+          "weaknesses": [
+            "Ausencia de prueba directa de que el pasajero se presentó puntualmente para el embarque del vuelo original."
+          ],
+          "open_questions": [
+            "¿Se presentó el pasajero dentro del horario de check-in? ¿Hubo algún anuncio previo de cancelación?"
+          ],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "BR.R400.Art.22.elem.negativa_transporte",
+          "element_name": "Negativa de transportar al pasajero en el vuelo original",
+          "status": "established",
+          "evidence": [
+            "BDM.seg-44",
+            "BDM.seg-45"
+          ],
+          "argument": "La aerolínea informa al pasajero sobre un vuelo posterior (06:25/07:10) y le entrega un vale de alimentación, lo que demuestra que no fue transportado en el vuelo originalmente contratado.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "BR.R400.Art.22.elem.no_excepcion_280",
+          "element_name": "Inexistencia de las excepciones previstas en la Resolución 280/2013",
+          "status": "contested",
+          "evidence": [
+            "BDM.seg-44",
+            "BDM.seg-45",
+            "BDM.seg-49"
+          ],
+          "argument": "La aerolínea reubicó al pasajero y ofreció compensación, lo que podría deberse a una excepción operacional contemplada en la Resolución 280/2013. No se aportaron elementos que descarten esa posibilidad, por lo que la aplicación de la norma queda sujeta a verificación.",
+          "weaknesses": [
+            "No se acreditó la causa de la denegación de embarque: overbooking, cancelación operativa, o razones de seguridad."
+          ],
+          "open_questions": [
+            "¿El vuelo original fue cancelado por fuerza mayor? ¿Se aplicó alguna de las hipótesis de la Resolución 280 que eximen de responsabilidad?"
+          ],
+          "doctrinal_basis": ""
+        }
+      ]
+    },
+    {
+      "article_id": "BR.R400.C2.S2.Art.24",
+      "counts": {
+        "established": 0,
+        "contested": 1,
+        "missing": 0,
+        "other": 4
+      },
+      "elements": [
+        {
+          "element_id": "BR.R400.C2.S2.Art.24.elem.passenger_with_confirmed_reservation",
+          "element_name": "Passageiro com reserva confirmada",
+          "status": "strong",
+          "evidence": [
+            "BDM.seg-44",
+            "BDM.seg-45"
+          ],
+          "argument": "El funcionario de LATAM se dirige al pasajero reprogramando su vuelo y entregándole un vale de alimentación, lo que evidencia que el pasajero tenía una reserva confirmada. Sin embargo, no hay prueba documental directa en los segmentos.",
+          "weaknesses": [
+            "Falta documento comprobatorio de reserva"
+          ],
+          "open_questions": [
+            "¿Cuál era el vuelo original contratado?"
+          ],
+          "doctrinal_basis": "Art. 24 caput c/c Art. 22, R400"
+        },
+        {
+          "element_id": "BR.R400.C2.S2.Art.24.elem.presentation_for_boarding",
+          "element_name": "Presentación para embarque en el vuelo original",
+          "status": "contested",
+          "evidence": [
+            "BDM.seg-44",
+            "BDM.seg-45"
+          ],
+          "argument": "El pasajero recibió un nuevo vuelo y un vale, indicando que se presentó en el mostrador y hubo algún problema con su embarque original. No obstante, no hay evidencia explícita de que se haya presentado a la puerta de embarque en el horario original.",
+          "weaknesses": [
+            "No hay prueba directa de la presentación para embarque"
+          ],
+          "open_questions": [
+            "¿Se presentó el pasajero a la hora indicada para el vuelo original?"
+          ],
+          "doctrinal_basis": "Art. 22, R400"
+        },
+        {
+          "element_id": "BR.R400.C2.S2.Art.24.elem.pretericao",
+          "element_name": "Preterição (denegación de embarque)",
+          "status": "strong",
+          "evidence": [
+            "BDM.seg-44",
+            "BDM.seg-45",
+            "BDM.seg-16",
+            "BDM.seg-17"
+          ],
+          "argument": "La reubicación en un vuelo posterior (06:25/07:10) y la entrega de un vale de comida son acciones típicas de denegación de embarque involuntaria. El conflicto verbal en el mostrador confirma que el pasajero no embarcó voluntariamente.",
+          "weaknesses": [
+            "Posibilidad de que fuera un cambio operativo y no preterição (según el rationale de aplicabilidad)"
+          ],
+          "open_questions": [
+            "¿Fue preterición o reprogramación operativa?"
+          ],
+          "doctrinal_basis": "Art. 24 caput"
+        },
+        {
+          "element_id": "BR.R400.C2.S2.Art.24.elem.qualified_flight_type",
+          "element_name": "Tipo de vuelo (doméstico o internacional)",
+          "status": "strong",
+          "evidence": [
+            "BDM.seg-44"
+          ],
+          "argument": "El vuelo es de Guarulhos a Goiânia (GRU-GYN), un trayecto doméstico, como se infiere del contexto del caso y la ruta mencionada en la descripción de la violación. Los segmentos no especifican el destino, pero la compensación aplicable sería de 250 DES.",
+          "weaknesses": [
+            "Los segmentos no mencionan el destino"
+          ],
+          "open_questions": [
+            "¿Está confirmado que el vuelo era doméstico?"
+          ],
+          "doctrinal_basis": "Art. 24, I e II"
+        },
+        {
+          "element_id": "BR.R400.C2.S2.Art.24.elem.non_payment_immediate_compensation",
+          "element_name": "Falta de pago inmediato de compensación",
+          "status": "strong",
+          "evidence": [
+            "BDM.seg-45",
+            "BDM.seg-49"
+          ],
+          "argument": "En ningún segmento se observa el pago inmediato de una compensación financiera; solo se entrega un vale de alimentación. El pasajero expresa resignación ('Tá jóia, cara. Não tem o que fazer'), lo que sugiere que no recibió compensación alguna.",
+          "weaknesses": [
+            "Podría haber ocurrido un pago posterior no captado en la grabación"
+          ],
+          "open_questions": [
+            "¿Se ofreció compensación en otro momento?"
+          ],
+          "doctrinal_basis": "Art. 24 caput"
+        }
+      ]
+    },
+    {
+      "article_id": "BR.CBA.T7.C1.Art.233",
+      "counts": {
+        "established": 1,
+        "contested": 0,
+        "missing": 0,
+        "other": 1
+      },
+      "elements": [
+        {
+          "element_id": "BR.CBA.Art.233.elem.contrato_transporte_aereo",
+          "element_name": "Contrato de transporte aéreo de pasajero",
+          "status": "strong",
+          "evidence": [
+            "BDM.seg-44",
+            "BDM.seg-45"
+          ],
+          "argument": "Los segmentos muestran que el pasajero fue reprogramado para un vuelo y se le entregó un vale de alimentación, lo que indica la existencia de un contrato de transporte aéreo.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "BR.CBA.Art.233.elem.operacion_embarque",
+          "element_name": "Operación de embarque",
+          "status": "established",
+          "evidence": [
+            "BDM.seg-44",
+            "BDM.seg-31"
+          ],
+          "argument": "El incidente ocurrió durante el proceso de embarque, como lo demuestra la mención del horario de embarque y la interacción con el personal del mostrador de LATAM.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        }
+      ]
+    },
+    {
+      "article_id": "BR.CP.Art.140",
+      "counts": {
+        "established": 3,
+        "contested": 0,
+        "missing": 0,
+        "other": 0
+      },
+      "elements": [
+        {
+          "element_id": "",
+          "element_name": "offensive_conduct",
+          "status": "established",
+          "evidence": [
+            "GRU-2.seg-123",
+            "GRU-2.seg-143",
+            "GRU-2.seg-120"
+          ],
+          "argument": "Marinho used profane, derogatory language directly against the passenger – 'imbecil', 'cuzão', 'vai tomar no cu' – which offends the victim's dignity and decorum.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "",
+          "element_name": "public",
+          "status": "established",
+          "evidence": [
+            "GRU-2.seg-123",
+            "GRU-2.seg-132",
+            "GRU-2.seg-122"
+          ],
+          "argument": "The incident occurred at a public counter in the presence of other passengers and staff; Marinho's self-identification while cursing ensured public knowledge of the insult.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "",
+          "element_name": "victim_present",
+          "status": "established",
+          "evidence": [
+            "GRU-2.seg-121",
+            "GRU-2.seg-132"
+          ],
+          "argument": "The passenger was directly addressed and the insults were unmistakably aimed at him, as shown by his immediate verbal responses.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        }
+      ]
+    },
+    {
+      "article_id": "BR.CP.Art.147",
+      "counts": {
+        "established": 3,
+        "contested": 0,
+        "missing": 0,
+        "other": 0
+      },
+      "elements": [
+        {
+          "element_id": "",
+          "element_name": "threat_of_harm",
+          "status": "established",
+          "evidence": [
+            "GRU-2.seg-117",
+            "GRU-2.seg-127"
+          ],
+          "argument": "Phrases 'Você acha que tem trouxa aqui?' and 'Não tenho medo de nada', combined with the aggressive context and prior cursing, convey a credible threat of physical or further psychological harm.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "",
+          "element_name": "seriousness",
+          "status": "established",
+          "evidence": [
+            "GRU-2.seg-117",
+            "GRU-2.seg-123"
+          ],
+          "argument": "The threat was not frivolous; Marinho's self-identification and knowledge of recording indicate he was not joking, and the situation had already escalated beyond civil discourse.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "",
+          "element_name": "unjust",
+          "status": "established",
+          "evidence": [
+            "GRU-2.seg-96",
+            "GRU-2.seg-132"
+          ],
+          "argument": "The passenger had not threatened or attacked the employee; the passenger's calm reaction and request for a name demonstrate a non-aggressive stance, making the threat unjustified.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        }
+      ]
+    },
+    {
+      "article_id": "BR.CC.Art.932.III",
+      "counts": {
+        "established": 3,
+        "contested": 0,
+        "missing": 0,
+        "other": 0
+      },
+      "elements": [
+        {
+          "element_id": "",
+          "element_name": "employment_relationship",
+          "status": "established",
+          "evidence": [
+            "GRU-2.seg-91",
+            "GRU-2.seg-123"
+          ],
+          "argument": "André BD Marinho was a LATAM counter staff member acting within the scope of his employment at Guarulhos Airport.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "",
+          "element_name": "act_during_employment",
+          "status": "established",
+          "evidence": [
+            "GRU-2.seg-88",
+            "GRU-2.seg-100"
+          ],
+          "argument": "All abusive conduct occurred at the LATAM service counter, during a rebooking interaction that was part of his duties.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "",
+          "element_name": "damage_caused",
+          "status": "established",
+          "evidence": [
+            "GRU-2.seg-143",
+            "GRU-1.seg-49"
+          ],
+          "argument": "The employee's acts directly caused moral harm to the passenger, for which the employer is strictly vicariously liable.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        }
+      ]
+    },
+    {
+      "article_id": "BR.CF.Art.5.X",
+      "counts": {
+        "established": 2,
+        "contested": 0,
+        "missing": 0,
+        "other": 0
+      },
+      "elements": [
+        {
+          "element_id": "",
+          "element_name": "violation_of_honour",
+          "status": "established",
+          "evidence": [
+            "GRU-2.seg-123",
+            "GRU-2.seg-143"
+          ],
+          "argument": "The insults and public humiliation offend the passenger's honour and personal dignity, protected under the Constitution.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "",
+          "element_name": "moral_damage",
+          "status": "established",
+          "evidence": [
+            "GRU-1.seg-50",
+            "GRU-1.seg-88"
+          ],
+          "argument": "The violation of honour gives rise to an independent right to moral damages under CF/88 Art. 5, X.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": ""
+        }
+      ]
+    },
+    {
+      "article_id": "LATAM.COC.Art5.7.CustomerRelations",
+      "counts": {
+        "established": 4,
+        "contested": 0,
+        "missing": 0,
+        "other": 0
+      },
+      "elements": [
+        {
+          "element_id": null,
+          "element_name": "Customer interaction within scope of employment",
+          "status": "established",
+          "evidence": [
+            "BDM.seg-44",
+            "BDM.seg-45"
+          ],
+          "argument": "The interaction occurred at the LATAM counter while Marinho was handling rebooking and meal vouchers – a core customer service task.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": null
+        },
+        {
+          "element_id": null,
+          "element_name": "Conduct contrary to respect/courtesy obligation",
+          "status": "established",
+          "evidence": [
+            "BDM.seg-31",
+            "BDM.seg-33",
+            "BDM.seg-54"
+          ],
+          "argument": "Repeated profanity, insults ('imbecil', 'cuzão'), and shouting directly violate the obligation to treat customers with respect.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": null
+        },
+        {
+          "element_id": null,
+          "element_name": "Failure to de-escalate or seek assistance",
+          "status": "established",
+          "evidence": [
+            "BDM.seg-8",
+            "BDM.seg-18",
+            "BDM.seg-29"
+          ],
+          "argument": "Marinho dismissed the complaint, told the passenger to 'go on your way', and made aggressive remarks instead of seeking supervisory help or calming the situation.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": null
+        },
+        {
+          "element_id": null,
+          "element_name": "Reputational harm to LATAM",
+          "status": "established",
+          "evidence": [
+            "BDM.seg-33",
+            "BDM.seg-53"
+          ],
+          "argument": "Self-identification while cursing and the public nature of the incident, with recording acknowledged, directly damage the airline’s image and customer trust.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": null
+        }
+      ]
+    },
+    {
+      "article_id": "LATAM.COC.Art5.7.Professionalism",
+      "counts": {
+        "established": 2,
+        "contested": 0,
+        "missing": 0,
+        "other": 0
+      },
+      "elements": [
+        {
+          "element_id": null,
+          "element_name": "Employee awareness of recording",
+          "status": "established",
+          "evidence": [
+            "BDM.seg-33",
+            "BDM.seg-42"
+          ],
+          "argument": "Marinho acknowledged the recording ('está gravando?') and yet continued with extreme profanity, showing wilful disregard.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": null
+        },
+        {
+          "element_id": null,
+          "element_name": "Deliberate humiliation of customer",
+          "status": "established",
+          "evidence": [
+            "BDM.seg-33",
+            "BDM.seg-54"
+          ],
+          "argument": "The employee’s choice to repeat insults while identifying himself by name and position demonstrates an intent to humiliate.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": null
+        }
+      ]
+    },
+    {
+      "article_id": "LATAM.COC.Art5.1.LaborPractices",
+      "counts": {
+        "established": 1,
+        "contested": 0,
+        "missing": 0,
+        "other": 0
+      },
+      "elements": [
+        {
+          "element_id": null,
+          "element_name": "Conduct incompatible with company values",
+          "status": "established",
+          "evidence": [
+            "BDM.seg-53"
+          ],
+          "argument": "The passenger explicitly reminded Marinho that he represents LATAM, highlighting the breach of the company’s ethical standards.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": null
+        }
+      ]
+    }
+  ],
+  "segment_mapping": {
+    "by_transcript": {
+      "BDM": [
+        "BDM.seg-1",
+        "BDM.seg-2",
+        "BDM.seg-3",
+        "BDM.seg-4",
+        "BDM.seg-5",
+        "BDM.seg-6",
+        "BDM.seg-7",
+        "BDM.seg-8",
+        "BDM.seg-9",
+        "BDM.seg-10",
+        "BDM.seg-11",
+        "BDM.seg-12",
+        "BDM.seg-13",
+        "BDM.seg-14",
+        "BDM.seg-15",
+        "BDM.seg-16",
+        "BDM.seg-17",
+        "BDM.seg-18",
+        "BDM.seg-19",
+        "BDM.seg-20",
+        "BDM.seg-21",
+        "BDM.seg-22",
+        "BDM.seg-23",
+        "BDM.seg-24",
+        "BDM.seg-25",
+        "BDM.seg-26",
+        "BDM.seg-27",
+        "BDM.seg-28",
+        "BDM.seg-29",
+        "BDM.seg-30",
+        "BDM.seg-31",
+        "BDM.seg-32",
+        "BDM.seg-33",
+        "BDM.seg-34",
+        "BDM.seg-35",
+        "BDM.seg-36",
+        "BDM.seg-37",
+        "BDM.seg-38",
+        "BDM.seg-39",
+        "BDM.seg-40",
+        "BDM.seg-41",
+        "BDM.seg-42",
+        "BDM.seg-43",
+        "BDM.seg-44",
+        "BDM.seg-45",
+        "BDM.seg-46",
+        "BDM.seg-47",
+        "BDM.seg-48",
+        "BDM.seg-49",
+        "BDM.seg-50",
+        "BDM.seg-51",
+        "BDM.seg-52",
+        "BDM.seg-53",
+        "BDM.seg-54",
+        "BDM.seg-55",
+        "BDM.seg-56",
+        "BDM.seg-57",
+        "BDM.seg-58",
+        "BDM.seg-59",
+        "BDM.seg-60",
+        "BDM.seg-61",
+        "BDM.seg-62",
+        "BDM.seg-63",
+        "BDM.seg-64",
+        "BDM.seg-65"
+      ],
+      "GRU-1": [
+        "GRU-1.seg-49",
+        "GRU-1.seg-50",
+        "GRU-1.seg-69",
+        "GRU-1.seg-70",
+        "GRU-1.seg-88"
+      ],
+      "GRU-2": [
+        "GRU-2.seg-88",
+        "GRU-2.seg-91",
+        "GRU-2.seg-96",
+        "GRU-2.seg-100",
+        "GRU-2.seg-117",
+        "GRU-2.seg-120",
+        "GRU-2.seg-121",
+        "GRU-2.seg-122",
+        "GRU-2.seg-123",
+        "GRU-2.seg-127",
+        "GRU-2.seg-132",
+        "GRU-2.seg-143"
+      ]
+    },
+    "details": {
+      "BDM.seg-1": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "como é o nome do senhor, amigo?",
+        "translation_en": "What's your name, friend?",
+        "verbatim_sha256": "1bc7ed8098834971ceca0f9bc76ef053d03a934c6e351abaaae66f8664a2e3e8",
+        "audio_offset_start": 0.37,
+        "audio_offset_end": 1.94,
+        "role_in_argument": "passenger_request_name",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-1",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "element_ids": [
+          "BR.CDC.T3.Art.6.IV.elem.nexo_servico",
+          "BR.CDC.Art.39.II.elem.demanda_del_consumidor"
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-2": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "por favor, seu nome?",
+        "translation_en": "Please, your name?",
+        "verbatim_sha256": "806ba2eef5fffe2851c7ed40d31d0fb2da9a9ff9474440be6daec668b0febe93",
+        "audio_offset_start": 2.25,
+        "audio_offset_end": 14.2,
+        "role_in_argument": "passenger_request_name",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-2",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "element_ids": [
+          "BR.CDC.T3.Art.6.IV.elem.nexo_servico",
+          "BR.CDC.Art.39.II.elem.demanda_del_consumidor"
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-3": {
+        "speaker": "Latam Counter Staff (Andre BD Marinho)",
+        "verbatim_es": "falei. O meu nome é andré bd marinho. André bd marinho. André bd marinho. André bd marinho.",
+        "translation_en": "I told you. My name is André B D Marinho. André B D Marinho. André B D Marinho. André B D Marinho.",
+        "verbatim_sha256": "95a48298a2c761d1c7ae80ccf74b4a4573e79b56da873a4a2502d93ee9f5acbb",
+        "audio_offset_start": 9.18,
+        "audio_offset_end": 9.35,
+        "role_in_argument": "staff_provides_full_name",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-3",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "element_ids": [
+          "BR.CDC.T3.Art.6.IV.elem.fornecedor",
+          "BR.CDC.Art.39.IV.elem.sujeito_ativo_fornecedor",
+          "BR.CDC.Art.42.elem.sujeito_ativo",
+          "BR.CDC.Art.42.elem.nexo_causal"
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-4": {
+        "speaker": "Latam Counter Staff (Andre BD Marinho)",
+        "verbatim_es": "isso mesmo.",
+        "translation_en": "That's right.",
+        "verbatim_sha256": "a7113cacca1c5f266b0d14b93af7467a231aa09fca05a5720c5d2575770112bd",
+        "audio_offset_start": 10.35,
+        "audio_offset_end": 10.99,
+        "role_in_argument": "staff_confirmation",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-4",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-5": {
+        "speaker": "SPEAKER_04",
+        "verbatim_es": "",
+        "translation_en": "",
+        "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "audio_offset_start": 10.99,
+        "audio_offset_end": 11.01,
+        "role_in_argument": "inaudible_or_empty",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-5",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": false,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-6": {
+        "speaker": "Latam Counter Staff (Andre BD Marinho)",
+        "verbatim_es": "pode me procurar nas redes sociais.",
+        "translation_en": "You can look me up on social media.",
+        "verbatim_sha256": "53a4d28b96f2594396dabc72424d36e67b182aaefa9276acfa4fe826ffad94b9",
+        "audio_offset_start": 14.86,
+        "audio_offset_end": 16.9,
+        "role_in_argument": "staff_encourages_social_media",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-6",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-7": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "não, não irei procura rede social não, eu não faço coisa, jogo baixo não. Eu vou entrar direto em contato com a latam, eu vou fazer uma reclamação sobre você como profissional, entende?",
+        "translation_en": "No, I won't look you up on social media, I don't play dirty. I will contact LATAM directly, I will file a complaint about you as a professional, you understand?",
+        "verbatim_sha256": "2264b1e01f2e8c439ef2d5a7c16976a087d5578db0811206a9a94d93bc255529",
+        "audio_offset_start": 16.9,
+        "audio_offset_end": 36.54,
+        "role_in_argument": "passenger_formal_complaint_intent",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-7",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "element_ids": [
+          "BR.CDC.T3.Art.6.IV.elem.nexo_servico",
+          "BR.CDC.Art.14.elem.dano",
+          "BR.CDC.Art.39.II.elem.demanda_del_consumidor",
+          "BR.R400.Art.22.elem.apresentacion_embarque"
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-8": {
+        "speaker": "Latam Counter Staff (Andre BD Marinho)",
+        "verbatim_es": "Rede social, não faz nada. Reclama, pode reclamar, não vai ser o primeiro nem o último",
+        "translation_en": "Social media won't do anything. Complain, go ahead, you won't be the first nor the last.",
+        "verbatim_sha256": "0a8d8c1f556ed33781746212c96ae6d1db69949235cfb1f31481c0e994d8ce90",
+        "audio_offset_start": 16.94,
+        "audio_offset_end": 16.99,
+        "role_in_argument": "staff_dismisses_complaints_admits_indifference",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-8",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "element_ids": [
+          "BR.CDC.T3.Art.6.IV.elem.conduta_abusiva",
+          "BR.CDC.Art.6.VI.elem.incumplimiento_prevencion",
+          "BR.CDC.Art.6.VI.elem.incumplimiento_reparacion",
+          "BR.CDC.Art.14.elem.defeito_servico",
+          "BR.CDC.Art.39.II.elem.recusa_de_atencion",
+          "BR.CDC.Art.39.II.elem.ausencia_de_justificacion",
+          "BR.CDC.Art.39.II.elem.abusividad",
+          "BR.CDC.Art.39.IV.elem.conduta_prevalecer",
+          "BR.CDC.Art.39.IV.elem.elemento_subjetivo_dolo",
+          "BR.CDC.Art.42.elem.nexo_causal"
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-9": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "Ah, porque você é dessa forma? Tá certo.",
+        "translation_en": "Ah, because that's the way you are? Okay.",
+        "verbatim_sha256": "a4f5c646052e8b4538a8ee8b5fda3fff543f2069e71b6cab41f2f9bd0e2938e4",
+        "audio_offset_start": 29.21,
+        "audio_offset_end": 29.23,
+        "role_in_argument": "passenger_disbelief",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-9",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-10": {
+        "speaker": "Latam Counter Staff (Andre BD Marinho)",
+        "verbatim_es": "eu respondo da forma como o senhor me desrespeitou ali. O senhor me chamou de careca, o senhor me chamou de 24. O senhor começou a me chamar de um monte de coisa. Eu ouvi, eu ouvi.",
+        "translation_en": "I respond the way you disrespected me there. You called me bald, you called me 24. You started calling me a bunch of things. I heard, I heard.",
+        "verbatim_sha256": "ca7008d3d251a30781575814902c7add797f2fa8dfdd0b687c08eed3cc0c4773",
+        "audio_offset_start": 36.6,
+        "audio_offset_end": 48.74,
+        "role_in_argument": "staff_accusation_of_disrespect",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-10",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-11": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "eu não te chamei.",
+        "translation_en": "I didn't call you.",
+        "verbatim_sha256": "0c65b18925be6292eab799a3606e7c7ac28b6eec4061a273551e069cbe2d41f8",
+        "audio_offset_start": 37.04,
+        "audio_offset_end": 37.38,
+        "role_in_argument": "passenger_denial",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-11",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-12": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "o que eu te chamo de?",
+        "translation_en": "What did I call you?",
+        "verbatim_sha256": "f0878dc5cc8b09e488fc49d332b815fd380727ba36f374d752ee41d9662f1488",
+        "audio_offset_start": 41.16,
+        "audio_offset_end": 42.1,
+        "role_in_argument": "passenger_denial",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-12",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-13": {
+        "speaker": "Latam Counter Staff (Andre BD Marinho)",
+        "verbatim_es": "o senhor começou a chamar de um?",
+        "translation_en": "You started calling me one?",
+        "verbatim_sha256": "c2512d5073c7ccab0647e6dac7f797fa4cba2eb6a1eca1891475120704d03660",
+        "audio_offset_start": 44.35,
+        "audio_offset_end": 45.87,
+        "role_in_argument": "staff_repeats_accusation",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-13",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-14": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "eu não te chamei.",
+        "translation_en": "I didn't call you.",
+        "verbatim_sha256": "0c65b18925be6292eab799a3606e7c7ac28b6eec4061a273551e069cbe2d41f8",
+        "audio_offset_start": 46.36,
+        "audio_offset_end": 46.71,
+        "role_in_argument": "passenger_denial",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-14",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-15": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "o que é isso?",
+        "translation_en": "What is this?",
+        "verbatim_sha256": "cdabea224a8e75f60fb997ddaca476da63ea5a3d2885ff8d34c53d2723e38ac0",
+        "audio_offset_start": 47.16,
+        "audio_offset_end": 47.78,
+        "role_in_argument": "passenger_question",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-15",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-16": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "entendeu? Você tá gritando comigo. Você tá gritando comigo.",
+        "translation_en": "You understand? You're shouting at me. You're shouting at me.",
+        "verbatim_sha256": "2bdeff41910a6a4236a9cda7329b07e2c5e907d0486225a4b46d5112772b8370",
+        "audio_offset_start": 48.74,
+        "audio_offset_end": 55.22,
+        "role_in_argument": "passenger_protest_verbally_abused",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-16",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "element_ids": [
+          "BR.CDC.T3.Art.6.IV.elem.dano",
+          "BR.CDC.Art.6.VI.elem.dano_moral",
+          "BR.CDC.Art.6.VI.elem.incumplimiento_prevencion",
+          "BR.CDC.Art.14.elem.defeito_servico",
+          "BR.CDC.Art.14.elem.dano",
+          "BR.CDC.Art.14.elem.nexo_causal",
+          "BR.R400.C2.S2.Art.24.elem.pretericao"
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-17": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "você tá gritando comigo",
+        "translation_en": "You're shouting at me.",
+        "verbatim_sha256": "b9ceabbf341dad752c3b25e55eb095a78a3d9a8fa05a70830af6fe7e9ce640d0",
+        "audio_offset_start": 49.52,
+        "audio_offset_end": 50.99,
+        "role_in_argument": "passenger_protest_verbally_abused",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-17",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "element_ids": [
+          "BR.CDC.T3.Art.6.IV.elem.dano",
+          "BR.CDC.Art.6.VI.elem.dano_moral",
+          "BR.CDC.Art.6.VI.elem.incumplimiento_prevencion",
+          "BR.R400.C2.S2.Art.24.elem.pretericao"
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-18": {
+        "speaker": "Latam Counter Staff (Andre BD Marinho)",
+        "verbatim_es": "Segue o teu caminho.",
+        "translation_en": "Go on your way.",
+        "verbatim_sha256": "11a66e16eff11c8d0b99e1debafcf64565432fed9359bd2825cb4ac5d45b89ab",
+        "audio_offset_start": 50.99,
+        "audio_offset_end": 52.79,
+        "role_in_argument": "staff_dismissive",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-18",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "element_ids": [
+          "BR.CDC.T3.Art.6.IV.elem.conduta_abusiva",
+          "BR.CDC.Art.39.II.elem.recusa_de_atencion"
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-19": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "você está gritando? Você está gritando?",
+        "translation_en": "Are you shouting? Are you shouting?",
+        "verbatim_sha256": "af41abf971488d1f34a005c5609963f7d21c84d4ec8a34a6b1997ee1644b9ba9",
+        "audio_offset_start": 55.49,
+        "audio_offset_end": 61.69,
+        "role_in_argument": "passenger_protest_verbally_abused",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-19",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "element_ids": [
+          "BR.CDC.T3.Art.6.IV.elem.dano"
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-20": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "você está gritando.",
+        "translation_en": "You are shouting.",
+        "verbatim_sha256": "04dced28b63ebcaa213540341e5a14408af5cdb0b32f30e09dfd232f180e4aed",
+        "audio_offset_start": 55.61,
+        "audio_offset_end": 56.85,
+        "role_in_argument": "passenger_protest_verbally_abused",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-20",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "element_ids": [
+          "BR.CDC.T3.Art.6.IV.elem.dano",
+          "BR.CDC.Art.6.VI.elem.dano_moral",
+          "BR.CDC.Art.6.VI.elem.incumplimiento_prevencion"
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-21": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "vocês estão escutando?",
+        "translation_en": "Are you all listening?",
+        "verbatim_sha256": "0b0c5ac583c615b38e0b15ea504b16769ef9705c636e68f305f69b5a99e0897a",
+        "audio_offset_start": 58.62,
+        "audio_offset_end": 60.45,
+        "role_in_argument": "passenger_appeals_to_bystanders",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-21",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-22": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "beleza?",
+        "translation_en": "Okay?",
+        "verbatim_sha256": "4fdd6cdab204cafe86b6424b85c71bd11d490eaf3f86782e76ec41f67e4117c5",
+        "audio_offset_start": 60.57,
+        "audio_offset_end": 61.03,
+        "role_in_argument": "passenger_seeking_confirmation",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-22",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-23": {
+        "speaker": "Latam Counter Staff (Andre BD Marinho)",
+        "verbatim_es": "segue o teu caminho.",
+        "translation_en": "Go on your way.",
+        "verbatim_sha256": "c82eb8687d2d026f79428e85dd498337fc53b61f236d57187c979c930fc23f4f",
+        "audio_offset_start": 61.94,
+        "audio_offset_end": 63.25,
+        "role_in_argument": "staff_dismissive",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-23",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "element_ids": [
+          "BR.CDC.Art.39.II.elem.recusa_de_atencion"
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-24": {
+        "speaker": "Latam Counter Staff (Andre BD Marinho)",
+        "verbatim_es": "segue o teu caminho.",
+        "translation_en": "Go on your way.",
+        "verbatim_sha256": "c82eb8687d2d026f79428e85dd498337fc53b61f236d57187c979c930fc23f4f",
+        "audio_offset_start": 62.11,
+        "audio_offset_end": 63.15,
+        "role_in_argument": "staff_dismissive",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-24",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "element_ids": [
+          "BR.CDC.Art.39.II.elem.recusa_de_atencion"
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-25": {
+        "speaker": "SPEAKER_01",
+        "verbatim_es": ".",
+        "translation_en": ".",
+        "verbatim_sha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "audio_offset_start": 63.25,
+        "audio_offset_end": 63.3,
+        "role_in_argument": "inaudible_or_empty",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-25",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-26": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "tá certo isso?",
+        "translation_en": "Is this right?",
+        "verbatim_sha256": "88c0d15b2263e7a18cc15582af286c09c8987fab2aa3307f8ccf88e472f1a27f",
+        "audio_offset_start": 64.17,
+        "audio_offset_end": 65.36,
+        "role_in_argument": "passenger_questions_staff_conduct",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-26",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-27": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "tá certo isso?",
+        "translation_en": "Is this right?",
+        "verbatim_sha256": "88c0d15b2263e7a18cc15582af286c09c8987fab2aa3307f8ccf88e472f1a27f",
+        "audio_offset_start": 65.93,
+        "audio_offset_end": 67.09,
+        "role_in_argument": "passenger_questions_staff_conduct",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-27",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-28": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "tá certa essa atitude?",
+        "translation_en": "Is this attitude right?",
+        "verbatim_sha256": "e96a686f9b3fec52450076ab8b78abdbd830faed4f2bf0c99294352968910803",
+        "audio_offset_start": 67.95,
+        "audio_offset_end": 69.74,
+        "role_in_argument": "passenger_questions_staff_conduct",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-28",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-29": {
+        "speaker": "Latam Counter Staff (Andre BD Marinho)",
+        "verbatim_es": "você acha que tem um louco pra cima de mim? Você tá achando que tem trouxa aqui?",
+        "translation_en": "Do you think there's a crazy guy coming at me? Do you think there's a fool here?",
+        "verbatim_sha256": "aab2b776f9486c0bd63b6fee7e81ca6a256eaa504d087ec5efc8f83ed844c9b3",
+        "audio_offset_start": 70.94,
+        "audio_offset_end": 75.17,
+        "role_in_argument": "staff_aggressive_defense",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-29",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-30": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "você tá trabalhando? Eu fiz piadinha com você? Me prova que eu fiz piadinha com você.",
+        "translation_en": "Are you working? Did I make jokes about you? Prove that I made jokes about you.",
+        "verbatim_sha256": "1d663a5ae07943e2e7ccd32287ea8ceb060110b08e0866228b24ab9020551a3b",
+        "audio_offset_start": 76.36,
+        "audio_offset_end": 82.52,
+        "role_in_argument": "passenger_challenges_jest_accusation",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-30",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "element_ids": [
+          "BR.CDC.Art.39.II.elem.demanda_del_consumidor"
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-31": {
+        "speaker": "Latam Counter Staff (Andre BD Marinho)",
+        "verbatim_es": "Fez piadinha sim, fez piadinha sim. Ah, vai tomar no cu, velho.",
+        "translation_en": "You did make jokes, you did make jokes. Ah, go take it up the ass, old man.",
+        "verbatim_sha256": "a10c679c4a0e5b974b44771d7878a39d8e8f6658618b81f62e6bce0baaee8872",
+        "audio_offset_start": 79.97,
+        "audio_offset_end": 83.74,
+        "role_in_argument": "staff_explicit_insult",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-31",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "element_ids": [
+          "BR.CDC.T3.Art.6.IV.elem.conduta_abusiva",
+          "BR.CDC.T3.Art.6.IV.elem.dolo",
+          "BR.CDC.Art.6.VI.elem.dano_moral",
+          "BR.CDC.Art.6.VI.elem.incumplimiento_prevencion",
+          "BR.CDC.Art.6.VI.elem.nexo_causal",
+          "BR.CDC.Art.14.elem.defeito_servico",
+          "BR.CDC.Art.14.elem.nexo_causal",
+          "BR.CDC.Art.39.II.elem.recusa_de_atencion",
+          "BR.CDC.Art.39.II.elem.ausencia_de_justificacion",
+          "BR.CDC.Art.39.II.elem.abusividad",
+          "BR.CDC.Art.39.IV.elem.elemento_subjetivo_dolo",
+          "BR.CDC.Art.42.elem.exposicao_constrangimento",
+          "BR.CBA.Art.233.elem.operacion_embarque"
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-32": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "ah, você também tá me mandando tomar no cu também.",
+        "translation_en": "Ah, you're also telling me to go take it up the ass.",
+        "verbatim_sha256": "217996a547ebca4612f3371a7cc7108e0765660cf9bbd4f592c26f5a14610c5c",
+        "audio_offset_start": 83.49,
+        "audio_offset_end": 86.38,
+        "role_in_argument": "passenger_insult_acknowledgment",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-32",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-33": {
+        "speaker": "Latam Counter Staff (Andre BD Marinho)",
+        "verbatim_es": "está gravando? Está gravando? André bd marinho está mandando esse imbecil tomar no cu.",
+        "translation_en": "Are you recording? Are you recording? André B D Marinho is telling this imbecile to go take it up the ass.",
+        "verbatim_sha256": "9ea2bf758fc016d8ab646970b3dfc666f040f589fd9d3b361c14a83700cfcede",
+        "audio_offset_start": 87.87,
+        "audio_offset_end": 93.71,
+        "role_in_argument": "staff_confirms_recording_insults",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-33",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "element_ids": [
+          "BR.CDC.T3.Art.6.IV.elem.conduta_abusiva",
+          "BR.CDC.T3.Art.6.IV.elem.dolo",
+          "BR.CDC.Art.6.VI.elem.dano_moral",
+          "BR.CDC.Art.6.VI.elem.nexo_causal",
+          "BR.CDC.Art.14.elem.defeito_servico",
+          "BR.CDC.Art.14.elem.nexo_causal",
+          "BR.CDC.Art.39.II.elem.recusa_de_atencion",
+          "BR.CDC.Art.39.II.elem.ausencia_de_justificacion",
+          "BR.CDC.Art.39.II.elem.abusividad",
+          "BR.CDC.Art.42.elem.exposicao_constrangimento"
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-34": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "cuidado que você me guspiu aqui, meu amigo.",
+        "translation_en": "Careful, you spat on me here, my friend.",
+        "verbatim_sha256": "8c86b4795c73e979c1a2c5ce842e6d724f9be670318218fe5631b374ec66c27a",
+        "audio_offset_start": 95.08,
+        "audio_offset_end": 99.74,
+        "role_in_argument": "passenger_spitting_allegation",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-34",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "element_ids": [
+          "BR.CDC.T3.Art.6.IV.elem.dano",
+          "BR.CDC.Art.14.elem.dano"
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-35": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "não, eu tô calmo, eu tô calmo.",
+        "translation_en": "No, I'm calm, I'm calm.",
+        "verbatim_sha256": "3d890e67aa301601caba29002c9bbad1289a57a491527d7ce66e7ae718e7610e",
+        "audio_offset_start": 101.23,
+        "audio_offset_end": 106,
+        "role_in_argument": "passenger_asserts_calmness",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-35",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-36": {
+        "speaker": "SPEAKER_04",
+        "verbatim_es": "como?",
+        "translation_en": "What?",
+        "verbatim_sha256": "74cde8467d79ad95e47edb00561e958a5dfa2666f3dd57b6cddde6734ca99fca",
+        "audio_offset_start": 104.07,
+        "audio_offset_end": 104.46,
+        "role_in_argument": "other_speaker",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-36",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-37": {
+        "speaker": "SPEAKER_04",
+        "verbatim_es": "de nada.",
+        "translation_en": "You're welcome.",
+        "verbatim_sha256": "d28aed5ed225ae8884c12890bc7a60732a443600a639487dee77939b9808a45a",
+        "audio_offset_start": 106,
+        "audio_offset_end": 106.68,
+        "role_in_argument": "other_speaker",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-37",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-38": {
+        "speaker": "Latam Counter Staff (Andre BD Marinho)",
+        "verbatim_es": "ah, claro. Que bom pra você, velho.",
+        "translation_en": "Ah, sure. Good for you, old man.",
+        "verbatim_sha256": "5501bf53727a467296cb3fcbf67a5d2b5d2617d341422cef5fabee994f117933",
+        "audio_offset_start": 106.88,
+        "audio_offset_end": 109.24,
+        "role_in_argument": "staff_sarcastic_response",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-38",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-39": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "olha, eu sou um cliente e você tá falando dessa forma comigo. Hã?",
+        "translation_en": "Look, I'm a customer and you're talking to me like that. Huh?",
+        "verbatim_sha256": "60145aad0fecf7ead8f6b080dd3698030fbcbd3d3486180390de647a527c0d5e",
+        "audio_offset_start": 111.49,
+        "audio_offset_end": 117.16,
+        "role_in_argument": "passenger_asserts_customer_identity",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-39",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "element_ids": [
+          "BR.CDC.T1.Art.1.elem.consumidor",
+          "BR.CDC.T1.Art.1.elem.relacao_consumo",
+          "BR.CDC.T3.Art.6.IV.elem.relacao_de_consumo",
+          "BR.CDC.Art.6.VI.elem.existencia_relacao_consumo",
+          "BR.CDC.Art.6.VI.elem.dano_moral",
+          "BR.CDC.Art.14.elem.sujeito_passivo_consumidor",
+          "BR.CDC.Art.39.II.elem.relacion_de_consumo",
+          "BR.CDC.Art.39.IV.elem.relacao_de_consumo",
+          "BR.CDC.Art.39.IV.elem.sujeito_passivo_consumidor",
+          "BR.CDC.Art.42.elem.consumidor"
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-40": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "como?",
+        "translation_en": "What?",
+        "verbatim_sha256": "74cde8467d79ad95e47edb00561e958a5dfa2666f3dd57b6cddde6734ca99fca",
+        "audio_offset_start": 117.99,
+        "audio_offset_end": 118.34,
+        "role_in_argument": "passenger_request_clarification",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-40",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-41": {
+        "speaker": "SPEAKER_04",
+        "verbatim_es": ".",
+        "translation_en": ".",
+        "verbatim_sha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "audio_offset_start": 118.96,
+        "audio_offset_end": 119.09,
+        "role_in_argument": "inaudible_or_empty",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-41",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-42": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "ah, que bom, cara. Que bom que eu tenho tudo gravado, amigo. Que bom que eu tenho tudo gravado.",
+        "translation_en": "Ah, how good, man. How good that I have everything recorded, friend. How good that I have everything recorded.",
+        "verbatim_sha256": "d531a2dc447a4af782f05b0566aa79536c0f2bb2bef1e85f0e262395891818cc",
+        "audio_offset_start": 119.65,
+        "audio_offset_end": 124.44,
+        "role_in_argument": "passenger_recording_threat",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-42",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-43": {
+        "speaker": "SPEAKER_01",
+        "verbatim_es": "obrigado, muito obrigado",
+        "translation_en": "Thank you, thank you very much.",
+        "verbatim_sha256": "2397c84e254d701331b56b7f2cd9ab7eea47f333ff99865dcf77f5c2f341b4c6",
+        "audio_offset_start": 130.14,
+        "audio_offset_end": 133.32,
+        "role_in_argument": "other_speaker_gratitude",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-43",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-44": {
+        "speaker": "Latam Counter 2",
+        "verbatim_es": "o horário do voo do senhor é 6h25 da manhã, embarque 7h10. Claro.",
+        "translation_en": "Your flight time is 6:25 a.m., boarding at 7:10 a.m. Of course.",
+        "verbatim_sha256": "f03f741a6e0b5c0da91a7b7f6c5f073d843d46c0549983d899aa03e9e686f7cf",
+        "audio_offset_start": 133.54,
+        "audio_offset_end": 137.34,
+        "role_in_argument": "rebooking_information",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-44",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "element_ids": [
+          "BR.CDC.T1.Art.1.elem.relacao_consumo",
+          "BR.CDC.T3.Art.6.IV.elem.relacao_de_consumo",
+          "BR.CDC.T3.Art.6.IV.elem.fornecedor",
+          "BR.CDC.T3.Art.6.IV.elem.nexo_servico",
+          "BR.CDC.Art.14.elem.sujeito_passivo_consumidor",
+          "BR.CDC.Art.14.elem.prestacao_servico",
+          "BR.CDC.Art.39.IV.elem.relacao_de_consumo",
+          "BR.CDC.Art.39.IV.elem.sujeito_ativo_fornecedor",
+          "BR.CDC.Art.42.elem.sujeito_ativo",
+          "BR.R400.Art.22.elem.contrato_transporte",
+          "BR.R400.Art.22.elem.apresentacion_embarque",
+          "BR.R400.Art.22.elem.negativa_transporte",
+          "BR.R400.Art.22.elem.no_excepcion_280",
+          "BR.R400.C2.S2.Art.24.elem.passenger_with_confirmed_reservation",
+          "BR.R400.C2.S2.Art.24.elem.presentation_for_boarding",
+          "BR.R400.C2.S2.Art.24.elem.pretericao",
+          "BR.R400.C2.S2.Art.24.elem.qualified_flight_type",
+          "BR.CBA.Art.233.elem.contrato_transporte_aereo",
+          "BR.CBA.Art.233.elem.operacion_embarque"
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-45": {
+        "speaker": "Latam Counter 2",
+        "verbatim_es": "tem um vale de alimentação aqui, enquanto ele vira um valor de 80 reais. Tem um restaurante, o subway, que é o 3,5, que o.. fica em cima no segundo andar.",
+        "translation_en": "Here's a meal voucher, worth 80 reais. There's a restaurant, Subway, which is 3.5, that... it's upstairs on the second floor.",
+        "verbatim_sha256": "a21b2e7b3f526d39cda1b6f9ff935d789e1018dc29432417605288b1408d1416",
+        "audio_offset_start": 137.7,
+        "audio_offset_end": 146.44,
+        "role_in_argument": "food_voucher_offer",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-45",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "element_ids": [
+          "BR.CDC.T3.Art.6.IV.elem.relacao_de_consumo",
+          "BR.CDC.T3.Art.6.IV.elem.nexo_servico",
+          "BR.CDC.Art.14.elem.prestacao_servico",
+          "BR.CDC.Art.39.IV.elem.relacao_de_consumo",
+          "BR.R400.Art.22.elem.contrato_transporte",
+          "BR.R400.Art.22.elem.negativa_transporte",
+          "BR.R400.Art.22.elem.no_excepcion_280",
+          "BR.R400.C2.S2.Art.24.elem.passenger_with_confirmed_reservation",
+          "BR.R400.C2.S2.Art.24.elem.presentation_for_boarding",
+          "BR.R400.C2.S2.Art.24.elem.pretericao",
+          "BR.R400.C2.S2.Art.24.elem.non_payment_immediate_compensation",
+          "BR.CBA.Art.233.elem.contrato_transporte_aereo"
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-46": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "ah!",
+        "translation_en": "Ah!",
+        "verbatim_sha256": "074c439d2b59d42ddffc659d55b52e9694a657dfcb026a053b867c9af30ea184",
+        "audio_offset_start": 146.44,
+        "audio_offset_end": 146.77,
+        "role_in_argument": "passenger_exclamation",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-46",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-47": {
+        "speaker": "Latam Counter 2",
+        "verbatim_es": "e é isso.",
+        "translation_en": "And that's it.",
+        "verbatim_sha256": "6a9e6821736997cc794aff9f5ad6e05dea85e71ae80db374c3c339562f9178fb",
+        "audio_offset_start": 146.99,
+        "audio_offset_end": 147.5,
+        "role_in_argument": "accommodation_concluded",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-47",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "element_ids": [
+          "BR.CDC.Art.14.elem.prestacao_servico"
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-48": {
+        "speaker": "Latam Counter 2",
+        "verbatim_es": "é, eu acho que é isso aí, pode ser.",
+        "translation_en": "Yeah, I think that's it, could be.",
+        "verbatim_sha256": "b6d14532b0c4c5633cb1306de62bebd16eb6de38a1b201aca3f8169b67352bd7",
+        "audio_offset_start": 148.34,
+        "audio_offset_end": 150.31,
+        "role_in_argument": "accommodation_confirmed",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-48",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-49": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "tá bem, cara. Tá jóia. Tá jóia, cara. Tá jóia, cara. Não tem o que fazer.",
+        "translation_en": "Alright, man. It's all good. It's all good, man. Can't do anything about it.",
+        "verbatim_sha256": "2ddf8fc5b599fc557e92ec09a6f396cb7dbb5e1218e12e907ac7e40a05c6fa31",
+        "audio_offset_start": 150.31,
+        "audio_offset_end": 155.73,
+        "role_in_argument": "passenger_resignation_acceptance",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-49",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "element_ids": [
+          "BR.CDC.Art.6.VI.elem.incumplimiento_reparacion",
+          "BR.R400.Art.22.elem.no_excepcion_280",
+          "BR.R400.C2.S2.Art.24.elem.non_payment_immediate_compensation"
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-50": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "obrigado.",
+        "translation_en": "Thank you.",
+        "verbatim_sha256": "9f27df3290e521c1210ee560380faf4a4f91fc299f254ea02366261b0fc72741",
+        "audio_offset_start": 156.65,
+        "audio_offset_end": 156.77,
+        "role_in_argument": "passenger_thanks",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-50",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-51": {
+        "speaker": "Latam Counter Staff (Andre BD Marinho)",
+        "verbatim_es": "vem, vem, vem.",
+        "translation_en": "Come, come, come.",
+        "verbatim_sha256": "0a781f437608ebbbc6dd4bb0190d3aaa4c4d8e531ebe34b4ce2059b8d11260c6",
+        "audio_offset_start": 161.79,
+        "audio_offset_end": 162.52,
+        "role_in_argument": "staff_aggressive_or_calling_others",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-51",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-52": {
+        "speaker": "Latam Counter Staff (Andre BD Marinho)",
+        "verbatim_es": "ah, se liga, filho. Tenta me ajudar.",
+        "translation_en": "Ah, pay attention, son. Try to help me.",
+        "verbatim_sha256": "fb86004cb687af92f88cbd0e2987aa0a0e9a943fcaaa721659b5a4a4687f1c8e",
+        "audio_offset_start": 163.17,
+        "audio_offset_end": 165.98,
+        "role_in_argument": "staff_aggressive_remark",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-52",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-53": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "você deveria ter um pouquinho mais de profissionalismo, meu amigo. Porque você não está representando você, você está representando a latam.",
+        "translation_en": "You should have a little more professionalism, my friend. Because you're not representing yourself, you're representing LATAM.",
+        "verbatim_sha256": "26f2fb84ba542a62d6a662caa02a9507e41ccaca8f9b27523eb9548d73e4a0c4",
+        "audio_offset_start": 166.56,
+        "audio_offset_end": 175.25,
+        "role_in_argument": "passenger_professionalism_admonition",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-53",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "element_ids": [
+          "BR.CDC.T1.Art.1.elem.fornecedor",
+          "BR.CDC.T3.Art.6.IV.elem.fornecedor",
+          "BR.CDC.Art.6.VI.elem.incumplimiento_prevencion",
+          "BR.CDC.Art.14.elem.sujeito_ativo_fornecedor",
+          "BR.CDC.Art.39.II.elem.relacion_de_consumo",
+          "BR.CDC.Art.39.II.elem.demanda_del_consumidor"
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-54": {
+        "speaker": "Latam Counter Staff (Andre BD Marinho)",
+        "verbatim_es": "eu não te mando tomar no seu cu, eu não mando no seu cuzão do caralho.",
+        "translation_en": "I'm not telling you to go take it up your ass, I'm not telling your big fucking asshole.",
+        "verbatim_sha256": "c7303f2e8dbd7c2966510b3789b6b7bd48b50ad4b5b61b2e9795950f080ddc49",
+        "audio_offset_start": 175.05,
+        "audio_offset_end": 177.97,
+        "role_in_argument": "staff_extreme_insult",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-54",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "element_ids": [
+          "BR.CDC.T3.Art.6.IV.elem.conduta_abusiva",
+          "BR.CDC.T3.Art.6.IV.elem.dolo",
+          "BR.CDC.Art.6.VI.elem.dano_moral",
+          "BR.CDC.Art.6.VI.elem.nexo_causal",
+          "BR.CDC.Art.14.elem.defeito_servico",
+          "BR.CDC.Art.39.II.elem.recusa_de_atencion",
+          "BR.CDC.Art.39.II.elem.abusividad",
+          "BR.CDC.Art.39.IV.elem.elemento_subjetivo_dolo",
+          "BR.CDC.Art.42.elem.exposicao_constrangimento"
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-55": {
+        "speaker": "SPEAKER_05",
+        "verbatim_es": ". .",
+        "translation_en": ". .",
+        "verbatim_sha256": "9867c862676fb3de044e6bee4998c36e27c292a772772b89d139c4dc9a51a54b",
+        "audio_offset_start": 178.45,
+        "audio_offset_end": 178.53,
+        "role_in_argument": "inaudible_or_empty",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-55",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-56": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "aí, ó.",
+        "translation_en": "Look, there.",
+        "verbatim_sha256": "4fd5203b997b2851a70fdf1cedbc7c23970ed8a98ac0219473d091e5597f694f",
+        "audio_offset_start": 178.92,
+        "audio_offset_end": 179.41,
+        "role_in_argument": "passenger_interjection",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-56",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-57": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "e aí",
+        "translation_en": "And there.",
+        "verbatim_sha256": "cb56550b7abe79fbc28207db67167f61e0825112a5249bfcb7bcd339084dfa38",
+        "audio_offset_start": 180.23,
+        "audio_offset_end": 180.65,
+        "role_in_argument": "passenger_interjection",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-57",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-58": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "bom...",
+        "translation_en": "Well...",
+        "verbatim_sha256": "1655ae0554d25f42a3774df39c6833672c5e4fe5da95ae998becc1b6c08208b0",
+        "audio_offset_start": 181.76,
+        "audio_offset_end": 182.06,
+        "role_in_argument": "passenger_interjection",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-58",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-59": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "é...",
+        "translation_en": "Uh...",
+        "verbatim_sha256": "eaac416e70c8c498dc77d4329248362709ea0c0a2af88a1850d74332842b0db4",
+        "audio_offset_start": 182.39,
+        "audio_offset_end": 183.25,
+        "role_in_argument": "passenger_interjection",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-59",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-60": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "obrigado.",
+        "translation_en": "Thank you.",
+        "verbatim_sha256": "9f27df3290e521c1210ee560380faf4a4f91fc299f254ea02366261b0fc72741",
+        "audio_offset_start": 183.64,
+        "audio_offset_end": 185.07,
+        "role_in_argument": "passenger_thanks",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-60",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-61": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "tranquilo, cara. Obrigado.",
+        "translation_en": "Take it easy, man. Thanks.",
+        "verbatim_sha256": "7942eee68d0aabce0139811915bb7f67b5a56da30470a3c5b8928daee195405e",
+        "audio_offset_start": 185.95,
+        "audio_offset_end": 187.22,
+        "role_in_argument": "passenger_farewell",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-61",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-62": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "é bd?",
+        "translation_en": "Is it BD?",
+        "verbatim_sha256": "db5cab2787758202ee9767fd797c7ce36606c7790c324ed7b24bbe27b835f09a",
+        "audio_offset_start": 188.31,
+        "audio_offset_end": 189.55,
+        "role_in_argument": "passenger_name_confirmation",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-62",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-63": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "tu vai escutar de mim, amigo. Tá?",
+        "translation_en": "You'll hear from me, friend. Okay?",
+        "verbatim_sha256": "956fefc269c9dc489d808103ff87df03c9795223bbddef0e2303880e0ba01f47",
+        "audio_offset_start": 190.38,
+        "audio_offset_end": 192.45,
+        "role_in_argument": "passenger_followup_threat",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-63",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "element_ids": [
+          "BR.CDC.Art.6.VI.elem.incumplimiento_reparacion"
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-64": {
+        "speaker": "SPEAKER_05",
+        "verbatim_es": "ah, beleza!",
+        "translation_en": "Ah, okay!",
+        "verbatim_sha256": "c8e3c81da0830ed9967cf15cff6d235e466c6f93ce18506a91309e6f530ad66f",
+        "audio_offset_start": 192.57,
+        "audio_offset_end": 193.25,
+        "role_in_argument": "third_party_acknowledgment",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-64",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "BDM.seg-65": {
+        "speaker": "passenger (Leandro Disonzi)",
+        "verbatim_es": "fique bem.",
+        "translation_en": "Take care.",
+        "verbatim_sha256": "357b1c40093d590b4f3f2cfea1daf6e24700b07bb170e9d807ea137de68b78ee",
+        "audio_offset_start": 193.25,
+        "audio_offset_end": 194.07,
+        "role_in_argument": "passenger_farewell",
+        "source_uri": "Transcripts/timeline_guarulhos_airport_BD_Marinho.html#seg-65",
+        "source_sha256": "f8c09ba11d84c8b77be2ff3cec6cc0bc6fca256667805e83dd79fb895973c085",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "GRU-1.seg-69": {
+        "segment_id": "GRU-1.seg-69",
+        "has_verbatim": false,
+        "has_speaker": false,
+        "has_source": false
+      },
+      "GRU-2.seg-122": {
+        "segment_id": "GRU-2.seg-122",
+        "has_verbatim": false,
+        "has_speaker": false,
+        "has_source": false
+      },
+      "GRU-2.seg-132": {
+        "segment_id": "GRU-2.seg-132",
+        "has_verbatim": false,
+        "has_speaker": false,
+        "has_source": false
+      },
+      "GRU-2.seg-127": {
+        "segment_id": "GRU-2.seg-127",
+        "has_verbatim": false,
+        "has_speaker": false,
+        "has_source": false
+      },
+      "GRU-2.seg-100": {
+        "segment_id": "GRU-2.seg-100",
+        "has_verbatim": false,
+        "has_speaker": false,
+        "has_source": false
+      },
+      "GRU-2.seg-117": {
+        "segment_id": "GRU-2.seg-117",
+        "has_verbatim": false,
+        "has_speaker": false,
+        "has_source": false
+      },
+      "GRU-2.seg-91": {
+        "segment_id": "GRU-2.seg-91",
+        "has_verbatim": false,
+        "has_speaker": false,
+        "has_source": false
+      },
+      "GRU-2.seg-96": {
+        "segment_id": "GRU-2.seg-96",
+        "has_verbatim": false,
+        "has_speaker": false,
+        "has_source": false
+      },
+      "GRU-2.seg-123": {
+        "segment_id": "GRU-2.seg-123",
+        "has_verbatim": false,
+        "has_speaker": false,
+        "has_source": false
+      },
+      "GRU-2.seg-88": {
+        "segment_id": "GRU-2.seg-88",
+        "has_verbatim": false,
+        "has_speaker": false,
+        "has_source": false
+      },
+      "GRU-2.seg-121": {
+        "segment_id": "GRU-2.seg-121",
+        "has_verbatim": false,
+        "has_speaker": false,
+        "has_source": false
+      },
+      "GRU-1.seg-70": {
+        "segment_id": "GRU-1.seg-70",
+        "has_verbatim": false,
+        "has_speaker": false,
+        "has_source": false
+      },
+      "GRU-2.seg-143": {
+        "segment_id": "GRU-2.seg-143",
+        "has_verbatim": false,
+        "has_speaker": false,
+        "has_source": false
+      },
+      "GRU-1.seg-50": {
+        "segment_id": "GRU-1.seg-50",
+        "has_verbatim": false,
+        "has_speaker": false,
+        "has_source": false
+      },
+      "GRU-2.seg-120": {
+        "segment_id": "GRU-2.seg-120",
+        "has_verbatim": false,
+        "has_speaker": false,
+        "has_source": false
+      },
+      "GRU-1.seg-88": {
+        "segment_id": "GRU-1.seg-88",
+        "has_verbatim": false,
+        "has_speaker": false,
+        "has_source": false
+      },
+      "GRU-1.seg-49": {
+        "segment_id": "GRU-1.seg-49",
+        "has_verbatim": false,
+        "has_speaker": false,
+        "has_source": false
+      }
+    }
+  },
+  "nexus_matrix": {
+    "total_connections": 22,
+    "type_counts": {
+      "direct_admission": 7,
+      "corroborating_admission": 9,
+      "functional_context": 3,
+      "circumstantial_omission": 2,
+      "active_concealment_directive": 1
+    },
+    "highest_strength_connections": [
+      {
+        "from": "GRU-2.seg-123",
+        "to_element": "offensive_conduct (CP Art.140)",
+        "type": "direct_admission",
+        "strength": "high",
+        "detail": "Employee self-identifies while cursing 'imbecil tomar no cu' – unambiguous insult"
+      },
+      {
+        "from": "GRU-2.seg-143",
+        "to_element": "service_defect (CDC Art.14)",
+        "type": "direct_admission",
+        "strength": "high",
+        "detail": "Extreme profanity 'cuzão do caralho' in service context renders service defective"
+      },
+      {
+        "from": "GRU-2.seg-117",
+        "to_element": "threat_of_harm (CP Art.147)",
+        "type": "direct_admission",
+        "strength": "high",
+        "detail": "'Você acha que tem trouxa aqui?' constitutes a veiled threat of harm"
+      },
+      {
+        "from": "GRU-1.seg-49",
+        "to_element": "damage (CDC Art.14)",
+        "type": "corroborating_admission",
+        "strength": "high",
+        "detail": "Passenger contemporaneously reports abuse to LATAM staff, confirming immediate moral harm"
+      }
+    ]
+  },
+  "cross_references": [
+    {
+      "ref": "BR-006",
+      "relation": "related"
+    },
+    {
+      "ref": "BR-016",
+      "relation": "related"
+    },
+    {
+      "ref": "BR-002",
+      "relation": "related"
+    },
+    {
+      "ref": "BR-003",
+      "relation": "related"
+    },
+    {
+      "ref": "BR-005",
+      "relation": "related"
+    },
+    {
+      "ref": "BR-007",
+      "relation": "related"
+    },
+    {
+      "ref": "BR-012",
+      "relation": "related"
+    },
+    {
+      "ref": "CL-001",
+      "relation": "related"
+    },
+    {
+      "ref": "CL-005",
+      "relation": "related"
+    },
+    {
+      "ref": "CL-006",
+      "relation": "related"
+    },
+    {
+      "ref": "BR-004",
+      "relation": "related"
+    },
+    {
+      "ref": "BR-009",
+      "relation": "related"
+    },
+    {
+      "ref": "BR-010",
+      "relation": "related"
+    },
+    {
+      "ref": "BR-011",
+      "relation": "related"
+    },
+    {
+      "ref": "INT-001",
+      "relation": "related"
+    },
+    {
+      "ref": "INT-007",
+      "relation": "related"
+    },
+    {
+      "ref": "INT-013",
+      "relation": "related"
+    },
+    {
+      "ref": "LI-001",
+      "relation": "internal_corporate_equivalent"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "OQ-BR001-01-EMPLOYMENT",
+      "question": "Confirmar vínculo empregatício formal de André BD Marinho com a LATAM na data do incidente.",
+      "blocks_element": "employment_relationship",
+      "priority": "high"
+    },
+    {
+      "id": "OQ-BR001-02-AUDIO-INTEGRITY",
+      "question": "Certificação forense da integridade e continuidade do áudio 2 para afastar alegações de edição.",
+      "blocks_element": "general",
+      "priority": "high"
+    },
+    {
+      "id": "OQ-BR001-03-CCTV",
+      "question": "Existem gravações CCTV do balcão da LATAM que confirmam o contexto e a presença de testemunhas?",
+      "blocks_element": "public",
+      "priority": "medium"
+    },
+    {
+      "id": "OQ-BR001-04-TESTEMUNHAS",
+      "question": "Identificação de outros passageiros ou funcionários que presenciaram o incidente e podem prestar depoimento.",
+      "blocks_element": "public",
+      "priority": "medium"
+    },
+    {
+      "id": "OQ-BR001-PRET",
+      "question": "R400 preterition vs. rescheduling",
+      "blocks_element": null,
+      "priority": "medium",
+      "obtaining_method": "Confirm whether passenger was denied boarding on the originally-contracted GRU-GYN flight or rebooked due to operational rescheduling. Determines applicability of R400 Art. 22/24 (250 DES compensation). Discovery: LATAM PNR history, original boarding pass, Marinho counter log."
+    },
+    {
+      "id": "OQ-BR001-MARINHO",
+      "question": "Marinho disciplinary history",
+      "blocks_element": null,
+      "priority": "medium",
+      "obtaining_method": "Discovery target: LATAM HR records on Andre BD Marinho — prior disciplinary action, training completions, complaint history. Tests systemic-culture inference vs. isolated misconduct."
+    },
+    {
+      "id": "OQ-BR001-COMPLAINTS",
+      "question": "LATAM internal complaint volume",
+      "blocks_element": null,
+      "priority": "medium",
+      "obtaining_method": "Discovery target: LATAM Brazil internal complaint logs for GRU counter, 2023-2024. The phrase 'nao vai ser o primeiro nem o ultimo' presupposes systemic complaint volume; verifiable."
+    },
+    {
+      "id": "OQ-LI001-01-TRAINING",
+      "question": "Did André BD Marinho complete the mandatory Code of Conduct and customer service training? If so, when, and what were his assessment results?",
+      "blocks_element": "Policy Awareness",
+      "priority": "high"
+    },
+    {
+      "id": "OQ-LI001-02-PRIORS",
+      "question": "Does Marinho have any prior disciplinary record or customer complaints in LATAM’s HR system?",
+      "blocks_element": "Intent Assessment",
+      "priority": "high"
+    },
+    {
+      "id": "OQ-LI001-03-SUPERVISION",
+      "question": "Was there a supervisor on duty at the counter who could have intervened? Was the incident reported internally at the time?",
+      "blocks_element": "Escalation",
+      "priority": "medium"
+    },
+    {
+      "id": "OQ-LI001-04-CCTV",
+      "question": "Is there CCTV footage of the counter area that could corroborate the public nature of the abuse?",
+      "blocks_element": "Reputational harm",
+      "priority": "medium"
+    }
+  ],
+  "key_admissions": [
+    {
+      "group": "Request for Identification",
+      "segment_id": "GRU-2.seg-88",
+      "speaker": "Passenger (Leandro Disconzi)",
+      "text": "Como é o nome do senhor, amigo?",
+      "translation": "What is your name, sir, friend?",
+      "reasoning": "The passenger calmly requests the employee's name to file a formal complaint, setting the context for the abuse.",
+      "segment_audio_path": "/home/disconzi1986_gmail_com/_shared/cases/LA8159/10-audio/I-001_01_Guarulhos_incident_Ofensive_Agressive_Behaviour/audio_segments/GRU_Airport_0088_Passenger_Leandro_Disconzi.wav",
+      "local_time": "02:10:00 BRT"
+    },
+    {
+      "group": "Request for Identification",
+      "segment_id": "GRU-2.seg-91",
+      "speaker": "André BD Marinho",
+      "text": "Opo, meu nome é André P.D. Marinho. André P.D.",
+      "translation": "Yeah, my name is André P.D. Marinho. André P.D.",
+      "reasoning": "Marinho self-identifies, later used to attribute all subsequent abuse directly to him.",
+      "segment_audio_path": "/home/disconzi1986_gmail_com/_shared/cases/LA8159/10-audio/I-001_01_Guarulhos_incident_Ofensive_Agressive_Behaviour/audio_segments/GRU_Airport_0091_LATAM_Staff_Andr_BD_Marinho.wav",
+      "local_time": "02:10:15 BRT"
+    },
+    {
+      "group": "Challenge and Dismissal",
+      "segment_id": "GRU-2.seg-95",
+      "speaker": "André BD Marinho",
+      "text": "Ele pode me procurar nas redes sociais.",
+      "translation": "He can look me up on social media.",
+      "reasoning": "Marinho challenges the passenger, indicating contempt and a dismissive attitude.",
+      "segment_audio_path": "/home/disconzi1986_gmail_com/_shared/cases/LA8159/10-audio/I-001_01_Guarulhos_incident_Ofensive_Agressive_Behaviour/audio_segments/GRU_Airport_0095_LATAM_Staff_Andr_BD_Marinho.wav",
+      "local_time": "02:10:40 BRT"
+    },
+    {
+      "group": "Threat and Intimidation",
+      "segment_id": "GRU-2.seg-117",
+      "speaker": "André BD Marinho",
+      "text": "Você está achando que tem trouxa aqui?",
+      "translation": "Do you think there's a fool here?",
+      "reasoning": "This rhetorical question, in an aggressive tone, is a veiled threat implying the passenger is being naive and could face consequences. Supports CP Art. 147.",
+      "segment_audio_path": "/home/disconzi1986_gmail_com/_shared/cases/LA8159/10-audio/I-001_01_Guarulhos_incident_Ofensive_Agressive_Behaviour/audio_segments/GRU_Airport_0117_LATAM_Staff_Andr_BD_Marinho.wav",
+      "local_time": "02:11:50 BRT"
+    },
+    {
+      "group": "Self-Identification while Cursing",
+      "segment_id": "GRU-2.seg-123",
+      "speaker": "André BD Marinho",
+      "text": "Tá gravando, tá gravando, André BD Marinho está mandando esse imbecil tomar no cu.",
+      "translation": "You're recording, you're recording, André BD Marinho is telling this imbecile to go fuck himself.",
+      "reasoning": "Central admission: self-identification combined with extreme profanity, proving both the identity of the abuser and the intentional nature of the insult. Direct evidence for CP Art. 140.",
+      "segment_audio_path": "/home/disconzi1986_gmail_com/_shared/cases/LA8159/10-audio/I-001_01_Guarulhos_incident_Ofensive_Agressive_Behaviour/audio_segments/GRU_Airport_0123_LATAM_Staff_Andr_BD_Marinho.wav",
+      "local_time": "02:12:30 BRT"
+    },
+    {
+      "group": "Passenger Acknowledges Recording",
+      "segment_id": "GRU-2.seg-132",
+      "speaker": "Passenger (Leandro Disconzi)",
+      "text": "Ah, que bom, cara. Que bom que eu tenho tudo gravado, amigo. Que bom que eu tenho tudo gravado.",
+      "translation": "Oh, that's good, man. Good thing I have it all recorded, friend. Good thing I have it all recorded.",
+      "reasoning": "Passenger explicitly confirms the recording, removing any doubt about the authenticity of the evidence.",
+      "segment_audio_path": "/home/disconzi1986_gmail_com/_shared/cases/LA8159/10-audio/I-001_01_Guarulhos_incident_Ofensive_Agressive_Behaviour/audio_segments/GRU_Airport_0132_Passenger_Leandro_Disconzi.wav",
+      "local_time": "02:13:00 BRT"
+    },
+    {
+      "group": "Final Extreme Profanity",
+      "segment_id": "GRU-2.seg-143",
+      "speaker": "André BD Marinho",
+      "text": "Eu te mando tomar no seu cu, eu mando no seu cuzão do caralho.",
+      "translation": "I'm telling you to go fuck yourself, you big fucking asshole.",
+      "reasoning": "The most severe profanity, escalating beyond previous insults. Serves as direct evidence of the sustained nature of the abuse and the depth of the humiliation.",
+      "segment_audio_path": "/home/disconzi1986_gmail_com/_shared/cases/LA8159/10-audio/I-001_01_Guarulhos_incident_Ofensive_Agressive_Behaviour/audio_segments/GRU_Airport_0143_LATAM_Staff_Andr_BD_Marinho.wav",
+      "local_time": "02:15:00 BRT"
+    }
+  ],
+  "provenance": [
+    {
+      "timestamp": "2026-07-13T00:00:00Z",
+      "actor": "manual_ingestion",
+      "operation": "ingest_v1",
+      "layer": 0,
+      "note": "From v1 _provenance"
+    },
+    {
+      "timestamp": "2026-05-12T17:05:56.229582Z",
+      "actor": "layers.add_element_grid",
+      "operation": "add_or_replace_element_grid",
+      "layer": 3,
+      "note": "Grid for BR.CDC.T1.Art.1: 4 elements; weighted score 1.00."
+    },
+    {
+      "timestamp": "2026-05-12T17:08:52.219025Z",
+      "actor": "layers.add_element_grid",
+      "operation": "add_or_replace_element_grid",
+      "layer": 3,
+      "note": "Grid for BR.CDC.T3.Art.6.IV: 6 elements; weighted score 0.97."
+    },
+    {
+      "timestamp": "2026-05-12T17:14:59.929936Z",
+      "actor": "layers.add_element_grid",
+      "operation": "add_or_replace_element_grid",
+      "layer": 3,
+      "note": "Grid for BR.CDC.T3.Art.6.VI: 7 elements; weighted score 0.89."
+    },
+    {
+      "timestamp": "2026-05-12T17:17:27.464873Z",
+      "actor": "layers.add_element_grid",
+      "operation": "add_or_replace_element_grid",
+      "layer": 3,
+      "note": "Grid for BR.CDC.T4.C2.Art.14: 6 elements; weighted score 0.83."
+    },
+    {
+      "timestamp": "2026-05-12T17:23:31.388136Z",
+      "actor": "layers.add_element_grid",
+      "operation": "add_or_replace_element_grid",
+      "layer": 3,
+      "note": "Grid for BR.CDC.T5.C4.Art.39.II: 5 elements; weighted score 0.82."
+    },
+    {
+      "timestamp": "2026-05-12T17:29:16.550452Z",
+      "actor": "layers.add_element_grid",
+      "operation": "add_or_replace_element_grid",
+      "layer": 3,
+      "note": "Grid for BR.CDC.T5.C4.Art.39.IV: 8 elements; weighted score 0.55."
+    },
+    {
+      "timestamp": "2026-05-12T17:34:29.648574Z",
+      "actor": "layers.add_element_grid",
+      "operation": "add_or_replace_element_grid",
+      "layer": 3,
+      "note": "Grid for BR.CDC.T5.C4.Art.42: 7 elements; weighted score 0.51."
+    },
+    {
+      "timestamp": "2026-05-12T17:38:15.285216Z",
+      "actor": "layers.add_element_grid",
+      "operation": "add_or_replace_element_grid",
+      "layer": 3,
+      "note": "Grid for BR.R400.C2.S2.Art.22: 4 elements; weighted score 0.70."
+    },
+    {
+      "timestamp": "2026-05-12T17:43:26.973269Z",
+      "actor": "layers.add_element_grid",
+      "operation": "add_or_replace_element_grid",
+      "layer": 3,
+      "note": "Grid for BR.R400.C2.S2.Art.24: 5 elements; weighted score 0.74."
+    },
+    {
+      "timestamp": "2026-05-12T17:46:44.650087Z",
+      "actor": "layers.add_element_grid",
+      "operation": "add_or_replace_element_grid",
+      "layer": 3,
+      "note": "Grid for BR.CBA.T7.C1.Art.233: 2 elements; weighted score 0.90."
+    }
+  ]
+}

@@ -1,0 +1,993 @@
+{
+  "schema_version": "1.2",
+  "generated_at": "2026-12-22T08:09:14.437394+00:00",
+  "violation_id": "CL-031",
+  "title": "LATAM Chief Compliance Officer Rogéria Gieremek Systematic Non-Response — Failure to Address LA8159 Compliance Inquiry Despite Statutory Obligations",
+  "severity": "HIGH",
+  "category": "Created from seed (Lote F)",
+  "jurisdiction": "CL",
+  "incident_id": "I-002",
+  "aliases": [
+    "VIOL_CL031CACH"
+  ],
+  "classification": "Attorney Work Product — Privileged and Confidential",
+  "tags": [
+    "violation",
+    "severity/high",
+    "jurisdiction/CL",
+    "incident/I-002",
+    "status/open"
+  ],
+  "confidence": {
+    "value": 0.41,
+    "derived_at": "2026-05-12T14:51:26.744788Z",
+    "validated": false
+  },
+  "incident_meta": {
+    "date": "2024-07-2025",
+    "location": "Santiago Airport (SCL), Chile",
+    "flight": "LA8159",
+    "operator": "LATAM Airlines",
+    "clock_time_estimate": "2024-07-05T13:30:00-04:00",
+    "clock_time_confidence": "unknown"
+  },
+  "allegation_summary": "LATAM Airlines' Chief Compliance Officer Rogéria Gieremek was contacted multiple times through LinkedIn and other channels regarding the LA8159 incident and associated compliance violations — including KPI manipulation through 8 case numbers, false accusations, lifetime ban without evidence, and executive email blocking. Despite her role as the senior officer responsible for corporate compliance, integrity, and ethics at LATAM Airlines Group, Gieremek provided zero response to any inquiry. Her complete non-response is particularly significant given LATAM's own compliance recognition: she and LATAM had participated in and received recognition from compliance and ethics programs. After the LA8159 compliance inquiry was raised, Gieremek withdrew LATAM from a compliance recognition program.",
+  "legal_theory": "Created from seed (Lote F)",
+  "evidentiary_strength": null,
+  "legal_reasoning": null,
+  "index": {
+    "transcripts": {
+      "declared_transcript_ids": [
+        "I-002_18_NAR_LATAM_STG_2"
+      ],
+      "segment_prefixes": [
+        "LATAM-2"
+      ]
+    },
+    "segments": [
+      "LATAM-2.seg-2",
+      "LATAM-2.seg-13",
+      "LATAM-2.seg-41"
+    ],
+    "speakers": [
+      {
+        "speaker_id": null,
+        "canonical_name": "Leandro Disconzi (passenger)",
+        "role": null,
+        "organisation": null,
+        "confidence": null,
+        "source": "segment_speaker"
+      },
+      {
+        "speaker_id": null,
+        "canonical_name": "Latam Supervisora (Antonela)",
+        "role": null,
+        "organisation": null,
+        "confidence": null,
+        "source": "segment_speaker"
+      },
+      {
+        "speaker_id": null,
+        "canonical_name": "unknown",
+        "role": null,
+        "organisation": null,
+        "confidence": null,
+        "source": "segment_speaker"
+      }
+    ],
+    "related_violations": [
+      {
+        "violation_id": "CL-019",
+        "relation": "non_response_perpetuates_intimidation_pattern",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-020",
+        "relation": "non_response_enables_narrative_shifting",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-021",
+        "relation": "non_response_is_downstream_retaliation",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-022",
+        "relation": "compliance_failure_exemplifies_regulatory_abdication",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-023",
+        "relation": "non_response_allows_false_narrative_to_persist",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-024",
+        "relation": "non_response_disregards_police_exoneration_report",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-025",
+        "relation": "non_response_contributes_to_gaslighting_pattern",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-026",
+        "relation": "systematic_non_response_aligns_with_paper_trail_fragmentation",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-027",
+        "relation": "non_response_is_core_example_of_executive_communication_blocking",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-028",
+        "relation": "institutional_indifference_evident_across_staff_and_compliance",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-029",
+        "relation": "non_response_illustrates_DGAC_failure_to_enforce_airline_obligations",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-030",
+        "relation": "non_response_may_constitute_obstruction_of_justice",
+        "source": "cross_references"
+      }
+    ],
+    "evidence_links": [
+      "I-002_transcript_rendered_html_X-0054"
+    ],
+    "event_ids": [],
+    "legal_articles": [
+      "CL.CPCL.T4.Art.210",
+      "BR.ABEAR.CODECONDUCT.S1",
+      "CL.LPDC.Art.3.b",
+      "CL.LPDC.Art.23"
+    ],
+    "candidate_article_ids": [
+      "CL.CPCL.T4.Art.210",
+      "BR.ABEAR.CODECONDUCT.S1",
+      "CL.LPDC.Art.3.inc2",
+      "CL.LPDC.Art.12",
+      "CL.LPDP.Art.12",
+      "CL.LPDP.Art.16"
+    ],
+    "files_touched": [
+      "I-002_transcript_rendered_html_X-0054",
+      "Transcripts/timeline_latam_STG_2.html",
+      "legacy://CL-031/LATAM-2.seg-41"
+    ]
+  },
+  "legal_basis": [
+    {
+      "article_id": "CL.CPCL.T4.Art.210",
+      "article_name": "El que, teniendo conocimiento de la comisión de un delito y pudiendo denunciarlo",
+      "framework_code": null,
+      "framework_cache_status": null,
+      "norm_type": null,
+      "duty_bearer": null,
+      "verbatim_text": null,
+      "applicability_rationale": null,
+      "status": null
+    },
+    {
+      "article_id": "BR.ABEAR.CODECONDUCT.S1",
+      "article_name": "Member airlines commit to the highest standards of ethics, transparency, and int",
+      "framework_code": null,
+      "framework_cache_status": null,
+      "norm_type": null,
+      "duty_bearer": null,
+      "verbatim_text": null,
+      "applicability_rationale": null,
+      "status": null
+    },
+    {
+      "article_id": "CL.LPDC.Art.3.b",
+      "article_name": "Son derechos y deberes basicos del consumidor: b) El derecho a una informacion v",
+      "framework_code": "LPDC",
+      "framework_cache_status": "verified_in_bundle",
+      "norm_type": "right",
+      "duty_bearer": "air_operator",
+      "verbatim_text": "b) El derecho a una información veraz y oportuna sobre los bienes y servicios ofrecidos, su precio, condiciones de contratación y otras características relevantes de los mismos, y el deber de informarse responsablemente de ellos.",
+      "applicability_rationale": "legacy paraphrase: Son derechos y deberes basicos del consumidor: b) El derecho a una informacion veraz y oportuna sobre los bienes y servicios ofrecidos, su precio, condiciones de contratacion y otras caracteristicas relevantes de los mismos.",
+      "status": null
+    },
+    {
+      "article_id": "CL.LPDC.Art.23",
+      "article_name": "El proveedor de un servicio sera responsable de los danos y perjuicios que cause",
+      "framework_code": "LPDC",
+      "framework_cache_status": "verified_in_bundle",
+      "norm_type": "liability",
+      "duty_bearer": "air_operator",
+      "verbatim_text": "Comete infracción a las disposiciones de la presente ley el proveedor que, en la venta de un bien o en la prestación de un servicio, **actuando con negligencia**, causa menoscabo al consumidor debido a fallas o deficiencias en la calidad, cantidad, identidad, sustancia, procedencia, seguridad, peso o medida del respectivo bien o servicio.",
+      "applicability_rationale": "legacy paraphrase: El proveedor de un servicio sera responsable de los danos y perjuicios que cause al consumidor por la prestacion de un servicio defectuoso, incluyendo la falta de veracidad en la informacion proporcionada y el incumplimiento de las condiciones de contratacion.",
+      "status": null
+    }
+  ],
+  "candidate_articles": [
+    {
+      "article_id": "CL.CPCL.T4.Art.210",
+      "name": "CL.CPCL.T4.Art.210",
+      "framework_cache_status": "not_in_bundle",
+      "preliminary_view": "El que, teniendo conocimiento de la comisión de un delito y pudiendo denunciarlo a la autoridad, no lo hiciere, incurrirá en las penas establecidas para el encubrimiento.",
+      "verification_required": [
+        "Fetch verbatim text for CL.CPCL.T4.Art.210 and confirm excerpt"
+      ],
+      "history_note": "legacy import"
+    },
+    {
+      "article_id": "BR.ABEAR.CODECONDUCT.S1",
+      "name": "BR.ABEAR.CODECONDUCT.S1",
+      "framework_cache_status": "not_in_bundle",
+      "preliminary_view": "Member airlines commit to the highest standards of ethics, transparency, and integrity in all operations and customer relations.",
+      "verification_required": [
+        "Fetch verbatim text for BR.ABEAR.CODECONDUCT.S1 and confirm excerpt"
+      ],
+      "history_note": "legacy import"
+    },
+    {
+      "article_id": "CL.LPDC.Art.3.inc2",
+      "name": "CL.LPDC.Art.3.inc2 (Deber de procedimiento de reclamos y respuesta en 30 días)",
+      "framework_cache_status": "not_in_bundle",
+      "preliminary_view": "El proveedor debe disponer de un procedimiento de atención de reclamos y responder de manera fundada dentro de 30 días hábiles. La derivación reiterada al área legal sin respuesta podría constituir incumplimiento de esta obligación.",
+      "verification_required": [
+        "Fetch verbatim text for CL.LPDC.Art.3.inc2 from bcn.cl/leychile and confirm the obligation to have a complaint procedure and respond within 30 business days."
+      ],
+      "history_note": "Propuesto porque el incidente describe una consulta de cumplimiento no atendida, lo que podría infringir el deber legal de respuesta establecido en la Ley del Consumidor."
+    },
+    {
+      "article_id": "CL.LPDC.Art.12",
+      "name": "CL.LPDC.Art.12 (Obligación de informar veraz y oportunamente)",
+      "framework_cache_status": "not_in_bundle",
+      "preliminary_view": "El proveedor está obligado a entregar información veraz y oportuna sobre los servicios ofrecidos. La negativa a mostrar la carta o dar información sobre su contenido podría vulnerar este deber de información.",
+      "verification_required": [
+        "Fetch verbatim text for CL.LPDC.Art.12 from bcn.cl/leychile and confirm the duty to provide truthful and timely information to consumers."
+      ],
+      "history_note": "Propuesto como complemento al derecho de información del Art. 3.b, estableciendo una obligación específica del proveedor."
+    },
+    {
+      "article_id": "CL.LPDP.Art.12",
+      "name": "CL.LPDP.Art.12 (Derecho de acceso a datos personales)",
+      "framework_cache_status": "not_in_bundle",
+      "preliminary_view": "Toda persona tiene derecho a exigir información sobre los datos personales que le conciernen, su procedencia y destinatario. Si la carta en cuestión contiene datos personales del pasajero, la negativa a mostrarla podría infringir este derecho de acceso.",
+      "verification_required": [
+        "Fetch verbatim text for CL.LPDP.Art.12 from bcn.cl/leychile and confirm the right of any person to access personal data held by a data controller."
+      ],
+      "history_note": "Propuesto porque la carta solicitada podría contener datos personales del pasajero, activando derechos bajo la Ley 19.628 sobre protección de datos personales."
+    },
+    {
+      "article_id": "CL.LPDP.Art.16",
+      "name": "CL.LPDP.Art.16 (Plazo para respuesta a solicitudes de acceso)",
+      "framework_cache_status": "not_in_bundle",
+      "preliminary_view": "El responsable del banco de datos debe responder la solicitud de acceso dentro de diez días hábiles, prorrogables por otros diez. La falta de respuesta sistemática podría constituir una infracción a este deber.",
+      "verification_required": [
+        "Fetch verbatim text for CL.LPDP.Art.16 from bcn.cl/leychile and confirm the obligation of the data controller to respond to access requests within a specific timeframe."
+      ],
+      "history_note": "Propuesto en relación con Art. 12 LPDP, ya que el silencio prolongado del responsable de compliance podría incumplir los plazos legales de respuesta."
+    }
+  ],
+  "element_analysis": [
+    {
+      "article_id": "CL.LPDC.Art.3.b",
+      "counts": {
+        "established": 1,
+        "contested": 1,
+        "missing": 0,
+        "other": 2
+      },
+      "elements": [
+        {
+          "element_id": "CL.LPDC.Art.3.b.elem.relacion_consumo",
+          "element_name": "Relación de consumo",
+          "status": "contested",
+          "evidence": [
+            "LATAM-2.seg-2",
+            "LATAM-2.seg-13"
+          ],
+          "argument": "El pasajero pregunta por 'mi carta', lo que sugiere una interacción previa con LATAM, pero los segmentos no identifican el servicio contratado ni acreditan que se trate de un consumidor final bajo la LPDC.",
+          "weaknesses": [
+            "No se identifica el bien o servicio específico.",
+            "No se acredita la calidad de consumidor del pasajero."
+          ],
+          "open_questions": [
+            "¿Se configuró un contrato de transporte aéreo u otro servicio?",
+            "¿La carta se refiere a un bien o servicio de consumo?"
+          ],
+          "doctrinal_basis": "El artículo 3 b) de la LPDC presupone que el titular del derecho es un consumidor en los términos del artículo 2 letra e), es decir, una persona natural o jurídica que adquiere, utiliza o disfruta bienes o servicios como destinatario final."
+        },
+        {
+          "element_id": "CL.LPDC.Art.3.b.elem.obligacion_informar",
+          "element_name": "Obligación de información del proveedor",
+          "status": "strong",
+          "evidence": [
+            "LATAM-2.seg-2",
+            "LATAM-2.seg-13"
+          ],
+          "argument": "La presencia de empleados de LATAM (Supervisora Antonela) en los segmentos, interactuando con un pasajero, indica que LATAM es un proveedor de servicios aéreos y, por tanto, sujeto a la obligación de información del artículo 3 b).",
+          "weaknesses": [],
+          "open_questions": [
+            "¿El deber de información se extiende a respuestas sobre reclamos post-venta?"
+          ],
+          "doctrinal_basis": "El artículo 3 b) impone al proveedor el deber de entregar 'información veraz y oportuna sobre los bienes y servicios ofrecidos, su precio, condiciones de contratación y otras características relevantes'."
+        },
+        {
+          "element_id": "CL.LPDC.Art.3.b.elem.solicitud_informacion",
+          "element_name": "Solicitud de información por el consumidor",
+          "status": "established",
+          "evidence": [
+            "LATAM-2.seg-2"
+          ],
+          "argument": "El pasajero pregunta explícitamente '¿hay mi carta? Déjame ver.', lo que constituye una solicitud directa de información sobre el estado de su reclamo o comunicación.",
+          "weaknesses": [],
+          "open_questions": [
+            "¿La carta solicitada contiene información sobre los bienes/servicios ofrecidos o es relativa a un proceso administrativo?"
+          ],
+          "doctrinal_basis": "El derecho a la información se concreta, entre otras formas, mediante requerimientos del consumidor sobre las características o el estado de los servicios contratados."
+        },
+        {
+          "element_id": "CL.LPDC.Art.3.b.elem.incumplimiento_informacion",
+          "element_name": "Incumplimiento del deber de informar",
+          "status": "strong",
+          "evidence": [
+            "LATAM-2.seg-13"
+          ],
+          "argument": "La supervisora desvía al área legal sin proporcionar la información requerida, manifestando que 'eso lo tiene que ver después con el área legal', lo que evidencia una falta de respuesta inmediata u oportuna.",
+          "weaknesses": [
+            "No se verifica si el área legal finalmente respondió."
+          ],
+          "open_questions": [
+            "¿Cuál es el plazo máximo para considerar 'oportuna' la información?",
+            "¿Existió una respuesta posterior?"
+          ],
+          "doctrinal_basis": "El proveedor incumple el artículo 3 b) si, ante una solicitud, no entrega información veraz y oportuna sobre el servicio."
+        }
+      ]
+    },
+    {
+      "article_id": "CL.LPDC.Art.23",
+      "counts": {
+        "established": 0,
+        "contested": 2,
+        "missing": 3,
+        "other": 1
+      },
+      "elements": [
+        {
+          "element_id": "CL.LPDC.Art.23.elem.sujeto_activo_proveedor",
+          "element_name": "Sujeto activo: proveedor",
+          "status": "contested",
+          "evidence": [
+            "LATAM-2.seg-13"
+          ],
+          "argument": "El segmento muestra a una supervisora de LATAM interactuando con un pasajero, lo que sugiere que LATAM es un proveedor de servicios de transporte aéreo. Sin embargo, no se acredita formalmente la calidad de proveedor bajo la definición legal, requiriendo verificación.",
+          "weaknesses": [
+            "La identidad jurídica exacta del proveedor no está establecida en el segmento."
+          ],
+          "open_questions": [
+            "¿Se puede acreditar que la entidad que prestó el servicio es 'proveedor' según la LPDC?"
+          ],
+          "doctrinal_basis": "Art. 1 N° 2 LPDC define 'proveedor' como las personas naturales o jurídicas que habitualmente desarrollen actividades de producción, fabricación, importación, construcción, distribución o comercialización de bienes o de prestación de servicios a consumidores, por las que se cobre precio o tarifa."
+        },
+        {
+          "element_id": "CL.LPDC.Art.23.elem.contexto_contratacion",
+          "element_name": "Venta de bien o prestación de servicio",
+          "status": "contested",
+          "evidence": [
+            "LATAM-2.seg-2"
+          ],
+          "argument": "El pasajero pregunta por una carta, lo que implica la existencia de una relación contractual previa de transporte. Sin embargo, no se detalla el contrato ni la naturaleza del servicio, lo que deja abierta la verificación.",
+          "weaknesses": [
+            "No se menciona explícitamente la venta de un bien o la prestación de un servicio específico."
+          ],
+          "open_questions": [
+            "¿Existió efectivamente un contrato de transporte u otro servicio entre LATAM y el consumidor?"
+          ],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "CL.LPDC.Art.23.elem.defectos_calidad",
+          "element_name": "Fallas o deficiencias en calidad, cantidad, etc.",
+          "status": "missing",
+          "evidence": [],
+          "argument": "Ningún segmento hace referencia a fallas o deficiencias en la calidad, cantidad, identidad, sustancia, procedencia, seguridad, peso o medida del bien o servicio prestado.",
+          "weaknesses": [],
+          "open_questions": [
+            "¿En qué consistió la falla o deficiencia del servicio prestado?"
+          ],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "CL.LPDC.Art.23.elem.menoscabo_consumidor",
+          "element_name": "Menoscabo al consumidor",
+          "status": "missing",
+          "evidence": [],
+          "argument": "No hay evidencia en los segmentos de que el consumidor haya sufrido un menoscabo o perjuicio económico o moral derivado de la conducta del proveedor.",
+          "weaknesses": [],
+          "open_questions": [
+            "¿Cuál fue el perjuicio concreto sufrido por el consumidor?"
+          ],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "CL.LPDC.Art.23.elem.causalidad",
+          "element_name": "Relación de causalidad",
+          "status": "missing",
+          "evidence": [],
+          "argument": "No se acredita en los segmentos que exista nexo causal entre una falla en el servicio y un menoscabo al consumidor.",
+          "weaknesses": [],
+          "open_questions": [
+            "¿Existe relación causal entre la conducta del proveedor y el menoscabo?"
+          ],
+          "doctrinal_basis": ""
+        },
+        {
+          "element_id": "CL.LPDC.Art.23.elem.negligencia",
+          "element_name": "Negligencia del proveedor",
+          "status": "weak",
+          "evidence": [
+            "LATAM-2.seg-13"
+          ],
+          "argument": "La supervisora remite al pasajero al área legal sin abordar su consulta, lo que podría considerarse una falta de diligencia en la atención al cliente. Sin embargo, no es evidencia suficiente de negligencia en los términos exigidos por la ley.",
+          "weaknesses": [
+            "No se demuestra que la remisión a legal constituya una infracción al estándar de cuidado exigible."
+          ],
+          "open_questions": [
+            "¿El hecho de derivar al área legal es suficiente para configurar negligencia?"
+          ],
+          "doctrinal_basis": ""
+        }
+      ]
+    }
+  ],
+  "segment_mapping": {
+    "by_transcript": {
+      "LATAM-2": [
+        "LATAM-2.seg-2",
+        "LATAM-2.seg-13",
+        "LATAM-2.seg-41"
+      ]
+    },
+    "details": {
+      "LATAM-2.seg-2": {
+        "speaker": "Leandro Disconzi (passenger)",
+        "verbatim_es": "hay mi carta? Déjame ver.",
+        "translation_en": "Is my letter here? Let me see.",
+        "verbatim_sha256": "f41b518296af0ca97417972f45f299609a028e434a63a17ddec69db665b74dce",
+        "audio_offset_start": 11.43,
+        "audio_offset_end": 13.47,
+        "role_in_argument": "compliance_letter_status_inquiry",
+        "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-2",
+        "source_sha256": "781f3f1267a4474986366f4f81bb3ce37ccd5d26e335b485023b5bd3e5f6d178",
+        "element_ids": [
+          "CL.LPDC.Art.3.b.elem.relacion_consumo",
+          "CL.LPDC.Art.3.b.elem.obligacion_informar",
+          "CL.LPDC.Art.3.b.elem.solicitud_informacion",
+          "CL.LPDC.Art.23.elem.contexto_contratacion"
+        ],
+        "nexus": [
+          {
+            "element_id": "CL.LPDC.Art.3.b.elem.relacion_consumo",
+            "nexus_type": "functional_context",
+            "strength": "medium",
+            "rationale": "Consumer asks about his own letter, indicating an ongoing consumer relationship."
+          },
+          {
+            "element_id": "CL.LPDC.Art.3.b.elem.obligacion_informar",
+            "nexus_type": "circumstantial_omission",
+            "strength": "low",
+            "rationale": "Consumer’s need to inquire signals the provider may be overdue in fulfilling its information duty."
+          },
+          {
+            "element_id": "CL.LPDC.Art.3.b.elem.solicitud_informacion",
+            "nexus_type": "direct_admission",
+            "strength": "high",
+            "rationale": "Consumer directly asks \"Is my letter here?\" — an explicit request for information."
+          },
+          {
+            "element_id": "CL.LPDC.Art.3.b.elem.incumplimiento_informacion",
+            "nexus_type": "circumstantial_omission",
+            "strength": "low",
+            "rationale": "Consumer's persistent question suggests the provider has not yet satisfied the information request."
+          },
+          {
+            "element_id": "CL.LPDC.Art.23.elem.sujeto_activo_proveedor",
+            "nexus_type": "functional_context",
+            "strength": "medium",
+            "rationale": "Conversation between consumer and company staff implies a provider-consumer context."
+          },
+          {
+            "element_id": "CL.LPDC.Art.23.elem.contexto_contratacion",
+            "nexus_type": "functional_context",
+            "strength": "medium",
+            "rationale": "Inquiry about \"my letter\" implies a prior transaction or service relationship."
+          },
+          {
+            "element_id": "CL.LPDC.Art.23.elem.defectos_calidad",
+            "nexus_type": "circumstantial_omission",
+            "strength": "low",
+            "rationale": "Consumer’s concerning letter likely relates to service or product deficiencies."
+          },
+          {
+            "element_id": "CL.LPDC.Art.23.elem.menoscabo_consumidor",
+            "nexus_type": "circumstantial_omission",
+            "strength": "low",
+            "rationale": "Consumer’s pressing need for the letter implies possible disadvantage or harm."
+          },
+          {
+            "element_id": "CL.LPDC.Art.23.elem.negligencia",
+            "nexus_type": "circumstantial_omission",
+            "strength": "low",
+            "rationale": "Consumer awaiting a response may indicate prior negligence by the provider."
+          }
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "LATAM-2.seg-13": {
+        "speaker": "Latam Supervisora (Antonela)",
+        "verbatim_es": "Eso lo tiene que ver después con el área legal cuando lo contacten. Eso no lo vemos nosotros, lo ve el área legal.",
+        "translation_en": "You'll have to discuss that later with the legal department when they contact you. We don't handle that; the legal department does.",
+        "verbatim_sha256": "a7a0119396747b10d8585f34d18596df29104fed422a897d5690201c28227eae",
+        "audio_offset_start": 81.49,
+        "audio_offset_end": 90.69,
+        "role_in_argument": "compliance_inquiry_deflection_to_legal",
+        "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-13",
+        "source_sha256": "781f3f1267a4474986366f4f81bb3ce37ccd5d26e335b485023b5bd3e5f6d178",
+        "element_ids": [
+          "CL.LPDC.Art.3.b.elem.relacion_consumo",
+          "CL.LPDC.Art.3.b.elem.obligacion_informar",
+          "CL.LPDC.Art.3.b.elem.incumplimiento_informacion",
+          "CL.LPDC.Art.23.elem.sujeto_activo_proveedor",
+          "CL.LPDC.Art.23.elem.negligencia"
+        ],
+        "nexus": [
+          {
+            "element_id": "CL.LPDC.Art.3.b.elem.relacion_consumo",
+            "nexus_type": "speaker_identification",
+            "strength": "high",
+            "rationale": "Speaker references \"the legal department,\" identifying as a representative of the provider company."
+          },
+          {
+            "element_id": "CL.LPDC.Art.3.b.elem.obligacion_informar",
+            "nexus_type": "functional_context",
+            "strength": "medium",
+            "rationale": "Deflection to legal implies the provider has an internal process for handling information, thus an obligation."
+          },
+          {
+            "element_id": "CL.LPDC.Art.3.b.elem.solicitud_informacion",
+            "nexus_type": "corroborating_admission",
+            "strength": "high",
+            "rationale": "Provider’s reference to the request’s handling by legal confirms a solicitation was made."
+          },
+          {
+            "element_id": "CL.LPDC.Art.3.b.elem.incumplimiento_informacion",
+            "nexus_type": "direct_admission",
+            "strength": "high",
+            "rationale": "Provider admits it does not see the matter, failing to provide the information requested."
+          },
+          {
+            "element_id": "CL.LPDC.Art.23.elem.sujeto_activo_proveedor",
+            "nexus_type": "speaker_identification",
+            "strength": "high",
+            "rationale": "Employee references internal legal department, identifying self as provider representative."
+          },
+          {
+            "element_id": "CL.LPDC.Art.23.elem.contexto_contratacion",
+            "nexus_type": "functional_context",
+            "strength": "medium",
+            "rationale": "Legal department involvement suggests a formal business context of sale or service."
+          },
+          {
+            "element_id": "CL.LPDC.Art.23.elem.defectos_calidad",
+            "nexus_type": "circumstantial_omission",
+            "strength": "low",
+            "rationale": "Legal escalation hints at a substantive issue like quality defects."
+          },
+          {
+            "element_id": "CL.LPDC.Art.23.elem.menoscabo_consumidor",
+            "nexus_type": "circumstantial_omission",
+            "strength": "low",
+            "rationale": "Deflection to legal suggests the matter could negatively affect the consumer."
+          },
+          {
+            "element_id": "CL.LPDC.Art.23.elem.causalidad",
+            "nexus_type": "circumstantial_omission",
+            "strength": "low",
+            "rationale": "Provider’s failure to address the request directly links to consumer's lack of resolution."
+          },
+          {
+            "element_id": "CL.LPDC.Art.23.elem.negligencia",
+            "nexus_type": "direct_admission",
+            "strength": "medium",
+            "rationale": "Provider explicitly states it does not handle the consumer’s inquiry, demonstrating neglect."
+          }
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "LATAM-2.seg-41": {
+        "speaker": "unknown",
+        "verbatim_es": "",
+        "translation_en": "",
+        "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "audio_offset_start": 0,
+        "audio_offset_end": 0,
+        "role_in_argument": "no_transcript",
+        "source_uri": "legacy://CL-031/LATAM-2.seg-41",
+        "source_sha256": "047bde2be5034314634616b8a7b2c36aec5773ebdf92436f668f63ef0377e3e5",
+        "transcription_notes": "Segment is empty; no transcription available.",
+        "has_verbatim": false,
+        "has_speaker": true,
+        "has_source": true
+      }
+    }
+  },
+  "nexus_matrix": [
+    {
+      "fact_id": "LATAM-2.seg-2",
+      "norm_id": "CL.LPDC.Art.3.b",
+      "element_id": "CL.LPDC.Art.3.b.elem.relacion_consumo",
+      "nexus_type": "functional_context",
+      "strength": "medium",
+      "rationale_oneline": "Consumer asks about his own letter, indicating an ongoing consumer relationship."
+    },
+    {
+      "fact_id": "LATAM-2.seg-13",
+      "norm_id": "CL.LPDC.Art.3.b",
+      "element_id": "CL.LPDC.Art.3.b.elem.relacion_consumo",
+      "nexus_type": "speaker_identification",
+      "strength": "high",
+      "rationale_oneline": "Speaker references \"the legal department,\" identifying as a representative of the provider company."
+    },
+    {
+      "fact_id": "LATAM-2.seg-13",
+      "norm_id": "CL.LPDC.Art.3.b",
+      "element_id": "CL.LPDC.Art.3.b.elem.obligacion_informar",
+      "nexus_type": "functional_context",
+      "strength": "medium",
+      "rationale_oneline": "Deflection to legal implies the provider has an internal process for handling information, thus an obligation."
+    },
+    {
+      "fact_id": "LATAM-2.seg-2",
+      "norm_id": "CL.LPDC.Art.3.b",
+      "element_id": "CL.LPDC.Art.3.b.elem.obligacion_informar",
+      "nexus_type": "circumstantial_omission",
+      "strength": "low",
+      "rationale_oneline": "Consumer’s need to inquire signals the provider may be overdue in fulfilling its information duty."
+    },
+    {
+      "fact_id": "LATAM-2.seg-2",
+      "norm_id": "CL.LPDC.Art.3.b",
+      "element_id": "CL.LPDC.Art.3.b.elem.solicitud_informacion",
+      "nexus_type": "direct_admission",
+      "strength": "high",
+      "rationale_oneline": "Consumer directly asks \"Is my letter here?\" — an explicit request for information."
+    },
+    {
+      "fact_id": "LATAM-2.seg-13",
+      "norm_id": "CL.LPDC.Art.3.b",
+      "element_id": "CL.LPDC.Art.3.b.elem.solicitud_informacion",
+      "nexus_type": "corroborating_admission",
+      "strength": "high",
+      "rationale_oneline": "Provider’s reference to the request’s handling by legal confirms a solicitation was made."
+    },
+    {
+      "fact_id": "LATAM-2.seg-13",
+      "norm_id": "CL.LPDC.Art.3.b",
+      "element_id": "CL.LPDC.Art.3.b.elem.incumplimiento_informacion",
+      "nexus_type": "direct_admission",
+      "strength": "high",
+      "rationale_oneline": "Provider admits it does not see the matter, failing to provide the information requested."
+    },
+    {
+      "fact_id": "LATAM-2.seg-2",
+      "norm_id": "CL.LPDC.Art.3.b",
+      "element_id": "CL.LPDC.Art.3.b.elem.incumplimiento_informacion",
+      "nexus_type": "circumstantial_omission",
+      "strength": "low",
+      "rationale_oneline": "Consumer's persistent question suggests the provider has not yet satisfied the information request."
+    },
+    {
+      "fact_id": "LATAM-2.seg-13",
+      "norm_id": "CL.LPDC.Art.23",
+      "element_id": "CL.LPDC.Art.23.elem.sujeto_activo_proveedor",
+      "nexus_type": "speaker_identification",
+      "strength": "high",
+      "rationale_oneline": "Employee references internal legal department, identifying self as provider representative."
+    },
+    {
+      "fact_id": "LATAM-2.seg-2",
+      "norm_id": "CL.LPDC.Art.23",
+      "element_id": "CL.LPDC.Art.23.elem.sujeto_activo_proveedor",
+      "nexus_type": "functional_context",
+      "strength": "medium",
+      "rationale_oneline": "Conversation between consumer and company staff implies a provider-consumer context."
+    },
+    {
+      "fact_id": "LATAM-2.seg-2",
+      "norm_id": "CL.LPDC.Art.23",
+      "element_id": "CL.LPDC.Art.23.elem.contexto_contratacion",
+      "nexus_type": "functional_context",
+      "strength": "medium",
+      "rationale_oneline": "Inquiry about \"my letter\" implies a prior transaction or service relationship."
+    },
+    {
+      "fact_id": "LATAM-2.seg-13",
+      "norm_id": "CL.LPDC.Art.23",
+      "element_id": "CL.LPDC.Art.23.elem.contexto_contratacion",
+      "nexus_type": "functional_context",
+      "strength": "medium",
+      "rationale_oneline": "Legal department involvement suggests a formal business context of sale or service."
+    },
+    {
+      "fact_id": "LATAM-2.seg-2",
+      "norm_id": "CL.LPDC.Art.23",
+      "element_id": "CL.LPDC.Art.23.elem.defectos_calidad",
+      "nexus_type": "circumstantial_omission",
+      "strength": "low",
+      "rationale_oneline": "Consumer’s concerning letter likely relates to service or product deficiencies."
+    },
+    {
+      "fact_id": "LATAM-2.seg-13",
+      "norm_id": "CL.LPDC.Art.23",
+      "element_id": "CL.LPDC.Art.23.elem.defectos_calidad",
+      "nexus_type": "circumstantial_omission",
+      "strength": "low",
+      "rationale_oneline": "Legal escalation hints at a substantive issue like quality defects."
+    },
+    {
+      "fact_id": "LATAM-2.seg-2",
+      "norm_id": "CL.LPDC.Art.23",
+      "element_id": "CL.LPDC.Art.23.elem.menoscabo_consumidor",
+      "nexus_type": "circumstantial_omission",
+      "strength": "low",
+      "rationale_oneline": "Consumer’s pressing need for the letter implies possible disadvantage or harm."
+    },
+    {
+      "fact_id": "LATAM-2.seg-13",
+      "norm_id": "CL.LPDC.Art.23",
+      "element_id": "CL.LPDC.Art.23.elem.menoscabo_consumidor",
+      "nexus_type": "circumstantial_omission",
+      "strength": "low",
+      "rationale_oneline": "Deflection to legal suggests the matter could negatively affect the consumer."
+    },
+    {
+      "fact_id": "LATAM-2.seg-13",
+      "norm_id": "CL.LPDC.Art.23",
+      "element_id": "CL.LPDC.Art.23.elem.causalidad",
+      "nexus_type": "circumstantial_omission",
+      "strength": "low",
+      "rationale_oneline": "Provider’s failure to address the request directly links to consumer's lack of resolution."
+    },
+    {
+      "fact_id": "LATAM-2.seg-13",
+      "norm_id": "CL.LPDC.Art.23",
+      "element_id": "CL.LPDC.Art.23.elem.negligencia",
+      "nexus_type": "direct_admission",
+      "strength": "medium",
+      "rationale_oneline": "Provider explicitly states it does not handle the consumer’s inquiry, demonstrating neglect."
+    },
+    {
+      "fact_id": "LATAM-2.seg-2",
+      "norm_id": "CL.LPDC.Art.23",
+      "element_id": "CL.LPDC.Art.23.elem.negligencia",
+      "nexus_type": "circumstantial_omission",
+      "strength": "low",
+      "rationale_oneline": "Consumer awaiting a response may indicate prior negligence by the provider."
+    }
+  ],
+  "cross_references": [
+    {
+      "ref": "CL-019",
+      "relation": "non_response_perpetuates_intimidation_pattern"
+    },
+    {
+      "ref": "CL-020",
+      "relation": "non_response_enables_narrative_shifting"
+    },
+    {
+      "ref": "CL-021",
+      "relation": "non_response_is_downstream_retaliation"
+    },
+    {
+      "ref": "CL-022",
+      "relation": "compliance_failure_exemplifies_regulatory_abdication"
+    },
+    {
+      "ref": "CL-023",
+      "relation": "non_response_allows_false_narrative_to_persist"
+    },
+    {
+      "ref": "CL-024",
+      "relation": "non_response_disregards_police_exoneration_report"
+    },
+    {
+      "ref": "CL-025",
+      "relation": "non_response_contributes_to_gaslighting_pattern"
+    },
+    {
+      "ref": "CL-026",
+      "relation": "systematic_non_response_aligns_with_paper_trail_fragmentation"
+    },
+    {
+      "ref": "CL-027",
+      "relation": "non_response_is_core_example_of_executive_communication_blocking"
+    },
+    {
+      "ref": "CL-028",
+      "relation": "institutional_indifference_evident_across_staff_and_compliance"
+    },
+    {
+      "ref": "CL-029",
+      "relation": "non_response_illustrates_DGAC_failure_to_enforce_airline_obligations"
+    },
+    {
+      "ref": "CL-030",
+      "relation": "non_response_may_constitute_obstruction_of_justice"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "OQ-031-contrato-servicio",
+      "question": "¿Se configuró un contrato de transporte aéreo u otro servicio?",
+      "blocks_element": "CL.LPDC.Art.3.b.elem.relacion_consumo",
+      "priority": "high",
+      "obtaining_method": "Solicitar a LATAM copia del contrato de transporte o comprobante de reserva del pasajero, mediante requerimiento por Ley 20.285 o solicitud judicial."
+    },
+    {
+      "id": "OQ-031-carta-consumo",
+      "question": "¿La carta se refiere a un bien o servicio de consumo?",
+      "blocks_element": "CL.LPDC.Art.3.b.elem.relacion_consumo",
+      "priority": "high",
+      "obtaining_method": "Obtener una copia de la carta o el historial de comunicaciones con el pasajero, mediante solicitud a LATAM o al pasajero."
+    },
+    {
+      "id": "OQ-031-deber-postventa",
+      "question": "¿El deber de información se extiende a respuestas sobre reclamos post-venta?",
+      "blocks_element": "CL.LPDC.Art.3.b.elem.obligacion_informar",
+      "priority": "low",
+      "obtaining_method": "Investigación doctrinaria y jurisprudencial sobre el alcance del Art. 3 b) LPDC."
+    },
+    {
+      "id": "OQ-031-plazo-oportuna",
+      "question": "¿Cuál es el plazo máximo para considerar 'oportuna' la información?",
+      "blocks_element": "CL.LPDC.Art.3.b.elem.incumplimiento_informacion",
+      "priority": "low",
+      "obtaining_method": "Revisar normativa sectorial o jurisprudencia que defina plazos razonables para respuesta a consultas de consumidores."
+    },
+    {
+      "id": "OQ-031-respuesta-posterior",
+      "question": "¿Existió una respuesta posterior?",
+      "blocks_element": "CL.LPDC.Art.3.b.elem.incumplimiento_informacion",
+      "priority": "medium",
+      "obtaining_method": "Solicitar a LATAM el historial completo de comunicaciones con el pasajero respecto a la carta."
+    },
+    {
+      "id": "OQ-031-acreditar-proveedor",
+      "question": "¿Se puede acreditar que la entidad que prestó el servicio es 'proveedor' según la LPDC?",
+      "blocks_element": "CL.LPDC.Art.23.elem.sujeto_activo_proveedor",
+      "priority": "high",
+      "obtaining_method": "Solicitar a LATAM sus estatutos, registro de comercio o cualquier documento que acredite su giro habitual de prestación de servicios de transporte aéreo."
+    },
+    {
+      "id": "OQ-031-contrato-existente",
+      "question": "¿Existió efectivamente un contrato de transporte u otro servicio entre LATAM y el consumidor?",
+      "blocks_element": "CL.LPDC.Art.23.elem.contexto_contratacion",
+      "priority": "high",
+      "obtaining_method": "Solicitar a LATAM la documentación contractual (billete electrónico, confirmación de reserva) que acredite la relación de consumo."
+    },
+    {
+      "id": "OQ-031-falla-servicio",
+      "question": "¿En qué consistió la falla o deficiencia del servicio prestado?",
+      "blocks_element": "CL.LPDC.Art.23.elem.defectos_calidad",
+      "priority": "critical",
+      "obtaining_method": "Recabar la declaración del pasajero, el historial del vuelo, informes de incidencias, o cualquier documentación sobre el problema que motivó la carta."
+    },
+    {
+      "id": "OQ-031-perjuicio",
+      "question": "¿Cuál fue el perjuicio concreto sufrido por el consumidor?",
+      "blocks_element": "CL.LPDC.Art.23.elem.menoscabo_consumidor",
+      "priority": "critical",
+      "obtaining_method": "Solicitar al pasajero una declaración detallada del perjuicio sufrido, incluyendo eventuales daños económicos o morales."
+    },
+    {
+      "id": "OQ-031-causalidad",
+      "question": "¿Existe relación causal entre la conducta del proveedor y el menoscabo?",
+      "blocks_element": "CL.LPDC.Art.23.elem.causalidad",
+      "priority": "critical",
+      "obtaining_method": "Requiere establecer primero la falla y el menoscabo, y luego analizar si la conducta negligente del proveedor fue causa necesaria del perjuicio; puede requerir prueba pericial o análisis de hechos."
+    },
+    {
+      "id": "OQ-031-derivacion-negligencia",
+      "question": "¿El hecho de derivar al área legal es suficiente para configurar negligencia?",
+      "blocks_element": "CL.LPDC.Art.23.elem.negligencia",
+      "priority": "medium",
+      "obtaining_method": "Análisis jurídico de la conducta esperada del proveedor en atención al cliente, considerando estándares de la industria y jurisprudencia sobre deber de diligencia."
+    }
+  ],
+  "key_admissions": [],
+  "provenance": [
+    {
+      "timestamp": "2026-05-20T20:53:27.054061+00:00",
+      "actor": "manual_ingestion",
+      "operation": "ingest_v1",
+      "layer": 0,
+      "note": "From v1 _provenance"
+    },
+    {
+      "timestamp": "2026-05-12T14:33:02.059037Z",
+      "actor": "layers.add_element_grid",
+      "operation": "add_or_replace_element_grid",
+      "layer": 3,
+      "note": "Grid for CL.LPDC.Art.3.b: 4 elements; weighted score 0.78."
+    },
+    {
+      "timestamp": "2026-05-12T14:37:50.516423Z",
+      "actor": "layers.add_element_grid",
+      "operation": "add_or_replace_element_grid",
+      "layer": 3,
+      "note": "Grid for CL.LPDC.Art.23: 6 elements; weighted score 0.20."
+    },
+    {
+      "timestamp": "2026-05-12T14:42:16.915850Z",
+      "actor": "layers.build_nexus_layer",
+      "operation": "add_or_replace_nexus_entries",
+      "layer": 4,
+      "note": "Upserted 19 nexus entries."
+    },
+    {
+      "timestamp": "2026-05-12T14:47:00.565866Z",
+      "actor": "layers.add_authority_stub",
+      "operation": "add_authority_stub",
+      "layer": 5,
+      "note": "Stubbed authority AUTH-RELACION-CONSUMO (verified=False)."
+    },
+    {
+      "timestamp": "2026-05-12T14:47:00.566096Z",
+      "actor": "layers.add_authority_stub",
+      "operation": "add_authority_stub",
+      "layer": 5,
+      "note": "Stubbed authority AUTH-PROVEEDOR-CCO (verified=False)."
+    },
+    {
+      "timestamp": "2026-05-12T14:47:00.566116Z",
+      "actor": "layers.add_authority_stub",
+      "operation": "add_authority_stub",
+      "layer": 5,
+      "note": "Stubbed authority AUTH-CONTEXTO-CONTRATACION (verified=False)."
+    },
+    {
+      "timestamp": "2026-05-12T14:47:00.566132Z",
+      "actor": "layers.add_authority_stub",
+      "operation": "add_authority_stub",
+      "layer": 5,
+      "note": "Stubbed authority AUTH-DEFECTOS-CALIDAD (verified=False)."
+    },
+    {
+      "timestamp": "2026-05-12T14:47:00.566145Z",
+      "actor": "layers.add_authority_stub",
+      "operation": "add_authority_stub",
+      "layer": 5,
+      "note": "Stubbed authority AUTH-MENOSCABO-CONSUMIDOR (verified=False)."
+    },
+    {
+      "timestamp": "2026-05-12T14:47:00.566157Z",
+      "actor": "layers.add_authority_stub",
+      "operation": "add_authority_stub",
+      "layer": 5,
+      "note": "Stubbed authority AUTH-CAUSALIDAD (verified=False)."
+    },
+    {
+      "timestamp": "2026-05-12T14:47:00.566169Z",
+      "actor": "layers.add_authority_stub",
+      "operation": "add_authority_stub",
+      "layer": 5,
+      "note": "Stubbed authority AUTH-NEGLIGENCIA (verified=False)."
+    }
+  ]
+}

@@ -30,7 +30,7 @@
   "incident_timestamp": "2024-07-05T11:00:00-04:00",
   "incident_timestamp_display": "2024-07-05 — Voo LA8159 — Aeroporto SCL",
   "allegation_summary": "The triggering event for the entire LA8159 incident was a routine passenger inquiry about flight status. Rather than treating this as normal customer interaction, LATAM staff (or the [[SPK-stewardess-accuser]]) mischaracterized it as 'disruption' — a corporate classification that automatically forecloses procedural remedies and justifies removal. This mischaracterization converted a benign interaction into grounds for the false accusation, forcible removal, and lifetime ban that followed. The conduct implicates CACH Art. 133 (denegación sin causa), consumer protection (LPDC), and the broader pattern of pretextual classification.",
-  "evidentiary_strength": "Only 1 transcript segment (STG-1.seg-3) with no speaker identified and no verbatim text extracted. This is the thinnest evidentiary pack in the violation set. The pipeline-assigned confidence of 42% reflects the article-level score of 50% discounted by 0.85. ⚠️ This pack has 1 VALIDATION FAILURE. The element grid shows 0 established, 0 strong, 1 contested — 6 of 7 elements are missing.",
+  "evidentiary_strength": "Only 1 transcript segment (STG-1.seg-4) with no speaker identified and no verbatim text extracted. This is the thinnest evidentiary pack in the violation set. The pipeline-assigned confidence of 42% reflects the article-level score of 50% discounted by 0.85. ⚠️ This pack has 1 VALIDATION FAILURE. The element grid shows 0 established, 0 strong, 1 contested — 6 of 7 elements are missing.",
   "legal_theory": "Desnaturalización de Interacción del Pasajero como 'Disrupción' — Pretexto para Denegación",
   "required_elements_status": "ENRICHED — but critically under-evidenced",
   "legal_basis": [
@@ -89,7 +89,7 @@
         "element_name": "Existencia de contrato de transporte aéreo vigente",
         "status": "strong",
         "evidence": [
-          "STG-1.seg-3"
+          "STG-1.seg-4"
         ],
         "argument": "El piloto Ruiz reconoce que el pasajero tenía como destino Brasilia en el vuelo operado por Latam, lo que presupone la existencia de un billete válido y un contrato de transporte aéreo en ejecución.",
         "element_id": "CL.CACH.Art.133.1.elem.existencia_contrato_transporte",
@@ -106,7 +106,7 @@
         "element_name": "Denegación de embarque contra la voluntad del pasajero",
         "status": "contested",
         "evidence": [
-          "STG-1.seg-3"
+          "STG-1.seg-4"
         ],
         "argument": "El contexto indica que el pasajero fue removido o impedido de embarcar sin su consentimiento. El piloto desconoce el origen del pasajero pero confirma el vuelo a Brasilia, sugiriendo que el pasajero estaba en proceso de embarque cuando fue denegado. Sin embargo, los segmentos disponibles no contienen una declaración explícita del pasajero rechazando la denegación.",
         "element_id": "CL.CACH.Art.133.1.elem.denegacion_contra_voluntad",
@@ -123,7 +123,7 @@
         "element_name": "Ausencia de causa legal que justifique la denegación fuera del marco Art. 133",
         "status": "contested",
         "evidence": [
-          "STG-1.seg-3"
+          "STG-1.seg-4"
         ],
         "argument": "La calificación de 'disruptivo' aplicada al pasajero carece de sustento en los segmentos disponibles. El piloto Ruiz no identifica conducta disruptiva alguna, limitándose a señalar desconocimiento sobre el origen del pasajero. La hipótesis de que la consulta sobre el estado del vuelo fue reclasificada como disrupción requiere verificación adicional.",
         "element_id": "CL.CACH.Art.133.1.elem.ausencia_causa_legal_justificante",
@@ -142,7 +142,7 @@
         "element_name": "Incumplimiento del deber de ofrecer opciones al pasajero (Art. 133 N°1)",
         "status": "not_developed",
         "evidence": [
-          "STG-1.seg-3"
+          "STG-1.seg-4"
         ],
         "argument": "Ninguno de los segmentos disponibles documenta que Latam haya ofrecido al pasajero las opciones previstas en el numeral 1 del Art. 133. La ausencia de evidencia sobre el ofrecimiento sugiere incumplimiento, pero requiere prueba adicional para ser calificado como establecido.",
         "element_id": "CL.CACH.Art.133.1.elem.incumplimiento_opcion_pasajero",
@@ -160,7 +160,7 @@
         "element_name": "Incumplimiento del deber de compensación (Art. 133 N°2)",
         "status": "not_developed",
         "evidence": [
-          "STG-1.seg-3"
+          "STG-1.seg-4"
         ],
         "argument": "No existe en los segmentos disponibles evidencia de que se haya ofrecido compensación alguna al pasajero. La evasión del marco Art. 133 mediante la calificación de 'disruptivo' habría permitido al transportador eludir esta obligación.",
         "element_id": "CL.CACH.Art.133.2.elem.incumplimiento_compensacion",
@@ -178,9 +178,9 @@
         "element_name": "Nexo causal entre conducta protegida del pasajero y la denegación (represalia)",
         "status": "weak",
         "evidence": [
-          "STG-1.seg-3"
+          "STG-1.seg-4"
         ],
-        "argument": "El segmento STG-1.seg-3 muestra que el piloto desconoce antecedentes relevantes del pasajero, lo que sugiere que la decisión de remoción no se basó en una evaluación informada de conducta disruptiva. Sin embargo, los segmentos disponibles no documentan directamente la consulta del pasajero ni la secuencia temporal que vincule dicha consulta con la decisión de denegación.",
+        "argument": "El segmento STG-1.seg-4 muestra que el piloto desconoce antecedentes relevantes del pasajero, lo que sugiere que la decisión de remoción no se basó en una evaluación informada de conducta disruptiva. Sin embargo, los segmentos disponibles no documentan directamente la consulta del pasajero ni la secuencia temporal que vincule dicha consulta con la decisión de denegación.",
         "element_id": "CL.CACH.Art.133.elem.nexo_causal_represalia",
         "doctrinal_basis": "Para configurar la infracción como represalia, debe acreditarse que la causa real de la denegación fue la consulta legítima del pasajero sobre el estado del vuelo, y no una conducta genuinamente disruptiva.",
         "weaknesses": [
@@ -673,7 +673,7 @@
   "note": "Full JSON reconstruction from markdown – includes all key admissions, legal reasoning, candidate articles, and cross-references.",
   "full_segments": [
     {
-      "segment_id": "STG-1.seg-3",
+      "segment_id": "STG-1.seg-4",
       "role_in_argument": "pilot_ignorance_of_passenger_origin",
       "audio_offset_start": 22.7,
       "audio_offset_end": 27.3,
@@ -682,12 +682,12 @@
       "verbatim_sha256": "b5e321d9e5d1d21eaa7dff8b29970e1d0b92b9bfa2aa141b3bbb802fa40c326b",
       "translation_en": "Where he came from I don't know, but it's the one [flight] going to Brasília.",
       "transcription_notes": "Spoken in Portuguese; 'Da onde que ele chegou eu não sei' indicates pilot had no direct knowledge of the passenger's prior conduct.",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_1.html#seg-3",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_1.html#seg-4",
       "source_sha256": "bb9d1c8a964e1c491dbc12804ef7ac8afb90898d0d17e9b10d9b01eb55282f4a",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-1.seg-12",
+      "segment_id": "STG-1.seg-13",
       "role_in_argument": "context_unidentified",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -696,12 +696,12 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "[Segment contains no transcribed speech.]",
       "transcription_notes": "Verbatim field is empty; no content available for refinement.",
-      "source_uri": "legacy://CL-014/STG-1.seg-12",
+      "source_uri": "legacy://CL-014/STG-1.seg-13",
       "source_sha256": "a4610b435b40d9dca7653b4de03c40e203f2d1adc7bac8ac194a6a68a5c7f3a6",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-1.seg-25",
+      "segment_id": "STG-1.seg-26",
       "role_in_argument": "context_unidentified",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -710,12 +710,12 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "[Segment contains no transcribed speech.]",
       "transcription_notes": "Verbatim field is empty; no content available for refinement.",
-      "source_uri": "legacy://CL-014/STG-1.seg-25",
+      "source_uri": "legacy://CL-014/STG-1.seg-26",
       "source_sha256": "b0b9521f0ff822133f41094ab4b5bda032b11fb5ae75661d12c3d28c9a0974b6",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-5.seg-30",
+      "segment_id": "STG-5.seg-31",
       "role_in_argument": "context_unidentified",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -724,7 +724,7 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "[Segment contains no transcribed speech.]",
       "transcription_notes": "Verbatim field is empty; no content available for refinement.",
-      "source_uri": "legacy://CL-014/STG-5.seg-30",
+      "source_uri": "legacy://CL-014/STG-5.seg-31",
       "source_sha256": "137088fec8560ccee930cdd730c16c1592d19546c84ba24b0da11e9f15483753",
       "audio_uri": null
     }
@@ -761,7 +761,7 @@
   ],
   "nexus_matrix": [
     {
-      "fact_id": "STG-1.seg-3",
+      "fact_id": "STG-1.seg-4",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.existencia_contrato_transporte",
       "nexus_type": "functional_context",
@@ -769,7 +769,7 @@
       "rationale_oneline": "Pilot's reference to 'the one going to Brasília' presupposes an existing air transport contract for that route."
     },
     {
-      "fact_id": "STG-1.seg-3",
+      "fact_id": "STG-1.seg-4",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.denegacion_contra_voluntad",
       "nexus_type": "circumstantial_omission",
@@ -777,7 +777,7 @@
       "rationale_oneline": "Pilot's claimed ignorance of passenger origin suggests passenger was singled out without informed justification."
     },
     {
-      "fact_id": "STG-1.seg-3",
+      "fact_id": "STG-1.seg-4",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.ausencia_causa_legal_justificante",
       "nexus_type": "circumstantial_omission",
@@ -785,7 +785,7 @@
       "rationale_oneline": "Pilot admits not knowing passenger's origin, evidencing no legal ground was identified to justify denial of boarding."
     },
     {
-      "fact_id": "STG-1.seg-3",
+      "fact_id": "STG-1.seg-4",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.nexo_causal_represalia",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -793,7 +793,7 @@
       "rationale_oneline": "Pilot's indifference to passenger identity while confirming the flight suggests arbitrary targeting consistent with retaliation."
     },
     {
-      "fact_id": "STG-1.seg-12",
+      "fact_id": "STG-1.seg-13",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.incumplimiento_opcion_pasajero",
       "nexus_type": "circumstantial_omission",
@@ -801,7 +801,7 @@
       "rationale_oneline": "Absence of any recorded offer of alternatives in this segment corroborates failure to present options to the passenger."
     },
     {
-      "fact_id": "STG-1.seg-25",
+      "fact_id": "STG-1.seg-26",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.2.elem.incumplimiento_compensacion",
       "nexus_type": "circumstantial_omission",
@@ -809,7 +809,7 @@
       "rationale_oneline": "No speech in this segment indicates no compensation was discussed or offered at this stage of the interaction."
     },
     {
-      "fact_id": "STG-5.seg-30",
+      "fact_id": "STG-5.seg-31",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.denegacion_contra_voluntad",
       "nexus_type": "system_state_corroboration",
@@ -817,7 +817,7 @@
       "rationale_oneline": "Silent segment from a separate recording stage corroborates that no passenger consent to denial was obtained."
     },
     {
-      "fact_id": "STG-5.seg-30",
+      "fact_id": "STG-5.seg-31",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.2.elem.incumplimiento_compensacion",
       "nexus_type": "circumstantial_omission",
@@ -825,7 +825,7 @@
       "rationale_oneline": "Continued absence of any compensation discussion in later recording stage reinforces non-compliance with Art. 133 N°2."
     },
     {
-      "fact_id": "STG-1.seg-12",
+      "fact_id": "STG-1.seg-13",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.nexo_causal_represalia",
       "nexus_type": "circumstantial_omission",

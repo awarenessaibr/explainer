@@ -168,8 +168,8 @@
         "element_name": "Sujeto obligado — calidad de proveedor",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-12",
-          "LATAM-4.seg-12"
+          "LATAM-2.seg-13",
+          "LATAM-4.seg-13"
         ],
         "argument": "Los segmentos muestran que personal de LATAM (supervisora Antonela) interactúa directamente con el consumidor en calidad de representante del proveedor del servicio de transporte aéreo. La calidad de proveedor de LATAM Airlines no está en discusión y se acredita por la propia actuación de sus dependientes.",
         "element_id": "CL.LPDC.Art.3.b.elem.sujeto_obligado_proveedor",
@@ -182,8 +182,8 @@
         "element_name": "Sujeto titular — calidad de consumidor",
         "status": "established",
         "evidence": [
-          "STG-22.seg-1",
-          "STG-7.seg-12"
+          "STG-22.seg-2",
+          "STG-7.seg-13"
         ],
         "argument": "Leandro Disconzi se identifica como pasajero que perdió su vuelo y fue removido del mismo, lo que acredita su calidad de consumidor final del servicio de transporte aéreo contratado con LATAM.",
         "element_id": "CL.LPDC.Art.3.b.elem.sujeto_titular_consumidor",
@@ -196,11 +196,11 @@
         "element_name": "Objeto de la obligación — información sobre condiciones del servicio y características relevantes",
         "status": "strong",
         "evidence": [
-          "STG-22.seg-1",
-          "LATAM-2.seg-1",
-          "LATAM-3.seg-12"
+          "STG-22.seg-2",
+          "LATAM-2.seg-2",
+          "LATAM-3.seg-13"
         ],
-        "argument": "El consumidor solicita reiteradamente documentación que explique la causa de su remoción del vuelo (STG-22.seg-1), pide ver su carta (LATAM-2.seg-1) y espera una firma corporativa sobre la documentación (LATAM-3.seg-12). Estos segmentos convergen en que la información solicitada —motivos de la denegación de embarque— es una condición relevante del servicio contratado cuya entrega es obligatoria bajo el Art. 3 b).",
+        "argument": "El consumidor solicita reiteradamente documentación que explique la causa de su remoción del vuelo (STG-22.seg-2), pide ver su carta (LATAM-2.seg-2) y espera una firma corporativa sobre la documentación (LATAM-3.seg-13). Estos segmentos convergen en que la información solicitada —motivos de la denegación de embarque— es una condición relevante del servicio contratado cuya entrega es obligatoria bajo el Art. 3 b).",
         "element_id": "CL.LPDC.Art.3.b.elem.objeto_informacion_debida",
         "doctrinal_basis": "El Art. 3 letra b) LPDC garantiza información veraz y oportuna sobre los bienes y servicios ofrecidos, su precio, condiciones de contratación y otras características relevantes. En materia de transporte aéreo, la causa de remoción de un pasajero de un vuelo constituye una 'característica relevante' de la ejecución del servicio que el consumidor tiene derecho a conocer documentadamente.",
         "weaknesses": [
@@ -215,11 +215,11 @@
         "element_name": "Veracidad — la información proporcionada (o denegada) debe ser veraz",
         "status": "strong",
         "evidence": [
-          "LATAM-2.seg-12",
-          "STG-7.seg-40",
-          "LATAM-4.seg-12"
+          "LATAM-2.seg-13",
+          "STG-7.seg-41",
+          "LATAM-4.seg-13"
         ],
-        "argument": "La supervisora de LATAM deriva al consumidor al área legal sin proporcionar información sustantiva sobre los motivos de la remoción (LATAM-2.seg-12). La autoridad DGAC asume que el pasajero debería conocer los procedimientos sin explicarlos (STG-7.seg-40). La imposición coercitiva de aceptar condiciones sin explicación ('la acceptas se quieres o no', LATAM-4.seg-12) evidencia que no se entregó información veraz alguna sobre las razones del actuar del proveedor.",
+        "argument": "La supervisora de LATAM deriva al consumidor al área legal sin proporcionar información sustantiva sobre los motivos de la remoción (LATAM-2.seg-13). La autoridad DGAC asume que el pasajero debería conocer los procedimientos sin explicarlos (STG-7.seg-41). La imposición coercitiva de aceptar condiciones sin explicación ('la acceptas se quieres o no', LATAM-4.seg-13) evidencia que no se entregó información veraz alguna sobre las razones del actuar del proveedor.",
         "element_id": "CL.LPDC.Art.3.b.elem.veracidad_informacion",
         "doctrinal_basis": "La veracidad exige que la información entregada al consumidor sea fidedigna, completa y no induzca a error. La omisión total de información equivale a una infracción al requisito de veracidad, pues impide al consumidor evaluar la situación con datos reales.",
         "weaknesses": [
@@ -234,12 +234,12 @@
         "element_name": "Oportunidad — la información debe ser entregada de manera oportuna",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-12",
-          "LATAM-3.seg-12",
-          "STG-22.seg-1",
-          "LATAM-4.seg-1"
+          "LATAM-2.seg-13",
+          "LATAM-3.seg-13",
+          "STG-22.seg-2",
+          "LATAM-4.seg-2"
         ],
-        "argument": "La prueba es contundente: el consumidor solicita documentación en múltiples instancias temporales (LATAM-2.seg-1, STG-22.seg-1), la supervisora difiere la respuesta al 'área legal cuando lo contacten' (LATAM-2.seg-12), el consumidor sigue esperando una firma (LATAM-3.seg-12), y describe que lo dejan 'como un idiota' sin respuesta (LATAM-4.seg-1). La información nunca fue entregada en un momento oportuno que permitiera al consumidor ejercer sus derechos de reclamo o resarcimiento.",
+        "argument": "La prueba es contundente: el consumidor solicita documentación en múltiples instancias temporales (LATAM-2.seg-2, STG-22.seg-2), la supervisora difiere la respuesta al 'área legal cuando lo contacten' (LATAM-2.seg-13), el consumidor sigue esperando una firma (LATAM-3.seg-13), y describe que lo dejan 'como un idiota' sin respuesta (LATAM-4.seg-2). La información nunca fue entregada en un momento oportuno que permitiera al consumidor ejercer sus derechos de reclamo o resarcimiento.",
         "element_id": "CL.LPDC.Art.3.b.elem.oportunidad_informacion",
         "doctrinal_basis": "La oportunidad exige que la información sea proporcionada en un momento útil para que el consumidor pueda ejercer sus derechos. La dilación sistemática, la derivación a departamentos futuros y la falta de respuesta en el momento de la prestación del servicio constituyen infracción al deber de oportunidad.",
         "weaknesses": [],
@@ -252,16 +252,16 @@
         "element_name": "Modalidad típica — omisión, denegación o derivación sistemática de la información",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-12",
-          "LATAM-4.seg-12",
-          "STG-7.seg-40",
-          "LATAM-3.seg-1"
+          "LATAM-2.seg-13",
+          "LATAM-4.seg-13",
+          "STG-7.seg-41",
+          "LATAM-3.seg-2"
         ],
-        "argument": "Se acredita un patrón de obstrucción informativa: (1) derivación al área legal futura (LATAM-2.seg-12); (2) imposición coercitiva sin explicación (LATAM-4.seg-12); (3) la propia autoridad aeronáutica asume que el pasajero debe conocer los procedimientos sin informarlos (STG-7.seg-40); y (4) el consumidor reconoce la complejidad del bloqueo informativo (LATAM-3.seg-1). La modalidad es una denegación sistemática mediante derivación circular y ultimátum.",
+        "argument": "Se acredita un patrón de obstrucción informativa: (1) derivación al área legal futura (LATAM-2.seg-13); (2) imposición coercitiva sin explicación (LATAM-4.seg-13); (3) la propia autoridad aeronáutica asume que el pasajero debe conocer los procedimientos sin informarlos (STG-7.seg-41); y (4) el consumidor reconoce la complejidad del bloqueo informativo (LATAM-3.seg-2). La modalidad es una denegación sistemática mediante derivación circular y ultimátum.",
         "element_id": "CL.LPDC.Art.3.b.elem.modalidad_tipica_omision_o_denegacion",
         "doctrinal_basis": "La infracción al Art. 3 b) puede configurarse tanto por entrega de información falsa como por omisión o denegación de la información debida. La derivación circular a departamentos internos sin entrega efectiva de información constituye una modalidad de denegación encubierta.",
         "weaknesses": [
-          "La actuación de la DGAC (STG-7.seg-40) no es directamente imputable al proveedor LATAM, aunque evidencia el contexto de desinformación general."
+          "La actuación de la DGAC (STG-7.seg-41) no es directamente imputable al proveedor LATAM, aunque evidencia el contexto de desinformación general."
         ],
         "open_questions": [
           "¿Puede imputarse al proveedor la conducta de la autoridad aeronáutica como parte de un esquema coordinado de denegación?"
@@ -272,11 +272,11 @@
         "element_name": "Perjuicio — afectación al ejercicio de derechos del consumidor por falta de información",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-12",
-          "LATAM-4.seg-1",
-          "LATAM-3.seg-1"
+          "STG-7.seg-13",
+          "LATAM-4.seg-2",
+          "LATAM-3.seg-2"
         ],
-        "argument": "El consumidor declara haber perdido su vuelo y haber sido humillado (STG-7.seg-12), describe sentirse tratado 'como un idiota' (LATAM-4.seg-1), y reconoce la complejidad de la situación generada por la falta de información (LATAM-3.seg-1). La falta de información oportuna le impidió ejercer sus derechos de reclamo, resarcimiento o reubicación en tiempo útil, configurando un perjuicio tanto patrimonial (pérdida del vuelo) como extrapatrimonial (humillación).",
+        "argument": "El consumidor declara haber perdido su vuelo y haber sido humillado (STG-7.seg-13), describe sentirse tratado 'como un idiota' (LATAM-4.seg-2), y reconoce la complejidad de la situación generada por la falta de información (LATAM-3.seg-2). La falta de información oportuna le impidió ejercer sus derechos de reclamo, resarcimiento o reubicación en tiempo útil, configurando un perjuicio tanto patrimonial (pérdida del vuelo) como extrapatrimonial (humillación).",
         "element_id": "CL.LPDC.Art.3.b.elem.perjuicio_al_consumidor",
         "doctrinal_basis": "Si bien el Art. 3 b) LPDC configura un derecho cuya infracción no requiere acreditar perjuicio patrimonial específico (infracción formal), la existencia de perjuicio refuerza la gravedad de la infracción y es relevante para la determinación de indemnizaciones bajo los Arts. 3 e) y 50 LPDC.",
         "weaknesses": [
@@ -291,10 +291,10 @@
         "element_name": "Deber correlativo del consumidor — informarse responsablemente",
         "status": "not_applicable",
         "evidence": [
-          "STG-22.seg-1",
-          "LATAM-2.seg-1"
+          "STG-22.seg-2",
+          "LATAM-2.seg-2"
         ],
-        "argument": "El consumidor cumplió con su deber correlativo: solicitó activamente la documentación (STG-22.seg-1, LATAM-2.seg-1), esperó respuestas corporativas (LATAM-3.seg-12) y persistió en múltiples instancias. No puede reprochársele falta de diligencia informativa cuando el proveedor denegó sistemáticamente la información. Este elemento opera a favor del consumidor y no como defensa del proveedor.",
+        "argument": "El consumidor cumplió con su deber correlativo: solicitó activamente la documentación (STG-22.seg-2, LATAM-2.seg-2), esperó respuestas corporativas (LATAM-3.seg-13) y persistió en múltiples instancias. No puede reprochársele falta de diligencia informativa cuando el proveedor denegó sistemáticamente la información. Este elemento opera a favor del consumidor y no como defensa del proveedor.",
         "element_id": "CL.LPDC.Art.3.b.elem.deber_consumidor_informarse",
         "doctrinal_basis": "El Art. 3 b) LPDC establece también el deber del consumidor de informarse responsablemente. Este deber opera como límite al derecho, pero presupone que el proveedor haya puesto la información a disposición del consumidor. No puede exigirse al consumidor informarse de aquello que el proveedor le niega.",
         "weaknesses": [],
@@ -307,8 +307,8 @@
         "element_name": "Sujeto activo: proveedor de bienes o servicios",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-12",
-          "LATAM-4.seg-12"
+          "LATAM-2.seg-13",
+          "LATAM-4.seg-13"
         ],
         "argument": "LATAM Airlines actúa como proveedor de servicios de transporte aéreo. La supervisora Antonela se identifica como representante de la aerolínea y ejerce funciones decisorias frente al consumidor, confirmando la calidad de proveedor del ente corporativo.",
         "element_id": "CL.LPDC.Art.23.1.elem.sujeto_activo_proveedor",
@@ -321,8 +321,8 @@
         "element_name": "Sujeto pasivo: consumidor final",
         "status": "established",
         "evidence": [
-          "STG-22.seg-1",
-          "STG-7.seg-12"
+          "STG-22.seg-2",
+          "STG-7.seg-13"
         ],
         "argument": "Leandro Disconzi es pasajero que adquirió un servicio de transporte aéreo para uso personal, configurando su calidad de consumidor final. Reclama la pérdida de su vuelo y solicita documentación justificativa, actuando en ejercicio de sus derechos como consumidor.",
         "element_id": "CL.LPDC.Art.23.1.elem.sujeto_pasivo_consumidor",
@@ -335,9 +335,9 @@
         "element_name": "Contexto: venta de un bien o prestación de un servicio",
         "status": "established",
         "evidence": [
-          "STG-22.seg-1",
-          "STG-7.seg-12",
-          "LATAM-4.seg-12"
+          "STG-22.seg-2",
+          "STG-7.seg-13",
+          "LATAM-4.seg-13"
         ],
         "argument": "Los hechos ocurren en el marco de la prestación del servicio de transporte aéreo contratado por el consumidor. La remoción del vuelo y la posterior gestión de reclamos son parte integral de la ejecución (o inejecución) del servicio comprometido.",
         "element_id": "CL.LPDC.Art.23.1.elem.contexto_venta_o_prestacion",
@@ -350,9 +350,9 @@
         "element_name": "Elemento subjetivo: actuación con negligencia",
         "status": "strong",
         "evidence": [
-          "LATAM-2.seg-12",
-          "LATAM-4.seg-12",
-          "STG-7.seg-40"
+          "LATAM-2.seg-13",
+          "LATAM-4.seg-13",
+          "STG-7.seg-41"
         ],
         "argument": "La derivación sistemática al 'área legal' sin proporcionar información concreta, la imposición de ultimátums coercitivos ('la aceptas si quieres o no') y la ausencia de entrega de documentación justificativa configuran un patrón de falta de diligencia debida. La negligencia se manifiesta en la omisión de protocolos adecuados de atención post-servicio y en la creación deliberada de obstáculos informativos.",
         "element_id": "CL.LPDC.Art.23.1.elem.negligencia",
@@ -369,10 +369,10 @@
         "element_name": "Modalidad típica: fallas o deficiencias en la calidad del servicio",
         "status": "strong",
         "evidence": [
-          "LATAM-2.seg-12",
-          "LATAM-4.seg-12",
-          "STG-22.seg-1",
-          "LATAM-3.seg-1"
+          "LATAM-2.seg-13",
+          "LATAM-4.seg-13",
+          "STG-22.seg-2",
+          "LATAM-3.seg-2"
         ],
         "argument": "El bloqueo sistemático de comunicaciones con ejecutivos de nivel superior, la negativa a entregar documentación explicativa de la remoción del vuelo y la imposición de condiciones unilaterales sin alternativa constituyen deficiencias graves en la calidad del servicio de transporte aéreo y de atención al consumidor. El consumidor identifica expresamente que el proceso se ha vuelto 'complejo' por la obstrucción.",
         "element_id": "CL.LPDC.Art.23.1.elem.falla_deficiencia_calidad_servicio",
@@ -389,9 +389,9 @@
         "element_name": "Resultado: menoscabo causado al consumidor",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-12",
-          "LATAM-4.seg-1",
-          "LATAM-3.seg-12"
+          "STG-7.seg-13",
+          "LATAM-4.seg-2",
+          "LATAM-3.seg-13"
         ],
         "argument": "El consumidor declara haber perdido su vuelo y haber sido humillado, configurando menoscabo tanto patrimonial (pérdida del servicio contratado) como extrapatrimonial (daño moral por trato degradante). La espera indefinida por documentación y la sensación de ser tratado 'como un idiota' evidencian perjuicio concreto derivado de la obstrucción.",
         "element_id": "CL.LPDC.Art.23.1.elem.menoscabo_consumidor",
@@ -408,10 +408,10 @@
         "element_name": "Nexo causal entre negligencia y menoscabo",
         "status": "contested",
         "evidence": [
-          "LATAM-2.seg-12",
-          "LATAM-4.seg-12",
-          "STG-22.seg-1",
-          "STG-7.seg-12"
+          "LATAM-2.seg-13",
+          "LATAM-4.seg-13",
+          "STG-22.seg-2",
+          "STG-7.seg-13"
         ],
         "argument": "El bloqueo de comunicaciones y la negativa a entregar documentación impiden al consumidor ejercer sus derechos de reclamo y resarcimiento, prolongando y agravando el menoscabo inicial. Sin embargo, la causalidad entre la obstrucción comunicacional específica y el daño total (pérdida de vuelo + humillación) requiere distinguir entre el daño originario y el daño agravado por la obstrucción posterior.",
         "element_id": "CL.LPDC.Art.23.1.elem.nexo_causal",
@@ -541,7 +541,7 @@
   "note": "Full JSON reconstruction from markdown – includes all key admissions, legal reasoning, candidate articles, and cross-references.",
   "full_segments": [
     {
-      "segment_id": "LATAM-2.seg-1",
+      "segment_id": "LATAM-2.seg-2",
       "role_in_argument": "demand_for_written_documentation",
       "audio_offset_start": 11.43,
       "audio_offset_end": 13.47,
@@ -550,12 +550,12 @@
       "verbatim_sha256": "f41b518296af0ca97417972f45f299609a028e434a63a17ddec69db665b74dce",
       "translation_en": "Is there my letter? Let me see.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-1",
+      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-2",
       "source_sha256": "781f3f1267a4474986366f4f81bb3ce37ccd5d26e335b485023b5bd3e5f6d178",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-2.seg-12",
+      "segment_id": "LATAM-2.seg-13",
       "role_in_argument": "deflection_to_legal_department",
       "audio_offset_start": 81.49,
       "audio_offset_end": 90.69,
@@ -564,12 +564,12 @@
       "verbatim_sha256": "a7a0119396747b10d8585f34d18596df29104fed422a897d5690201c28227eae",
       "translation_en": "You'll have to take that up later with the legal department when they contact you. We don't handle that; the legal department does.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-12",
+      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-13",
       "source_sha256": "781f3f1267a4474986366f4f81bb3ce37ccd5d26e335b485023b5bd3e5f6d178",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-3.seg-1",
+      "segment_id": "LATAM-3.seg-2",
       "role_in_argument": "passenger_acknowledges_obstruction_complexity",
       "audio_offset_start": 9.19,
       "audio_offset_end": 12.06,
@@ -578,12 +578,12 @@
       "verbatim_sha256": "a1151ebbe601decc3e1e6756545ee263005c539a8b212b217f3407af38474f8e",
       "translation_en": "I think this is getting a bit complicated.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_3.html#seg-1",
+      "source_uri": "Transcripts/timeline_latam_STG_3.html#seg-2",
       "source_sha256": "cae14ce169dcf8d9146e74f032f3b1d9b39471509e43cf27d02951f3660a2025",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-3.seg-12",
+      "segment_id": "LATAM-3.seg-13",
       "role_in_argument": "passenger_awaiting_corporate_response",
       "audio_offset_start": 55.78,
       "audio_offset_end": 57.12,
@@ -592,12 +592,12 @@
       "verbatim_sha256": "b48de2168bdb4029435ee9650213b8de60563b357979560bd017b5a8bce0bde3",
       "translation_en": "And I am waiting for the signature.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_3.html#seg-12",
+      "source_uri": "Transcripts/timeline_latam_STG_3.html#seg-13",
       "source_sha256": "cae14ce169dcf8d9146e74f032f3b1d9b39471509e43cf27d02951f3660a2025",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-1",
+      "segment_id": "LATAM-4.seg-2",
       "role_in_argument": "passenger_describes_runaround_treatment",
       "audio_offset_start": 23.12,
       "audio_offset_end": 27.87,
@@ -606,12 +606,12 @@
       "verbatim_sha256": "b53e5be6bd62a0b05d07e5330fa2679cfdb322005f451c2b54cdbf634398d1a6",
       "translation_en": "Because they're leaving me looking like an idiot out there.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-1",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-2",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-12",
+      "segment_id": "LATAM-4.seg-13",
       "role_in_argument": "coercive_take_it_or_leave_it_ultimatum",
       "audio_offset_start": 62.23,
       "audio_offset_end": 63,
@@ -620,12 +620,12 @@
       "verbatim_sha256": "ac0199adbd5032e0f9ad5d047bf604b677a051977c53c91dfd5683182f9168fe",
       "translation_en": "You accept it whether you want to or not.",
       "transcription_notes": "Non-standard spelling: 'acceptas' for 'aceptas', 'se' for 'si'. Likely speaker's Brazilian-accented Spanish.",
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-12",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-13",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-40",
+      "segment_id": "LATAM-4.seg-41",
       "role_in_argument": "acknowledgment_of_partial_documentation",
       "audio_offset_start": 137.33,
       "audio_offset_end": 141.35,
@@ -634,12 +634,12 @@
       "verbatim_sha256": "678d0ac8479ff897dbbc3a464b1f9c5ff866457adb15bc87f4c40f389948dbc9",
       "translation_en": "Ah, that one has [it].",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-40",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-41",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-22.seg-1",
+      "segment_id": "STG-22.seg-2",
       "role_in_argument": "demand_for_removal_justification_document",
       "audio_offset_start": 0.66,
       "audio_offset_end": 5.87,
@@ -648,12 +648,12 @@
       "verbatim_sha256": "2c4d4ff297f7702f4fbd531f94eb27a16d04fb6a42b9c1d789077e148094b587",
       "translation_en": "I am waiting for documentation that explains why I was removed from the flight.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_22.html#seg-1",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_22.html#seg-2",
       "source_sha256": "fe5c1bb3133354a5503bfddd8d886781343693be1dd895927d5ef1a8369fec76",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-22.seg-12",
+      "segment_id": "STG-22.seg-13",
       "role_in_argument": "procedural_exchange_filler",
       "audio_offset_start": 44.94,
       "audio_offset_end": 45.8,
@@ -662,12 +662,12 @@
       "verbatim_sha256": "78d885f79aff546879fd5196126b9cc09d803cfe7240723201ce1130fcf0d5a6",
       "translation_en": "Go ahead, go ahead you.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_22.html#seg-12",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_22.html#seg-13",
       "source_sha256": "fe5c1bb3133354a5503bfddd8d886781343693be1dd895927d5ef1a8369fec76",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-22.seg-40",
+      "segment_id": "STG-22.seg-41",
       "role_in_argument": "video_closing_statement",
       "audio_offset_start": 143.59,
       "audio_offset_end": 143.62,
@@ -676,12 +676,12 @@
       "verbatim_sha256": "04eb97d1c881218650769071502588c03acb0beafb000f501186c2ae13ca83dd",
       "translation_en": "Thanks for watching the video!",
       "transcription_notes": "Appears to be a direct-to-camera closing remark, not part of the airport interaction.",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_22.html#seg-40",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_22.html#seg-41",
       "source_sha256": "fe5c1bb3133354a5503bfddd8d886781343693be1dd895927d5ef1a8369fec76",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-1",
+      "segment_id": "STG-7.seg-2",
       "role_in_argument": "clarification_query_on_contact_person",
       "audio_offset_start": 95.2,
       "audio_offset_end": 95.84,
@@ -690,12 +690,12 @@
       "verbatim_sha256": "9ddfe645de780cea07e59a43d69ee290e78309025673af740107ee7c89ee9b83",
       "translation_en": "Him?",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-1",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-2",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-12",
+      "segment_id": "STG-7.seg-13",
       "role_in_argument": "passenger_states_emotional_harm_from_obstruction",
       "audio_offset_start": 136.98,
       "audio_offset_end": 142.53,
@@ -704,12 +704,12 @@
       "verbatim_sha256": "b46dccc4cf0984ac0fee1143e9b8c5f7e226614e59820d2e472a6f0b220bbfcc",
       "translation_en": "I am completely calm because I am very angry because I lost my flight, I was humiliated.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-12",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-13",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-40",
+      "segment_id": "STG-7.seg-41",
       "role_in_argument": "authority_deflects_with_procedural_knowledge_assumption",
       "audio_offset_start": 393.23,
       "audio_offset_end": 395.77,
@@ -718,12 +718,12 @@
       "verbatim_sha256": "522e6311e121960970cad020ccaf5c5b9fe04ed531da9f55a3dc732ed1450129",
       "translation_en": "In that case you should know how the procedures work.",
       "transcription_notes": "Non-standard spelling: 'deve' for 'debe', 'procedimentos' for 'procedimientos'. Likely speaker's Portuguese-influenced Spanish.",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-40",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-41",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-2.seg-40",
+      "segment_id": "LATAM-2.seg-41",
       "role_in_argument": "empty_segment_no_probative_value",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -732,12 +732,12 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "legacy-unanchored",
-      "source_uri": "legacy://CL-027/LATAM-2.seg-40",
+      "source_uri": "legacy://CL-027/LATAM-2.seg-41",
       "source_sha256": "047bde2be5034314634616b8a7b2c36aec5773ebdf92436f668f63ef0377e3e5",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-3.seg-40",
+      "segment_id": "LATAM-3.seg-41",
       "role_in_argument": "empty_segment_no_probative_value",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -746,7 +746,7 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "legacy-unanchored",
-      "source_uri": "legacy://CL-027/LATAM-3.seg-40",
+      "source_uri": "legacy://CL-027/LATAM-3.seg-41",
       "source_sha256": "321443baa12e2c5f4dec0a1825e0128abee3ff89b95c421319ae7057b80d1378",
       "audio_uri": null
     }
@@ -994,7 +994,7 @@
   ],
   "nexus_matrix": [
     {
-      "fact_id": "LATAM-2.seg-1",
+      "fact_id": "LATAM-2.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.sujeto_titular_consumidor",
       "nexus_type": "speaker_identification",
@@ -1002,7 +1002,7 @@
       "rationale_oneline": "Passenger actively demands written documentation, establishing consumer status and exercise of information rights."
     },
     {
-      "fact_id": "LATAM-2.seg-1",
+      "fact_id": "LATAM-2.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.objeto_informacion_debida",
       "nexus_type": "direct_admission",
@@ -1010,7 +1010,7 @@
       "rationale_oneline": "Request for 'my letter' shows the consumer sought written information about service conditions owed to him."
     },
     {
-      "fact_id": "LATAM-2.seg-1",
+      "fact_id": "LATAM-2.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.oportunidad_informacion",
       "nexus_type": "circumstantial_omission",
@@ -1018,7 +1018,7 @@
       "rationale_oneline": "The need to ask 'is there my letter?' implies the document was not delivered proactively or timely."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.sujeto_obligado_proveedor",
       "nexus_type": "speaker_identification",
@@ -1026,7 +1026,7 @@
       "rationale_oneline": "Airline agent speaks on behalf of the carrier, confirming provider status and organizational structure."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.modalidad_tipica_omision_o_denegacion",
       "nexus_type": "active_concealment_directive",
@@ -1034,7 +1034,7 @@
       "rationale_oneline": "Agent deflects to legal department, constituting systematic referral that denies immediate information access."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.oportunidad_informacion",
       "nexus_type": "active_concealment_directive",
@@ -1042,7 +1042,7 @@
       "rationale_oneline": "Deferral to future legal contact defeats the timeliness requirement for information delivery."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.veracidad_informacion",
       "nexus_type": "circumstantial_omission",
@@ -1050,7 +1050,7 @@
       "rationale_oneline": "By refusing to provide any information on-site, the provider prevents any truthful disclosure from occurring."
     },
     {
-      "fact_id": "STG-22.seg-1",
+      "fact_id": "STG-22.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.objeto_informacion_debida",
       "nexus_type": "direct_admission",
@@ -1058,7 +1058,7 @@
       "rationale_oneline": "Passenger explicitly states he awaits documentation explaining why he was removed — core service-condition information."
     },
     {
-      "fact_id": "STG-22.seg-1",
+      "fact_id": "STG-22.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.modalidad_tipica_omision_o_denegacion",
       "nexus_type": "circumstantial_omission",
@@ -1066,7 +1066,7 @@
       "rationale_oneline": "Continued waiting for removal justification proves the provider has omitted or denied the required documentation."
     },
     {
-      "fact_id": "STG-22.seg-1",
+      "fact_id": "STG-22.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.oportunidad_informacion",
       "nexus_type": "circumstantial_omission",
@@ -1074,7 +1074,7 @@
       "rationale_oneline": "Passenger still waiting for removal explanation demonstrates failure to deliver information in a timely manner."
     },
     {
-      "fact_id": "LATAM-3.seg-12",
+      "fact_id": "LATAM-3.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.oportunidad_informacion",
       "nexus_type": "system_state_corroboration",
@@ -1082,7 +1082,7 @@
       "rationale_oneline": "Passenger waiting for a corporate signature confirms ongoing delay in delivering owed information."
     },
     {
-      "fact_id": "LATAM-3.seg-1",
+      "fact_id": "LATAM-3.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.perjuicio_al_consumidor",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -1090,7 +1090,7 @@
       "rationale_oneline": "Passenger's acknowledgment that the situation is 'getting complicated' evidences prejudice from information obstruction."
     },
     {
-      "fact_id": "LATAM-3.seg-1",
+      "fact_id": "LATAM-3.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.modalidad_tipica_omision_o_denegacion",
       "nexus_type": "system_state_corroboration",
@@ -1098,7 +1098,7 @@
       "rationale_oneline": "Complexity acknowledged by the passenger corroborates a pattern of systematic obstruction of information."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.perjuicio_al_consumidor",
       "nexus_type": "harm_crystallization",
@@ -1106,7 +1106,7 @@
       "rationale_oneline": "Passenger states he lost his flight and was humiliated — concrete prejudice from lack of information and service failure."
     },
     {
-      "fact_id": "STG-7.seg-40",
+      "fact_id": "STG-7.seg-41",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.deber_consumidor_informarse",
       "nexus_type": "functional_context",
@@ -1114,7 +1114,7 @@
       "rationale_oneline": "Authority's assumption that passenger 'should know procedures' implies consumer made efforts to inform himself."
     },
     {
-      "fact_id": "LATAM-4.seg-1",
+      "fact_id": "LATAM-4.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.perjuicio_al_consumidor",
       "nexus_type": "harm_crystallization",
@@ -1122,7 +1122,7 @@
       "rationale_oneline": "Passenger describes being left 'looking like an idiot' — dignitary and practical harm from information denial."
     },
     {
-      "fact_id": "LATAM-4.seg-12",
+      "fact_id": "LATAM-4.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.veracidad_informacion",
       "nexus_type": "active_concealment_directive",
@@ -1130,7 +1130,7 @@
       "rationale_oneline": "Coercive ultimatum replaces truthful information with a take-it-or-leave-it demand, negating veracidad."
     },
     {
-      "fact_id": "LATAM-4.seg-40",
+      "fact_id": "LATAM-4.seg-41",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.objeto_informacion_debida",
       "nexus_type": "corroborating_admission",
@@ -1138,7 +1138,7 @@
       "rationale_oneline": "Acknowledgment that 'that one has it' implies partial documentation existed but was not uniformly provided."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.1.elem.sujeto_activo_proveedor",
       "nexus_type": "speaker_identification",
@@ -1146,7 +1146,7 @@
       "rationale_oneline": "Agent explicitly references internal departments, confirming she acts as representative of the service provider."
     },
     {
-      "fact_id": "LATAM-2.seg-1",
+      "fact_id": "LATAM-2.seg-2",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.1.elem.sujeto_pasivo_consumidor",
       "nexus_type": "speaker_identification",
@@ -1154,7 +1154,7 @@
       "rationale_oneline": "Passenger requesting his letter identifies himself as the end consumer of the air transport service."
     },
     {
-      "fact_id": "STG-22.seg-1",
+      "fact_id": "STG-22.seg-2",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.1.elem.contexto_venta_o_prestacion",
       "nexus_type": "functional_context",
@@ -1162,7 +1162,7 @@
       "rationale_oneline": "Reference to being removed from a flight establishes the context of an air transport service provision."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.1.elem.negligencia",
       "nexus_type": "active_concealment_directive",
@@ -1170,7 +1170,7 @@
       "rationale_oneline": "Systematic deflection to legal department instead of providing on-site answers constitutes negligent service delivery."
     },
     {
-      "fact_id": "LATAM-4.seg-12",
+      "fact_id": "LATAM-4.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.1.elem.negligencia",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -1178,7 +1178,7 @@
       "rationale_oneline": "Coercive ultimatum reveals disregard for consumer's right to informed choice, evidencing at minimum negligence."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.1.elem.falla_deficiencia_calidad_servicio",
       "nexus_type": "direct_admission",
@@ -1186,7 +1186,7 @@
       "rationale_oneline": "Agent admits her team does not handle the issue — a structural service deficiency in post-sale consumer care."
     },
     {
-      "fact_id": "STG-22.seg-1",
+      "fact_id": "STG-22.seg-2",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.1.elem.falla_deficiencia_calidad_servicio",
       "nexus_type": "circumstantial_omission",
@@ -1194,7 +1194,7 @@
       "rationale_oneline": "Passenger still awaiting removal justification documents shows a deficiency in the service's complaint-handling quality."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.1.elem.menoscabo_consumidor",
       "nexus_type": "harm_crystallization",
@@ -1202,7 +1202,7 @@
       "rationale_oneline": "Passenger declares he lost his flight and was humiliated — direct evidence of material and moral harm."
     },
     {
-      "fact_id": "LATAM-4.seg-1",
+      "fact_id": "LATAM-4.seg-2",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.1.elem.menoscabo_consumidor",
       "nexus_type": "harm_crystallization",
@@ -1210,7 +1210,7 @@
       "rationale_oneline": "Being left 'looking like an idiot' constitutes dignitary menoscabo directly attributable to service failures."
     },
     {
-      "fact_id": "LATAM-3.seg-1",
+      "fact_id": "LATAM-3.seg-2",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.1.elem.menoscabo_consumidor",
       "nexus_type": "system_state_corroboration",
@@ -1218,7 +1218,7 @@
       "rationale_oneline": "Passenger's recognition that the situation is 'getting complicated' corroborates accumulating consumer prejudice."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.1.elem.nexo_causal",
       "nexus_type": "active_concealment_directive",
@@ -1226,7 +1226,7 @@
       "rationale_oneline": "Deflection to legal department directly causes the consumer's inability to exercise rights, linking negligence to harm."
     },
     {
-      "fact_id": "LATAM-4.seg-12",
+      "fact_id": "LATAM-4.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.1.elem.nexo_causal",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -1234,7 +1234,7 @@
       "rationale_oneline": "Coercive ultimatum directly links provider's negligent conduct to the consumer's inability to make a free choice."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.1.elem.nexo_causal",
       "nexus_type": "harm_crystallization",
@@ -1242,7 +1242,7 @@
       "rationale_oneline": "Lost flight and humiliation are direct consequences of the provider's negligent handling of the passenger."
     },
     {
-      "fact_id": "LATAM-3.seg-12",
+      "fact_id": "LATAM-3.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.1.elem.contexto_venta_o_prestacion",
       "nexus_type": "functional_context",
@@ -1250,7 +1250,7 @@
       "rationale_oneline": "Waiting for a corporate signature situates the dispute within the ongoing service-provision relationship."
     },
     {
-      "fact_id": "STG-7.seg-40",
+      "fact_id": "STG-7.seg-41",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.1.elem.negligencia",
       "nexus_type": "corroborating_admission",

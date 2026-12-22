@@ -182,7 +182,7 @@
         "element_name": "Deber de fiscalización",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-40"
+          "STG-7.seg-41"
         ],
         "argument": "El funcionario alude a la existencia de procedimientos, lo que denota el marco de actuación de la DGAC derivado de su deber legal de fiscalización.",
         "element_id": "CL.LEY16752.Art.3.elem.deber_fiscalizacion",
@@ -199,7 +199,7 @@
         "element_name": "Incumplimiento por omisión de fiscalización adecuada",
         "status": "contested",
         "evidence": [
-          "STG-7.seg-40"
+          "STG-7.seg-41"
         ],
         "argument": "La respuesta evasiva sugiere una omisión en la atención debida a la denuncia del pasajero, pero no se acredita el estándar de conducta exigible.",
         "element_id": "CL.LEY16752.Art.3.elem.incumplimiento_por_omision",
@@ -216,7 +216,7 @@
         "element_name": "Perjuicio sufrido por el pasajero",
         "status": "established",
         "evidence": [
-          "STG-7.seg-12"
+          "STG-7.seg-13"
         ],
         "argument": "El pasajero declara haber perdido su vuelo y haber sido humillado, lo que constituye un daño concreto.",
         "element_id": "CL.LEY16752.Art.3.elem.perjuicio_al_pasajero",
@@ -276,7 +276,7 @@
         "element_name": "Asignación de funciones por la presente ley y otras normas",
         "status": "missing",
         "evidence": [],
-        "argument": "Los segmentos no mencionan las funciones específicas que la ley asigna a la DGAC, salvo alusiones a procedimientos en segmento STG-7.seg-40, sin detalle normativo.",
+        "argument": "Los segmentos no mencionan las funciones específicas que la ley asigna a la DGAC, salvo alusiones a procedimientos en segmento STG-7.seg-41, sin detalle normativo.",
         "element_id": "CL.LEY16752.Art.1.elem.funciones_asignadas",
         "doctrinal_basis": "Art. 1 inc. 1 Ley 16.752",
         "weaknesses": [
@@ -293,7 +293,7 @@
         "element_name": "Sujeto activo: DGAC",
         "status": "established",
         "evidence": [
-          "STG-7.seg-40"
+          "STG-7.seg-41"
         ],
         "argument": "El segmento muestra a un funcionario de la DGAC interactuando con el pasajero en el contexto de un procedimiento, lo que acredita que la DGAC es un órgano público ejerciendo función pública.",
         "element_id": "CL.LEY20285.Art.3.elem.sujeto_activo",
@@ -306,9 +306,9 @@
         "element_name": "Ejercicio de función pública",
         "status": "established",
         "evidence": [
-          "STG-7.seg-40"
+          "STG-7.seg-41"
         ],
-        "argument": "El intercambio en el segmento STG-7.seg-40 evidencia que la DGAC estaba gestionando un reclamo o procedimiento relativo al pasajero, constituyendo ejercicio de función pública.",
+        "argument": "El intercambio en el segmento STG-7.seg-41 evidencia que la DGAC estaba gestionando un reclamo o procedimiento relativo al pasajero, constituyendo ejercicio de función pública.",
         "element_id": "CL.LEY20285.Art.3.elem.ejercicio_funcion_publica",
         "doctrinal_basis": "El artículo se aplica cuando se ejerce función pública.",
         "weaknesses": [],
@@ -330,7 +330,7 @@
         "element_name": "Incumplimiento del deber de transparencia",
         "status": "contested",
         "evidence": [
-          "STG-7.seg-40"
+          "STG-7.seg-41"
         ],
         "argument": "El funcionario dice 'deve saber como son los procedimentos', lo que podría constituir una negativa a brindar transparencia activa, pero también podría interpretarse como una legítima expectativa de que el usuario conozca las reglas generales. La prueba es insuficiente para establecer una violación clara.",
         "element_id": "CL.LEY20285.Art.3.elem.incumplimiento",
@@ -349,7 +349,7 @@
         "element_name": "Perjuicio causado al reclamante",
         "status": "weak",
         "evidence": [
-          "STG-7.seg-12"
+          "STG-7.seg-13"
         ],
         "argument": "El pasajero alega que perdió su vuelo y fue humillado, pero no hay evidencia directa de que esos daños fueran causados por la falta de transparencia de la DGAC, en lugar de otros factores.",
         "element_id": "CL.LEY20285.Art.3.elem.perjuicio",
@@ -370,9 +370,9 @@
         "element_name": "Sujeto activo: autoridad o jefatura del organismo requerido",
         "status": "contested",
         "evidence": [
-          "STG-7.seg-40"
+          "STG-7.seg-41"
         ],
-        "argument": "El segmento STG-7.seg-40 muestra a un funcionario de la DGAC dirigiéndose al pasajero, lo que sugiere la presencia de una autoridad del organismo, pero no está acreditado que esta persona sea la jefatura con la obligación legal.",
+        "argument": "El segmento STG-7.seg-41 muestra a un funcionario de la DGAC dirigiéndose al pasajero, lo que sugiere la presencia de una autoridad del organismo, pero no está acreditado que esta persona sea la jefatura con la obligación legal.",
         "element_id": "CL.LEY20285.Art.14.elem.sujeto_activo",
         "doctrinal_basis": "La autoridad o jefatura del organismo requerido deberá proporcionar la información solicitada.",
         "weaknesses": [
@@ -434,8 +434,8 @@
         "element_name": "Proveedor del servicio",
         "status": "strong",
         "evidence": [
-          "STG-29.seg-1",
-          "STG-7.seg-12"
+          "STG-29.seg-2",
+          "STG-7.seg-13"
         ],
         "argument": "La presencia de un supervisor de Latam y la declaración del pasajero indican que Latam es el proveedor del servicio de transporte aéreo.",
         "element_id": "CL.LPDC.Art.3.b.elem.sujeto_activo_proveedor",
@@ -450,7 +450,7 @@
         "element_name": "Consumidor afectado",
         "status": "established",
         "evidence": [
-          "STG-7.seg-12"
+          "STG-7.seg-13"
         ],
         "argument": "Leandro Disconzi declara haber perdido su vuelo, lo que acredita su calidad de consumidor de servicios aéreos.",
         "element_id": "CL.LPDC.Art.3.b.elem.sujeto_pasivo_consumidor",
@@ -519,7 +519,7 @@
         "element_name": "Perjuicio sufrido por el consumidor",
         "status": "established",
         "evidence": [
-          "STG-7.seg-12"
+          "STG-7.seg-13"
         ],
         "argument": "El pasajero declara explícitamente que perdió su vuelo y fue humillado, lo que configura un perjuicio.",
         "element_id": "CL.LPDC.Art.3.b.elem.perjuicio",
@@ -534,9 +534,9 @@
         "element_name": "Calidad de proveedor",
         "status": "strong",
         "evidence": [
-          "STG-29.seg-1"
+          "STG-29.seg-2"
         ],
-        "argument": "El segmento STG-29.seg-1 es emitido por un supervisor de Latam, lo que permite inferir que Latam es el proveedor del servicio de transporte aéreo.",
+        "argument": "El segmento STG-29.seg-2 es emitido por un supervisor de Latam, lo que permite inferir que Latam es el proveedor del servicio de transporte aéreo.",
         "element_id": "CL.LPDC.Art.23.elem.calidad_proveedor",
         "doctrinal_basis": "Doctrina del art. 23 LPDC",
         "weaknesses": [
@@ -551,7 +551,7 @@
         "element_name": "Relación de consumo",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-12"
+          "STG-7.seg-13"
         ],
         "argument": "El pasajero afirma 'perdí mi vuelo', lo que implica que tenía un vuelo contratado, estableciendo la relación de consumo.",
         "element_id": "CL.LPDC.Art.23.elem.relacion_consumo",
@@ -568,7 +568,7 @@
         "element_name": "Actuación negligente",
         "status": "contested",
         "evidence": [
-          "STG-29.seg-40"
+          "STG-29.seg-41"
         ],
         "argument": "El pasajero alega que fue falsamente acusado de agresión por un empleado del proveedor, lo que la policía habría comprobado como mentira, sugiriendo negligencia en el proceder del empleado.",
         "element_id": "CL.LPDC.Art.23.elem.actuacion_negligente",
@@ -585,7 +585,7 @@
         "element_name": "Menoscabo al consumidor",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-12"
+          "STG-7.seg-13"
         ],
         "argument": "El pasajero manifiesta explícitamente haber 'perdí mi vuelo, fui humillado', lo que constituye menoscabo en forma de daño moral y material.",
         "element_id": "CL.LPDC.Art.23.elem.menoscabo_consumidor",
@@ -602,8 +602,8 @@
         "element_name": "Nexo causal",
         "status": "weak",
         "evidence": [
-          "STG-7.seg-12",
-          "STG-29.seg-40"
+          "STG-7.seg-13",
+          "STG-29.seg-41"
         ],
         "argument": "El pasajero afirma haber perdido su vuelo tras ser acusado falsamente, pero no hay un relato detallado que conecte causalmente la acusación con la pérdida del vuelo.",
         "element_id": "CL.LPDC.Art.23.elem.nexo_causal",
@@ -620,7 +620,7 @@
         "element_name": "Anormalidad del servicio",
         "status": "contested",
         "evidence": [
-          "STG-29.seg-40"
+          "STG-29.seg-41"
         ],
         "argument": "La acusación falsa por parte de un empleado del proveedor indica una deficiencia en la prestación del servicio, afectando su calidad o seguridad.",
         "element_id": "CL.LPDC.Art.23.elem.anormalidad_servicio",
@@ -640,7 +640,7 @@
   "note": "Full JSON reconstruction from markdown – includes all key admissions, legal reasoning, candidate articles, and cross-references.",
   "full_segments": [
     {
-      "segment_id": "STG-7.seg-1",
+      "segment_id": "STG-7.seg-2",
       "role_in_argument": "passenger_inquiry",
       "audio_offset_start": 95.2,
       "audio_offset_end": 95.84,
@@ -649,12 +649,12 @@
       "verbatim_sha256": "9ddfe645de780cea07e59a43d69ee290e78309025673af740107ee7c89ee9b83",
       "translation_en": "To him?",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-1",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-2",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-12",
+      "segment_id": "STG-7.seg-13",
       "role_in_argument": "passenger_harm_statement",
       "audio_offset_start": 136.98,
       "audio_offset_end": 142.53,
@@ -663,12 +663,12 @@
       "verbatim_sha256": "b46dccc4cf0984ac0fee1143e9b8c5f7e226614e59820d2e472a6f0b220bbfcc",
       "translation_en": "I am very calm because I am very angry because I missed my flight, I was humiliated.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-12",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-13",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-40",
+      "segment_id": "STG-7.seg-41",
       "role_in_argument": "dgac_procedural_dismissal",
       "audio_offset_start": 393.23,
       "audio_offset_end": 395.77,
@@ -677,12 +677,12 @@
       "verbatim_sha256": "522e6311e121960970cad020ccaf5c5b9fe04ed531da9f55a3dc732ed1450129",
       "translation_en": "In that case, you should know what the procedures are.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-40",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-41",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-29.seg-1",
+      "segment_id": "STG-29.seg-2",
       "role_in_argument": "supervisor_greeting",
       "audio_offset_start": 6.32,
       "audio_offset_end": 7.17,
@@ -691,12 +691,12 @@
       "verbatim_sha256": "7c8ce78b03b029a547484f6b0daadb7db1ebf496bd49dda4cbc28afe6dd0ef7e",
       "translation_en": "Hello, sir.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-1",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-2",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-29.seg-12",
+      "segment_id": "STG-29.seg-13",
       "role_in_argument": "supervisor_contingency_offer",
       "audio_offset_start": 86.29,
       "audio_offset_end": 92.54,
@@ -705,12 +705,12 @@
       "verbatim_sha256": "1745f9057ad71117cf50ee6db4c1edccfb77497d406086a95241104a68e3e4d0",
       "translation_en": "And in that contingency letter, will it be possible to adjust it as I'm telling you?",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-12",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-13",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-29.seg-40",
+      "segment_id": "STG-29.seg-41",
       "role_in_argument": "cctv_exoneration_claim",
       "audio_offset_start": 254,
       "audio_offset_end": 276.97,
@@ -719,7 +719,7 @@
       "verbatim_sha256": "bdd3fcb8e55b5647f783d9847ad8d6b15d28bbb4bc7ffcfab2454dff01327186",
       "translation_en": "Put yourself in my place... I was accused of aggression, that didn't happen. I was accused of going through the boarding gate alone. The same person who accused me of aggression, that also didn't happen. The police verified that on the camera, that was proven to be a lie.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-40",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-41",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     }

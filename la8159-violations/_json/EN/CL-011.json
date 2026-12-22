@@ -112,7 +112,7 @@
         "element_name": "Sujeto obligado: transportador aéreo",
         "status": "strong",
         "evidence": [
-          "LATAM-2.seg-13"
+          "LATAM-2.seg-14"
         ],
         "argument": "El pasajero declara expresamente que fue dejado 'botado sin mi pasaje, prohibido de volar a la LATAM', identificando a LATAM como el transportador que ejecutó la denegación de embarque. La relación contractual pasajero-transportador se infiere del billete y de la propia actuación de la aerolínea.",
         "element_id": "CL.CACH.Art.133.1.elem.sujeto_obligado_transportador",
@@ -129,7 +129,7 @@
         "element_name": "Sujeto pasivo: pasajero con billete válido",
         "status": "strong",
         "evidence": [
-          "LATAM-2.seg-13"
+          "LATAM-2.seg-14"
         ],
         "argument": "El pasajero se identifica como 'pasajero' y 'cliente' de LATAM, y refiere que quedó 'sin mi pasaje', lo que presupone la existencia de un billete válido. La denegación fue claramente contra su voluntad, pues reclama haber quedado 'botado'.",
         "element_id": "CL.CACH.Art.133.1.elem.sujeto_pasivo_pasajero",
@@ -144,8 +144,8 @@
         "element_name": "Hecho base: denegación de embarque contra la voluntad del pasajero",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-13",
-          "STG-7.seg-75"
+          "LATAM-2.seg-14",
+          "STG-7.seg-76"
         ],
         "argument": "El pasajero declara que quedó 'botado sin mi pasaje, prohibido de volar a la LATAM', acreditando la denegación involuntaria. La autoridad (PDI/DGAC) confirma que el pasajero 'perdió su vuelo' y que la decisión no fue de ellos, lo que corrobora que un tercero (el transportador) ejecutó la denegación. No existe indicio alguno de consentimiento del pasajero.",
         "element_id": "CL.CACH.Art.133.elem.hecho_base_denegacion_involuntaria",
@@ -158,9 +158,9 @@
         "element_name": "Ausencia de causa justificante válida para la denegación",
         "status": "established",
         "evidence": [
-          "STG-7.seg-55",
-          "STG-7.seg-75",
-          "LATAM-2.seg-13"
+          "STG-7.seg-56",
+          "STG-7.seg-76",
+          "LATAM-2.seg-14"
         ],
         "argument": "El oficial de PDI confirma que no hubo agresión alguna ('una agresión a una persona… no hay'), descartando la causa de seguridad más obvia. La autoridad aeronáutica declara que la decisión 'no la decidimos nosotros', sin identificar causa alguna. El pasajero denuncia que no se le dio razón. La ausencia total de motivo comunicado al momento de la remoción demuestra que no existió causa justificante válida o, al menos, que nunca fue articulada.",
         "element_id": "CL.CACH.Art.133.elem.ausencia_causa_justificante",
@@ -177,8 +177,8 @@
         "element_name": "Obligación de ofrecer opciones al pasajero (Art. 133 N° 1 letras a, b, c)",
         "status": "strong",
         "evidence": [
-          "LATAM-2.seg-13",
-          "STG-7.seg-75"
+          "LATAM-2.seg-14",
+          "STG-7.seg-76"
         ],
         "argument": "El pasajero declara que quedó 'botado sin mi pasaje', lo que indica que no se le ofreció embarque alternativo ni reembolso. La autoridad lamenta que 'perdió su vuelo' sin mencionar que el transportador haya ofrecido opción alguna. No existe en los segmentos disponibles evidencia de que LATAM haya cumplido con el deber de ofrecer las alternativas del Art. 133 N° 1.",
         "element_id": "CL.CACH.Art.133.1.elem.obligacion_ofrecer_opciones",
@@ -195,7 +195,7 @@
         "element_name": "Obligación de ofrecer compensación (Art. 133 N° 2)",
         "status": "strong",
         "evidence": [
-          "LATAM-2.seg-13"
+          "LATAM-2.seg-14"
         ],
         "argument": "El pasajero manifiesta haber quedado 'botado sin mi pasaje', sin referencia alguna a compensación recibida u ofrecida. La total ausencia de mención a compensación en cualquiera de los segmentos disponibles permite inferir con fuerza que el transportador incumplió esta obligación legal.",
         "element_id": "CL.CACH.Art.133.2.elem.obligacion_compensacion",
@@ -212,9 +212,9 @@
         "element_name": "Ausencia de debido proceso en la ejecución de la denegación",
         "status": "established",
         "evidence": [
-          "STG-7.seg-55",
-          "STG-7.seg-75",
-          "LATAM-2.seg-13"
+          "STG-7.seg-56",
+          "STG-7.seg-76",
+          "LATAM-2.seg-14"
         ],
         "argument": "La evidencia converge en que la remoción se ejecutó sin comunicar razón alguna al pasajero: PDI confirma que no hubo agresión, la autoridad aeronáutica se deslinda de la decisión sin identificar causa, y el pasajero denuncia haber quedado abandonado sin explicación. La ausencia total de fundamentación al momento de la denegación constituye una violación del debido proceso que vicia de nulidad el acto de denegación de embarque.",
         "element_id": "CL.CACH.Art.133.elem.ausencia_debido_proceso",
@@ -232,8 +232,8 @@
         "element_name": "Perjuicio sufrido por el pasajero",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-13",
-          "STG-7.seg-75"
+          "LATAM-2.seg-14",
+          "STG-7.seg-76"
         ],
         "argument": "El pasajero quedó 'botado sin mi pasaje, prohibido de volar a la LATAM', lo que acredita: (i) pérdida del vuelo contratado, (ii) privación del billete, y (iii) prohibición de utilizar los servicios del transportador. La autoridad confirma que 'perdió su vuelo'. El perjuicio es directo, actual y documentado.",
         "element_id": "CL.CACH.Art.133.elem.perjuicio_al_pasajero",
@@ -735,7 +735,7 @@
   "note": "Full JSON reconstruction from markdown – includes all key admissions, legal reasoning, candidate articles, and cross-references.",
   "full_segments": [
     {
-      "segment_id": "STG-7.seg-55",
+      "segment_id": "STG-7.seg-56",
       "role_in_argument": "no_aggression_admission",
       "audio_offset_start": 445,
       "audio_offset_end": 450.1,
@@ -744,12 +744,12 @@
       "verbatim_sha256": "d70e1866257182fa570b2ef324155131c50e07dc6f721cc0df6e31753b5c3596",
       "translation_en": "But in itself an aggression against a person… there is none.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-55",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-56",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-75",
+      "segment_id": "STG-7.seg-76",
       "role_in_argument": "authority_disclaims_decision",
       "audio_offset_start": 565,
       "audio_offset_end": 573.69,
@@ -758,12 +758,12 @@
       "verbatim_sha256": "f5dc716aa00e245eff0dcd19d4064fe9eebec3c6319de7d2c50c05c48774b713",
       "translation_en": "Okay Leandro, I will give you the report from the General Directorate of Civil Aeronautics; we regret that you lost your flight, this decision was not made by us.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-75",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-76",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-2.seg-13",
+      "segment_id": "LATAM-2.seg-14",
       "role_in_argument": "passenger_states_consequences_no_reason",
       "audio_offset_start": 96.24,
       "audio_offset_end": 106.54,
@@ -772,12 +772,12 @@
       "verbatim_sha256": "06a1442a9340ac2cd2fc95c907724b281dcc7a0596d56aea843331a8cd9f76f3",
       "translation_en": "I, as a passenger, as a customer, am left stranded without my ticket, banned from flying LATAM.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-13",
+      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-14",
       "source_sha256": "781f3f1267a4474986366f4f81bb3ce37ccd5d26e335b485023b5bd3e5f6d178",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-5.seg-50",
+      "segment_id": "STG-5.seg-51",
       "role_in_argument": "placeholder_empty_segment",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -786,12 +786,12 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "Verbatim field is empty; no content to translate.",
-      "source_uri": "legacy://CL-011/STG-5.seg-50",
+      "source_uri": "legacy://CL-011/STG-5.seg-51",
       "source_sha256": "34f0365993e2033dcdd4bf17bebb4b84caf6003665879497fc3ec2cec1ac8bf7",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-5.seg-100",
+      "segment_id": "STG-5.seg-101",
       "role_in_argument": "placeholder_empty_segment",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -800,12 +800,12 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "Verbatim field is empty; no content to translate.",
-      "source_uri": "legacy://CL-011/STG-5.seg-100",
+      "source_uri": "legacy://CL-011/STG-5.seg-101",
       "source_sha256": "db63b0c006798fefed25a8f68731cbf56e53181f997c6c7b21204c7015a39257",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-5.seg-120",
+      "segment_id": "STG-5.seg-121",
       "role_in_argument": "placeholder_empty_segment",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -814,7 +814,7 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "Verbatim field is empty; no content to translate.",
-      "source_uri": "legacy://CL-011/STG-5.seg-120",
+      "source_uri": "legacy://CL-011/STG-5.seg-121",
       "source_sha256": "087b7bc211507df81aee7f8b340b98b52f541943b786eca9702bf6d5aa7287d1",
       "audio_uri": null
     }
@@ -851,7 +851,7 @@
   ],
   "nexus_matrix": [
     {
-      "fact_id": "LATAM-2.seg-13",
+      "fact_id": "LATAM-2.seg-14",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.sujeto_obligado_transportador",
       "nexus_type": "speaker_identification",
@@ -859,7 +859,7 @@
       "rationale_oneline": "Passenger explicitly names LATAM as the carrier that banned him, identifying the obligated air transport subject."
     },
     {
-      "fact_id": "LATAM-2.seg-13",
+      "fact_id": "LATAM-2.seg-14",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.sujeto_pasivo_pasajero",
       "nexus_type": "direct_admission",
@@ -867,7 +867,7 @@
       "rationale_oneline": "Speaker self-identifies as 'pasajero' and 'cliente' holding a ticket, establishing his status as protected passenger."
     },
     {
-      "fact_id": "LATAM-2.seg-13",
+      "fact_id": "LATAM-2.seg-14",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.hecho_base_denegacion_involuntaria",
       "nexus_type": "direct_admission",
@@ -875,7 +875,7 @@
       "rationale_oneline": "Passenger states he was left stranded and banned from flying, directly evidencing involuntary denial of boarding."
     },
     {
-      "fact_id": "STG-7.seg-55",
+      "fact_id": "STG-7.seg-56",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.ausencia_causa_justificante",
       "nexus_type": "corroborating_admission",
@@ -883,7 +883,7 @@
       "rationale_oneline": "Authority personnel admits there was no aggression against any person, negating the most likely safety justification."
     },
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.ausencia_causa_justificante",
       "nexus_type": "active_concealment_directive",
@@ -891,7 +891,7 @@
       "rationale_oneline": "Authority disclaims responsibility for the decision, suggesting no transparent justification was communicated to the passenger."
     },
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.obligacion_ofrecer_opciones",
       "nexus_type": "circumstantial_omission",
@@ -899,7 +899,7 @@
       "rationale_oneline": "Authority only offers a report; no mention of rebooking, reimbursement, or alternative transport options required by law."
     },
     {
-      "fact_id": "LATAM-2.seg-13",
+      "fact_id": "LATAM-2.seg-14",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.obligacion_ofrecer_opciones",
       "nexus_type": "circumstantial_omission",
@@ -907,7 +907,7 @@
       "rationale_oneline": "Passenger describes being left stranded without ticket, implying no alternative options were offered as required."
     },
     {
-      "fact_id": "LATAM-2.seg-13",
+      "fact_id": "LATAM-2.seg-14",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.2.elem.obligacion_compensacion",
       "nexus_type": "circumstantial_omission",
@@ -915,7 +915,7 @@
       "rationale_oneline": "Passenger reports being left stranded with no ticket and no mention of any compensation being offered."
     },
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.2.elem.obligacion_compensacion",
       "nexus_type": "circumstantial_omission",
@@ -923,7 +923,7 @@
       "rationale_oneline": "Authority offers only a written report, with zero reference to any compensatory measure owed to the passenger."
     },
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.ausencia_debido_proceso",
       "nexus_type": "active_concealment_directive",
@@ -931,7 +931,7 @@
       "rationale_oneline": "Authority disclaims the decision, revealing passenger was denied boarding without a clear, accountable procedural chain."
     },
     {
-      "fact_id": "STG-7.seg-55",
+      "fact_id": "STG-7.seg-56",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.ausencia_debido_proceso",
       "nexus_type": "system_state_corroboration",
@@ -939,7 +939,7 @@
       "rationale_oneline": "Admission of no aggression shows the denial proceeded without verifiable grounds, indicating deficient due process."
     },
     {
-      "fact_id": "LATAM-2.seg-13",
+      "fact_id": "LATAM-2.seg-14",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.perjuicio_al_pasajero",
       "nexus_type": "harm_crystallization",
@@ -947,7 +947,7 @@
       "rationale_oneline": "Passenger explicitly states he was left stranded, lost his ticket, and was banned — concrete, multi-dimensional harm."
     },
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.perjuicio_al_pasajero",
       "nexus_type": "corroborating_admission",
@@ -955,7 +955,7 @@
       "rationale_oneline": "Authority acknowledges the passenger lost his flight, corroborating the concrete harm suffered."
     },
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.sujeto_obligado_transportador",
       "nexus_type": "functional_context",
@@ -963,7 +963,7 @@
       "rationale_oneline": "Reference to DGAC report situates the denial within the airline-authority operational chain, confirming carrier involvement."
     },
     {
-      "fact_id": "STG-7.seg-55",
+      "fact_id": "STG-7.seg-56",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.hecho_base_denegacion_involuntaria",
       "nexus_type": "contemporaneous_admission_of_intent",

@@ -139,7 +139,7 @@
   "note": "Full JSON reconstruction from markdown – includes all key admissions, legal reasoning, candidate articles, and cross-references.",
   "full_segments": [
     {
-      "segment_id": "STG-29.seg-36",
+      "segment_id": "STG-29.seg-37",
       "role_in_argument": "supervisor_false_documentation_claim",
       "audio_offset_start": 244.97,
       "audio_offset_end": 248.99,
@@ -148,12 +148,12 @@
       "verbatim_sha256": "69921244411e644d3134d68da496fa1261a7870ef366a4422706d903a2ee3334",
       "translation_en": "That's not right. You got upset?! In fact, you took it out and it was documented.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-36",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-37",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-29.seg-41",
+      "segment_id": "STG-29.seg-42",
       "role_in_argument": "evidence_review_request",
       "audio_offset_start": 254.07,
       "audio_offset_end": 255.53,
@@ -162,12 +162,12 @@
       "verbatim_sha256": "3879e1fdb6822b72a94ad8e9d057d1cfdda39c2f6481f71679a75be45232da6c",
       "translation_en": "Check again more?",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-41",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-42",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-29.seg-42",
+      "segment_id": "STG-29.seg-43",
       "role_in_argument": "passenger_injustice_protest",
       "audio_offset_start": 278.09,
       "audio_offset_end": 300.64,
@@ -176,12 +176,12 @@
       "verbatim_sha256": "eaf3a109979309fcfcf36c5a1503ba196b037973bb6ce8a05750c30ecbc6e71f",
       "translation_en": "And I, I have to be calm, I have to... you understand? It's very... Yes, yes, I know. It's sad, Diego, it's sad. It's very unjust. I wonder why they did this to me. Was it personal? Was it because of my appearance? Was it because of my race? Was it because I'm an immigrant? Why then? I don't know. Don't you know?",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-42",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-43",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-29.seg-44",
+      "segment_id": "STG-29.seg-45",
       "role_in_argument": "audio_recording_assertion",
       "audio_offset_start": 305.92,
       "audio_offset_end": 309.17,
@@ -190,12 +190,12 @@
       "verbatim_sha256": "cb0dd22260a0834406722311db4b249f98cd7b45d3483dfa2356aa4ae66a5d65",
       "translation_en": "The audio, yes, I can record the audio. The image no, but the audio yes.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-44",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-45",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-29.seg-45",
+      "segment_id": "STG-29.seg-46",
       "role_in_argument": "supervisor_recording_rejection",
       "audio_offset_start": 307.82,
       "audio_offset_end": 308.02,
@@ -204,12 +204,12 @@
       "verbatim_sha256": "f8d7e7afc1e9f8b0f5a2beeb997490ff234a69fe70e09ef20833027572c61080",
       "translation_en": "It is not necessary.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-45",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-46",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-29.seg-46",
+      "segment_id": "STG-29.seg-47",
       "role_in_argument": "passenger_recording_justification",
       "audio_offset_start": 310.47,
       "audio_offset_end": 319.92,
@@ -218,12 +218,12 @@
       "verbatim_sha256": "833a287618b2cf2dd272b7ae44bc77c2a961ecede4756b9f7fd3620907e5a604",
       "translation_en": "It is necessary, yes, from the beginning. Why? Look at what... Friend, I'm not recording you, I'm recording what we are talking about. That's why, that's why.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-46",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-47",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-29.seg-47",
+      "segment_id": "STG-29.seg-48",
       "role_in_argument": "closing_acknowledgment",
       "audio_offset_start": 323.17,
       "audio_offset_end": 323.27,
@@ -232,12 +232,12 @@
       "verbatim_sha256": "530406055c0a6accef7996d690d11a5d738105c746f2edc7917fd546591d21a3",
       "translation_en": "Thank you.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-47",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-48",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-29.seg-51",
+      "segment_id": "STG-29.seg-52",
       "role_in_argument": "void",
       "audio_offset_start": 324.05,
       "audio_offset_end": 324.07,
@@ -246,7 +246,7 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-51",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-52",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     }

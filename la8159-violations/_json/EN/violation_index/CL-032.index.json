@@ -1,0 +1,1137 @@
+{
+  "schema_version": "1.2",
+  "generated_at": "2026-12-22T08:09:14.438694+00:00",
+  "violation_id": "CL-032",
+  "title": "DGAC and Defensoría Penal Pública Systematic Non-Response — Violation of Duty to Respond to Human Rights Complaints and Requests for Legal Assistance",
+  "severity": "HIGH",
+  "category": "Created from seed (Lote F)",
+  "jurisdiction": "CL",
+  "incident_id": "I-002",
+  "aliases": [],
+  "classification": "Attorney Work Product — Privileged and Confidential",
+  "tags": [
+    "violation",
+    "severity/high",
+    "jurisdiction/CL",
+    "incident/I-002",
+    "status/open"
+  ],
+  "confidence": {
+    "value": 0.64,
+    "derived_at": "2026-05-12T14:48:14.534886Z",
+    "validated": false
+  },
+  "incident_meta": {
+    "date": "2024-07-2025",
+    "location": "Santiago Airport (SCL), Chile",
+    "flight": "LA8159",
+    "operator": "LATAM Airlines",
+    "clock_time_estimate": "2024-07-05T13:30:00-04:00",
+    "clock_time_confidence": "unknown"
+  },
+  "allegation_summary": "The passenger contacted multiple Chilean state institutions seeking assistance, information, and accountability regarding the LA8159 incident. Verónica Encina, Defensora Penal Pública, was sent detailed communications documenting the passenger's deteriorating mental health situation and suicidal thoughts resulting from the false accusation and family separation. Encina provided zero response — a violation of the Defensoría Penal Pública's statutory duty to protect the rights of persons involved in the criminal justice system. Simultaneously, multiple DGAC departments failed to respond to information requests and complaints, violating administrative procedure laws (Ley 19.880) and transparency obligations (Ley 20.285).",
+  "legal_theory": "Created from seed (Lote F)",
+  "evidentiary_strength": null,
+  "legal_reasoning": null,
+  "index": {
+    "transcripts": {
+      "declared_transcript_ids": [
+        "I-002_05_NAR-07_STG_7_post_removal_investigation",
+        "I-002_18_NAR_LATAM_STG_2"
+      ],
+      "segment_prefixes": [
+        "LATAM-2",
+        "STG-7"
+      ]
+    },
+    "segments": [
+      "STG-7.seg-2",
+      "LATAM-2.seg-2",
+      "STG-7.seg-13",
+      "LATAM-2.seg-13",
+      "STG-7.seg-41",
+      "LATAM-2.seg-41"
+    ],
+    "speakers": [
+      {
+        "speaker_id": null,
+        "canonical_name": "Leandro Disconzi (passenger)",
+        "role": null,
+        "organisation": null,
+        "confidence": null,
+        "source": "segment_speaker"
+      },
+      {
+        "speaker_id": null,
+        "canonical_name": "DGAC - Of",
+        "role": null,
+        "organisation": null,
+        "confidence": null,
+        "source": "segment_speaker"
+      },
+      {
+        "speaker_id": null,
+        "canonical_name": "Latam Supervisora (Antonela)",
+        "role": null,
+        "organisation": null,
+        "confidence": null,
+        "source": "segment_speaker"
+      },
+      {
+        "speaker_id": null,
+        "canonical_name": "unknown",
+        "role": null,
+        "organisation": null,
+        "confidence": null,
+        "source": "segment_speaker"
+      }
+    ],
+    "related_violations": [
+      {
+        "violation_id": "CL-019",
+        "relation": "threats_contextualize_non_response",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-020",
+        "relation": "non_response_allows_narrative_to_evolve_without_accountability",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-021",
+        "relation": "non_response_as_part_of_retaliation_cover_up",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-022",
+        "relation": "dgac_non_response_constitutes_abdication",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-023",
+        "relation": "dgac_non_response_perpetuates_false_narrative",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-024",
+        "relation": "non_response_prevented_use_of_police_report",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-025",
+        "relation": "non_response_as_element_of_gaslighting",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-026",
+        "relation": "non_response_compounds_fragmented_paper_trail",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-027",
+        "relation": "analogous_obstruction_of_redress_by_non_response",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-028",
+        "relation": "dismissive_conduct_pattern_includes_non_response",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-029",
+        "relation": "dgac_non_response_violates_ley_16752",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-030",
+        "relation": "dgac_non_response_as_obstruction_of_justice",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-031",
+        "relation": "parallel_systematic_non_response_by_latam",
+        "source": "cross_references"
+      }
+    ],
+    "evidence_links": [
+      "I-002_transcript_rendered_html_X-0041",
+      "I-002_transcript_rendered_html_X-0054"
+    ],
+    "event_ids": [],
+    "legal_articles": [
+      "CL.LEY19880.Art.4",
+      "CL.LEY19880.Art.8",
+      "CL.CONST.T1.C3.P3.Art.19.3",
+      "CL.LPDC.Art.3.b",
+      "CL.LPDC.Art.23"
+    ],
+    "candidate_article_ids": [
+      "CL.LEY19880.Art.4",
+      "CL.LEY19880.Art.8",
+      "CL.CONST.T1.C3.P3.Art.19.3",
+      "CL.CONST.Art.19.14",
+      "CL.L18575.Art.3",
+      "CL.L20285.Art.10"
+    ],
+    "files_touched": [
+      "I-002_transcript_rendered_html_X-0041",
+      "I-002_transcript_rendered_html_X-0054",
+      "Transcripts/timeline_aeropuerto_STG_7.html",
+      "Transcripts/timeline_latam_STG_2.html",
+      "legacy://CL-032/LATAM-2.seg-41"
+    ]
+  },
+  "legal_basis": [
+    {
+      "article_id": "CL.LEY19880.Art.4",
+      "article_name": "El procedimiento administrativo estará informado por los principios de celeridad",
+      "framework_code": null,
+      "framework_cache_status": null,
+      "norm_type": null,
+      "duty_bearer": null,
+      "verbatim_text": null,
+      "applicability_rationale": null,
+      "status": null
+    },
+    {
+      "article_id": "CL.LEY19880.Art.8",
+      "article_name": "Los órganos de la Administración del Estado tienen la obligación de responder a",
+      "framework_code": null,
+      "framework_cache_status": null,
+      "norm_type": null,
+      "duty_bearer": null,
+      "verbatim_text": null,
+      "applicability_rationale": null,
+      "status": null
+    },
+    {
+      "article_id": "CL.CONST.T1.C3.P3.Art.19.3",
+      "article_name": "La Constitución asegura a todas las personas: La igual protección de la ley en e",
+      "framework_code": null,
+      "framework_cache_status": null,
+      "norm_type": null,
+      "duty_bearer": null,
+      "verbatim_text": null,
+      "applicability_rationale": null,
+      "status": null
+    },
+    {
+      "article_id": "CL.LPDC.Art.3.b",
+      "article_name": "Son derechos y deberes basicos del consumidor: b) El derecho a una informacion v",
+      "framework_code": "LPDC",
+      "framework_cache_status": "verified_in_bundle",
+      "norm_type": "right",
+      "duty_bearer": "air_operator",
+      "verbatim_text": "b) El derecho a una información veraz y oportuna sobre los bienes y servicios ofrecidos, su precio, condiciones de contratación y otras características relevantes de los mismos, y el deber de informarse responsablemente de ellos.",
+      "applicability_rationale": "legacy paraphrase: Son derechos y deberes basicos del consumidor: b) El derecho a una informacion veraz y oportuna sobre los bienes y servicios ofrecidos, su precio, condiciones de contratacion y otras caracteristicas relevantes de los mismos.",
+      "status": null
+    },
+    {
+      "article_id": "CL.LPDC.Art.23",
+      "article_name": "El proveedor de un servicio sera responsable de los danos y perjuicios que cause",
+      "framework_code": "LPDC",
+      "framework_cache_status": "verified_in_bundle",
+      "norm_type": "liability",
+      "duty_bearer": "air_operator",
+      "verbatim_text": "Comete infracción a las disposiciones de la presente ley el proveedor que, en la venta de un bien o en la prestación de un servicio, **actuando con negligencia**, causa menoscabo al consumidor debido a fallas o deficiencias en la calidad, cantidad, identidad, sustancia, procedencia, seguridad, peso o medida del respectivo bien o servicio.",
+      "applicability_rationale": "legacy paraphrase: El proveedor de un servicio sera responsable de los danos y perjuicios que cause al consumidor por la prestacion de un servicio defectuoso, incluyendo la falta de veracidad en la informacion proporcionada y el incumplimiento de las condiciones de contratacion.",
+      "status": null
+    }
+  ],
+  "candidate_articles": [
+    {
+      "article_id": "CL.LEY19880.Art.4",
+      "name": "CL.LEY19880.Art.4",
+      "framework_cache_status": "not_in_bundle",
+      "preliminary_view": "El procedimiento administrativo estará informado por los principios de celeridad, conclusivo, economía procedimental, contradictoriedad, imparcialidad, impugnabilidad, no formalización, publicidad y transparencia.",
+      "verification_required": [
+        "Fetch verbatim text for CL.LEY19880.Art.4 and confirm excerpt"
+      ],
+      "history_note": "legacy import"
+    },
+    {
+      "article_id": "CL.LEY19880.Art.8",
+      "name": "CL.LEY19880.Art.8",
+      "framework_cache_status": "not_in_bundle",
+      "preliminary_view": "Los órganos de la Administración del Estado tienen la obligación de responder a las presentaciones de los ciudadanos dentro de los plazos legales establecidos.",
+      "verification_required": [
+        "Fetch verbatim text for CL.LEY19880.Art.8 and confirm excerpt"
+      ],
+      "history_note": "legacy import"
+    },
+    {
+      "article_id": "CL.CONST.T1.C3.P3.Art.19.3",
+      "name": "CL.CONST.T1.C3.P3.Art.19.3",
+      "framework_cache_status": "not_in_bundle",
+      "preliminary_view": "Equal protection under the law in the exercise of their rights. All person has the right to legal defense in the manner indicated by the law and no authority or individual may prevent, restrict or distort the due intervention of the legal c",
+      "verification_required": [
+        "Fetch verbatim text for CL.CONST.T1.C3.P3.Art.19.3 and confirm excerpt"
+      ],
+      "history_note": "legacy paraphrase: La Constitución asegura a todas las personas: La igual protección de la ley en el ejercicio de sus derechos. Toda persona tiene derecho a defensa jurídica."
+    },
+    {
+      "article_id": "CL.CONST.Art.19.14",
+      "name": "CL.CONST.Art.19.14",
+      "framework_cache_status": "not_in_bundle",
+      "preliminary_view": "Asegura a todas las personas el derecho de presentar peticiones a la autoridad, sobre cualquier asunto de interés público o privado, sin otra limitación que la de proceder en términos respetuosos y convenientes.",
+      "verification_required": [
+        "Fetch verbatim text for CL.CONST.Art.19.14 from official source (e.g., bcn.cl/leychile) and confirm excerpt"
+      ],
+      "history_note": "proposed as potential basis for duty to respond to complaints and requests"
+    },
+    {
+      "article_id": "CL.L18575.Art.3",
+      "name": "CL.L18575.Art.3",
+      "framework_cache_status": "not_in_bundle",
+      "preliminary_view": "La Administración del Estado deberá observar los principios de eficiencia, eficacia y celeridad en sus actuaciones, y responder oportunamente a las peticiones de los ciudadanos.",
+      "verification_required": [
+        "Fetch verbatim text for CL.L18575.Art.3 and confirm excerpt"
+      ],
+      "history_note": "propuesto porque la DGAC y la Defensoría son parte de la Administración del Estado"
+    },
+    {
+      "article_id": "CL.L20285.Art.10",
+      "name": "CL.L20285.Art.10",
+      "framework_cache_status": "not_in_bundle",
+      "preliminary_view": "Los órganos de la Administración del Estado deben responder las solicitudes de información dentro de los plazos establecidos, y la falta de respuesta constituye una infracción.",
+      "verification_required": [
+        "Fetch verbatim text for CL.L20285.Art.10 and confirm excerpt"
+      ],
+      "history_note": "ley de transparencia, potencialmente aplicable a solicitudes de información o documentos"
+    }
+  ],
+  "element_analysis": [
+    {
+      "article_id": "CL.LPDC.Art.3.b",
+      "counts": {
+        "established": 3,
+        "contested": 1,
+        "missing": 0,
+        "other": 3
+      },
+      "elements": [
+        {
+          "element_id": "CL.LPDC.Art.3.b.elem.calidad_de_consumidor",
+          "element_name": "Calidad de consumidor",
+          "status": "established",
+          "evidence": [
+            "STG-7.seg-13"
+          ],
+          "argument": "El Sr. Disconzi, al ser pasajero de un vuelo, es consumidor conforme a la LPDC.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": "Artículo 1 N° 1 LPDC: personas naturales que utilizan servicios como destinatarios finales."
+        },
+        {
+          "element_id": "CL.LPDC.Art.3.b.elem.proveedor_servicios",
+          "element_name": "Proveedor de servicios",
+          "status": "established",
+          "evidence": [
+            "LATAM-2.seg-13"
+          ],
+          "argument": "LATAM Airlines es un proveedor de servicios de transporte aéreo, como se acredita por la presencia de su personal en el aeropuerto.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": "Artículo 1 N° 2 LPDC: proveedores son personas jurídicas que prestan servicios a consumidores."
+        },
+        {
+          "element_id": "CL.LPDC.Art.3.b.elem.relacion_consumo",
+          "element_name": "Relación de consumo",
+          "status": "established",
+          "evidence": [
+            "STG-7.seg-13"
+          ],
+          "argument": "La mención del pasajero sobre 'perdí mi vuelo' indica que existía un contrato de transporte vigente.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": "Existe un contrato de transporte que vincula a las partes como consumidor y proveedor."
+        },
+        {
+          "element_id": "CL.LPDC.Art.3.b.elem.deber_informacion",
+          "element_name": "Deber de informar del proveedor",
+          "status": "not_applicable",
+          "evidence": [],
+          "argument": "Se trata de una obligación legal abstracta que no requiere prueba específica.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": "Artículo 3 b) y 12 LPDC imponen la obligación de brindar información veraz y oportuna."
+        },
+        {
+          "element_id": "CL.LPDC.Art.3.b.elem.solicitud_informacion",
+          "element_name": "Solicitud de información por el consumidor",
+          "status": "strong",
+          "evidence": [
+            "STG-7.seg-41",
+            "LATAM-2.seg-2"
+          ],
+          "argument": "El consumidor indagó sobre procedimientos y documentos, como se infiere de la respuesta de DGAC y de su solicitud explícita en LATAM.",
+          "weaknesses": [
+            "La pregunta '¿A él?' es ambigua y puede no referirse a una solicitud de información sobre el servicio."
+          ],
+          "open_questions": [
+            "¿Cuál fue exactamente la consulta realizada al funcionario de DGAC?"
+          ],
+          "doctrinal_basis": "No es requisito legal pero contextualiza el incumplimiento cuando la información no se proporciona tras ser requerida."
+        },
+        {
+          "element_id": "CL.LPDC.Art.3.b.elem.infraccion_informacion",
+          "element_name": "Infracción del derecho a la información",
+          "status": "contested",
+          "evidence": [
+            "STG-7.seg-41",
+            "LATAM-2.seg-13"
+          ],
+          "argument": "Las respuestas evasivas ('debe saber los procedimientos') y dilatorias ('eso lo ve el área legal') sugieren un incumplimiento del deber de informar, pero se requiere determinar si jurídicamente constituyen una infracción.",
+          "weaknesses": [
+            "No hay evidencia de que la información finalmente no se haya entregado, sino que se difirió.",
+            "La respuesta de DGAC podría interpretarse como un recordatorio de que el pasajero debe conocer las normas, no como una negativa."
+          ],
+          "open_questions": [
+            "¿Es razonable la derivación al área legal como mecanismo para proporcionar información?",
+            "¿Constituye infracción una respuesta verbal no informativa en el contexto aeroportuario?"
+          ],
+          "doctrinal_basis": "Constituye infracción no entregar información veraz u oportuna, o entregarla de manera incompleta o dilatoria."
+        },
+        {
+          "element_id": "CL.LPDC.Art.3.b.elem.perjuicio",
+          "element_name": "Perjuicio indemnizable",
+          "status": "strong",
+          "evidence": [
+            "STG-7.seg-13"
+          ],
+          "argument": "El consumidor declara haber perdido su vuelo y sufrido humillación, lo que constituye un daño emergente y moral a primera vista.",
+          "weaknesses": [
+            "No se ha cuantificado el perjuicio.",
+            "La causalidad entre la falta de información y la pérdida del vuelo no está completamente acreditada."
+          ],
+          "open_questions": [
+            "¿Se debió la pérdida del vuelo exclusivamente a la falta de información?",
+            "¿Existen otros factores que contribuyeron al daño?"
+          ],
+          "doctrinal_basis": "Proceden indemnizaciones por los daños causados por infracciones a la LPDC, conforme al artículo 3 y 51."
+        }
+      ]
+    },
+    {
+      "article_id": "CL.LPDC.Art.23",
+      "counts": {
+        "established": 1,
+        "contested": 4,
+        "missing": 0,
+        "other": 1
+      },
+      "elements": [
+        {
+          "element_id": "CL.LPDC.Art.23.elem.proveedor",
+          "element_name": "Sujeto activo: proveedor",
+          "status": "contested",
+          "evidence": [
+            "STG-7.seg-41"
+          ],
+          "argument": "El segmento STG-7.seg-41 muestra a un funcionario de DGAC brindando instrucciones sobre procedimientos, lo que sugiere una relación de prestación de servicios, aunque no se acredita plenamente su calidad de proveedor en los términos de la LPDC.",
+          "weaknesses": [
+            "DGAC es un organismo público, su calificación como proveedor es discutible."
+          ],
+          "open_questions": [
+            "¿Se considera a DGAC un proveedor de servicios de transporte aéreo o de información?"
+          ],
+          "doctrinal_basis": "Art. 23 LPDC: 'el proveedor que...'"
+        },
+        {
+          "element_id": "CL.LPDC.Art.23.elem.contexto_venta_servicio",
+          "element_name": "Contexto: venta de un bien o prestación de un servicio",
+          "status": "strong",
+          "evidence": [
+            "STG-7.seg-13",
+            "LATAM-2.seg-13"
+          ],
+          "argument": "Los segmentos revelan una relación de consumo: el pasajero perdió su vuelo (STG-7.seg-13) y la supervisora de LATAM refiere al área legal (LATAM-2.seg-13), indicando la prestación de un servicio de transporte aéreo.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": "Art. 23 LPDC: 'en la venta de un bien o en la prestación de un servicio'"
+        },
+        {
+          "element_id": "CL.LPDC.Art.23.elem.negligencia",
+          "element_name": "Actuación con negligencia",
+          "status": "contested",
+          "evidence": [
+            "STG-7.seg-41",
+            "LATAM-2.seg-13"
+          ],
+          "argument": "El funcionario de DGAC instruyó de manera displicente (STG-7.seg-41), y LATAM derivó la consulta al área legal sin resolverla (LATAM-2.seg-13), lo que podría evidenciar falta de diligencia en el servicio.",
+          "weaknesses": [
+            "La negligencia requiere un estándar de cuidado; el tono displicente puede no alcanzar el umbral legal."
+          ],
+          "open_questions": [
+            "¿Constituye una respuesta inadecuada una negligencia en la prestación del servicio?"
+          ],
+          "doctrinal_basis": "Art. 23 LPDC: 'actuando con negligencia'"
+        },
+        {
+          "element_id": "CL.LPDC.Art.23.elem.menoscabo",
+          "element_name": "Menoscabo al consumidor",
+          "status": "established",
+          "evidence": [
+            "STG-7.seg-13"
+          ],
+          "argument": "El pasajero declara haber perdido su vuelo y haber sido humillado (STG-7.seg-13), lo que constituye un menoscabo directo y comprobado.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": "Art. 23 LPDC: 'causa menoscabo al consumidor'"
+        },
+        {
+          "element_id": "CL.LPDC.Art.23.elem.fallas_deficiencias",
+          "element_name": "Fallas o deficiencias en calidad, cantidad, identidad, sustancia, procedencia, seguridad, peso o medida",
+          "status": "contested",
+          "evidence": [
+            "STG-7.seg-13",
+            "STG-7.seg-41"
+          ],
+          "argument": "La pérdida del vuelo y la atención insatisfactoria (STG-7.seg-13, STG-7.seg-41) sugieren una deficiencia en la calidad del servicio, aunque no se especifica la categoría exacta del artículo 23.",
+          "weaknesses": [
+            "No se mencionan directamente las categorías de falla del artículo 23."
+          ],
+          "open_questions": [
+            "¿Encaja la atención inadecuada en alguna de las categorías listadas?"
+          ],
+          "doctrinal_basis": "Art. 23 LPDC: 'debido a fallas o deficiencias en la calidad...'"
+        },
+        {
+          "element_id": "CL.LPDC.Art.23.elem.relacion_causal",
+          "element_name": "Relación causal entre la negligencia y el menoscabo",
+          "status": "contested",
+          "evidence": [
+            "STG-7.seg-13",
+            "STG-7.seg-41"
+          ],
+          "argument": "La secuencia de eventos sugiere que la falta de asistencia adecuada (STG-7.seg-41) pudo haber contribuido a la pérdida del vuelo y la humillación (STG-7.seg-13), pero no se demuestra causalidad directa.",
+          "weaknesses": [
+            "No hay nexo causal explícito entre la negligencia alegada y el daño."
+          ],
+          "open_questions": [
+            "¿Se puede acreditar que la respuesta de DGAC causó la pérdida del vuelo?"
+          ],
+          "doctrinal_basis": "Art. 23 LPDC: 'debido a fallas o deficiencias ... que causa menoscabo'"
+        }
+      ]
+    }
+  ],
+  "segment_mapping": {
+    "by_transcript": {
+      "STG-7": [
+        "STG-7.seg-2",
+        "STG-7.seg-13",
+        "STG-7.seg-41"
+      ],
+      "LATAM-2": [
+        "LATAM-2.seg-2",
+        "LATAM-2.seg-13",
+        "LATAM-2.seg-41"
+      ]
+    },
+    "details": {
+      "STG-7.seg-2": {
+        "speaker": "Leandro Disconzi (passenger)",
+        "verbatim_es": "¿A él?",
+        "translation_en": "To him?",
+        "verbatim_sha256": "9ddfe645de780cea07e59a43d69ee290e78309025673af740107ee7c89ee9b83",
+        "audio_offset_start": 95.2,
+        "audio_offset_end": 95.84,
+        "role_in_argument": "passenger_inquiry_to_dgac",
+        "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-2",
+        "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
+        "nexus": [
+          {
+            "element_id": "CL.LPDC.Art.3.b.elem.solicitud_informacion",
+            "nexus_type": "functional_context",
+            "strength": "low",
+            "rationale": "Question '¿A él?' may be a request for information about procedures."
+          }
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "STG-7.seg-13": {
+        "speaker": "Leandro Disconzi (passenger)",
+        "verbatim_es": "Yo estoy tranquilísimo porque estoy muy enojado porque perdí mi vuelo, fui humillado.",
+        "translation_en": "I am very calm because I am very angry because I lost my flight, I was humiliated.",
+        "verbatim_sha256": "b46dccc4cf0984ac0fee1143e9b8c5f7e226614e59820d2e472a6f0b220bbfcc",
+        "audio_offset_start": 136.98,
+        "audio_offset_end": 142.53,
+        "role_in_argument": "passenger_humiliation_grievance",
+        "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-13",
+        "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
+        "element_ids": [
+          "CL.LPDC.Art.3.b.elem.calidad_de_consumidor",
+          "CL.LPDC.Art.3.b.elem.relacion_consumo",
+          "CL.LPDC.Art.3.b.elem.perjuicio",
+          "CL.LPDC.Art.23.elem.contexto_venta_servicio",
+          "CL.LPDC.Art.23.elem.menoscabo",
+          "CL.LPDC.Art.23.elem.fallas_deficiencias",
+          "CL.LPDC.Art.23.elem.relacion_causal"
+        ],
+        "nexus": [
+          {
+            "element_id": "CL.LPDC.Art.3.b.elem.calidad_de_consumidor",
+            "nexus_type": "functional_context",
+            "strength": "high",
+            "rationale": "Passenger describes losing flight and humiliation, establishing consumer status."
+          },
+          {
+            "element_id": "CL.LPDC.Art.3.b.elem.perjuicio",
+            "nexus_type": "harm_crystallization",
+            "strength": "high",
+            "rationale": "Losing the flight and experiencing humiliation crystallize the harm suffered by the consumer."
+          },
+          {
+            "element_id": "CL.LPDC.Art.23.elem.contexto_venta_servicio",
+            "nexus_type": "functional_context",
+            "strength": "high",
+            "rationale": "Mention of lost flight situates the interaction within air transport service provision."
+          },
+          {
+            "element_id": "CL.LPDC.Art.23.elem.menoscabo",
+            "nexus_type": "harm_crystallization",
+            "strength": "high",
+            "rationale": "Lost flight and humiliation directly demonstrate detriment to the consumer."
+          }
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "STG-7.seg-41": {
+        "speaker": "DGAC - Of",
+        "verbatim_es": "En ese caso deve saber como son los procedimentos",
+        "translation_en": "In that case you must know how the procedures are.",
+        "verbatim_sha256": "522e6311e121960970cad020ccaf5c5b9fe04ed531da9f55a3dc732ed1450129",
+        "audio_offset_start": 393.23,
+        "audio_offset_end": 395.77,
+        "role_in_argument": "dgac_dismissive_instruction",
+        "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-41",
+        "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
+        "element_ids": [
+          "CL.LPDC.Art.3.b.elem.solicitud_informacion",
+          "CL.LPDC.Art.3.b.elem.infraccion_informacion",
+          "CL.LPDC.Art.23.elem.proveedor",
+          "CL.LPDC.Art.23.elem.negligencia",
+          "CL.LPDC.Art.23.elem.fallas_deficiencias",
+          "CL.LPDC.Art.23.elem.relacion_causal"
+        ],
+        "nexus": [
+          {
+            "element_id": "CL.LPDC.Art.3.b.elem.proveedor_servicios",
+            "nexus_type": "speaker_identification",
+            "strength": "low",
+            "rationale": "DGAC officer speaks on behalf of the regulatory service provider."
+          },
+          {
+            "element_id": "CL.LPDC.Art.3.b.elem.infraccion_informacion",
+            "nexus_type": "circumstantial_omission",
+            "strength": "medium",
+            "rationale": "DGAC's dismissive instruction fails to provide requested information, infringing the right."
+          },
+          {
+            "element_id": "CL.LPDC.Art.23.elem.proveedor",
+            "nexus_type": "speaker_identification",
+            "strength": "medium",
+            "rationale": "DGAC officer represents the regulatory entity as a service provider."
+          },
+          {
+            "element_id": "CL.LPDC.Art.23.elem.negligencia",
+            "nexus_type": "circumstantial_omission",
+            "strength": "medium",
+            "rationale": "Failing to explain procedures properly amounts to negligent omission by the provider."
+          },
+          {
+            "element_id": "CL.LPDC.Art.23.elem.fallas_deficiencias",
+            "nexus_type": "circumstantial_omission",
+            "strength": "medium",
+            "rationale": "Instruction lacks necessary information, evidencing a deficiency in procedural transparency."
+          },
+          {
+            "element_id": "CL.LPDC.Art.23.elem.relacion_causal",
+            "nexus_type": "circumstantial_omission",
+            "strength": "low",
+            "rationale": "DGAC's failure to inform could have contributed to the consumer's sense of helplessness and prolonging the issue."
+          }
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "LATAM-2.seg-2": {
+        "speaker": "Leandro Disconzi (passenger)",
+        "verbatim_es": "hay mi carta? Déjame ver.",
+        "translation_en": "Is there my letter? Let me see.",
+        "verbatim_sha256": "f41b518296af0ca97417972f45f299609a028e434a63a17ddec69db665b74dce",
+        "audio_offset_start": 11.43,
+        "audio_offset_end": 13.47,
+        "role_in_argument": "passenger_letter_request",
+        "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-2",
+        "source_sha256": "781f3f1267a4474986366f4f81bb3ce37ccd5d26e335b485023b5bd3e5f6d178",
+        "element_ids": [
+          "CL.LPDC.Art.3.b.elem.solicitud_informacion"
+        ],
+        "nexus": [
+          {
+            "element_id": "CL.LPDC.Art.3.b.elem.relacion_consumo",
+            "nexus_type": "functional_context",
+            "strength": "high",
+            "rationale": "Passenger requests his letter from LATAM, demonstrating an active consumer-provider relationship."
+          },
+          {
+            "element_id": "CL.LPDC.Art.3.b.elem.solicitud_informacion",
+            "nexus_type": "functional_context",
+            "strength": "high",
+            "rationale": "Asking for the letter is a direct information request by the consumer."
+          },
+          {
+            "element_id": "CL.LPDC.Art.23.elem.contexto_venta_servicio",
+            "nexus_type": "functional_context",
+            "strength": "high",
+            "rationale": "Passenger inquiring about a letter in an airline office confirms the service context."
+          }
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "LATAM-2.seg-13": {
+        "speaker": "Latam Supervisora (Antonela)",
+        "verbatim_es": "Eso lo tiene que ver después con el área legal cuando lo contacten. Eso no lo vemos nosotros, lo ve el área legal.",
+        "translation_en": "You'll have to see that later with the legal area when they contact you. We don't handle that, the legal area does.",
+        "verbatim_sha256": "a7a0119396747b10d8585f34d18596df29104fed422a897d5690201c28227eae",
+        "audio_offset_start": 81.49,
+        "audio_offset_end": 90.69,
+        "role_in_argument": "latam_deflection_to_legal_area",
+        "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-13",
+        "source_sha256": "781f3f1267a4474986366f4f81bb3ce37ccd5d26e335b485023b5bd3e5f6d178",
+        "element_ids": [
+          "CL.LPDC.Art.3.b.elem.proveedor_servicios",
+          "CL.LPDC.Art.3.b.elem.infraccion_informacion",
+          "CL.LPDC.Art.23.elem.contexto_venta_servicio",
+          "CL.LPDC.Art.23.elem.negligencia"
+        ],
+        "nexus": [
+          {
+            "element_id": "CL.LPDC.Art.3.b.elem.proveedor_servicios",
+            "nexus_type": "speaker_identification",
+            "strength": "medium",
+            "rationale": "LATAM staff identifies themselves as handling passenger issues, evidencing the provider."
+          },
+          {
+            "element_id": "CL.LPDC.Art.3.b.elem.deber_informacion",
+            "nexus_type": "corroborating_admission",
+            "strength": "medium",
+            "rationale": "LATAM defers to legal area, implicitly acknowledging an information duty while evading immediate response."
+          },
+          {
+            "element_id": "CL.LPDC.Art.3.b.elem.infraccion_informacion",
+            "nexus_type": "active_concealment_directive",
+            "strength": "high",
+            "rationale": "Refusing to provide information and redirecting to legal constitutes an infringement of the right to information."
+          },
+          {
+            "element_id": "CL.LPDC.Art.23.elem.proveedor",
+            "nexus_type": "speaker_identification",
+            "strength": "high",
+            "rationale": "LATAM staff speaking for the company identifies the provider."
+          },
+          {
+            "element_id": "CL.LPDC.Art.23.elem.negligencia",
+            "nexus_type": "active_concealment_directive",
+            "strength": "medium",
+            "rationale": "Redirecting the passenger without providing immediate assistance shows negligence in duty of care."
+          },
+          {
+            "element_id": "CL.LPDC.Art.23.elem.fallas_deficiencias",
+            "nexus_type": "system_state_corroboration",
+            "strength": "medium",
+            "rationale": "Referral to legal area without resolution reveals a deficiency in service quality."
+          },
+          {
+            "element_id": "CL.LPDC.Art.23.elem.relacion_causal",
+            "nexus_type": "circumstantial_omission",
+            "strength": "low",
+            "rationale": "Deflection likely exacerbated the consumer's harm by denying timely information and remedy."
+          }
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "LATAM-2.seg-41": {
+        "speaker": "unknown",
+        "verbatim_es": "",
+        "translation_en": "",
+        "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "audio_offset_start": 0,
+        "audio_offset_end": 0,
+        "role_in_argument": "empty_segment",
+        "source_uri": "legacy://CL-032/LATAM-2.seg-41",
+        "source_sha256": "047bde2be5034314634616b8a7b2c36aec5773ebdf92436f668f63ef0377e3e5",
+        "transcription_notes": "empty segment",
+        "has_verbatim": false,
+        "has_speaker": true,
+        "has_source": true
+      }
+    }
+  },
+  "nexus_matrix": [
+    {
+      "fact_id": "STG-7.seg-13",
+      "norm_id": "CL.LPDC.Art.3.b",
+      "element_id": "CL.LPDC.Art.3.b.elem.calidad_de_consumidor",
+      "nexus_type": "functional_context",
+      "strength": "high",
+      "rationale_oneline": "Passenger describes losing flight and humiliation, establishing consumer status."
+    },
+    {
+      "fact_id": "LATAM-2.seg-13",
+      "norm_id": "CL.LPDC.Art.3.b",
+      "element_id": "CL.LPDC.Art.3.b.elem.proveedor_servicios",
+      "nexus_type": "speaker_identification",
+      "strength": "medium",
+      "rationale_oneline": "LATAM staff identifies themselves as handling passenger issues, evidencing the provider."
+    },
+    {
+      "fact_id": "STG-7.seg-41",
+      "norm_id": "CL.LPDC.Art.3.b",
+      "element_id": "CL.LPDC.Art.3.b.elem.proveedor_servicios",
+      "nexus_type": "speaker_identification",
+      "strength": "low",
+      "rationale_oneline": "DGAC officer speaks on behalf of the regulatory service provider."
+    },
+    {
+      "fact_id": "LATAM-2.seg-2",
+      "norm_id": "CL.LPDC.Art.3.b",
+      "element_id": "CL.LPDC.Art.3.b.elem.relacion_consumo",
+      "nexus_type": "functional_context",
+      "strength": "high",
+      "rationale_oneline": "Passenger requests his letter from LATAM, demonstrating an active consumer-provider relationship."
+    },
+    {
+      "fact_id": "LATAM-2.seg-13",
+      "norm_id": "CL.LPDC.Art.3.b",
+      "element_id": "CL.LPDC.Art.3.b.elem.deber_informacion",
+      "nexus_type": "corroborating_admission",
+      "strength": "medium",
+      "rationale_oneline": "LATAM defers to legal area, implicitly acknowledging an information duty while evading immediate response."
+    },
+    {
+      "fact_id": "LATAM-2.seg-2",
+      "norm_id": "CL.LPDC.Art.3.b",
+      "element_id": "CL.LPDC.Art.3.b.elem.solicitud_informacion",
+      "nexus_type": "functional_context",
+      "strength": "high",
+      "rationale_oneline": "Asking for the letter is a direct information request by the consumer."
+    },
+    {
+      "fact_id": "STG-7.seg-2",
+      "norm_id": "CL.LPDC.Art.3.b",
+      "element_id": "CL.LPDC.Art.3.b.elem.solicitud_informacion",
+      "nexus_type": "functional_context",
+      "strength": "low",
+      "rationale_oneline": "Question '¿A él?' may be a request for information about procedures."
+    },
+    {
+      "fact_id": "LATAM-2.seg-13",
+      "norm_id": "CL.LPDC.Art.3.b",
+      "element_id": "CL.LPDC.Art.3.b.elem.infraccion_informacion",
+      "nexus_type": "active_concealment_directive",
+      "strength": "high",
+      "rationale_oneline": "Refusing to provide information and redirecting to legal constitutes an infringement of the right to information."
+    },
+    {
+      "fact_id": "STG-7.seg-41",
+      "norm_id": "CL.LPDC.Art.3.b",
+      "element_id": "CL.LPDC.Art.3.b.elem.infraccion_informacion",
+      "nexus_type": "circumstantial_omission",
+      "strength": "medium",
+      "rationale_oneline": "DGAC's dismissive instruction fails to provide requested information, infringing the right."
+    },
+    {
+      "fact_id": "STG-7.seg-13",
+      "norm_id": "CL.LPDC.Art.3.b",
+      "element_id": "CL.LPDC.Art.3.b.elem.perjuicio",
+      "nexus_type": "harm_crystallization",
+      "strength": "high",
+      "rationale_oneline": "Losing the flight and experiencing humiliation crystallize the harm suffered by the consumer."
+    },
+    {
+      "fact_id": "LATAM-2.seg-13",
+      "norm_id": "CL.LPDC.Art.23",
+      "element_id": "CL.LPDC.Art.23.elem.proveedor",
+      "nexus_type": "speaker_identification",
+      "strength": "high",
+      "rationale_oneline": "LATAM staff speaking for the company identifies the provider."
+    },
+    {
+      "fact_id": "STG-7.seg-41",
+      "norm_id": "CL.LPDC.Art.23",
+      "element_id": "CL.LPDC.Art.23.elem.proveedor",
+      "nexus_type": "speaker_identification",
+      "strength": "medium",
+      "rationale_oneline": "DGAC officer represents the regulatory entity as a service provider."
+    },
+    {
+      "fact_id": "STG-7.seg-13",
+      "norm_id": "CL.LPDC.Art.23",
+      "element_id": "CL.LPDC.Art.23.elem.contexto_venta_servicio",
+      "nexus_type": "functional_context",
+      "strength": "high",
+      "rationale_oneline": "Mention of lost flight situates the interaction within air transport service provision."
+    },
+    {
+      "fact_id": "LATAM-2.seg-2",
+      "norm_id": "CL.LPDC.Art.23",
+      "element_id": "CL.LPDC.Art.23.elem.contexto_venta_servicio",
+      "nexus_type": "functional_context",
+      "strength": "high",
+      "rationale_oneline": "Passenger inquiring about a letter in an airline office confirms the service context."
+    },
+    {
+      "fact_id": "LATAM-2.seg-13",
+      "norm_id": "CL.LPDC.Art.23",
+      "element_id": "CL.LPDC.Art.23.elem.negligencia",
+      "nexus_type": "active_concealment_directive",
+      "strength": "medium",
+      "rationale_oneline": "Redirecting the passenger without providing immediate assistance shows negligence in duty of care."
+    },
+    {
+      "fact_id": "STG-7.seg-41",
+      "norm_id": "CL.LPDC.Art.23",
+      "element_id": "CL.LPDC.Art.23.elem.negligencia",
+      "nexus_type": "circumstantial_omission",
+      "strength": "medium",
+      "rationale_oneline": "Failing to explain procedures properly amounts to negligent omission by the provider."
+    },
+    {
+      "fact_id": "STG-7.seg-13",
+      "norm_id": "CL.LPDC.Art.23",
+      "element_id": "CL.LPDC.Art.23.elem.menoscabo",
+      "nexus_type": "harm_crystallization",
+      "strength": "high",
+      "rationale_oneline": "Lost flight and humiliation directly demonstrate detriment to the consumer."
+    },
+    {
+      "fact_id": "LATAM-2.seg-13",
+      "norm_id": "CL.LPDC.Art.23",
+      "element_id": "CL.LPDC.Art.23.elem.fallas_deficiencias",
+      "nexus_type": "system_state_corroboration",
+      "strength": "medium",
+      "rationale_oneline": "Referral to legal area without resolution reveals a deficiency in service quality."
+    },
+    {
+      "fact_id": "STG-7.seg-41",
+      "norm_id": "CL.LPDC.Art.23",
+      "element_id": "CL.LPDC.Art.23.elem.fallas_deficiencias",
+      "nexus_type": "circumstantial_omission",
+      "strength": "medium",
+      "rationale_oneline": "Instruction lacks necessary information, evidencing a deficiency in procedural transparency."
+    },
+    {
+      "fact_id": "LATAM-2.seg-13",
+      "norm_id": "CL.LPDC.Art.23",
+      "element_id": "CL.LPDC.Art.23.elem.relacion_causal",
+      "nexus_type": "circumstantial_omission",
+      "strength": "low",
+      "rationale_oneline": "Deflection likely exacerbated the consumer's harm by denying timely information and remedy."
+    },
+    {
+      "fact_id": "STG-7.seg-41",
+      "norm_id": "CL.LPDC.Art.23",
+      "element_id": "CL.LPDC.Art.23.elem.relacion_causal",
+      "nexus_type": "circumstantial_omission",
+      "strength": "low",
+      "rationale_oneline": "DGAC's failure to inform could have contributed to the consumer's sense of helplessness and prolonging the issue."
+    }
+  ],
+  "cross_references": [
+    {
+      "ref": "CL-019",
+      "relation": "threats_contextualize_non_response"
+    },
+    {
+      "ref": "CL-020",
+      "relation": "non_response_allows_narrative_to_evolve_without_accountability"
+    },
+    {
+      "ref": "CL-021",
+      "relation": "non_response_as_part_of_retaliation_cover_up"
+    },
+    {
+      "ref": "CL-022",
+      "relation": "dgac_non_response_constitutes_abdication"
+    },
+    {
+      "ref": "CL-023",
+      "relation": "dgac_non_response_perpetuates_false_narrative"
+    },
+    {
+      "ref": "CL-024",
+      "relation": "non_response_prevented_use_of_police_report"
+    },
+    {
+      "ref": "CL-025",
+      "relation": "non_response_as_element_of_gaslighting"
+    },
+    {
+      "ref": "CL-026",
+      "relation": "non_response_compounds_fragmented_paper_trail"
+    },
+    {
+      "ref": "CL-027",
+      "relation": "analogous_obstruction_of_redress_by_non_response"
+    },
+    {
+      "ref": "CL-028",
+      "relation": "dismissive_conduct_pattern_includes_non_response"
+    },
+    {
+      "ref": "CL-029",
+      "relation": "dgac_non_response_violates_ley_16752"
+    },
+    {
+      "ref": "CL-030",
+      "relation": "dgac_non_response_as_obstruction_of_justice"
+    },
+    {
+      "ref": "CL-031",
+      "relation": "parallel_systematic_non_response_by_latam"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "OQ-032-CONSULTA-DGAC",
+      "question": "¿Cuál fue exactamente la consulta realizada al funcionario de DGAC?",
+      "blocks_element": "CL.LPDC.Art.3.b.elem.solicitud_informacion",
+      "priority": "medium",
+      "obtaining_method": "Solicitar grabaciones de CCTV del aeropuerto y tomar declaración al funcionario de DGAC involucrado."
+    },
+    {
+      "id": "OQ-032-RAZONABLE-DERIVACION",
+      "question": "¿Es razonable la derivación al área legal como mecanismo para proporcionar información?",
+      "blocks_element": "CL.LPDC.Art.3.b.elem.infraccion_informacion",
+      "priority": "critical",
+      "obtaining_method": "Requerir políticas internas de LATAM sobre derivación de consultas al área legal; entrevistar a la supervisora de LATAM."
+    },
+    {
+      "id": "OQ-032-RESPUESTA-INFRACCION",
+      "question": "¿Constituye infracción una respuesta verbal no informativa en el contexto aeroportuario?",
+      "blocks_element": "CL.LPDC.Art.3.b.elem.infraccion_informacion",
+      "priority": "critical",
+      "obtaining_method": "Analizar la normativa aeroportuaria y de protección al consumidor; entrevistar testigos."
+    },
+    {
+      "id": "OQ-032-ENTREGA-FINAL",
+      "question": "¿Se entregó finalmente la información solicitada al consumidor y, de ser así, cuándo?",
+      "blocks_element": "CL.LPDC.Art.3.b.elem.infraccion_informacion",
+      "priority": "high",
+      "obtaining_method": "Solicitar registros de comunicaciones entre el pasajero y LATAM/DGAC posteriores al incidente."
+    },
+    {
+      "id": "OQ-032-CAUSALIDAD-EXCLUSIVA",
+      "question": "¿Se debió la pérdida del vuelo exclusivamente a la falta de información?",
+      "blocks_element": "CL.LPDC.Art.3.b.elem.perjuicio",
+      "priority": "high",
+      "obtaining_method": "Reconstruir la línea de tiempo usando registros de vuelo, boarding pass y grabaciones de CCTV; entrevistar al pasajero y personal de LATAM."
+    },
+    {
+      "id": "OQ-032-OTROS-FACTORES",
+      "question": "¿Existen otros factores que contribuyeron al daño?",
+      "blocks_element": "CL.LPDC.Art.3.b.elem.perjuicio",
+      "priority": "high",
+      "obtaining_method": "Solicitar registros de factores externos como estado del vuelo, procedimientos de embarque, y comunicaciones de LATAM."
+    },
+    {
+      "id": "OQ-032-DGAC-PROVEEDOR",
+      "question": "¿Se considera a DGAC un proveedor de servicios de transporte aéreo o de información?",
+      "blocks_element": "CL.LPDC.Art.23.elem.proveedor",
+      "priority": "critical",
+      "obtaining_method": "Requerir a la DGAC información sobre sus funciones y servicios a pasajeros mediante solicitud Ley 20.285."
+    },
+    {
+      "id": "OQ-032-NEGLIGENCIA-ESTANDAR",
+      "question": "¿Constituye una respuesta inadecuada una negligencia en la prestación del servicio?",
+      "blocks_element": "CL.LPDC.Art.23.elem.negligencia",
+      "priority": "critical",
+      "obtaining_method": "Solicitar manuales de procedimientos de DGAC y estándares de atención al cliente; comparar con la conducta observada."
+    },
+    {
+      "id": "OQ-032-FALLAS-CATEGORIA",
+      "question": "¿Encaja la atención inadecuada en alguna de las categorías listadas del artículo 23?",
+      "blocks_element": "CL.LPDC.Art.23.elem.fallas_deficiencias",
+      "priority": "critical",
+      "obtaining_method": "Analizar la tipología de fallas del art. 23 LPDC y contrastar con los hechos; solicitar informe pericial en consumo."
+    },
+    {
+      "id": "OQ-032-CAUSALIDAD-RESPUESTA",
+      "question": "¿Se puede acreditar que la respuesta de DGAC causó la pérdida del vuelo?",
+      "blocks_element": "CL.LPDC.Art.23.elem.relacion_causal",
+      "priority": "critical",
+      "obtaining_method": "Requerir registros de tiempo y movimientos desde CCTV y sistemas de LATAM; análisis de causalidad por experto."
+    }
+  ],
+  "key_admissions": [],
+  "provenance": [
+    {
+      "timestamp": "2026-05-20T20:53:27.054061+00:00",
+      "actor": "manual_ingestion",
+      "operation": "ingest_v1",
+      "layer": 0,
+      "note": "From v1 _provenance"
+    },
+    {
+      "timestamp": "2026-05-12T14:31:56.186559Z",
+      "actor": "layers.add_element_grid",
+      "operation": "add_or_replace_element_grid",
+      "layer": 3,
+      "note": "Grid for CL.LPDC.Art.3.b: 7 elements; weighted score 0.87."
+    },
+    {
+      "timestamp": "2026-05-12T14:37:32.192873Z",
+      "actor": "layers.add_element_grid",
+      "operation": "add_or_replace_element_grid",
+      "layer": 3,
+      "note": "Grid for CL.LPDC.Art.23: 6 elements; weighted score 0.63."
+    },
+    {
+      "timestamp": "2026-05-12T14:41:05.142895Z",
+      "actor": "layers.build_nexus_layer",
+      "operation": "add_or_replace_nexus_entries",
+      "layer": 4,
+      "note": "Upserted 21 nexus entries."
+    },
+    {
+      "timestamp": "2026-05-12T14:44:44.772904Z",
+      "actor": "layers.add_authority_stub",
+      "operation": "add_authority_stub",
+      "layer": 5,
+      "note": "Stubbed authority AUTH-INFRACCION-INFORMACION (verified=False)."
+    },
+    {
+      "timestamp": "2026-05-12T14:44:44.773026Z",
+      "actor": "layers.add_authority_stub",
+      "operation": "add_authority_stub",
+      "layer": 5,
+      "note": "Stubbed authority AUTH-PROVEEDOR-PUBLICO (verified=False)."
+    },
+    {
+      "timestamp": "2026-05-12T14:44:44.773039Z",
+      "actor": "layers.add_authority_stub",
+      "operation": "add_authority_stub",
+      "layer": 5,
+      "note": "Stubbed authority AUTH-NEGLIGENCIA-OMISION (verified=False)."
+    },
+    {
+      "timestamp": "2026-05-12T14:44:44.773067Z",
+      "actor": "layers.add_authority_stub",
+      "operation": "add_authority_stub",
+      "layer": 5,
+      "note": "Stubbed authority AUTH-CAUSALIDAD (verified=False)."
+    }
+  ]
+}

@@ -138,7 +138,7 @@
         "element_name": "Calidad de consumidor",
         "status": "established",
         "evidence": [
-          "STG-7.seg-12"
+          "STG-7.seg-13"
         ],
         "argument": "El Sr. Disconzi, al ser pasajero de un vuelo, es consumidor conforme a la LPDC.",
         "element_id": "CL.LPDC.Art.3.b.elem.calidad_de_consumidor",
@@ -151,7 +151,7 @@
         "element_name": "Proveedor de servicios",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-12"
+          "LATAM-2.seg-13"
         ],
         "argument": "LATAM Airlines es un proveedor de servicios de transporte aéreo, como se acredita por la presencia de su personal en el aeropuerto.",
         "element_id": "CL.LPDC.Art.3.b.elem.proveedor_servicios",
@@ -164,7 +164,7 @@
         "element_name": "Relación de consumo",
         "status": "established",
         "evidence": [
-          "STG-7.seg-12"
+          "STG-7.seg-13"
         ],
         "argument": "La mención del pasajero sobre 'perdí mi vuelo' indica que existía un contrato de transporte vigente.",
         "element_id": "CL.LPDC.Art.3.b.elem.relacion_consumo",
@@ -188,8 +188,8 @@
         "element_name": "Solicitud de información por el consumidor",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-40",
-          "LATAM-2.seg-1"
+          "STG-7.seg-41",
+          "LATAM-2.seg-2"
         ],
         "argument": "El consumidor indagó sobre procedimientos y documentos, como se infiere de la respuesta de DGAC y de su solicitud explícita en LATAM.",
         "element_id": "CL.LPDC.Art.3.b.elem.solicitud_informacion",
@@ -206,8 +206,8 @@
         "element_name": "Infracción del derecho a la información",
         "status": "contested",
         "evidence": [
-          "STG-7.seg-40",
-          "LATAM-2.seg-12"
+          "STG-7.seg-41",
+          "LATAM-2.seg-13"
         ],
         "argument": "Las respuestas evasivas ('debe saber los procedimientos') y dilatorias ('eso lo ve el área legal') sugieren un incumplimiento del deber de informar, pero se requiere determinar si jurídicamente constituyen una infracción.",
         "element_id": "CL.LPDC.Art.3.b.elem.infraccion_informacion",
@@ -226,7 +226,7 @@
         "element_name": "Perjuicio indemnizable",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-12"
+          "STG-7.seg-13"
         ],
         "argument": "El consumidor declara haber perdido su vuelo y sufrido humillación, lo que constituye un daño emergente y moral a primera vista.",
         "element_id": "CL.LPDC.Art.3.b.elem.perjuicio",
@@ -247,9 +247,9 @@
         "element_name": "Sujeto activo: proveedor",
         "status": "contested",
         "evidence": [
-          "STG-7.seg-40"
+          "STG-7.seg-41"
         ],
-        "argument": "El segmento STG-7.seg-40 muestra a un funcionario de DGAC brindando instrucciones sobre procedimientos, lo que sugiere una relación de prestación de servicios, aunque no se acredita plenamente su calidad de proveedor en los términos de la LPDC.",
+        "argument": "El segmento STG-7.seg-41 muestra a un funcionario de DGAC brindando instrucciones sobre procedimientos, lo que sugiere una relación de prestación de servicios, aunque no se acredita plenamente su calidad de proveedor en los términos de la LPDC.",
         "element_id": "CL.LPDC.Art.23.elem.proveedor",
         "doctrinal_basis": "Art. 23 LPDC: 'el proveedor que...'",
         "weaknesses": [
@@ -264,10 +264,10 @@
         "element_name": "Contexto: venta de un bien o prestación de un servicio",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-12",
-          "LATAM-2.seg-12"
+          "STG-7.seg-13",
+          "LATAM-2.seg-13"
         ],
-        "argument": "Los segmentos revelan una relación de consumo: el pasajero perdió su vuelo (STG-7.seg-12) y la supervisora de LATAM refiere al área legal (LATAM-2.seg-12), indicando la prestación de un servicio de transporte aéreo.",
+        "argument": "Los segmentos revelan una relación de consumo: el pasajero perdió su vuelo (STG-7.seg-13) y la supervisora de LATAM refiere al área legal (LATAM-2.seg-13), indicando la prestación de un servicio de transporte aéreo.",
         "element_id": "CL.LPDC.Art.23.elem.contexto_venta_servicio",
         "doctrinal_basis": "Art. 23 LPDC: 'en la venta de un bien o en la prestación de un servicio'",
         "weaknesses": [],
@@ -278,10 +278,10 @@
         "element_name": "Actuación con negligencia",
         "status": "contested",
         "evidence": [
-          "STG-7.seg-40",
-          "LATAM-2.seg-12"
+          "STG-7.seg-41",
+          "LATAM-2.seg-13"
         ],
-        "argument": "El funcionario de DGAC instruyó de manera displicente (STG-7.seg-40), y LATAM derivó la consulta al área legal sin resolverla (LATAM-2.seg-12), lo que podría evidenciar falta de diligencia en el servicio.",
+        "argument": "El funcionario de DGAC instruyó de manera displicente (STG-7.seg-41), y LATAM derivó la consulta al área legal sin resolverla (LATAM-2.seg-13), lo que podría evidenciar falta de diligencia en el servicio.",
         "element_id": "CL.LPDC.Art.23.elem.negligencia",
         "doctrinal_basis": "Art. 23 LPDC: 'actuando con negligencia'",
         "weaknesses": [
@@ -296,9 +296,9 @@
         "element_name": "Menoscabo al consumidor",
         "status": "established",
         "evidence": [
-          "STG-7.seg-12"
+          "STG-7.seg-13"
         ],
-        "argument": "El pasajero declara haber perdido su vuelo y haber sido humillado (STG-7.seg-12), lo que constituye un menoscabo directo y comprobado.",
+        "argument": "El pasajero declara haber perdido su vuelo y haber sido humillado (STG-7.seg-13), lo que constituye un menoscabo directo y comprobado.",
         "element_id": "CL.LPDC.Art.23.elem.menoscabo",
         "doctrinal_basis": "Art. 23 LPDC: 'causa menoscabo al consumidor'",
         "weaknesses": [],
@@ -309,10 +309,10 @@
         "element_name": "Fallas o deficiencias en calidad, cantidad, identidad, sustancia, procedencia, seguridad, peso o medida",
         "status": "contested",
         "evidence": [
-          "STG-7.seg-12",
-          "STG-7.seg-40"
+          "STG-7.seg-13",
+          "STG-7.seg-41"
         ],
-        "argument": "La pérdida del vuelo y la atención insatisfactoria (STG-7.seg-12, STG-7.seg-40) sugieren una deficiencia en la calidad del servicio, aunque no se especifica la categoría exacta del artículo 23.",
+        "argument": "La pérdida del vuelo y la atención insatisfactoria (STG-7.seg-13, STG-7.seg-41) sugieren una deficiencia en la calidad del servicio, aunque no se especifica la categoría exacta del artículo 23.",
         "element_id": "CL.LPDC.Art.23.elem.fallas_deficiencias",
         "doctrinal_basis": "Art. 23 LPDC: 'debido a fallas o deficiencias en la calidad...'",
         "weaknesses": [
@@ -327,10 +327,10 @@
         "element_name": "Relación causal entre la negligencia y el menoscabo",
         "status": "contested",
         "evidence": [
-          "STG-7.seg-12",
-          "STG-7.seg-40"
+          "STG-7.seg-13",
+          "STG-7.seg-41"
         ],
-        "argument": "La secuencia de eventos sugiere que la falta de asistencia adecuada (STG-7.seg-40) pudo haber contribuido a la pérdida del vuelo y la humillación (STG-7.seg-12), pero no se demuestra causalidad directa.",
+        "argument": "La secuencia de eventos sugiere que la falta de asistencia adecuada (STG-7.seg-41) pudo haber contribuido a la pérdida del vuelo y la humillación (STG-7.seg-13), pero no se demuestra causalidad directa.",
         "element_id": "CL.LPDC.Art.23.elem.relacion_causal",
         "doctrinal_basis": "Art. 23 LPDC: 'debido a fallas o deficiencias ... que causa menoscabo'",
         "weaknesses": [
@@ -472,7 +472,7 @@
   "note": "Full JSON reconstruction from markdown – includes all key admissions, legal reasoning, candidate articles, and cross-references.",
   "full_segments": [
     {
-      "segment_id": "STG-7.seg-1",
+      "segment_id": "STG-7.seg-2",
       "role_in_argument": "passenger_inquiry_to_dgac",
       "audio_offset_start": 95.2,
       "audio_offset_end": 95.84,
@@ -481,12 +481,12 @@
       "verbatim_sha256": "9ddfe645de780cea07e59a43d69ee290e78309025673af740107ee7c89ee9b83",
       "translation_en": "To him?",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-1",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-2",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-12",
+      "segment_id": "STG-7.seg-13",
       "role_in_argument": "passenger_humiliation_grievance",
       "audio_offset_start": 136.98,
       "audio_offset_end": 142.53,
@@ -495,12 +495,12 @@
       "verbatim_sha256": "b46dccc4cf0984ac0fee1143e9b8c5f7e226614e59820d2e472a6f0b220bbfcc",
       "translation_en": "I am very calm because I am very angry because I lost my flight, I was humiliated.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-12",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-13",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-40",
+      "segment_id": "STG-7.seg-41",
       "role_in_argument": "dgac_dismissive_instruction",
       "audio_offset_start": 393.23,
       "audio_offset_end": 395.77,
@@ -509,12 +509,12 @@
       "verbatim_sha256": "522e6311e121960970cad020ccaf5c5b9fe04ed531da9f55a3dc732ed1450129",
       "translation_en": "In that case you must know how the procedures are.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-40",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-41",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-2.seg-1",
+      "segment_id": "LATAM-2.seg-2",
       "role_in_argument": "passenger_letter_request",
       "audio_offset_start": 11.43,
       "audio_offset_end": 13.47,
@@ -523,12 +523,12 @@
       "verbatim_sha256": "f41b518296af0ca97417972f45f299609a028e434a63a17ddec69db665b74dce",
       "translation_en": "Is there my letter? Let me see.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-1",
+      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-2",
       "source_sha256": "781f3f1267a4474986366f4f81bb3ce37ccd5d26e335b485023b5bd3e5f6d178",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-2.seg-12",
+      "segment_id": "LATAM-2.seg-13",
       "role_in_argument": "latam_deflection_to_legal_area",
       "audio_offset_start": 81.49,
       "audio_offset_end": 90.69,
@@ -537,12 +537,12 @@
       "verbatim_sha256": "a7a0119396747b10d8585f34d18596df29104fed422a897d5690201c28227eae",
       "translation_en": "You'll have to see that later with the legal area when they contact you. We don't handle that, the legal area does.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-12",
+      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-13",
       "source_sha256": "781f3f1267a4474986366f4f81bb3ce37ccd5d26e335b485023b5bd3e5f6d178",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-2.seg-40",
+      "segment_id": "LATAM-2.seg-41",
       "role_in_argument": "empty_segment",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -551,7 +551,7 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "empty segment",
-      "source_uri": "legacy://CL-032/LATAM-2.seg-40",
+      "source_uri": "legacy://CL-032/LATAM-2.seg-41",
       "source_sha256": "047bde2be5034314634616b8a7b2c36aec5773ebdf92436f668f63ef0377e3e5",
       "audio_uri": null
     }
@@ -683,7 +683,7 @@
   ],
   "nexus_matrix": [
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.calidad_de_consumidor",
       "nexus_type": "functional_context",
@@ -691,7 +691,7 @@
       "rationale_oneline": "Passenger describes losing flight and humiliation, establishing consumer status."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.proveedor_servicios",
       "nexus_type": "speaker_identification",
@@ -699,7 +699,7 @@
       "rationale_oneline": "LATAM staff identifies themselves as handling passenger issues, evidencing the provider."
     },
     {
-      "fact_id": "STG-7.seg-40",
+      "fact_id": "STG-7.seg-41",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.proveedor_servicios",
       "nexus_type": "speaker_identification",
@@ -707,7 +707,7 @@
       "rationale_oneline": "DGAC officer speaks on behalf of the regulatory service provider."
     },
     {
-      "fact_id": "LATAM-2.seg-1",
+      "fact_id": "LATAM-2.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.relacion_consumo",
       "nexus_type": "functional_context",
@@ -715,7 +715,7 @@
       "rationale_oneline": "Passenger requests his letter from LATAM, demonstrating an active consumer-provider relationship."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.deber_informacion",
       "nexus_type": "corroborating_admission",
@@ -723,7 +723,7 @@
       "rationale_oneline": "LATAM defers to legal area, implicitly acknowledging an information duty while evading immediate response."
     },
     {
-      "fact_id": "LATAM-2.seg-1",
+      "fact_id": "LATAM-2.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.solicitud_informacion",
       "nexus_type": "functional_context",
@@ -731,7 +731,7 @@
       "rationale_oneline": "Asking for the letter is a direct information request by the consumer."
     },
     {
-      "fact_id": "STG-7.seg-1",
+      "fact_id": "STG-7.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.solicitud_informacion",
       "nexus_type": "functional_context",
@@ -739,7 +739,7 @@
       "rationale_oneline": "Question '¿A él?' may be a request for information about procedures."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.infraccion_informacion",
       "nexus_type": "active_concealment_directive",
@@ -747,7 +747,7 @@
       "rationale_oneline": "Refusing to provide information and redirecting to legal constitutes an infringement of the right to information."
     },
     {
-      "fact_id": "STG-7.seg-40",
+      "fact_id": "STG-7.seg-41",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.infraccion_informacion",
       "nexus_type": "circumstantial_omission",
@@ -755,7 +755,7 @@
       "rationale_oneline": "DGAC's dismissive instruction fails to provide requested information, infringing the right."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.perjuicio",
       "nexus_type": "harm_crystallization",
@@ -763,7 +763,7 @@
       "rationale_oneline": "Losing the flight and experiencing humiliation crystallize the harm suffered by the consumer."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.proveedor",
       "nexus_type": "speaker_identification",
@@ -771,7 +771,7 @@
       "rationale_oneline": "LATAM staff speaking for the company identifies the provider."
     },
     {
-      "fact_id": "STG-7.seg-40",
+      "fact_id": "STG-7.seg-41",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.proveedor",
       "nexus_type": "speaker_identification",
@@ -779,7 +779,7 @@
       "rationale_oneline": "DGAC officer represents the regulatory entity as a service provider."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.contexto_venta_servicio",
       "nexus_type": "functional_context",
@@ -787,7 +787,7 @@
       "rationale_oneline": "Mention of lost flight situates the interaction within air transport service provision."
     },
     {
-      "fact_id": "LATAM-2.seg-1",
+      "fact_id": "LATAM-2.seg-2",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.contexto_venta_servicio",
       "nexus_type": "functional_context",
@@ -795,7 +795,7 @@
       "rationale_oneline": "Passenger inquiring about a letter in an airline office confirms the service context."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.negligencia",
       "nexus_type": "active_concealment_directive",
@@ -803,7 +803,7 @@
       "rationale_oneline": "Redirecting the passenger without providing immediate assistance shows negligence in duty of care."
     },
     {
-      "fact_id": "STG-7.seg-40",
+      "fact_id": "STG-7.seg-41",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.negligencia",
       "nexus_type": "circumstantial_omission",
@@ -811,7 +811,7 @@
       "rationale_oneline": "Failing to explain procedures properly amounts to negligent omission by the provider."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.menoscabo",
       "nexus_type": "harm_crystallization",
@@ -819,7 +819,7 @@
       "rationale_oneline": "Lost flight and humiliation directly demonstrate detriment to the consumer."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.fallas_deficiencias",
       "nexus_type": "system_state_corroboration",
@@ -827,7 +827,7 @@
       "rationale_oneline": "Referral to legal area without resolution reveals a deficiency in service quality."
     },
     {
-      "fact_id": "STG-7.seg-40",
+      "fact_id": "STG-7.seg-41",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.fallas_deficiencias",
       "nexus_type": "circumstantial_omission",
@@ -835,7 +835,7 @@
       "rationale_oneline": "Instruction lacks necessary information, evidencing a deficiency in procedural transparency."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.relacion_causal",
       "nexus_type": "circumstantial_omission",
@@ -843,7 +843,7 @@
       "rationale_oneline": "Deflection likely exacerbated the consumer's harm by denying timely information and remedy."
     },
     {
-      "fact_id": "STG-7.seg-40",
+      "fact_id": "STG-7.seg-41",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.relacion_causal",
       "nexus_type": "circumstantial_omission",

@@ -29,12 +29,12 @@
       "2026-05-12T13:15:58.672815+00:00: value=0.6"
     ],
     "validated": true,
-    "note": "V10 validated. V01: 3 segments unresolved (STG-1.seg-12, STG-1.seg-40, STG-5.seg-40) — highest unresolved count of Lote F. 13/13 authorities unverified. Confidence 0.50 is pipeline-derived; MD frontmatter previously carried legacy 0.93 from seed."
+    "note": "V10 validated. V01: 3 segments unresolved (STG-1.seg-13, STG-1.seg-41, STG-5.seg-41) — highest unresolved count of Lote F. 13/13 authorities unverified. Confidence 0.50 is pipeline-derived; MD frontmatter previously carried legacy 0.93 from seed."
   },
   "incident_timestamp": "2024-07-05T13:30:00-04:00",
   "incident_timestamp_display": "2024-07-05 (SCL, flight LA8159)",
   "allegation_summary": "The [[SPK-stewardess-accuser]] reveals the actual trigger for the removal: [[SPK-passenger-leandro]]'s earlier question to the pilot about flight delays (recorded in Audio 1 / STG-1). She states he 'started at the beginning saying the flight was late.' However, the passenger merely asked a routine question about an arriving flight and whether his connection was on time. The boarding signal was showing 'boarding' while the aircraft had not yet arrived. This was a legitimate inquiry. The [[SPK-stewardess-accuser]]'s invocation of this question as justification for removal constitutes retaliation for a customer complaint, not a response to any disruptive behavior.",
-  "evidentiary_strength": "6 segments across 2 transcripts (STG-1, STG-5). 5 established articles with element grids. 38 nexus entries. 13 authority stubs (all unverified). 24 open questions. 21 cross-references. 3 segments unresolved by V01 — the highest of the three Lote F packs. Language-based pretext ('Portugues mesmo') recorded in STG-1.seg-1 provides direct evidence of discriminatory trigger.",
+  "evidentiary_strength": "6 segments across 2 transcripts (STG-1, STG-5). 5 established articles with element grids. 38 nexus entries. 13 authority stubs (all unverified). 24 open questions. 21 cross-references. 3 segments unresolved by V01 — the highest of the three Lote F packs. Language-based pretext ('Portugues mesmo') recorded in STG-1.seg-2 provides direct evidence of discriminatory trigger.",
   "legal_theory": "Retaliation/Represalia — Calumnia, Denuncia Falsa, Apremio Ilegitimo (Art. 19 N°4), Infraccion a Derechos del Consumidor (LPDC 3.b, 23)",
   "required_elements_status": "PENDING_COUNSEL_MAPPING",
   "legal_basis": [
@@ -133,8 +133,8 @@
         "element_name": "Sujeto activo (cualquier persona)",
         "status": "strong",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-5.seg-12"
+          "STG-5.seg-2",
+          "STG-5.seg-13"
         ],
         "argument": "Los segmentos muestran que la azafata de Latam ordenó la remoción del pasajero y activó seguridad, lo que implica que ella (u otro tripulante) comunicó a terceros una razón para la expulsión. Estos actos la identifican como sujeto activo potencial de la imputación falsa que motivó la intervención de seguridad.",
         "element_id": "CL.CHIPENCOD.Art.211.1.elem.sujeto_activo",
@@ -152,8 +152,8 @@
         "element_name": "Sujeto pasivo (persona a quien se imputa falsamente)",
         "status": "strong",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-5.seg-12"
+          "STG-5.seg-2",
+          "STG-5.seg-13"
         ],
         "argument": "El pasajero al que se dirige la orden de remoción es el sujeto pasivo claramente identificable. Los segmentos muestran que la tripulación se dirige directamente a él exigiéndole bajar del avión, lo que presupone que se le atribuyó alguna conducta que justificara la medida.",
         "element_id": "CL.CHIPENCOD.Art.211.1.elem.sujeto_pasivo",
@@ -166,11 +166,11 @@
         "element_name": "Imputación falsa de crimen o simple delito",
         "status": "contested",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-5.seg-12",
-          "STG-1.seg-1"
+          "STG-5.seg-2",
+          "STG-5.seg-13",
+          "STG-1.seg-2"
         ],
-        "argument": "La activación de seguridad aeroportuaria (STG-5.seg-12) y la orden de remoción (STG-5.seg-1) sugieren que la tripulación comunicó a las autoridades que el pasajero habría incurrido en alguna conducta delictiva o de seguridad que justificara su expulsión. Sin embargo, los segmentos disponibles no contienen el texto literal de la imputación formulada ante seguridad, por lo que no se puede confirmar que se atribuyó específicamente un crimen o simple delito tipificado.",
+        "argument": "La activación de seguridad aeroportuaria (STG-5.seg-13) y la orden de remoción (STG-5.seg-2) sugieren que la tripulación comunicó a las autoridades que el pasajero habría incurrido en alguna conducta delictiva o de seguridad que justificara su expulsión. Sin embargo, los segmentos disponibles no contienen el texto literal de la imputación formulada ante seguridad, por lo que no se puede confirmar que se atribuyó específicamente un crimen o simple delito tipificado.",
         "element_id": "CL.CHIPENCOD.Art.211.1.elem.imputacion_falsa",
         "doctrinal_basis": "El núcleo típico del Art. 211 exige que se impute a una persona determinada la comisión de un crimen o simple delito que en realidad no cometió. La imputación debe ser de un hecho concreto subsumible en un tipo penal, no una mera ofensa genérica.",
         "weaknesses": [
@@ -187,10 +187,10 @@
         "element_name": "Falsedad objetiva de la imputación",
         "status": "strong",
         "evidence": [
-          "STG-1.seg-1",
-          "STG-5.seg-1"
+          "STG-1.seg-2",
+          "STG-5.seg-2"
         ],
-        "argument": "El contexto fáctico muestra que la única conducta del pasajero fue formular una pregunta legítima al piloto sobre el idioma de comunicación (STG-1.seg-1: 'Portugues mesmo'). La reacción de remoción (STG-5.seg-1) resulta desproporcionada y carente de base fáctica delictiva, lo que apoya la falsedad objetiva de cualquier imputación de conducta ilícita.",
+        "argument": "El contexto fáctico muestra que la única conducta del pasajero fue formular una pregunta legítima al piloto sobre el idioma de comunicación (STG-1.seg-2: 'Portugues mesmo'). La reacción de remoción (STG-5.seg-2) resulta desproporcionada y carente de base fáctica delictiva, lo que apoya la falsedad objetiva de cualquier imputación de conducta ilícita.",
         "element_id": "CL.CHIPENCOD.Art.211.1.elem.falsedad_objetiva",
         "doctrinal_basis": "La imputación debe ser objetivamente falsa: el hecho atribuido no debe haberse cometido o no debe haber sido cometido por el sujeto pasivo.",
         "weaknesses": [
@@ -205,10 +205,10 @@
         "element_name": "Objeto material (la honra y libertad del imputado falsamente)",
         "status": "strong",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-5.seg-12"
+          "STG-5.seg-2",
+          "STG-5.seg-13"
         ],
-        "argument": "La expulsión del avión ante otros pasajeros (STG-5.seg-1) y la activación de seguridad (STG-5.seg-12) afectaron directamente la honra del pasajero al exponerlo públicamente como presunto infractor, y su libertad al impedirle continuar su viaje.",
+        "argument": "La expulsión del avión ante otros pasajeros (STG-5.seg-2) y la activación de seguridad (STG-5.seg-13) afectaron directamente la honra del pasajero al exponerlo públicamente como presunto infractor, y su libertad al impedirle continuar su viaje.",
         "element_id": "CL.CHIPENCOD.Art.211.1.elem.objeto_material",
         "doctrinal_basis": "La calumnia afecta la honra de la persona y, cuando se traduce en actuaciones de seguridad, también su libertad ambulatoria. El objeto material es la reputación y posición jurídica del sujeto pasivo.",
         "weaknesses": [],
@@ -219,10 +219,10 @@
         "element_name": "Resultado / perjuicio (remoción efectiva y activación de seguridad)",
         "status": "strong",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-5.seg-12"
+          "STG-5.seg-2",
+          "STG-5.seg-13"
         ],
-        "argument": "El pasajero fue efectivamente removido del avión (STG-5.seg-1) y se activó el protocolo de seguridad aeroportuaria (STG-5.seg-12), lo que constituye un perjuicio concreto: pérdida del vuelo, exposición pública y eventual intervención policial.",
+        "argument": "El pasajero fue efectivamente removido del avión (STG-5.seg-2) y se activó el protocolo de seguridad aeroportuaria (STG-5.seg-13), lo que constituye un perjuicio concreto: pérdida del vuelo, exposición pública y eventual intervención policial.",
         "element_id": "CL.CHIPENCOD.Art.211.1.elem.resultado_perjuicio",
         "doctrinal_basis": "Si bien la calumnia es un delito formal (se consuma con la imputación), la existencia de perjuicio concreto es relevante para la determinación de la pena y la acción civil.",
         "weaknesses": [
@@ -238,11 +238,11 @@
         "element_name": "Tipicidad subjetiva / dolo — conocimiento de la falsedad de la imputación",
         "status": "contested",
         "evidence": [
-          "STG-1.seg-1",
-          "STG-5.seg-1",
-          "STG-5.seg-12"
+          "STG-1.seg-2",
+          "STG-5.seg-2",
+          "STG-5.seg-13"
         ],
-        "argument": "La secuencia fáctica sugiere que la tripulación sabía que el pasajero solo había formulado una pregunta legítima (STG-1.seg-1) y que no existía conducta delictiva real. La inmediatez de la represalia (pasar de una pregunta a la orden de remoción) y la activación de seguridad sin mediar incidente objetivo apuntan a que la tripulación obró con conocimiento de la ausencia de fundamento. Sin embargo, la defensa podría alegar error o percepción subjetiva de amenaza.",
+        "argument": "La secuencia fáctica sugiere que la tripulación sabía que el pasajero solo había formulado una pregunta legítima (STG-1.seg-2) y que no existía conducta delictiva real. La inmediatez de la represalia (pasar de una pregunta a la orden de remoción) y la activación de seguridad sin mediar incidente objetivo apuntan a que la tripulación obró con conocimiento de la ausencia de fundamento. Sin embargo, la defensa podría alegar error o percepción subjetiva de amenaza.",
         "element_id": "CL.CHIPENCOD.Art.211.1.elem.dolo_conocimiento_falsedad",
         "doctrinal_basis": "Art. 211 exige expresamente que el sujeto activo obre 'siendo sabedor de la falsedad de la imputación' o 'de malicia'. Se requiere dolo directo: conocimiento positivo de que el hecho imputado es falso.",
         "weaknesses": [
@@ -259,9 +259,9 @@
         "element_name": "Modalidad típica — 'imputare' (atribuir públicamente o ante autoridad)",
         "status": "contested",
         "evidence": [
-          "STG-5.seg-12"
+          "STG-5.seg-13"
         ],
-        "argument": "La activación de seguridad (STG-5.seg-12: 'Ya activamos seguridad') implica necesariamente que se comunicó a un tercero (servicio de seguridad aeroportuaria) alguna razón vinculada a la conducta del pasajero, lo que constituiría el acto de 'imputar'. No obstante, el contenido preciso de esa comunicación no consta en los segmentos de audio disponibles.",
+        "argument": "La activación de seguridad (STG-5.seg-13: 'Ya activamos seguridad') implica necesariamente que se comunicó a un tercero (servicio de seguridad aeroportuaria) alguna razón vinculada a la conducta del pasajero, lo que constituiría el acto de 'imputar'. No obstante, el contenido preciso de esa comunicación no consta en los segmentos de audio disponibles.",
         "element_id": "CL.CHIPENCOD.Art.211.1.elem.modalidad_tipica",
         "doctrinal_basis": "El verbo rector es 'imputar', es decir, atribuir a alguien la comisión de un delito. La doctrina distingue entre calumnia verbal, escrita y propagada por medios de difusión. La imputación puede ser directa (ante autoridad) o indirecta (ante terceros).",
         "weaknesses": [
@@ -280,10 +280,10 @@
         "element_name": "Sujeto activo (cualquier persona que denuncia o da parte)",
         "status": "contested",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-5.seg-12"
+          "STG-5.seg-2",
+          "STG-5.seg-13"
         ],
-        "argument": "La tripulante de cabina de Latam es quien activa el protocolo de seguridad y ordena el desembarco del pasajero, lo que implica una comunicación a la autoridad aeroportuaria. Sin embargo, no consta en los segmentos disponibles que ella haya formulado un 'parte' o 'denuncia' formal ante autoridad competente en los términos del Art. 212. La activación de seguridad (STG-5.seg-12) podría constituir el acto comunicativo relevante, pero esto requiere verificación.",
+        "argument": "La tripulante de cabina de Latam es quien activa el protocolo de seguridad y ordena el desembarco del pasajero, lo que implica una comunicación a la autoridad aeroportuaria. Sin embargo, no consta en los segmentos disponibles que ella haya formulado un 'parte' o 'denuncia' formal ante autoridad competente en los términos del Art. 212. La activación de seguridad (STG-5.seg-13) podría constituir el acto comunicativo relevante, pero esto requiere verificación.",
         "element_id": "CL.CHIPENCOD.Art.212.1.elem.sujeto_activo",
         "doctrinal_basis": "Art. 212 inc. 1 CP: 'El que simulare…' — sujeto activo común, no calificado. Puede ser cualquier persona que formule el parte o denuncia ante la autoridad.",
         "weaknesses": [
@@ -300,11 +300,11 @@
         "element_name": "Sujeto pasivo (persona falsamente involucrada / administración de justicia)",
         "status": "strong",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-5.seg-12",
-          "STG-1.seg-1"
+          "STG-5.seg-2",
+          "STG-5.seg-13",
+          "STG-1.seg-2"
         ],
-        "argument": "El pasajero afectado es el sujeto pasivo mediato, pues fue objeto de la orden de desembarco y de la activación de seguridad (STG-5.seg-1, STG-5.seg-12) tras haber formulado una pregunta legítima al piloto sobre el idioma de comunicación (STG-1.seg-1). La imputación implícita de conducta disruptiva al pasajero lo convierte en la persona 'que no ha tenido participación' en hecho delictivo alguno.",
+        "argument": "El pasajero afectado es el sujeto pasivo mediato, pues fue objeto de la orden de desembarco y de la activación de seguridad (STG-5.seg-2, STG-5.seg-13) tras haber formulado una pregunta legítima al piloto sobre el idioma de comunicación (STG-1.seg-2). La imputación implícita de conducta disruptiva al pasajero lo convierte en la persona 'que no ha tenido participación' en hecho delictivo alguno.",
         "element_id": "CL.CHIPENCOD.Art.212.1.elem.sujeto_pasivo",
         "doctrinal_basis": "El bien jurídico protegido es la correcta administración de justicia; el sujeto pasivo mediato es la persona a quien se atribuyen falsamente hechos o participación.",
         "weaknesses": [
@@ -319,10 +319,10 @@
         "element_name": "Modalidad típica: simular ser víctima o suponer intervención de personas inocentes",
         "status": "contested",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-5.seg-12"
+          "STG-5.seg-2",
+          "STG-5.seg-13"
         ],
-        "argument": "La activación de seguridad y la orden de desembarco (STG-5.seg-12, STG-5.seg-1) sugieren que se comunicó a la autoridad aeroportuaria la existencia de una situación de riesgo o conducta disruptiva atribuible al pasajero. Si dicha comunicación supuso la intervención del pasajero en un hecho que no existió, se configuraría la modalidad (b). No obstante, los segmentos no contienen el texto de la comunicación a seguridad ni su contenido específico.",
+        "argument": "La activación de seguridad y la orden de desembarco (STG-5.seg-13, STG-5.seg-2) sugieren que se comunicó a la autoridad aeroportuaria la existencia de una situación de riesgo o conducta disruptiva atribuible al pasajero. Si dicha comunicación supuso la intervención del pasajero en un hecho que no existió, se configuraría la modalidad (b). No obstante, los segmentos no contienen el texto de la comunicación a seguridad ni su contenido específico.",
         "element_id": "CL.CHIPENCOD.Art.212.1.elem.modalidad_tipica_simulacion",
         "doctrinal_basis": "Art. 212 inc. 1 contempla tres modalidades: (a) simular ser víctima de crimen o simple delito; (b) suponer en parte o denuncia la intervención de personas que no participaron; (c) hacer o facilitar que otro presente circunstancias falsas. La modalidad relevante aquí sería la (b).",
         "weaknesses": [
@@ -339,9 +339,9 @@
         "element_name": "Objeto material: parte o denuncia ante la autoridad",
         "status": "weak",
         "evidence": [
-          "STG-5.seg-12"
+          "STG-5.seg-13"
         ],
-        "argument": "El único indicio de comunicación a la autoridad es la declaración 'Ya activamos seguridad' (STG-5.seg-12). No se dispone del parte, informe o denuncia que se haya presentado ante la autoridad aeroportuaria, policial o judicial. Sin este documento o registro, el objeto material del tipo no está acreditado.",
+        "argument": "El único indicio de comunicación a la autoridad es la declaración 'Ya activamos seguridad' (STG-5.seg-13). No se dispone del parte, informe o denuncia que se haya presentado ante la autoridad aeroportuaria, policial o judicial. Sin este documento o registro, el objeto material del tipo no está acreditado.",
         "element_id": "CL.CHIPENCOD.Art.212.1.elem.objeto_material_parte_denuncia",
         "doctrinal_basis": "El tipo exige que la simulación se materialice en un 'parte' o 'denuncia' dirigido a 'la autoridad'. El objeto material es ese acto comunicativo formal o semiformal.",
         "weaknesses": [
@@ -358,11 +358,11 @@
         "element_name": "Falsedad de las circunstancias comunicadas (inexistencia del hecho o inocencia del imputado)",
         "status": "strong",
         "evidence": [
-          "STG-1.seg-1",
-          "STG-5.seg-1",
-          "STG-5.seg-12"
+          "STG-1.seg-2",
+          "STG-5.seg-2",
+          "STG-5.seg-13"
         ],
-        "argument": "La secuencia fáctica muestra que el pasajero formuló una pregunta legítima al piloto sobre el idioma de comunicación (STG-1.seg-1: 'Portugues mesmo'), tras lo cual fue objeto de una orden de desembarco (STG-5.seg-1) y activación de seguridad (STG-5.seg-12). No se observa en los segmentos conducta alguna del pasajero que constituya delito o infracción. Si se comunicó a la autoridad que el pasajero representaba un riesgo de seguridad, dicha comunicación sería objetivamente falsa.",
+        "argument": "La secuencia fáctica muestra que el pasajero formuló una pregunta legítima al piloto sobre el idioma de comunicación (STG-1.seg-2: 'Portugues mesmo'), tras lo cual fue objeto de una orden de desembarco (STG-5.seg-2) y activación de seguridad (STG-5.seg-13). No se observa en los segmentos conducta alguna del pasajero que constituya delito o infracción. Si se comunicó a la autoridad que el pasajero representaba un riesgo de seguridad, dicha comunicación sería objetivamente falsa.",
         "element_id": "CL.CHIPENCOD.Art.212.1.elem.falsedad_circunstancias",
         "doctrinal_basis": "El núcleo del injusto requiere que las circunstancias comunicadas sean objetivamente falsas: que la persona señalada no haya tenido participación en el hecho, o que los rastros induzcan a error sobre la perpetración de una acción delictiva.",
         "weaknesses": [
@@ -377,9 +377,9 @@
         "element_name": "Resultado: inducción a error a la autoridad sobre la perpetración de acción delictiva",
         "status": "contested",
         "evidence": [
-          "STG-5.seg-12"
+          "STG-5.seg-13"
         ],
-        "argument": "La activación de seguridad (STG-5.seg-12) indica que efectivamente se movilizó a personal de seguridad, lo que sugiere que la autoridad aeroportuaria fue inducida a creer que existía una situación que ameritaba intervención. Sin embargo, no consta si la autoridad efectivamente inició diligencias penales o si el error se concretó en actuaciones judiciales o policiales formales.",
+        "argument": "La activación de seguridad (STG-5.seg-13) indica que efectivamente se movilizó a personal de seguridad, lo que sugiere que la autoridad aeroportuaria fue inducida a creer que existía una situación que ameritaba intervención. Sin embargo, no consta si la autoridad efectivamente inició diligencias penales o si el error se concretó en actuaciones judiciales o policiales formales.",
         "element_id": "CL.CHIPENCOD.Art.212.1.elem.resultado_induccion_error",
         "doctrinal_basis": "El tipo exige que las circunstancias falsas puedan 'inducir a error sobre la perpetración de una acción delictiva'. Es un delito de peligro concreto respecto de la administración de justicia.",
         "weaknesses": [
@@ -396,11 +396,11 @@
         "element_name": "Dolo: conocimiento de la falsedad y voluntad de inducir a error",
         "status": "contested",
         "evidence": [
-          "STG-1.seg-1",
-          "STG-5.seg-1",
-          "STG-5.seg-12"
+          "STG-1.seg-2",
+          "STG-5.seg-2",
+          "STG-5.seg-13"
         ],
-        "argument": "La secuencia temporal sugiere intencionalidad: la pregunta del pasajero (STG-1.seg-1) fue legítima y no disruptiva, y la reacción inmediata de ordenar el desembarco (STG-5.seg-1) y activar seguridad (STG-5.seg-12) sin causa aparente indica que la tripulante conocía la inexistencia de una amenaza real. Sin embargo, podría alegarse que la tripulante actuó bajo una percepción subjetiva de riesgo, lo que negaría el dolo.",
+        "argument": "La secuencia temporal sugiere intencionalidad: la pregunta del pasajero (STG-1.seg-2) fue legítima y no disruptiva, y la reacción inmediata de ordenar el desembarco (STG-5.seg-2) y activar seguridad (STG-5.seg-13) sin causa aparente indica que la tripulante conocía la inexistencia de una amenaza real. Sin embargo, podría alegarse que la tripulante actuó bajo una percepción subjetiva de riesgo, lo que negaría el dolo.",
         "element_id": "CL.CHIPENCOD.Art.212.1.elem.tipicidad_subjetiva_dolo",
         "doctrinal_basis": "El tipo requiere dolo directo: el sujeto activo debe saber que las circunstancias comunicadas son falsas y actuar con el propósito de inducir a error a la autoridad. La expresión 'con igual propósito' en el inciso refuerza la exigencia de dolo específico.",
         "weaknesses": [
@@ -419,7 +419,7 @@
         "element_name": "Titularidad del derecho fundamental",
         "status": "not_developed",
         "evidence": [
-          "STG-5.seg-1"
+          "STG-5.seg-2"
         ],
         "argument": "El pasajero afectado es persona natural presente en la aeronave, destinatario de la orden de remoción. Sin embargo, no se identifica formalmente en los segmentos disponibles su individualización completa.",
         "element_id": "CL.CONST.Art.19.4.elem.titularidad_derecho",
@@ -436,8 +436,8 @@
         "element_name": "Conducta que afecta la honra o reputación",
         "status": "strong",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-5.seg-12"
+          "STG-5.seg-2",
+          "STG-5.seg-13"
         ],
         "argument": "La orden pública de abandonar el avión ('tiene que salir del avión') y la activación de seguridad ante los demás pasajeros constituyen actos que exponen al afectado a un trato denigrante frente a terceros, afectando su honra objetiva. La escena pública de remoción forzada genera un estigma de pasajero conflictivo sin justificación proporcionada.",
         "element_id": "CL.CONST.Art.19.4.elem.conducta_lesiva_honra",
@@ -454,10 +454,10 @@
         "element_name": "Nexo causal entre pregunta legítima y represalia",
         "status": "contested",
         "evidence": [
-          "STG-1.seg-1",
-          "STG-5.seg-1"
+          "STG-1.seg-2",
+          "STG-5.seg-2"
         ],
-        "argument": "El segmento STG-1.seg-1 muestra la interacción con el piloto sobre el idioma ('Portugues mesmo'), y la secuencia temporal inmediata con la orden de remoción (STG-5.seg-1) sugiere causalidad. Sin embargo, no existe un segmento que explicite verbalmente el motivo de la remoción vinculándolo a la pregunta.",
+        "argument": "El segmento STG-1.seg-2 muestra la interacción con el piloto sobre el idioma ('Portugues mesmo'), y la secuencia temporal inmediata con la orden de remoción (STG-5.seg-2) sugiere causalidad. Sin embargo, no existe un segmento que explicite verbalmente el motivo de la remoción vinculándolo a la pregunta.",
         "element_id": "CL.CONST.Art.19.4.elem.nexo_causal_represalia",
         "doctrinal_basis": "Debe acreditarse que la conducta lesiva fue motivada por el ejercicio legítimo de un derecho (preguntar al piloto), configurando una represalia que agrava la afectación a la honra.",
         "weaknesses": [
@@ -474,8 +474,8 @@
         "element_name": "Carácter público de la afectación",
         "status": "strong",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-5.seg-12"
+          "STG-5.seg-2",
+          "STG-5.seg-13"
         ],
         "argument": "La orden de descenso y la activación de seguridad ocurrieron en la cabina del avión, espacio donde necesariamente se encontraban otros pasajeros. La invocación de seguridad ('ya activamos seguridad') implica intervención de terceros agentes, amplificando la exposición pública del afectado.",
         "element_id": "CL.CONST.Art.19.4.elem.publicidad_afectacion",
@@ -490,8 +490,8 @@
         "element_name": "Ausencia de causa legítima que justifique la afectación",
         "status": "contested",
         "evidence": [
-          "STG-1.seg-1",
-          "STG-5.seg-1"
+          "STG-1.seg-2",
+          "STG-5.seg-2"
         ],
         "argument": "La pregunta al piloto sobre el idioma de comunicación es un acto legítimo del pasajero. No se advierte en los segmentos disponibles ninguna conducta del afectado que justifique la activación de protocolos de seguridad ni la orden de remoción.",
         "element_id": "CL.CONST.Art.19.4.elem.ausencia_justificacion",
@@ -510,8 +510,8 @@
         "element_name": "Daño efectivo a la honra o vida privada",
         "status": "not_developed",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-5.seg-12"
+          "STG-5.seg-2",
+          "STG-5.seg-13"
         ],
         "argument": "La remoción pública y la activación de seguridad son hechos objetivamente aptos para causar daño moral y reputacional. Sin embargo, no se cuenta con declaración del afectado ni prueba pericial que cuantifique o describa el daño sufrido.",
         "element_id": "CL.CONST.Art.19.4.elem.dano_moral_reputacional",
@@ -530,8 +530,8 @@
         "element_name": "Imputabilidad al agente (particular o estatal)",
         "status": "strong",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-5.seg-12"
+          "STG-5.seg-2",
+          "STG-5.seg-13"
         ],
         "argument": "La tripulante de Latam es claramente identificable como agente de la aerolínea que emite la orden de remoción y activa seguridad. La conducta es imputable a Latam Airlines como empleador en virtud de la relación laboral y el ejercicio de funciones delegadas por el comandante.",
         "element_id": "CL.CONST.Art.19.4.elem.imputabilidad_agente",
@@ -548,8 +548,8 @@
         "element_name": "Existencia de relación de consumo",
         "status": "strong",
         "evidence": [
-          "STG-1.seg-1",
-          "STG-5.seg-1"
+          "STG-1.seg-2",
+          "STG-5.seg-2"
         ],
         "argument": "El pasajero se encontraba a bordo de un vuelo operado por Latam, lo que configura una relación de consumo entre un proveedor de servicios de transporte aéreo y un consumidor-pasajero. La interacción con el piloto y la tripulación de cabina confirma la existencia de dicha relación contractual de consumo.",
         "element_id": "CL.LPDC.Art.3.b.elem.relacion_de_consumo",
@@ -566,8 +566,8 @@
         "element_name": "Derecho a información veraz sobre el servicio",
         "status": "contested",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-5.seg-12"
+          "STG-5.seg-2",
+          "STG-5.seg-13"
         ],
         "argument": "La orden de desembarco y la activación de seguridad se ejecutaron sin que conste en los segmentos que se haya proporcionado al pasajero información veraz sobre los motivos reales de la medida ni sobre sus derechos. La ausencia de justificación comunicada sugiere infracción al deber de veracidad, pero no hay segmento que registre una declaración falsa explícita del proveedor.",
         "element_id": "CL.LPDC.Art.3.b.elem.informacion_veraz",
@@ -586,8 +586,8 @@
         "element_name": "Derecho a información oportuna",
         "status": "strong",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-5.seg-12"
+          "STG-5.seg-2",
+          "STG-5.seg-13"
         ],
         "argument": "La tripulación ordenó el desembarco y activó seguridad sin otorgar previamente al pasajero información sobre la causa de la medida ni sobre las vías de reclamo disponibles. La secuencia muestra una decisión ejecutada de forma inmediata sin espacio informativo previo, vulnerando la oportunidad exigida por la norma.",
         "element_id": "CL.LPDC.Art.3.b.elem.informacion_oportuna",
@@ -604,8 +604,8 @@
         "element_name": "Información sobre condiciones de contratación y características relevantes del servicio",
         "status": "contested",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-5.seg-12"
+          "STG-5.seg-2",
+          "STG-5.seg-13"
         ],
         "argument": "No consta que se haya informado al pasajero sobre la causal contractual o reglamentaria invocada para su remoción. La orden se limita a 'tiene que salir del avión' sin referencia a cláusula contractual alguna, privando al consumidor de conocer las condiciones bajo las cuales se le deniega el servicio contratado.",
         "element_id": "CL.LPDC.Art.3.b.elem.condiciones_contratacion",
@@ -624,7 +624,7 @@
         "element_name": "Cumplimiento del deber correlativo del consumidor de informarse responsablemente",
         "status": "not_applicable",
         "evidence": [
-          "STG-1.seg-1"
+          "STG-1.seg-2"
         ],
         "argument": "El pasajero formuló una pregunta legítima al piloto sobre el idioma de comunicación, lo que constituye precisamente un acto de informarse responsablemente sobre las características del servicio. No se advierte incumplimiento de este deber correlativo.",
         "element_id": "CL.LPDC.Art.3.b.elem.deber_informarse_consumidor",
@@ -637,11 +637,11 @@
         "element_name": "Nexo causal entre ejercicio del derecho a información y la represalia",
         "status": "strong",
         "evidence": [
-          "STG-1.seg-1",
-          "STG-5.seg-1",
-          "STG-5.seg-12"
+          "STG-1.seg-2",
+          "STG-5.seg-2",
+          "STG-5.seg-13"
         ],
-        "argument": "La secuencia temporal muestra que tras la pregunta del pasajero al piloto (seg-1 de STG-1) se desencadena la orden de desembarco (seg-1 de STG-5) y la activación de seguridad (seg-12 de STG-5), sin que medie conducta disruptiva intermedia del pasajero registrada en los segmentos. La proximidad temporal y la ausencia de otra causa visible sustentan fuertemente el nexo causal.",
+        "argument": "La secuencia temporal muestra que tras la pregunta del pasajero al piloto (seg-2 de STG-1) se desencadena la orden de desembarco (seg-2 de STG-5) y la activación de seguridad (seg-13 de STG-5), sin que medie conducta disruptiva intermedia del pasajero registrada en los segmentos. La proximidad temporal y la ausencia de otra causa visible sustentan fuertemente el nexo causal.",
         "element_id": "CL.LPDC.Art.3.b.elem.nexo_causal_represalia",
         "doctrinal_basis": "Para configurar la infracción en contexto de represalia, debe acreditarse que la conducta del proveedor (remoción) fue consecuencia directa del ejercicio legítimo del derecho a informarse por parte del consumidor.",
         "weaknesses": [
@@ -658,8 +658,8 @@
         "element_name": "Perjuicio sufrido por el consumidor",
         "status": "strong",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-5.seg-12"
+          "STG-5.seg-2",
+          "STG-5.seg-13"
         ],
         "argument": "El pasajero fue removido del vuelo y se activó seguridad en su contra, lo que configura un perjuicio material (pérdida del servicio de transporte contratado) y moral (exposición pública, estigmatización ante otros pasajeros). Los segmentos acreditan la ejecución efectiva de la remoción.",
         "element_id": "CL.LPDC.Art.3.b.elem.perjuicio_consumidor",
@@ -680,8 +680,8 @@
         "element_name": "Sujeto activo: proveedor de bienes o servicios",
         "status": "established",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-5.seg-12"
+          "STG-5.seg-2",
+          "STG-5.seg-13"
         ],
         "argument": "LATAM Airlines, a través de su tripulación (azafata y piloto), actuó en calidad de proveedor de un servicio de transporte aéreo comercial. Los segmentos muestran que personal de la aerolínea ejerció autoridad operacional sobre el pasajero-consumidor, lo que confirma la relación de consumo.",
         "element_id": "CL.LPDC.Art.23.1.elem.sujeto_activo_proveedor",
@@ -694,8 +694,8 @@
         "element_name": "Sujeto pasivo: consumidor",
         "status": "established",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-1.seg-1"
+          "STG-5.seg-2",
+          "STG-1.seg-2"
         ],
         "argument": "El pasajero afectado se encontraba a bordo de un vuelo comercial en calidad de consumidor final del servicio de transporte aéreo. La interacción con el piloto y la tripulación demuestra su condición de usuario del servicio contratado.",
         "element_id": "CL.LPDC.Art.23.1.elem.sujeto_pasivo_consumidor",
@@ -708,9 +708,9 @@
         "element_name": "Contexto: en la venta de un bien o prestación de un servicio",
         "status": "established",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-5.seg-12",
-          "STG-1.seg-1"
+          "STG-5.seg-2",
+          "STG-5.seg-13",
+          "STG-1.seg-2"
         ],
         "argument": "Los hechos ocurrieron durante la prestación del servicio de transporte aéreo, estando el pasajero ya a bordo de la aeronave. La orden de desembarco se produjo en plena ejecución del contrato de transporte.",
         "element_id": "CL.LPDC.Art.23.1.elem.contexto_venta_o_prestacion",
@@ -723,9 +723,9 @@
         "element_name": "Elemento subjetivo: actuación con negligencia",
         "status": "strong",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-5.seg-12",
-          "STG-1.seg-1"
+          "STG-5.seg-2",
+          "STG-5.seg-13",
+          "STG-1.seg-2"
         ],
         "argument": "La tripulación ordenó el desembarco del pasajero como represalia a una pregunta legítima sobre el idioma del piloto, sin que existiera causa objetiva de seguridad. Activar seguridad y forzar la bajada sin justificación razonable constituye una falta al deber de cuidado profesional exigible a un transportista aéreo, configurando al menos negligencia.",
         "element_id": "CL.LPDC.Art.23.1.elem.negligencia",
@@ -743,8 +743,8 @@
         "element_name": "Modalidad típica: fallas o deficiencias en la calidad del servicio",
         "status": "strong",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-5.seg-12"
+          "STG-5.seg-2",
+          "STG-5.seg-13"
         ],
         "argument": "El servicio de transporte aéreo contratado incluye el derecho del pasajero a ser transportado en condiciones dignas y sin discriminación arbitraria. La expulsión injustificada del avión constituye una deficiencia grave en la calidad del servicio prestado, pues el consumidor no recibió la prestación fundamental contratada (el transporte).",
         "element_id": "CL.LPDC.Art.23.1.elem.falla_o_deficiencia_servicio",
@@ -761,8 +761,8 @@
         "element_name": "Resultado: menoscabo al consumidor",
         "status": "strong",
         "evidence": [
-          "STG-5.seg-1",
-          "STG-5.seg-12"
+          "STG-5.seg-2",
+          "STG-5.seg-13"
         ],
         "argument": "El pasajero sufrió menoscabo al ser forzado a abandonar la aeronave, perdiendo el servicio contratado. Adicionalmente, la activación de seguridad y la orden pública de desembarco frente a otros pasajeros generan un menoscabo moral por la humillación y estigmatización sufrida.",
         "element_id": "CL.LPDC.Art.23.1.elem.menoscabo_consumidor",
@@ -780,11 +780,11 @@
         "element_name": "Nexo causal entre la negligencia y el menoscabo",
         "status": "strong",
         "evidence": [
-          "STG-1.seg-1",
-          "STG-5.seg-1",
-          "STG-5.seg-12"
+          "STG-1.seg-2",
+          "STG-5.seg-2",
+          "STG-5.seg-13"
         ],
-        "argument": "La secuencia causal es clara: el pasajero formuló una pregunta legítima al piloto (STG-1.seg-1), tras lo cual la tripulación ordenó su desembarco (STG-5.seg-1) y activó seguridad (STG-5.seg-12). No se evidencia causa intermedia que rompa el nexo causal entre la decisión negligente de la tripulación y el perjuicio sufrido.",
+        "argument": "La secuencia causal es clara: el pasajero formuló una pregunta legítima al piloto (STG-1.seg-2), tras lo cual la tripulación ordenó su desembarco (STG-5.seg-2) y activó seguridad (STG-5.seg-13). No se evidencia causa intermedia que rompa el nexo causal entre la decisión negligente de la tripulación y el perjuicio sufrido.",
         "element_id": "CL.LPDC.Art.23.1.elem.nexo_causal",
         "doctrinal_basis": "Debe existir relación de causalidad directa entre la actuación negligente del proveedor y el menoscabo sufrido por el consumidor.",
         "weaknesses": [
@@ -964,7 +964,7 @@
       "history_note": ""
     }
   ],
-  "legal_reasoning": "**Applicable Framework**: CHIPENCOD Arts. 211–212 (false imputation, false complaint), CONST Art. 19 N°4 (illegitimate apremio), LPDC Arts. 3.b and 23 (consumer information, provider negligence). Incident: July 5, 2024, ~13:30, Santiago Airport (SCL), flight LA8159.\n\n**Factual Subsumption**: (1) [[SPK-pilot-ruiz]] responded with \"Portugues mesmo\" to the passenger's question (STG-1.seg-1) — language-based pretext. (2) [[SPK-stewardess-accuser]] ordered removal without stating reason (STG-5.seg-1). (3) Security was activated before any reason was given (STG-5.seg-12). (4) The retaliation sequence is complete: legitimate question → language-based dismissal → removal order → security escalation.\n\n**Nexus Fact-Norm**: The retaliation framing has particularly strong nexus to CONST Art. 19 N°4 (apremio ilegítimo as retaliation for legitimate right exercise) and LPDC Arts. 3.b/23. The language-based pretext (\"Portugues mesmo\") adds a discrimination dimension engaging candidate article CL.CPR.Art.19.2 and CL.LPDC.Art.3.a.\n\n**Evidentiary Strength**: 6 segments, 2 transcripts, 38 nexus entries, 13 authority stubs. Pipeline-assigned confidence: 0.50. The 3 unresolved segments (STG-1.seg-12, STG-1.seg-40, STG-5.seg-40) are critical knowledge gaps — they may contain the actual question content and intermediate events.\n\n**Severity Assessment**: CRITICAL — (1) retaliation for exercising legitimate consumer rights, (2) language-based discrimination as trigger, (3) abuse of institutional power to punish a passenger for asking a question, (4) security apparatus deployed against passenger who posed no threat.\n\n**Procedural Integrity**: Ontology Invariant I-1 compliance maintained.\n\n---",
+  "legal_reasoning": "**Applicable Framework**: CHIPENCOD Arts. 211–212 (false imputation, false complaint), CONST Art. 19 N°4 (illegitimate apremio), LPDC Arts. 3.b and 23 (consumer information, provider negligence). Incident: July 5, 2024, ~13:30, Santiago Airport (SCL), flight LA8159.\n\n**Factual Subsumption**: (1) [[SPK-pilot-ruiz]] responded with \"Portugues mesmo\" to the passenger's question (STG-1.seg-2) — language-based pretext. (2) [[SPK-stewardess-accuser]] ordered removal without stating reason (STG-5.seg-2). (3) Security was activated before any reason was given (STG-5.seg-13). (4) The retaliation sequence is complete: legitimate question → language-based dismissal → removal order → security escalation.\n\n**Nexus Fact-Norm**: The retaliation framing has particularly strong nexus to CONST Art. 19 N°4 (apremio ilegítimo as retaliation for legitimate right exercise) and LPDC Arts. 3.b/23. The language-based pretext (\"Portugues mesmo\") adds a discrimination dimension engaging candidate article CL.CPR.Art.19.2 and CL.LPDC.Art.3.a.\n\n**Evidentiary Strength**: 6 segments, 2 transcripts, 38 nexus entries, 13 authority stubs. Pipeline-assigned confidence: 0.50. The 3 unresolved segments (STG-1.seg-13, STG-1.seg-41, STG-5.seg-41) are critical knowledge gaps — they may contain the actual question content and intermediate events.\n\n**Severity Assessment**: CRITICAL — (1) retaliation for exercising legitimate consumer rights, (2) language-based discrimination as trigger, (3) abuse of institutional power to punish a passenger for asking a question, (4) security apparatus deployed against passenger who posed no threat.\n\n**Procedural Integrity**: Ontology Invariant I-1 compliance maintained.\n\n---",
   "authorities": [],
   "open_questions": [
     {
@@ -1245,7 +1245,7 @@
         "check": "V01",
         "name": "segment_resolution",
         "result": "❌ fail",
-        "detail": "3 segments unresolved (STG-1.seg-12, STG-1.seg-40, STG-5.seg-40)"
+        "detail": "3 segments unresolved (STG-1.seg-13, STG-1.seg-41, STG-5.seg-41)"
       },
       {
         "check": "V02",
@@ -1400,7 +1400,7 @@
   "note": "Full JSON reconstruction from markdown – includes all key admissions, legal reasoning, candidate articles, and cross-references.",
   "full_segments": [
     {
-      "segment_id": "STG-1.seg-1",
+      "segment_id": "STG-1.seg-2",
       "role_in_argument": "pilot_language_trigger",
       "audio_offset_start": 18.04,
       "audio_offset_end": 19,
@@ -1409,12 +1409,12 @@
       "verbatim_sha256": "4064a4133264f4ccc7e009574eaf4f9f2f3492ecb898d66cb9db4bf68cca225c",
       "translation_en": "Portuguese indeed.",
       "transcription_notes": "Pilot's remark in Portuguese; this is the interaction that preceded the passenger's legitimate question about the pilot's language proficiency.",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_1.html#seg-1",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_1.html#seg-2",
       "source_sha256": "bb9d1c8a964e1c491dbc12804ef7ac8afb90898d0d17e9b10d9b01eb55282f4a",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-5.seg-1",
+      "segment_id": "STG-5.seg-2",
       "role_in_argument": "retaliatory_removal_order",
       "audio_offset_start": 2.87,
       "audio_offset_end": 3.52,
@@ -1423,12 +1423,12 @@
       "verbatim_sha256": "97c0a1e2f91f83562cb175fdeed34c32c69e31b990b92fbdddf0f4517d74ec8f",
       "translation_en": "You have to leave the aircraft, you have to get off.",
       "transcription_notes": "Stewardess issuing removal directive without citing any safety or regulatory justification.",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_5.html#seg-1",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_5.html#seg-2",
       "source_sha256": "88322947b6ce0c6461ab3571bafe058c055f5d99a9f5cc42365790fedfa744f3",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-5.seg-12",
+      "segment_id": "STG-5.seg-13",
       "role_in_argument": "escalation_security_threat",
       "audio_offset_start": 50,
       "audio_offset_end": 51.7,
@@ -1437,12 +1437,12 @@
       "verbatim_sha256": "43d8b8f8f52c43afad737350fd42a4f7adddfcba075d58a6e599c5c25b9aa349",
       "translation_en": "We have already activated security. You will still have to get off.",
       "transcription_notes": "Crew escalates to security enforcement, confirming retaliatory intent by doubling down on removal despite no disruptive conduct.",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_5.html#seg-12",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_5.html#seg-13",
       "source_sha256": "88322947b6ce0c6461ab3571bafe058c055f5d99a9f5cc42365790fedfa744f3",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-1.seg-12",
+      "segment_id": "STG-1.seg-13",
       "role_in_argument": "contextual_ambient",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -1451,12 +1451,12 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "[inaudible/no speech]",
       "transcription_notes": "Empty verbatim; segment retained as placeholder for timeline continuity.",
-      "source_uri": "legacy://CL-021/STG-1.seg-12",
+      "source_uri": "legacy://CL-021/STG-1.seg-13",
       "source_sha256": "a4610b435b40d9dca7653b4de03c40e203f2d1adc7bac8ac194a6a68a5c7f3a6",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-1.seg-40",
+      "segment_id": "STG-1.seg-41",
       "role_in_argument": "contextual_ambient",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -1465,12 +1465,12 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "[inaudible/no speech]",
       "transcription_notes": "Empty verbatim; segment retained as placeholder for timeline continuity.",
-      "source_uri": "legacy://CL-021/STG-1.seg-40",
+      "source_uri": "legacy://CL-021/STG-1.seg-41",
       "source_sha256": "eb6e5bc189a4ad521c878132c0357304a212b11894d15133d861b18338c2378f",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-5.seg-40",
+      "segment_id": "STG-5.seg-41",
       "role_in_argument": "contextual_ambient",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -1479,7 +1479,7 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "[inaudible/no speech]",
       "transcription_notes": "Empty verbatim; segment retained as placeholder for timeline continuity.",
-      "source_uri": "legacy://CL-021/STG-5.seg-40",
+      "source_uri": "legacy://CL-021/STG-5.seg-41",
       "source_sha256": "134e8eaf25428c0a7ab00322e98148cc73c7456965089be0916f404656f0424a",
       "audio_uri": null
     }
@@ -1555,7 +1555,7 @@
   ],
   "nexus_matrix": [
     {
-      "fact_id": "STG-1.seg-1",
+      "fact_id": "STG-1.seg-2",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.1.elem.sujeto_activo",
       "nexus_type": "speaker_identification",
@@ -1563,7 +1563,7 @@
       "rationale_oneline": "Passenger's statement identifies them as the person later falsely imputed of wrongdoing by crew."
     },
     {
-      "fact_id": "STG-5.seg-1",
+      "fact_id": "STG-5.seg-2",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.1.elem.sujeto_activo",
       "nexus_type": "direct_admission",
@@ -1571,7 +1571,7 @@
       "rationale_oneline": "Crew member issuing removal order is identifiable as the person making the false imputation to authority."
     },
     {
-      "fact_id": "STG-1.seg-1",
+      "fact_id": "STG-1.seg-2",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.1.elem.sujeto_pasivo",
       "nexus_type": "speaker_identification",
@@ -1579,7 +1579,7 @@
       "rationale_oneline": "The Portuguese-speaking passenger is the person falsely imputed, identifiable by their own language statement."
     },
     {
-      "fact_id": "STG-5.seg-1",
+      "fact_id": "STG-5.seg-2",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.1.elem.imputacion_falsa",
       "nexus_type": "harm_crystallization",
@@ -1587,7 +1587,7 @@
       "rationale_oneline": "Removal order implies passenger committed conduct warranting ejection — a false imputation of disruptive behavior."
     },
     {
-      "fact_id": "STG-1.seg-1",
+      "fact_id": "STG-1.seg-2",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.1.elem.falsedad_objetiva",
       "nexus_type": "circumstantial_omission",
@@ -1595,7 +1595,7 @@
       "rationale_oneline": "Passenger's only recorded conduct is stating their language; no disruptive act exists to justify the imputation."
     },
     {
-      "fact_id": "STG-5.seg-1",
+      "fact_id": "STG-5.seg-2",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.1.elem.objeto_material",
       "nexus_type": "harm_crystallization",
@@ -1603,7 +1603,7 @@
       "rationale_oneline": "Public removal before other passengers directly injures the honor and freedom of the falsely accused person."
     },
     {
-      "fact_id": "STG-5.seg-12",
+      "fact_id": "STG-5.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.1.elem.resultado_perjuicio",
       "nexus_type": "harm_crystallization",
@@ -1611,7 +1611,7 @@
       "rationale_oneline": "Security activation and forced removal constitute the concrete prejudicial result of the false imputation."
     },
     {
-      "fact_id": "STG-5.seg-1",
+      "fact_id": "STG-5.seg-2",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.1.elem.resultado_perjuicio",
       "nexus_type": "harm_crystallization",
@@ -1619,7 +1619,7 @@
       "rationale_oneline": "The removal order itself is the first materialization of prejudice flowing from the calumnious imputation."
     },
     {
-      "fact_id": "STG-5.seg-1",
+      "fact_id": "STG-5.seg-2",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.1.elem.dolo_conocimiento_falsedad",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -1627,7 +1627,7 @@
       "rationale_oneline": "Immediate removal after a benign language statement shows crew knew no real infraction existed."
     },
     {
-      "fact_id": "STG-5.seg-12",
+      "fact_id": "STG-5.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.1.elem.dolo_conocimiento_falsedad",
       "nexus_type": "active_concealment_directive",
@@ -1635,7 +1635,7 @@
       "rationale_oneline": "Escalation to security despite no new conduct confirms deliberate persistence in a known-false accusation."
     },
     {
-      "fact_id": "STG-5.seg-1",
+      "fact_id": "STG-5.seg-2",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.1.elem.modalidad_tipica",
       "nexus_type": "direct_admission",
@@ -1643,7 +1643,7 @@
       "rationale_oneline": "Ordering removal before passengers and invoking authority constitutes public attribution of wrongdoing."
     },
     {
-      "fact_id": "STG-5.seg-12",
+      "fact_id": "STG-5.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.1.elem.modalidad_tipica",
       "nexus_type": "system_state_corroboration",
@@ -1651,7 +1651,7 @@
       "rationale_oneline": "Activating security formalizes the imputation before an authority figure, satisfying the 'imputare' modality."
     },
     {
-      "fact_id": "STG-5.seg-1",
+      "fact_id": "STG-5.seg-2",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.212",
       "element_id": "CL.CHIPENCOD.Art.212.1.elem.sujeto_activo",
       "nexus_type": "speaker_identification",
@@ -1659,7 +1659,7 @@
       "rationale_oneline": "Crew member ordering removal is the person who reports/denounces the passenger to security authority."
     },
     {
-      "fact_id": "STG-1.seg-1",
+      "fact_id": "STG-1.seg-2",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.212",
       "element_id": "CL.CHIPENCOD.Art.212.1.elem.sujeto_pasivo",
       "nexus_type": "speaker_identification",
@@ -1667,7 +1667,7 @@
       "rationale_oneline": "Portuguese-speaking passenger is the innocent person falsely involved in the simulated incident."
     },
     {
-      "fact_id": "STG-5.seg-12",
+      "fact_id": "STG-5.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.212",
       "element_id": "CL.CHIPENCOD.Art.212.1.elem.modalidad_tipica_simulacion",
       "nexus_type": "active_concealment_directive",
@@ -1675,7 +1675,7 @@
       "rationale_oneline": "Activating security simulates an ongoing threat scenario where crew poses as victim of disruptive passenger."
     },
     {
-      "fact_id": "STG-5.seg-12",
+      "fact_id": "STG-5.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.212",
       "element_id": "CL.CHIPENCOD.Art.212.1.elem.objeto_material_parte_denuncia",
       "nexus_type": "system_state_corroboration",
@@ -1683,7 +1683,7 @@
       "rationale_oneline": "Security activation constitutes a formal report/parte to airport authority about alleged passenger misconduct."
     },
     {
-      "fact_id": "STG-1.seg-1",
+      "fact_id": "STG-1.seg-2",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.212",
       "element_id": "CL.CHIPENCOD.Art.212.1.elem.falsedad_circunstancias",
       "nexus_type": "circumstantial_omission",
@@ -1691,7 +1691,7 @@
       "rationale_oneline": "Only recorded passenger conduct is a benign language statement; no disruptive event exists to report truthfully."
     },
     {
-      "fact_id": "STG-5.seg-12",
+      "fact_id": "STG-5.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.212",
       "element_id": "CL.CHIPENCOD.Art.212.1.elem.resultado_induccion_error",
       "nexus_type": "harm_crystallization",
@@ -1699,7 +1699,7 @@
       "rationale_oneline": "Security was induced to act against an innocent passenger based on crew's false representation of a threat."
     },
     {
-      "fact_id": "STG-5.seg-1",
+      "fact_id": "STG-5.seg-2",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.212",
       "element_id": "CL.CHIPENCOD.Art.212.1.elem.tipicidad_subjetiva_dolo",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -1707,7 +1707,7 @@
       "rationale_oneline": "Immediate removal order after innocuous speech reveals knowledge of falsity and will to mislead authority."
     },
     {
-      "fact_id": "STG-5.seg-12",
+      "fact_id": "STG-5.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.212",
       "element_id": "CL.CHIPENCOD.Art.212.1.elem.tipicidad_subjetiva_dolo",
       "nexus_type": "active_concealment_directive",
@@ -1715,7 +1715,7 @@
       "rationale_oneline": "Doubling down with security escalation confirms deliberate intent to induce error despite knowing innocence."
     },
     {
-      "fact_id": "STG-1.seg-1",
+      "fact_id": "STG-1.seg-2",
       "norm_id": "CL.CONST.T1.C3.P3.Art.19.4",
       "element_id": "CL.CONST.Art.19.4.elem.titularidad_derecho",
       "nexus_type": "speaker_identification",
@@ -1723,7 +1723,7 @@
       "rationale_oneline": "Passenger speaking Portuguese is a natural person and holder of the constitutional right to honor."
     },
     {
-      "fact_id": "STG-5.seg-1",
+      "fact_id": "STG-5.seg-2",
       "norm_id": "CL.CONST.T1.C3.P3.Art.19.4",
       "element_id": "CL.CONST.Art.19.4.elem.conducta_lesiva_honra",
       "nexus_type": "harm_crystallization",
@@ -1731,7 +1731,7 @@
       "rationale_oneline": "Public removal order brands passenger as problematic before fellow travelers, directly injuring reputation."
     },
     {
-      "fact_id": "STG-5.seg-12",
+      "fact_id": "STG-5.seg-13",
       "norm_id": "CL.CONST.T1.C3.P3.Art.19.4",
       "element_id": "CL.CONST.Art.19.4.elem.conducta_lesiva_honra",
       "nexus_type": "harm_crystallization",
@@ -1739,7 +1739,7 @@
       "rationale_oneline": "Security activation publicly stigmatizes passenger as a security threat, aggravating reputational harm."
     },
     {
-      "fact_id": "STG-1.seg-1",
+      "fact_id": "STG-1.seg-2",
       "norm_id": "CL.CONST.T1.C3.P3.Art.19.4",
       "element_id": "CL.CONST.Art.19.4.elem.nexo_causal_represalia",
       "nexus_type": "direct_admission",
@@ -1747,7 +1747,7 @@
       "rationale_oneline": "The only antecedent to the removal is the passenger's legitimate language statement, establishing causal link."
     },
     {
-      "fact_id": "STG-5.seg-1",
+      "fact_id": "STG-5.seg-2",
       "norm_id": "CL.CONST.T1.C3.P3.Art.19.4",
       "element_id": "CL.CONST.Art.19.4.elem.nexo_causal_represalia",
       "nexus_type": "corroborating_admission",
@@ -1755,7 +1755,7 @@
       "rationale_oneline": "Temporal immediacy between language trigger and removal order confirms retaliatory causal nexus."
     },
     {
-      "fact_id": "STG-5.seg-1",
+      "fact_id": "STG-5.seg-2",
       "norm_id": "CL.CONST.T1.C3.P3.Art.19.4",
       "element_id": "CL.CONST.Art.19.4.elem.publicidad_afectacion",
       "nexus_type": "functional_context",
@@ -1763,7 +1763,7 @@
       "rationale_oneline": "Removal order issued inside aircraft cabin in presence of other passengers ensures public character."
     },
     {
-      "fact_id": "STG-1.seg-1",
+      "fact_id": "STG-1.seg-2",
       "norm_id": "CL.CONST.T1.C3.P3.Art.19.4",
       "element_id": "CL.CONST.Art.19.4.elem.ausencia_justificacion",
       "nexus_type": "circumstantial_omission",
@@ -1771,7 +1771,7 @@
       "rationale_oneline": "A benign language statement cannot constitute legitimate cause for removal, proving absence of justification."
     },
     {
-      "fact_id": "STG-5.seg-12",
+      "fact_id": "STG-5.seg-13",
       "norm_id": "CL.CONST.T1.C3.P3.Art.19.4",
       "element_id": "CL.CONST.Art.19.4.elem.dano_moral_reputacional",
       "nexus_type": "harm_crystallization",
@@ -1779,7 +1779,7 @@
       "rationale_oneline": "Security intervention and forced disembarkation cause concrete moral and reputational damage to passenger."
     },
     {
-      "fact_id": "STG-5.seg-1",
+      "fact_id": "STG-5.seg-2",
       "norm_id": "CL.CONST.T1.C3.P3.Art.19.4",
       "element_id": "CL.CONST.Art.19.4.elem.imputabilidad_agente",
       "nexus_type": "speaker_identification",
@@ -1787,7 +1787,7 @@
       "rationale_oneline": "Crew member acting on behalf of airline is identifiable agent to whom the harmful conduct is imputable."
     },
     {
-      "fact_id": "STG-1.seg-1",
+      "fact_id": "STG-1.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.relacion_de_consumo",
       "nexus_type": "functional_context",
@@ -1795,7 +1795,7 @@
       "rationale_oneline": "Passenger aboard aircraft is a consumer in an active service-provision relationship with the airline."
     },
     {
-      "fact_id": "STG-1.seg-1",
+      "fact_id": "STG-1.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.informacion_veraz",
       "nexus_type": "circumstantial_omission",
@@ -1803,7 +1803,7 @@
       "rationale_oneline": "No truthful information was provided about the real reason for removal; passenger received no veracious explanation."
     },
     {
-      "fact_id": "STG-5.seg-1",
+      "fact_id": "STG-5.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.informacion_oportuna",
       "nexus_type": "circumstantial_omission",
@@ -1811,7 +1811,7 @@
       "rationale_oneline": "Removal order was issued without prior timely information about grounds or passenger rights."
     },
     {
-      "fact_id": "STG-5.seg-1",
+      "fact_id": "STG-5.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.condiciones_contratacion",
       "nexus_type": "circumstantial_omission",
@@ -1819,7 +1819,7 @@
       "rationale_oneline": "No contractual condition was cited to justify removal; passenger uninformed of relevant service terms."
     },
     {
-      "fact_id": "STG-1.seg-1",
+      "fact_id": "STG-1.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.deber_informarse_consumidor",
       "nexus_type": "functional_context",
@@ -1827,7 +1827,7 @@
       "rationale_oneline": "Passenger's language statement shows attempt to communicate/inform themselves, fulfilling correlative duty."
     },
     {
-      "fact_id": "STG-1.seg-1",
+      "fact_id": "STG-1.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.nexo_causal_represalia",
       "nexus_type": "direct_admission",
@@ -1835,7 +1835,7 @@
       "rationale_oneline": "Passenger's exercise of communication right directly triggered the retaliatory removal, establishing causal nexus."
     },
     {
-      "fact_id": "STG-5.seg-12",
+      "fact_id": "STG-5.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.perjuicio_consumidor",
       "nexus_type": "harm_crystallization",
@@ -1843,7 +1843,7 @@
       "rationale_oneline": "Security activation and removal constitute concrete prejudice suffered by the consumer in the service context."
     },
     {
-      "fact_id": "STG-5.seg-1",
+      "fact_id": "STG-5.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.perjuicio_consumidor",
       "nexus_type": "harm_crystallization",
@@ -1851,7 +1851,7 @@
       "rationale_oneline": "Forced disembarkation deprives consumer of the contracted transport service, causing direct prejudice."
     },
     {
-      "fact_id": "STG-5.seg-1",
+      "fact_id": "STG-5.seg-2",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.1.elem.sujeto_activo_proveedor",
       "nexus_type": "speaker_identification",
@@ -1859,7 +1859,7 @@
       "rationale_oneline": "Crew member issuing removal acts as agent of the airline, which is the service provider."
     },
     {
-      "fact_id": "STG-1.seg-1",
+      "fact_id": "STG-1.seg-2",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.1.elem.sujeto_pasivo_consumidor",
       "nexus_type": "speaker_identification",
@@ -1867,7 +1867,7 @@
       "rationale_oneline": "Portuguese-speaking passenger is the consumer who purchased the air transport service."
     },
     {
-      "fact_id": "STG-1.seg-1",
+      "fact_id": "STG-1.seg-2",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.1.elem.contexto_venta_o_prestacion",
       "nexus_type": "functional_context",
@@ -1875,7 +1875,7 @@
       "rationale_oneline": "Events occur aboard aircraft during active provision of contracted air transport service."
     },
     {
-      "fact_id": "STG-5.seg-1",
+      "fact_id": "STG-5.seg-2",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.1.elem.negligencia",
       "nexus_type": "direct_admission",
@@ -1883,7 +1883,7 @@
       "rationale_oneline": "Removing a passenger without legitimate cause demonstrates at minimum negligent disregard of service obligations."
     },
     {
-      "fact_id": "STG-5.seg-12",
+      "fact_id": "STG-5.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.1.elem.negligencia",
       "nexus_type": "active_concealment_directive",
@@ -1891,7 +1891,7 @@
       "rationale_oneline": "Escalating to security without verifying any actual infraction shows gross negligence in service delivery."
     },
     {
-      "fact_id": "STG-5.seg-1",
+      "fact_id": "STG-5.seg-2",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.1.elem.falla_o_deficiencia_servicio",
       "nexus_type": "harm_crystallization",
@@ -1899,7 +1899,7 @@
       "rationale_oneline": "Unjustified removal order is a severe deficiency in the quality of the air transport service provided."
     },
     {
-      "fact_id": "STG-5.seg-12",
+      "fact_id": "STG-5.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.1.elem.menoscabo_consumidor",
       "nexus_type": "harm_crystallization",
@@ -1907,7 +1907,7 @@
       "rationale_oneline": "Forced removal with security causes patrimonial loss (ticket) and moral harm constituting consumer detriment."
     },
     {
-      "fact_id": "STG-5.seg-1",
+      "fact_id": "STG-5.seg-2",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.1.elem.menoscabo_consumidor",
       "nexus_type": "harm_crystallization",
@@ -1915,7 +1915,7 @@
       "rationale_oneline": "Denial of contracted transport service constitutes direct patrimonial detriment to the consumer."
     },
     {
-      "fact_id": "STG-1.seg-1",
+      "fact_id": "STG-1.seg-2",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.1.elem.nexo_causal",
       "nexus_type": "direct_admission",
@@ -1923,7 +1923,7 @@
       "rationale_oneline": "Causal chain runs from benign language statement to negligent removal to consumer harm without intervening cause."
     },
     {
-      "fact_id": "STG-5.seg-1",
+      "fact_id": "STG-5.seg-2",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.1.elem.nexo_causal",
       "nexus_type": "corroborating_admission",

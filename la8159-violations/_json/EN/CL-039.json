@@ -152,11 +152,11 @@
         "element_name": "El transportador no ofreció la compensación monetaria exigida",
         "status": "strong",
         "evidence": [
-          "STG-29.seg-122",
           "STG-29.seg-123",
-          "STG-29.seg-124"
+          "STG-29.seg-124",
+          "STG-29.seg-125"
         ],
-        "argument": "Los segmentos STG-29.seg-122 a 124 muestran que el transportador ofreció una alternativa (reubicación en otra aerolínea) pero no consta que haya ofrecido la compensación monetaria de la tabla del art. 133(2). La existencia de una oferta alternativa refuerza que la compensación reglada no fue ofrecida.",
+        "argument": "Los segmentos STG-29.seg-123 a 124 muestran que el transportador ofreció una alternativa (reubicación en otra aerolínea) pero no consta que haya ofrecido la compensación monetaria de la tabla del art. 133(2). La existencia de una oferta alternativa refuerza que la compensación reglada no fue ofrecida.",
         "element_id": "CL.CACH.Art.133.2.elem.incumplimiento_ofrecimiento_compensacion",
         "doctrinal_basis": "",
         "weaknesses": [
@@ -293,20 +293,6 @@
   "note": "Full JSON reconstruction from markdown – includes all key admissions, legal reasoning, candidate articles, and cross-references.",
   "full_segments": [
     {
-      "segment_id": "STG-29.seg-122",
-      "role_in_argument": "alternative_offer_evidence",
-      "audio_offset_start": 0,
-      "audio_offset_end": 0,
-      "speaker": "unknown",
-      "verbatim_es": "",
-      "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "translation_en": "",
-      "transcription_notes": "legacy-unanchored",
-      "source_uri": "legacy://CL-039/STG-29.seg-122",
-      "source_sha256": "fd2c0b19147f9b816ae2375287c0ccd0e3c979d378b3dfeb0eb7c2a9b448f1b3",
-      "audio_uri": null
-    },
-    {
       "segment_id": "STG-29.seg-123",
       "role_in_argument": "alternative_offer_evidence",
       "audio_offset_start": 0,
@@ -317,7 +303,7 @@
       "translation_en": "",
       "transcription_notes": "legacy-unanchored",
       "source_uri": "legacy://CL-039/STG-29.seg-123",
-      "source_sha256": "8c0a2b93c93bda1c08f1a579b15e1238c18653361815351c4a939338ee7a7957",
+      "source_sha256": "fd2c0b19147f9b816ae2375287c0ccd0e3c979d378b3dfeb0eb7c2a9b448f1b3",
       "audio_uri": null
     },
     {
@@ -331,6 +317,20 @@
       "translation_en": "",
       "transcription_notes": "legacy-unanchored",
       "source_uri": "legacy://CL-039/STG-29.seg-124",
+      "source_sha256": "8c0a2b93c93bda1c08f1a579b15e1238c18653361815351c4a939338ee7a7957",
+      "audio_uri": null
+    },
+    {
+      "segment_id": "STG-29.seg-125",
+      "role_in_argument": "alternative_offer_evidence",
+      "audio_offset_start": 0,
+      "audio_offset_end": 0,
+      "speaker": "unknown",
+      "verbatim_es": "",
+      "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "translation_en": "",
+      "transcription_notes": "legacy-unanchored",
+      "source_uri": "legacy://CL-039/STG-29.seg-125",
       "source_sha256": "acaee30df462c573eb819b740e812289dd5584ffaae406466eccbf8197761e62",
       "audio_uri": null
     }
@@ -409,7 +409,7 @@
   ],
   "nexus_matrix": [
     {
-      "fact_id": "STG-29.seg-122",
+      "fact_id": "STG-29.seg-123",
       "norm_id": "CL.CACH.Art.133.2",
       "element_id": "CL.CACH.Art.133.2.elem.sujeto_activo_transportador",
       "nexus_type": "direct_admission",
@@ -417,7 +417,7 @@
       "rationale_oneline": "Alternative offer by carrier directly identifies it as the active subject."
     },
     {
-      "fact_id": "STG-29.seg-122",
+      "fact_id": "STG-29.seg-123",
       "norm_id": "CL.CACH.Art.133.2",
       "element_id": "CL.CACH.Art.133.2.elem.existencia_contrato_transporte",
       "nexus_type": "functional_context",
@@ -425,7 +425,7 @@
       "rationale_oneline": "Alternative offer presupposes existence of a transportation contract."
     },
     {
-      "fact_id": "STG-29.seg-123",
+      "fact_id": "STG-29.seg-124",
       "norm_id": "CL.CACH.Art.133.2",
       "element_id": "CL.CACH.Art.133.2.elem.denegacion_embarque",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -433,7 +433,7 @@
       "rationale_oneline": "Evidence of alternative offer indicates that boarding was previously denied."
     },
     {
-      "fact_id": "STG-29.seg-124",
+      "fact_id": "STG-29.seg-125",
       "norm_id": "CL.CACH.Art.133.2",
       "element_id": "CL.CACH.Art.133.2.elem.distancia_vuelo_rango_compensacion",
       "nexus_type": "functional_context",
@@ -441,7 +441,7 @@
       "rationale_oneline": "Alternative offer may reference flight details, implying distance within compensation range."
     },
     {
-      "fact_id": "STG-29.seg-122",
+      "fact_id": "STG-29.seg-123",
       "norm_id": "CL.CACH.Art.133.2",
       "element_id": "CL.CACH.Art.133.2.elem.incumplimiento_ofrecimiento_compensacion",
       "nexus_type": "direct_admission",
@@ -449,7 +449,7 @@
       "rationale_oneline": "Offering an alternative instead of monetary compensation shows failure to comply."
     },
     {
-      "fact_id": "STG-29.seg-123",
+      "fact_id": "STG-29.seg-124",
       "norm_id": "CL.CACH.Art.133.2",
       "element_id": "CL.CACH.Art.133.2.elem.incumplimiento_ofrecimiento_compensacion",
       "nexus_type": "corroborating_admission",
@@ -457,7 +457,7 @@
       "rationale_oneline": "Repeated alternative offers corroborate that monetary compensation was not provided."
     },
     {
-      "fact_id": "STG-29.seg-124",
+      "fact_id": "STG-29.seg-125",
       "norm_id": "CL.CACH.Art.133.2",
       "element_id": "CL.CACH.Art.133.2.elem.denegacion_embarque",
       "nexus_type": "circumstantial_omission",

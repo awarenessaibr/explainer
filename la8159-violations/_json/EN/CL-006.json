@@ -30,7 +30,7 @@
   "incident_timestamp": "2024-07-06T00:00:00-04:00",
   "incident_timestamp_display": "2024-07-06 — Voo LA8159 — Aeroporto SCL",
   "allegation_summary": "On July 6, 2024, the day after the incident, LATAM denied the passenger boarding on a subsequent flight. The denial was based on an invalid 'lifetime ban' imposed without due process, without a written decision, and in violation of CACH Art. 133's specific procedural requirements for denied boarding: (1) no offer of the next available flight (§1 lit. a), (2) no compensation offer (§2), and (3) the denial ground — a procedurally void lifetime ban — is legally invalid. The denial was executed by LATAM staff who linked the denial to the previous day's false accusation (STG-12).",
-  "evidentiary_strength": "10 transcript segments from STG-12 documenting the next-day interaction: the supervisor's '¿Qué hizo usted anoche en el embarque?' question (seg-9), the passenger's explanation of the prior day's false accusation (seg-14), the procedural reference (seg-127), and the supervisor request for the disembarkation letter (seg-129, seg-131). The pipeline-assigned confidence of 73% reflects the high article-level score (86.3%) discounted by the 0.85 authorities factor.",
+  "evidentiary_strength": "10 transcript segments from STG-12 documenting the next-day interaction: the supervisor's '¿Qué hizo usted anoche en el embarque?' question (seg-10), the passenger's explanation of the prior day's false accusation (seg-15), the procedural reference (seg-128), and the supervisor request for the disembarkation letter (seg-130, seg-132). The pipeline-assigned confidence of 73% reflects the high article-level score (86.3%) discounted by the 0.85 authorities factor.",
   "legal_theory": "Denegación de Embarque sin Causa Válida — Art. 133 CACH",
   "required_elements_status": "ENRICHED",
   "legal_basis": [
@@ -106,10 +106,10 @@
         "element_name": "Existencia de contrato de transporte aéreo vigente",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-13",
-          "STG-12.seg-149"
+          "LATAM-2.seg-14",
+          "STG-12.seg-150"
         ],
-        "argument": "El pasajero tenía un billete de pasaje válido para el vuelo del 6 de julio de 2024. El propio pasajero declara que quedó 'botado sin mi pasaje' (LATAM-2.seg-13), lo que presupone la existencia de un contrato vigente. Además, la aerolínea inició un procedimiento de denegación de embarque, lo que implica reconocimiento tácito de la relación contractual.",
+        "argument": "El pasajero tenía un billete de pasaje válido para el vuelo del 6 de julio de 2024. El propio pasajero declara que quedó 'botado sin mi pasaje' (LATAM-2.seg-14), lo que presupone la existencia de un contrato vigente. Además, la aerolínea inició un procedimiento de denegación de embarque, lo que implica reconocimiento tácito de la relación contractual.",
         "element_id": "CL.CACH.Art.133.1.elem.existencia_contrato_transporte",
         "doctrinal_basis": "Para que opere la obligación del Art. 133, debe existir un contrato de transporte aéreo vigente entre el pasajero y el transportador, materializado en un billete de pasaje válido para el vuelo en cuestión.",
         "weaknesses": [],
@@ -122,12 +122,12 @@
         "element_name": "Denegación de embarque contra la voluntad del pasajero",
         "status": "established",
         "evidence": [
-          "STG-12.seg-9",
-          "STG-12.seg-127",
-          "LATAM-2.seg-13",
-          "STG-12.seg-149"
+          "STG-12.seg-10",
+          "STG-12.seg-128",
+          "LATAM-2.seg-14",
+          "STG-12.seg-150"
         ],
-        "argument": "La supervisora de LATAM interrogó al pasajero sobre los hechos de la noche anterior (STG-12.seg-9), y un funcionario le comunicó las consecuencias de 'mantener la negativa de embarque' (STG-12.seg-127). El pasajero no consintió: declaró quedar 'botado' y 'prohibido de volar' (LATAM-2.seg-13). La denegación fue claramente involuntaria desde la perspectiva del pasajero.",
+        "argument": "La supervisora de LATAM interrogó al pasajero sobre los hechos de la noche anterior (STG-12.seg-10), y un funcionario le comunicó las consecuencias de 'mantener la negativa de embarque' (STG-12.seg-128). El pasajero no consintió: declaró quedar 'botado' y 'prohibido de volar' (LATAM-2.seg-14). La denegación fue claramente involuntaria desde la perspectiva del pasajero.",
         "element_id": "CL.CACH.Art.133.1.elem.denegacion_involuntaria",
         "doctrinal_basis": "El Art. 133 regula la denegación de embarque 'contra su voluntad', es decir, el pasajero no consintió en no viajar. Debe acreditarse que el transportador impidió el embarque y que el pasajero deseaba abordar.",
         "weaknesses": [],
@@ -138,12 +138,12 @@
         "element_name": "Causa invocada para la denegación y su legitimidad jurídica",
         "status": "strong",
         "evidence": [
-          "STG-12.seg-14",
-          "STG-7.seg-55",
-          "STG-12.seg-131",
-          "STG-12.seg-129"
+          "STG-12.seg-15",
+          "STG-7.seg-56",
+          "STG-12.seg-132",
+          "STG-12.seg-130"
         ],
-        "argument": "La causa invocada fue una supuesta 'agresión' (STG-12.seg-14), pero la PDI determinó expresamente que 'una agresión a una persona… no hay' (STG-7.seg-55). El pasajero solicitó reiteradamente la carta de desembarque del piloto sin obtenerla (STG-12.seg-129, STG-12.seg-131), evidenciando la ausencia de un acto administrativo formal. La prohibición vitalicia carece de sustento fáctico y procedimental.",
+        "argument": "La causa invocada fue una supuesta 'agresión' (STG-12.seg-15), pero la PDI determinó expresamente que 'una agresión a una persona… no hay' (STG-7.seg-56). El pasajero solicitó reiteradamente la carta de desembarque del piloto sin obtenerla (STG-12.seg-130, STG-12.seg-132), evidenciando la ausencia de un acto administrativo formal. La prohibición vitalicia carece de sustento fáctico y procedimental.",
         "element_id": "CL.CACH.Art.133.1.elem.causa_invocada_y_legitimidad",
         "doctrinal_basis": "Si bien el Art. 133 permite la denegación involuntaria, la causa debe ser legítima (overbooking, seguridad operacional, etc.). Una prohibición de vuelo vitalicia impuesta sin procedimiento administrativo formal, sin notificación escrita y basada en hechos desmentidos por la PDI carece de base jurídica para fundar una denegación lícita.",
         "weaknesses": [
@@ -160,10 +160,10 @@
         "element_name": "Obligación de ofrecer embarque en siguiente vuelo disponible o transporte alternativo",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-13",
-          "STG-12.seg-149"
+          "LATAM-2.seg-14",
+          "STG-12.seg-150"
         ],
-        "argument": "No existe evidencia alguna de que LATAM haya ofrecido al pasajero embarque en un vuelo posterior o transporte alternativo. Por el contrario, el pasajero declara haber quedado 'botado sin mi pasaje, prohibido de volar a la LATAM' (LATAM-2.seg-13), y que le prohibieron volar señalando que el 85% de los vuelos a su destino eran operados por LATAM (STG-12.seg-149). El incumplimiento de esta obligación está acreditado por la ausencia total de ofrecimiento.",
+        "argument": "No existe evidencia alguna de que LATAM haya ofrecido al pasajero embarque en un vuelo posterior o transporte alternativo. Por el contrario, el pasajero declara haber quedado 'botado sin mi pasaje, prohibido de volar a la LATAM' (LATAM-2.seg-14), y que le prohibieron volar señalando que el 85% de los vuelos a su destino eran operados por LATAM (STG-12.seg-150). El incumplimiento de esta obligación está acreditado por la ausencia total de ofrecimiento.",
         "element_id": "CL.CACH.Art.133.1.a.elem.ofrecimiento_vuelo_alternativo",
         "doctrinal_basis": "Art. 133 N° 1 letra a) obliga al transportador a ofrecer, a elección del pasajero, embarque en el siguiente vuelo disponible o transporte alternativo si el pasajero persiste en el contrato.",
         "weaknesses": [],
@@ -176,10 +176,10 @@
         "element_name": "Obligación de ofrecer reembolso total del billete si el pasajero desiste",
         "status": "strong",
         "evidence": [
-          "LATAM-2.seg-13",
-          "STG-12.seg-127"
+          "LATAM-2.seg-14",
+          "STG-12.seg-128"
         ],
-        "argument": "No consta en los segmentos disponibles que LATAM haya ofrecido reembolso alguno. El pasajero quedó 'botado sin mi pasaje' (LATAM-2.seg-13). Si bien el funcionario delegado debía informar las opciones (STG-12.seg-127), no hay evidencia de que se haya comunicado la opción de reembolso. El incumplimiento es altamente probable, aunque se califica como 'strong' y no 'established' porque no se descarta que el ofrecimiento haya ocurrido fuera de los segmentos grabados.",
+        "argument": "No consta en los segmentos disponibles que LATAM haya ofrecido reembolso alguno. El pasajero quedó 'botado sin mi pasaje' (LATAM-2.seg-14). Si bien el funcionario delegado debía informar las opciones (STG-12.seg-128), no hay evidencia de que se haya comunicado la opción de reembolso. El incumplimiento es altamente probable, aunque se califica como 'strong' y no 'established' porque no se descarta que el ofrecimiento haya ocurrido fuera de los segmentos grabados.",
         "element_id": "CL.CACH.Art.133.1.b.elem.ofrecimiento_reembolso",
         "doctrinal_basis": "Art. 133 N° 1 letra b) obliga al transportador a ofrecer el reembolso del monto total pagado por el billete si el pasajero se desiste del contrato y este no hubiera comenzado su ejecución.",
         "weaknesses": [
@@ -194,10 +194,10 @@
         "element_name": "Obligación de ofrecer compensación al pasajero denegado",
         "status": "strong",
         "evidence": [
-          "LATAM-2.seg-13",
-          "STG-12.seg-152"
+          "LATAM-2.seg-14",
+          "STG-12.seg-153"
         ],
-        "argument": "No existe evidencia de que LATAM haya ofrecido compensación alguna. El pasajero afirma haber sido perjudicado deliberadamente (STG-12.seg-152) y haber quedado desamparado (LATAM-2.seg-13), sin mención de ninguna oferta compensatoria. La omisión de compensación constituye un incumplimiento directo del N° 2 del Art. 133.",
+        "argument": "No existe evidencia de que LATAM haya ofrecido compensación alguna. El pasajero afirma haber sido perjudicado deliberadamente (STG-12.seg-153) y haber quedado desamparado (LATAM-2.seg-14), sin mención de ninguna oferta compensatoria. La omisión de compensación constituye un incumplimiento directo del N° 2 del Art. 133.",
         "element_id": "CL.CACH.Art.133.2.elem.compensacion_obligatoria",
         "doctrinal_basis": "Art. 133 N° 2 establece que el transportador deberá ofrecer una compensación al pasajero cuyo embarque fue denegado involuntariamente, adicional a las opciones del N° 1.",
         "weaknesses": [
@@ -213,13 +213,13 @@
         "element_name": "Invalidez del ban vitalicio como fundamento de denegación lícita",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-55",
-          "STG-12.seg-14",
-          "STG-12.seg-131",
-          "STG-12.seg-129",
-          "STG-12.seg-152"
+          "STG-7.seg-56",
+          "STG-12.seg-15",
+          "STG-12.seg-132",
+          "STG-12.seg-130",
+          "STG-12.seg-153"
         ],
-        "argument": "La PDI descartó la existencia de agresión (STG-7.seg-55), que era el fundamento fáctico de la prohibición. El pasajero solicitó la carta de desembarque del piloto sin obtenerla (STG-12.seg-129, STG-12.seg-131), evidenciando la inexistencia de un acto formal. La acusación de agresión (STG-12.seg-14) quedó desvirtuada. La prohibición vitalicia fue impuesta sin procedimiento alguno y sobre hechos falsos, lo que la torna nula y priva a la denegación del 6 de julio de toda base jurídica legítima.",
+        "argument": "La PDI descartó la existencia de agresión (STG-7.seg-56), que era el fundamento fáctico de la prohibición. El pasajero solicitó la carta de desembarque del piloto sin obtenerla (STG-12.seg-130, STG-12.seg-132), evidenciando la inexistencia de un acto formal. La acusación de agresión (STG-12.seg-15) quedó desvirtuada. La prohibición vitalicia fue impuesta sin procedimiento alguno y sobre hechos falsos, lo que la torna nula y priva a la denegación del 6 de julio de toda base jurídica legítima.",
         "element_id": "CL.CACH.Art.133.1.elem.nulidad_ban_vitalicio_como_base",
         "doctrinal_basis": "Una denegación de embarque fundada en una prohibición de vuelo vitalicia que fue impuesta sin debido proceso (sin notificación formal, sin audiencia, sin acto administrativo, y basada en hechos desmentidos por autoridad policial) no puede constituir una denegación lícita bajo el Art. 133. La ilicitud de la causa agrava el incumplimiento de las obligaciones del transportador.",
         "weaknesses": [
@@ -237,11 +237,11 @@
         "element_name": "Perjuicio sufrido por el pasajero como consecuencia de la denegación",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-13",
-          "STG-12.seg-149",
-          "STG-12.seg-152"
+          "LATAM-2.seg-14",
+          "STG-12.seg-150",
+          "STG-12.seg-153"
         ],
-        "argument": "El pasajero quedó 'botado sin mi pasaje, prohibido de volar a la LATAM' (LATAM-2.seg-13), sin alternativas de transporte dado que el 85% de los vuelos a su destino eran de LATAM (STG-12.seg-149). Además, el pasajero afirma haber sido perjudicado deliberadamente (STG-12.seg-152). El perjuicio material (pérdida del vuelo, costos adicionales) y moral (abandono, trato vejatorio) están acreditados.",
+        "argument": "El pasajero quedó 'botado sin mi pasaje, prohibido de volar a la LATAM' (LATAM-2.seg-14), sin alternativas de transporte dado que el 85% de los vuelos a su destino eran de LATAM (STG-12.seg-150). Además, el pasajero afirma haber sido perjudicado deliberadamente (STG-12.seg-153). El perjuicio material (pérdida del vuelo, costos adicionales) y moral (abandono, trato vejatorio) están acreditados.",
         "element_id": "CL.CACH.Art.133.elem.perjuicio_al_pasajero",
         "doctrinal_basis": "El perjuicio derivado de la denegación ilícita incluye la imposibilidad de viajar, el abandono en el aeropuerto sin alternativas, y el daño patrimonial y extrapatrimonial resultante.",
         "weaknesses": [
@@ -702,7 +702,7 @@
   "note": "Full JSON reconstruction from markdown – includes all key admissions, legal reasoning, candidate articles, and cross-references.",
   "full_segments": [
     {
-      "segment_id": "STG-12.seg-9",
+      "segment_id": "STG-12.seg-10",
       "role_in_argument": "boarding_denial_interrogation_basis",
       "audio_offset_start": 27.03,
       "audio_offset_end": 31.54,
@@ -711,12 +711,12 @@
       "verbatim_sha256": "9b81a05175f1aaf4774b47bba7734e78cda1d22ba128ccbfbf4b2b70794edfd9",
       "translation_en": "What happened to you? But what did you do last night? Huh? What did you do last night at the boarding gate?",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_12.html#seg-9",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_12.html#seg-10",
       "source_sha256": "ba95ff95bb5dd5642bedcef2def451183b27989b17fb601b179d3bad92ec2560",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-12.seg-14",
+      "segment_id": "STG-12.seg-15",
       "role_in_argument": "unsubstantiated_aggression_allegation",
       "audio_offset_start": 40.72,
       "audio_offset_end": 43.72,
@@ -725,12 +725,12 @@
       "verbatim_sha256": "e35404efa571855ab05c8c0de7fb2e4fc3d6c381907838fc69bebd8deb2884d6",
       "translation_en": "…from the boarding gate, and I am accused of aggression.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_12.html#seg-14",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_12.html#seg-15",
       "source_sha256": "ba95ff95bb5dd5642bedcef2def451183b27989b17fb601b179d3bad92ec2560",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-12.seg-127",
+      "segment_id": "STG-12.seg-128",
       "role_in_argument": "boarding_denial_procedure_delegation",
       "audio_offset_start": 623.02,
       "audio_offset_end": 629.47,
@@ -739,12 +739,12 @@
       "verbatim_sha256": "d22d215ae84ae5e31d255e845a53c45c2cdaa8af11b9beba21e89c389af74212",
       "translation_en": "He handles the procedure, so he will give you the information about what will happen if you maintain the denial of boarding.",
       "transcription_notes": "Speaker identity unclear (SPEAKER_01); likely LATAM ground staff or PDI officer.",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_12.html#seg-127",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_12.html#seg-128",
       "source_sha256": "ba95ff95bb5dd5642bedcef2def451183b27989b17fb601b179d3bad92ec2560",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-12.seg-129",
+      "segment_id": "STG-12.seg-130",
       "role_in_argument": "demand_for_formal_disembarkation_document",
       "audio_offset_start": 635.59,
       "audio_offset_end": 638.97,
@@ -753,12 +753,12 @@
       "verbatim_sha256": "abb6555b310921204a8cd174c01dfd17faf099ca845ef63a9fc4797e59d1b9ba",
       "translation_en": "What was it, mainly — the pilot's disembarkation letter?",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_12.html#seg-129",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_12.html#seg-130",
       "source_sha256": "ba95ff95bb5dd5642bedcef2def451183b27989b17fb601b179d3bad92ec2560",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-12.seg-131",
+      "segment_id": "STG-12.seg-132",
       "role_in_argument": "procedural_void_no_written_ban_notice",
       "audio_offset_start": 641.01,
       "audio_offset_end": 651.88,
@@ -767,12 +767,12 @@
       "verbatim_sha256": "a77378fbb594e6b0d8563a0b979f8e30a6e92dfcaa7adb3e6b793dc70d5a3b24",
       "translation_en": "I would like to know exactly what happened, because the PDI asked for a disembarkation letter so they could close this matter.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_12.html#seg-131",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_12.html#seg-132",
       "source_sha256": "ba95ff95bb5dd5642bedcef2def451183b27989b17fb601b179d3bad92ec2560",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-12.seg-140",
+      "segment_id": "STG-12.seg-141",
       "role_in_argument": "boarding_denial_operational_delay",
       "audio_offset_start": 688.53,
       "audio_offset_end": 691.11,
@@ -781,12 +781,12 @@
       "verbatim_sha256": "9caafaba3bfc29496e2b8d7c3ecdcbdfc4800b02cd3da64489f0aaef6a69283e",
       "translation_en": "He has to leave the boarding area to come talk to you.",
       "transcription_notes": "Speaker identity unclear (SPEAKER_01); context suggests LATAM staff explaining why the responsible person is unavailable.",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_12.html#seg-140",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_12.html#seg-141",
       "source_sha256": "ba95ff95bb5dd5642bedcef2def451183b27989b17fb601b179d3bad92ec2560",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-12.seg-149",
+      "segment_id": "STG-12.seg-150",
       "role_in_argument": "lifetime_ban_impact_on_travel",
       "audio_offset_start": 719.73,
       "audio_offset_end": 726.18,
@@ -795,12 +795,12 @@
       "verbatim_sha256": "bb7a93003da636d763f79b2beed6e65a2cbd5b60bebb2c44983d6776555da1ec",
       "translation_en": "…and they also banned me from flying. 85% of the flights to where I'm going, in the afternoon.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_12.html#seg-149",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_12.html#seg-150",
       "source_sha256": "ba95ff95bb5dd5642bedcef2def451183b27989b17fb601b179d3bad92ec2560",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-12.seg-152",
+      "segment_id": "STG-12.seg-153",
       "role_in_argument": "deliberate_harm_bad_faith_assertion",
       "audio_offset_start": 732.25,
       "audio_offset_end": 737.52,
@@ -809,12 +809,12 @@
       "verbatim_sha256": "d75aba865c98d0310c2ed2a97b8f3b5098e0e69c283ccad1768f9a64d43cc339",
       "translation_en": "They harmed me on purpose, knowing they were in the wrong.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_12.html#seg-152",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_12.html#seg-153",
       "source_sha256": "ba95ff95bb5dd5642bedcef2def451183b27989b17fb601b179d3bad92ec2560",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-2.seg-13",
+      "segment_id": "LATAM-2.seg-14",
       "role_in_argument": "boarding_denial_stranding_no_alternatives",
       "audio_offset_start": 96.24,
       "audio_offset_end": 106.54,
@@ -823,12 +823,12 @@
       "verbatim_sha256": "06a1442a9340ac2cd2fc95c907724b281dcc7a0596d56aea843331a8cd9f76f3",
       "translation_en": "I, as a passenger, as a customer, am left stranded without my ticket, banned from flying LATAM.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-13",
+      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-14",
       "source_sha256": "781f3f1267a4474986366f4f81bb3ce37ccd5d26e335b485023b5bd3e5f6d178",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-55",
+      "segment_id": "STG-7.seg-56",
       "role_in_argument": "pdi_no_aggression_finding",
       "audio_offset_start": 445,
       "audio_offset_end": 450.1,
@@ -837,7 +837,7 @@
       "verbatim_sha256": "d70e1866257182fa570b2ef324155131c50e07dc6f721cc0df6e31753b5c3596",
       "translation_en": "But in itself, an aggression against a person… there is none.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-55",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-56",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     }
@@ -874,7 +874,7 @@
   ],
   "nexus_matrix": [
     {
-      "fact_id": "LATAM-2.seg-13",
+      "fact_id": "LATAM-2.seg-14",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.existencia_contrato_transporte",
       "nexus_type": "direct_admission",
@@ -882,7 +882,7 @@
       "rationale_oneline": "Passenger explicitly states he had a ticket ('sin mi pasaje'), confirming an existing transport contract."
     },
     {
-      "fact_id": "STG-12.seg-127",
+      "fact_id": "STG-12.seg-128",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.denegacion_involuntaria",
       "nexus_type": "direct_admission",
@@ -890,7 +890,7 @@
       "rationale_oneline": "Agent confirms boarding denial is maintained against passenger's will ('si mantienes la negativa de embarque')."
     },
     {
-      "fact_id": "LATAM-2.seg-13",
+      "fact_id": "LATAM-2.seg-14",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.denegacion_involuntaria",
       "nexus_type": "corroborating_admission",
@@ -898,7 +898,7 @@
       "rationale_oneline": "Passenger confirms he was left stranded and banned, evidencing involuntary denial of boarding."
     },
     {
-      "fact_id": "STG-12.seg-14",
+      "fact_id": "STG-12.seg-15",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.causa_invocada_y_legitimidad",
       "nexus_type": "circumstantial_omission",
@@ -906,7 +906,7 @@
       "rationale_oneline": "The only cause invoked is an unsubstantiated 'aggression' accusation with no formal documentation."
     },
     {
-      "fact_id": "STG-7.seg-55",
+      "fact_id": "STG-7.seg-56",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.causa_invocada_y_legitimidad",
       "nexus_type": "system_state_corroboration",
@@ -914,7 +914,7 @@
       "rationale_oneline": "PDI officer confirms no aggression occurred, negating the legitimacy of the invoked cause."
     },
     {
-      "fact_id": "STG-12.seg-9",
+      "fact_id": "STG-12.seg-10",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.causa_invocada_y_legitimidad",
       "nexus_type": "functional_context",
@@ -922,7 +922,7 @@
       "rationale_oneline": "Interrogation-style questioning reveals no concrete factual basis was established before denial."
     },
     {
-      "fact_id": "STG-12.seg-140",
+      "fact_id": "STG-12.seg-141",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.a.elem.ofrecimiento_vuelo_alternativo",
       "nexus_type": "circumstantial_omission",
@@ -930,7 +930,7 @@
       "rationale_oneline": "Operational delay and procedural chaos show no alternative flight was offered to the passenger."
     },
     {
-      "fact_id": "LATAM-2.seg-13",
+      "fact_id": "LATAM-2.seg-14",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.a.elem.ofrecimiento_vuelo_alternativo",
       "nexus_type": "direct_admission",
@@ -938,7 +938,7 @@
       "rationale_oneline": "Passenger left stranded with no ticket and banned — no alternative transport was provided."
     },
     {
-      "fact_id": "LATAM-2.seg-13",
+      "fact_id": "LATAM-2.seg-14",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.b.elem.ofrecimiento_reembolso",
       "nexus_type": "circumstantial_omission",
@@ -946,7 +946,7 @@
       "rationale_oneline": "Passenger states he was left without his ticket; no mention of any refund being offered."
     },
     {
-      "fact_id": "STG-12.seg-127",
+      "fact_id": "STG-12.seg-128",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.2.elem.compensacion_obligatoria",
       "nexus_type": "circumstantial_omission",
@@ -954,7 +954,7 @@
       "rationale_oneline": "Agent discusses consequences of denial but never mentions any compensation obligation."
     },
     {
-      "fact_id": "LATAM-2.seg-13",
+      "fact_id": "LATAM-2.seg-14",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.2.elem.compensacion_obligatoria",
       "nexus_type": "circumstantial_omission",
@@ -962,7 +962,7 @@
       "rationale_oneline": "Passenger left stranded with zero remediation — no compensation was offered at any point."
     },
     {
-      "fact_id": "STG-12.seg-149",
+      "fact_id": "STG-12.seg-150",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.nulidad_ban_vitalicio_como_base",
       "nexus_type": "harm_crystallization",
@@ -970,7 +970,7 @@
       "rationale_oneline": "Lifetime ban covering 85% of passenger's routes demonstrates disproportionate extralegal sanction."
     },
     {
-      "fact_id": "STG-12.seg-131",
+      "fact_id": "STG-12.seg-132",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.nulidad_ban_vitalicio_como_base",
       "nexus_type": "circumstantial_omission",
@@ -978,7 +978,7 @@
       "rationale_oneline": "No formal disembarkation letter exists; ban lacks any written procedural foundation."
     },
     {
-      "fact_id": "STG-12.seg-129",
+      "fact_id": "STG-12.seg-130",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.nulidad_ban_vitalicio_como_base",
       "nexus_type": "functional_context",
@@ -986,7 +986,7 @@
       "rationale_oneline": "Passenger's demand for the pilot's disembarkation letter reveals no such document was produced."
     },
     {
-      "fact_id": "STG-12.seg-149",
+      "fact_id": "STG-12.seg-150",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.perjuicio_al_pasajero",
       "nexus_type": "harm_crystallization",
@@ -994,7 +994,7 @@
       "rationale_oneline": "Ban eliminates 85% of available flights to passenger's destination, causing severe travel harm."
     },
     {
-      "fact_id": "STG-12.seg-152",
+      "fact_id": "STG-12.seg-153",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.perjuicio_al_pasajero",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -1002,7 +1002,7 @@
       "rationale_oneline": "Passenger asserts deliberate bad-faith harm, corroborating intentional prejudice suffered."
     },
     {
-      "fact_id": "LATAM-2.seg-13",
+      "fact_id": "LATAM-2.seg-14",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.perjuicio_al_pasajero",
       "nexus_type": "direct_admission",

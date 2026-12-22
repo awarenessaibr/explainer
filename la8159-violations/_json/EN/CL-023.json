@@ -175,8 +175,8 @@
         "element_name": "Sujeto activo (imputante)",
         "status": "strong",
         "evidence": [
-          "STG-12.seg-40",
-          "LATAM-2.seg-12"
+          "STG-12.seg-41",
+          "LATAM-2.seg-13"
         ],
         "argument": "Los segmentos muestran que personal de LATAM (supervisora Antonela y otra supervisora) son quienes sostienen y reiteran la narrativa falsa contra el pasajero. La supervisora insiste en 'explicar' una versión que el pasajero controvierte, y la otra deriva la responsabilidad al área legal sin rectificar la imputación. Se identifica a funcionarios de la aerolínea como autores de la imputación.",
         "element_id": "CL.CPCL.C1.Art.412.elem.sujeto_activo",
@@ -194,8 +194,8 @@
         "element_name": "Sujeto pasivo (persona calumniada)",
         "status": "established",
         "evidence": [
-          "STG-7.seg-12",
-          "STG-12.seg-12"
+          "STG-7.seg-13",
+          "STG-12.seg-13"
         ],
         "argument": "El pasajero Leandro Disconzi es claramente identificado como la persona contra quien se dirigen las alegaciones falsas. Él mismo relata haber sido humillado y haber perdido su vuelo como consecuencia de la narrativa falsa sostenida en su contra. Su identidad es inequívoca en todos los segmentos.",
         "element_id": "CL.CPCL.C1.Art.412.elem.sujeto_pasivo",
@@ -208,8 +208,8 @@
         "element_name": "Imputación de un delito determinado",
         "status": "contested",
         "evidence": [
-          "STG-12.seg-40",
-          "STG-7.seg-40"
+          "STG-12.seg-41",
+          "STG-7.seg-41"
         ],
         "argument": "La supervisora insiste en una narrativa que el pasajero califica de falsa, y la autoridad DGAC actúa conforme a 'procedimientos' sin verificar los hechos, lo que sugiere que se formuló una imputación con consecuencias procedimentales. Sin embargo, los segmentos disponibles no explicitan cuál es el delito determinado que se le imputó al pasajero (v.gr., amenazas, desórdenes, agresión). Se requiere verificar el contenido exacto de la denuncia o reporte de LATAM.",
         "element_id": "CL.CPCL.C1.Art.412.elem.imputacion_de_delito_determinado",
@@ -228,9 +228,9 @@
         "element_name": "Falsedad de la imputación (delito falso)",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-12",
-          "STG-12.seg-40",
-          "STG-12.seg-12"
+          "STG-7.seg-13",
+          "STG-12.seg-41",
+          "STG-12.seg-13"
         ],
         "argument": "El pasajero afirma estar 'tranquilísimo' y describe haber sido humillado, lo que contradice cualquier imputación de conducta agresiva o disruptiva. La supervisora insiste en una versión que el pasajero controvierte directamente. El título de la violación ('False Narrative Persists — Continued Reliance on Disproven Allegations') indica que las alegaciones ya fueron desmentidas. Múltiples segmentos convergen en que la narrativa de la aerolínea no se corresponde con los hechos.",
         "element_id": "CL.CPCL.C1.Art.412.elem.falsedad_de_la_imputacion",
@@ -249,7 +249,7 @@
         "element_name": "Delito imputado perseguible actualmente de oficio",
         "status": "contested",
         "evidence": [
-          "STG-7.seg-40"
+          "STG-7.seg-41"
         ],
         "argument": "La intervención de la DGAC y la referencia a 'procedimientos' sugiere que la imputación fue tratada como un asunto que activa protocolos de seguridad aeronáutica, lo cual típicamente involucra delitos perseguibles de oficio (v.gr., delitos contra la seguridad de la aviación, amenazas). Sin embargo, sin conocer el delito específico imputado, no puede confirmarse plenamente este elemento.",
         "element_id": "CL.CPCL.C1.Art.412.elem.perseguibilidad_de_oficio",
@@ -268,9 +268,9 @@
         "element_name": "Modalidad típica: imputar (acto de atribuir el delito falso)",
         "status": "strong",
         "evidence": [
-          "STG-12.seg-40",
-          "LATAM-2.seg-12",
-          "STG-7.seg-40"
+          "STG-12.seg-41",
+          "LATAM-2.seg-13",
+          "STG-7.seg-41"
         ],
         "argument": "La supervisora insiste reiteradamente en una versión de los hechos que constituye la narrativa imputativa ('yo estoy explicando exactamente esto'). La derivación al 'área legal' implica que la imputación fue formalizada institucionalmente. La DGAC actúa sobre la base de esa imputación sin verificar los hechos, lo que demuestra que la atribución fue efectivamente comunicada a terceros con consecuencias procedimentales.",
         "element_id": "CL.CPCL.C1.Art.412.elem.modalidad_tipica",
@@ -287,8 +287,8 @@
         "element_name": "Tipicidad subjetiva / dolo (conocimiento de la falsedad)",
         "status": "contested",
         "evidence": [
-          "STG-12.seg-40",
-          "LATAM-2.seg-12"
+          "STG-12.seg-41",
+          "LATAM-2.seg-13"
         ],
         "argument": "La insistencia de la supervisora en mantener la narrativa falsa pese a las protestas del pasajero sugiere conocimiento de la falsedad o, al menos, indiferencia ante la verdad. La derivación al área legal sin rectificación indica una decisión institucional de sostener la versión, lo que podría configurar dolo eventual. No obstante, probar el conocimiento efectivo de la falsedad requiere evidencia adicional sobre lo que los funcionarios sabían al momento de formular la imputación.",
         "element_id": "CL.CPCL.C1.Art.412.elem.tipicidad_subjetiva_dolo",
@@ -307,9 +307,9 @@
         "element_name": "Resultado / perjuicio derivado de la calumnia",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-12",
-          "STG-12.seg-12",
-          "LATAM-2.seg-1"
+          "STG-7.seg-13",
+          "STG-12.seg-13",
+          "LATAM-2.seg-2"
         ],
         "argument": "El pasajero declara haber perdido su vuelo y haber sido humillado como consecuencia directa de la narrativa falsa. El perjuicio incluye daño patrimonial (pérdida del vuelo) y daño moral (humillación). Además, solicita constancia escrita de lo ocurrido, lo que evidencia su interés en documentar el perjuicio sufrido. La línea temporal establecida corrobora la secuencia causal entre la imputación y el daño.",
         "element_id": "CL.CPCL.C1.Art.412.elem.resultado_perjuicio",
@@ -330,8 +330,8 @@
         "element_name": "Sujeto activo (imputante)",
         "status": "contested",
         "evidence": [
-          "STG-12.seg-40",
-          "LATAM-2.seg-12"
+          "STG-12.seg-41",
+          "LATAM-2.seg-13"
         ],
         "argument": "Los segmentos muestran que personal de LATAM (supervisora Antonela y otra supervisora) insisten en una narrativa y derivan responsabilidad al área legal, lo que sugiere que la imputación proviene de la aerolínea como organización. Sin embargo, no se identifica con precisión a la persona natural que formuló la imputación de delito determinado contra el pasajero.",
         "element_id": "CL.CPCL.T2.P6.Art.412.elem.sujeto_activo",
@@ -350,8 +350,8 @@
         "element_name": "Sujeto pasivo (persona calumniada)",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-12",
-          "STG-12.seg-12"
+          "STG-7.seg-13",
+          "STG-12.seg-13"
         ],
         "argument": "El pasajero Leandro Disconzi es claramente identificable como la persona afectada por la narrativa falsa. Él mismo relata haber sido humillado y haber perdido su vuelo como consecuencia de las imputaciones, y establece una línea temporal de los hechos.",
         "element_id": "CL.CPCL.T2.P6.Art.412.elem.sujeto_pasivo",
@@ -364,8 +364,8 @@
         "element_name": "Imputación de un delito determinado",
         "status": "contested",
         "evidence": [
-          "STG-12.seg-40",
-          "STG-7.seg-40"
+          "STG-12.seg-41",
+          "STG-7.seg-41"
         ],
         "argument": "Los segmentos sugieren que la aerolínea insistió en una narrativa ('yo estoy explicando exactamente esto') y que la autoridad DGAC actuó sin verificar hechos. Sin embargo, los segmentos disponibles no contienen la formulación textual de un delito determinado imputado al pasajero. La naturaleza exacta de la imputación (¿desorden a bordo? ¿amenazas? ¿resistencia?) no se explicita en los segmentos proporcionados.",
         "element_id": "CL.CPCL.T2.P6.Art.412.elem.imputacion_de_delito_determinado",
@@ -384,9 +384,9 @@
         "element_name": "Falsedad de la imputación",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-12",
-          "STG-12.seg-12",
-          "STG-12.seg-40"
+          "STG-7.seg-13",
+          "STG-12.seg-13",
+          "STG-12.seg-41"
         ],
         "argument": "El pasajero afirma estar 'tranquilísimo' pese a su enojo, lo que contradice una eventual imputación de conducta violenta o disruptiva. La supervisora insiste en explicar una versión que el pasajero disputa, y la línea temporal establecida por el pasajero sugiere inconsistencias en la narrativa de la aerolínea. Múltiples segmentos convergen en que la versión de la aerolínea no se condice con los hechos relatados por el pasajero.",
         "element_id": "CL.CPCL.T2.P6.Art.412.elem.falsedad_de_la_imputacion",
@@ -405,7 +405,7 @@
         "element_name": "Que el delito imputado pueda actualmente perseguirse de oficio",
         "status": "not_developed",
         "evidence": [
-          "STG-7.seg-40"
+          "STG-7.seg-41"
         ],
         "argument": "El segmento de la DGAC refiere a 'procedimientos', lo que sugiere que se activó algún protocolo oficial, pero no se especifica qué delito se habría imputado ni si este es perseguible de oficio. Este elemento requiere determinarse una vez identificado el delito concreto supuestamente imputado.",
         "element_id": "CL.CPCL.T2.P6.Art.412.elem.perseguibilidad_de_oficio",
@@ -423,9 +423,9 @@
         "element_name": "Modalidad típica: imputar (verbo rector)",
         "status": "contested",
         "evidence": [
-          "STG-12.seg-40",
-          "LATAM-2.seg-12",
-          "STG-7.seg-40"
+          "STG-12.seg-41",
+          "LATAM-2.seg-13",
+          "STG-7.seg-41"
         ],
         "argument": "La supervisora insiste en 'explicar exactamente esto' (una narrativa que el pasajero considera falsa), y otra supervisora deriva al área legal, lo que sugiere que existe una versión oficial de la aerolínea que atribuye conductas al pasajero. La DGAC actúa conforme a 'procedimientos' sin verificar hechos. Sin embargo, los segmentos no contienen la imputación directa y textual de un delito, sino indicios de que una narrativa desfavorable fue comunicada a las autoridades.",
         "element_id": "CL.CPCL.T2.P6.Art.412.elem.modalidad_tipica",
@@ -444,8 +444,8 @@
         "element_name": "Tipicidad subjetiva / dolo directo",
         "status": "contested",
         "evidence": [
-          "STG-12.seg-40",
-          "LATAM-2.seg-12"
+          "STG-12.seg-41",
+          "LATAM-2.seg-13"
         ],
         "argument": "La insistencia de la supervisora en mantener una narrativa que el pasajero contradice, y la derivación al área legal sin rectificación, sugieren conocimiento de la falsedad o al menos indiferencia ante ella. Sin embargo, probar el dolo directo —conocimiento positivo de la falsedad— requiere evidencia adicional más allá de la mera persistencia en una versión.",
         "element_id": "CL.CPCL.T2.P6.Art.412.elem.dolo",
@@ -467,8 +467,8 @@
         "element_name": "Sujeto activo (cualquier persona)",
         "status": "contested",
         "evidence": [
-          "STG-12.seg-40",
-          "LATAM-2.seg-12"
+          "STG-12.seg-41",
+          "LATAM-2.seg-13"
         ],
         "argument": "Los segmentos muestran que personal de LATAM (supervisora y otros funcionarios) son quienes sostienen la narrativa falsa frente al pasajero y ante autoridades. Sin embargo, la individualización precisa del imputante —nombre completo, cargo y participación concreta— no está plenamente acreditada en los segmentos disponibles.",
         "element_id": "CL.CHIPENCOD.Art.211.elem.sujeto_activo",
@@ -486,8 +486,8 @@
         "element_name": "Sujeto pasivo (persona determinada a quien se imputa)",
         "status": "established",
         "evidence": [
-          "STG-7.seg-12",
-          "STG-12.seg-12"
+          "STG-7.seg-13",
+          "STG-12.seg-13"
         ],
         "argument": "El pasajero Leandro Disconzi es claramente identificado como la persona a quien se le imputan conductas constitutivas de delito o falta. Él mismo relata haber sido humillado y haber perdido su vuelo como consecuencia de la imputación.",
         "element_id": "CL.CHIPENCOD.Art.211.elem.sujeto_pasivo",
@@ -500,11 +500,11 @@
         "element_name": "Imputación falsa de crimen o simple delito",
         "status": "contested",
         "evidence": [
-          "STG-12.seg-40",
-          "STG-7.seg-12",
-          "STG-7.seg-40"
+          "STG-12.seg-41",
+          "STG-7.seg-13",
+          "STG-7.seg-41"
         ],
-        "argument": "Los segmentos sugieren que LATAM insistió en una 'narrativa falsa' (seg-40 de STG-12) y que la autoridad DGAC actuó sin verificar los hechos (seg-40 de STG-7). El pasajero afirma haber sido humillado y haber perdido su vuelo. Sin embargo, los segmentos disponibles no transcriben textualmente la imputación específica de un crimen o simple delito concreto atribuido al pasajero, lo que deja este elemento en estado contestado.",
+        "argument": "Los segmentos sugieren que LATAM insistió en una 'narrativa falsa' (seg-41 de STG-12) y que la autoridad DGAC actuó sin verificar los hechos (seg-41 de STG-7). El pasajero afirma haber sido humillado y haber perdido su vuelo. Sin embargo, los segmentos disponibles no transcriben textualmente la imputación específica de un crimen o simple delito concreto atribuido al pasajero, lo que deja este elemento en estado contestado.",
         "element_id": "CL.CHIPENCOD.Art.211.elem.imputacion_falsa",
         "doctrinal_basis": "El núcleo típico exige que se atribuya a la víctima la comisión de un hecho que la ley califica como crimen o simple delito. La imputación debe ser de un hecho concreto y determinado, no meras injurias.",
         "weaknesses": [
@@ -521,9 +521,9 @@
         "element_name": "Falsedad de la imputación (elemento objetivo)",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-12",
-          "STG-12.seg-12",
-          "STG-12.seg-40"
+          "STG-7.seg-13",
+          "STG-12.seg-13",
+          "STG-12.seg-41"
         ],
         "argument": "El pasajero declara estar 'tranquilísimo' y relata que fue humillado, lo que contradice cualquier imputación de conducta agresiva. La supervisora insiste en 'explicar exactamente esto' sin aportar prueba de la conducta imputada. La convergencia de segmentos sugiere que las alegaciones contra el pasajero carecen de sustento fáctico.",
         "element_id": "CL.CHIPENCOD.Art.211.elem.falsedad_objetiva",
@@ -541,11 +541,11 @@
         "element_name": "Tipicidad subjetiva — conocimiento de la falsedad o malicia",
         "status": "contested",
         "evidence": [
-          "STG-12.seg-40",
-          "LATAM-2.seg-12",
-          "STG-7.seg-40"
+          "STG-12.seg-41",
+          "LATAM-2.seg-13",
+          "STG-7.seg-41"
         ],
-        "argument": "La insistencia de la supervisora en la narrativa falsa (STG-12.seg-40) y la derivación al área legal sin rectificación (LATAM-2.seg-12) sugieren conocimiento de que la imputación carece de fundamento. La autoridad DGAC no verificó los hechos, lo que indica que la aerolínea no proporcionó evidencia de respaldo. No obstante, probar el elemento subjetivo requiere demostrar que el autor conocía positivamente la falsedad al momento de formular la imputación.",
+        "argument": "La insistencia de la supervisora en la narrativa falsa (STG-12.seg-41) y la derivación al área legal sin rectificación (LATAM-2.seg-13) sugieren conocimiento de que la imputación carece de fundamento. La autoridad DGAC no verificó los hechos, lo que indica que la aerolínea no proporcionó evidencia de respaldo. No obstante, probar el elemento subjetivo requiere demostrar que el autor conocía positivamente la falsedad al momento de formular la imputación.",
         "element_id": "CL.CHIPENCOD.Art.211.elem.dolo_conocimiento_falsedad",
         "doctrinal_basis": "Art. 211 CP exige alternativamente: (a) que el autor sea 'sabedor de la falsedad de la imputación', o (b) que la hiciere 'de malicia'. Es un dolo directo o, al menos, eventual respecto de la falsedad.",
         "weaknesses": [
@@ -562,10 +562,10 @@
         "element_name": "Modalidad típica — imputar (verbo rector)",
         "status": "contested",
         "evidence": [
-          "STG-12.seg-40",
-          "STG-7.seg-40"
+          "STG-12.seg-41",
+          "STG-7.seg-41"
         ],
-        "argument": "Los segmentos muestran que la aerolínea comunicó una versión de los hechos a la autoridad DGAC (STG-7.seg-40 muestra a la autoridad actuando sobre la base de 'procedimientos' sin verificación propia). La supervisora 'explica exactamente esto' (STG-12.seg-40), lo que indica una atribución activa de hechos al pasajero. Sin embargo, no se transcribe el acto formal de imputación.",
+        "argument": "Los segmentos muestran que la aerolínea comunicó una versión de los hechos a la autoridad DGAC (STG-7.seg-41 muestra a la autoridad actuando sobre la base de 'procedimientos' sin verificación propia). La supervisora 'explica exactamente esto' (STG-12.seg-41), lo que indica una atribución activa de hechos al pasajero. Sin embargo, no se transcribe el acto formal de imputación.",
         "element_id": "CL.CHIPENCOD.Art.211.elem.modalidad_tipica",
         "doctrinal_basis": "El verbo rector es 'imputar', es decir, atribuir a otro la comisión de un hecho punible. Puede realizarse verbalmente, por escrito o ante autoridad.",
         "weaknesses": [
@@ -581,11 +581,11 @@
         "element_name": "Resultado / perjuicio para el sujeto pasivo",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-12",
-          "STG-12.seg-12",
-          "LATAM-2.seg-12"
+          "STG-7.seg-13",
+          "STG-12.seg-13",
+          "LATAM-2.seg-13"
         ],
-        "argument": "El pasajero perdió su vuelo, fue humillado públicamente (STG-7.seg-12), y se le derivó a un proceso con el área legal (LATAM-2.seg-12) sin resolución inmediata. El perjuicio patrimonial (pérdida del vuelo) y extrapatrimonial (humillación) están acreditados por declaración directa del afectado.",
+        "argument": "El pasajero perdió su vuelo, fue humillado públicamente (STG-7.seg-13), y se le derivó a un proceso con el área legal (LATAM-2.seg-13) sin resolución inmediata. El perjuicio patrimonial (pérdida del vuelo) y extrapatrimonial (humillación) están acreditados por declaración directa del afectado.",
         "element_id": "CL.CHIPENCOD.Art.211.elem.resultado_perjuicio",
         "doctrinal_basis": "Si bien la calumnia es delito de mera actividad (se consuma con la imputación), el perjuicio efectivo es relevante para la determinación de la pena y la acción civil.",
         "weaknesses": [
@@ -602,10 +602,10 @@
         "element_name": "Sujeto activo (denunciante o simulador)",
         "status": "not_developed",
         "evidence": [
-          "STG-7.seg-40",
-          "STG-12.seg-40"
+          "STG-7.seg-41",
+          "STG-12.seg-41"
         ],
-        "argument": "Los segmentos disponibles sugieren que personal de LATAM (supervisoras) sostuvo una narrativa ante la autoridad (DGAC), pero ningún segmento identifica de forma directa y dispositive a la persona natural que formuló el parte o denuncia formal ante la autoridad competente. El seg-40 de STG-12 muestra a la supervisora insistiendo en 'explicar' una versión, y el seg-40 de STG-7 muestra a la DGAC dando por sentados los procedimientos sin verificar, lo que indicia que alguien presentó una versión oficial, pero la identidad precisa del denunciante formal no está acreditada en estos segmentos.",
+        "argument": "Los segmentos disponibles sugieren que personal de LATAM (supervisoras) sostuvo una narrativa ante la autoridad (DGAC), pero ningún segmento identifica de forma directa y dispositive a la persona natural que formuló el parte o denuncia formal ante la autoridad competente. El seg-41 de STG-12 muestra a la supervisora insistiendo en 'explicar' una versión, y el seg-41 de STG-7 muestra a la DGAC dando por sentados los procedimientos sin verificar, lo que indicia que alguien presentó una versión oficial, pero la identidad precisa del denunciante formal no está acreditada en estos segmentos.",
         "element_id": "CL.CHIPENCOD.Art.212.elem.sujeto_activo",
         "doctrinal_basis": "Art. 212 CP: 'El que simulare…' — sujeto activo común, cualquier persona que realice la denuncia o parte ante la autoridad. Debe identificarse quién formuló la denuncia o parte que contiene las imputaciones falsas.",
         "weaknesses": [
@@ -622,10 +622,10 @@
         "element_name": "Sujeto pasivo (persona falsamente imputada / administración de justicia)",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-12",
-          "STG-12.seg-12"
+          "STG-7.seg-13",
+          "STG-12.seg-13"
         ],
-        "argument": "Leandro Disconzi se identifica como la persona afectada por la narrativa falsa. En STG-7.seg-12 declara haber sido humillado y haber perdido su vuelo, y en STG-12.seg-12 establece la línea temporal del incidente. Ambos segmentos convergen en señalarlo como la persona contra quien se dirigieron las imputaciones que motivaron la actuación de la autoridad.",
+        "argument": "Leandro Disconzi se identifica como la persona afectada por la narrativa falsa. En STG-7.seg-13 declara haber sido humillado y haber perdido su vuelo, y en STG-12.seg-13 establece la línea temporal del incidente. Ambos segmentos convergen en señalarlo como la persona contra quien se dirigieron las imputaciones que motivaron la actuación de la autoridad.",
         "element_id": "CL.CHIPENCOD.Art.212.elem.sujeto_pasivo",
         "doctrinal_basis": "El tipo protege tanto la administración de justicia (bien jurídico colectivo) como al individuo falsamente señalado como partícipe de un delito. Debe identificarse a la persona a quien se atribuyó participación inexistente.",
         "weaknesses": [
@@ -638,10 +638,10 @@
         "element_name": "Parte o denuncia ante la autoridad",
         "status": "contested",
         "evidence": [
-          "STG-7.seg-40",
-          "LATAM-2.seg-12"
+          "STG-7.seg-41",
+          "LATAM-2.seg-13"
         ],
-        "argument": "El segmento STG-7.seg-40 muestra a un oficial de la DGAC actuando conforme a 'procedimientos', lo que implica que recibió algún tipo de parte o comunicación que activó su intervención. LATAM-2.seg-12 muestra a la supervisora derivando al 'área legal', lo que sugiere un canal institucional de comunicación con autoridades. Sin embargo, no se dispone del texto del parte o denuncia formal, por lo que el elemento permanece contestado.",
+        "argument": "El segmento STG-7.seg-41 muestra a un oficial de la DGAC actuando conforme a 'procedimientos', lo que implica que recibió algún tipo de parte o comunicación que activó su intervención. LATAM-2.seg-13 muestra a la supervisora derivando al 'área legal', lo que sugiere un canal institucional de comunicación con autoridades. Sin embargo, no se dispone del texto del parte o denuncia formal, por lo que el elemento permanece contestado.",
         "element_id": "CL.CHIPENCOD.Art.212.elem.acto_de_denuncia_o_parte",
         "doctrinal_basis": "Art. 212 CP exige que el agente dé 'parte o denuncia a la autoridad'. El tipo requiere un acto comunicativo formal o semiformal dirigido a una autoridad competente (policía, fiscalía, autoridad aeronáutica, etc.).",
         "weaknesses": [
@@ -658,10 +658,10 @@
         "element_name": "Modalidad típica: suponer participación de personas inocentes o dejar rastros inductivos a error",
         "status": "contested",
         "evidence": [
-          "STG-12.seg-40",
-          "STG-7.seg-12"
+          "STG-12.seg-41",
+          "STG-7.seg-13"
         ],
-        "argument": "El segmento STG-12.seg-40 muestra a la supervisora insistiendo en 'explicar exactamente esto', lo que en el contexto del caso se interpreta como la persistencia en una narrativa que atribuye al pasajero una conducta que justificaría su denegación de embarque o intervención policial. STG-7.seg-12 muestra al pasajero afirmando estar 'tranquilísimo' pese a su enojo, contradiciendo una posible imputación de conducta agresiva o disruptiva. No obstante, el contenido específico de la falsa imputación no se reproduce textualmente en los segmentos.",
+        "argument": "El segmento STG-12.seg-41 muestra a la supervisora insistiendo en 'explicar exactamente esto', lo que en el contexto del caso se interpreta como la persistencia en una narrativa que atribuye al pasajero una conducta que justificaría su denegación de embarque o intervención policial. STG-7.seg-13 muestra al pasajero afirmando estar 'tranquilísimo' pese a su enojo, contradiciendo una posible imputación de conducta agresiva o disruptiva. No obstante, el contenido específico de la falsa imputación no se reproduce textualmente en los segmentos.",
         "element_id": "CL.CHIPENCOD.Art.212.elem.modalidad_tipica_suposicion_falsa",
         "doctrinal_basis": "Art. 212 CP contempla tres modalidades: (1) simular ser víctima de delito, (2) suponer en el parte que intervinieron personas que no participaron, (3) dejar rastros que induzcan a error sobre la perpetración. La hipótesis aplicable es la segunda: atribuir participación delictiva a quien no la tuvo.",
         "weaknesses": [
@@ -678,9 +678,9 @@
         "element_name": "Objeto material: el parte, denuncia o rastros falsos",
         "status": "weak",
         "evidence": [
-          "LATAM-2.seg-1"
+          "LATAM-2.seg-2"
         ],
-        "argument": "El segmento LATAM-2.seg-1 muestra al pasajero solicitando ver 'su carta', lo que sugiere la existencia de documentación escrita relacionada con el incidente. Sin embargo, no se aporta ni identifica el parte o denuncia específico que constituiría el objeto material del delito. La prueba es insuficiente para acreditar este elemento.",
+        "argument": "El segmento LATAM-2.seg-2 muestra al pasajero solicitando ver 'su carta', lo que sugiere la existencia de documentación escrita relacionada con el incidente. Sin embargo, no se aporta ni identifica el parte o denuncia específico que constituiría el objeto material del delito. La prueba es insuficiente para acreditar este elemento.",
         "element_id": "CL.CHIPENCOD.Art.212.elem.objeto_material",
         "doctrinal_basis": "El objeto material del delito es el instrumento comunicativo (parte o denuncia) que contiene las afirmaciones falsas, o bien los rastros materiales fabricados. Debe individualizarse el soporte documental.",
         "weaknesses": [
@@ -697,11 +697,11 @@
         "element_name": "Falsedad objetiva de los hechos denunciados",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-12",
-          "STG-12.seg-12",
-          "STG-12.seg-40"
+          "STG-7.seg-13",
+          "STG-12.seg-13",
+          "STG-12.seg-41"
         ],
-        "argument": "STG-7.seg-12 muestra al pasajero declarando estar 'tranquilísimo' y describiendo su estado emocional de forma coherente y controlada, lo que contradice una eventual imputación de conducta agresiva o disruptiva. STG-12.seg-12 establece la cronología del incidente. STG-12.seg-40 muestra a la supervisora insistiendo en una versión que, confrontada con el testimonio directo del pasajero y el contexto, aparece como falsa. La convergencia de estos segmentos apoya fuertemente la falsedad de la narrativa, aunque falta la prueba dispositive (e.g., video de seguridad).",
+        "argument": "STG-7.seg-13 muestra al pasajero declarando estar 'tranquilísimo' y describiendo su estado emocional de forma coherente y controlada, lo que contradice una eventual imputación de conducta agresiva o disruptiva. STG-12.seg-13 establece la cronología del incidente. STG-12.seg-41 muestra a la supervisora insistiendo en una versión que, confrontada con el testimonio directo del pasajero y el contexto, aparece como falsa. La convergencia de estos segmentos apoya fuertemente la falsedad de la narrativa, aunque falta la prueba dispositive (e.g., video de seguridad).",
         "element_id": "CL.CHIPENCOD.Art.212.elem.falsedad_de_la_imputacion",
         "doctrinal_basis": "El tipo exige que las personas señaladas 'no han tenido participación en el hecho' o que los rastros induzcan 'a error'. Debe probarse que los hechos denunciados son objetivamente falsos, es decir, que el imputado no realizó la conducta que se le atribuyó.",
         "weaknesses": [
@@ -718,9 +718,9 @@
         "element_name": "Resultado: inducción a error de la autoridad sobre la perpetración delictiva",
         "status": "contested",
         "evidence": [
-          "STG-7.seg-40"
+          "STG-7.seg-41"
         ],
-        "argument": "El segmento STG-7.seg-40 muestra al oficial de la DGAC actuando conforme a procedimientos sin verificar los hechos de forma independiente ('en ese caso debe saber cómo son los procedimientos'), lo que sugiere que la autoridad dio por cierta la versión recibida sin contrastarla. Esto indica que la narrativa falsa fue efectivamente idónea para inducir a error a la autoridad aeronáutica. Sin embargo, el alcance exacto del error (si se inició una investigación, si se restringieron derechos del pasajero) no está plenamente acreditado.",
+        "argument": "El segmento STG-7.seg-41 muestra al oficial de la DGAC actuando conforme a procedimientos sin verificar los hechos de forma independiente ('en ese caso debe saber cómo son los procedimientos'), lo que sugiere que la autoridad dio por cierta la versión recibida sin contrastarla. Esto indica que la narrativa falsa fue efectivamente idónea para inducir a error a la autoridad aeronáutica. Sin embargo, el alcance exacto del error (si se inició una investigación, si se restringieron derechos del pasajero) no está plenamente acreditado.",
         "element_id": "CL.CHIPENCOD.Art.212.elem.resultado_induccion_a_error",
         "doctrinal_basis": "El tipo exige que la conducta sea idónea para 'inducir a error sobre la perpetración de una acción delictiva'. Debe acreditarse que la autoridad fue efectivamente inducida a error o que la denuncia era objetivamente idónea para producir ese efecto.",
         "weaknesses": [
@@ -737,10 +737,10 @@
         "element_name": "Dolo: conocimiento de la falsedad y voluntad de denunciar ante la autoridad",
         "status": "contested",
         "evidence": [
-          "STG-12.seg-40",
-          "LATAM-2.seg-12"
+          "STG-12.seg-41",
+          "LATAM-2.seg-13"
         ],
-        "argument": "STG-12.seg-40 muestra a la supervisora insistiendo deliberadamente en su versión ('yo estoy explicando exactamente esto'), lo que sugiere consciencia y voluntad en la mantención de la narrativa. LATAM-2.seg-12 muestra la derivación institucional al 'área legal', lo que podría indicar una estrategia corporativa consciente. Sin embargo, el dolo individual —que el sujeto activo específico conocía la falsedad de los hechos al momento de formular el parte— requiere prueba adicional, especialmente si la denuncia fue formulada por instrucciones institucionales.",
+        "argument": "STG-12.seg-41 muestra a la supervisora insistiendo deliberadamente en su versión ('yo estoy explicando exactamente esto'), lo que sugiere consciencia y voluntad en la mantención de la narrativa. LATAM-2.seg-13 muestra la derivación institucional al 'área legal', lo que podría indicar una estrategia corporativa consciente. Sin embargo, el dolo individual —que el sujeto activo específico conocía la falsedad de los hechos al momento de formular el parte— requiere prueba adicional, especialmente si la denuncia fue formulada por instrucciones institucionales.",
         "element_id": "CL.CHIPENCOD.Art.212.elem.tipicidad_subjetiva_dolo",
         "doctrinal_basis": "El delito del Art. 212 CP es doloso. El agente debe actuar con conocimiento de que los hechos denunciados son falsos (que las personas señaladas no participaron o que los rastros son fabricados) y con voluntad de comunicar esa versión a la autoridad. La expresión 'con igual propósito' en la tercera modalidad refuerza la exigencia de dolo directo.",
         "weaknesses": [
@@ -761,8 +761,8 @@
         "element_name": "Titularidad del derecho fundamental (sujeto pasivo de la afectación)",
         "status": "established",
         "evidence": [
-          "STG-7.seg-12",
-          "LATAM-2.seg-1"
+          "STG-7.seg-13",
+          "LATAM-2.seg-2"
         ],
         "argument": "Leandro Disconzi es persona natural plenamente identificada en los registros, pasajero del vuelo, y titular indiscutido del derecho a la honra. Su participación directa en los hechos y su identificación en múltiples segmentos acreditan la titularidad.",
         "element_id": "CL.CONST.Art.19.4.elem.titularidad_derecho",
@@ -775,8 +775,8 @@
         "element_name": "Sujeto activo de la afectación (agente que lesiona la honra)",
         "status": "strong",
         "evidence": [
-          "STG-12.seg-40",
-          "LATAM-2.seg-12"
+          "STG-12.seg-41",
+          "LATAM-2.seg-13"
         ],
         "argument": "La supervisora de LATAM (Antonela) y otra supervisora identificada como 'very rude' actúan en representación de la aerolínea, insistiendo en una narrativa que el pasajero califica de falsa. LATAM, a través de sus dependientes, es el sujeto activo de la afectación a la honra.",
         "element_id": "CL.CONST.Art.19.4.elem.sujeto_activo_afectacion",
@@ -793,16 +793,16 @@
         "element_name": "Conducta lesiva: mantención y difusión de alegaciones falsas o desmentidas",
         "status": "contested",
         "evidence": [
-          "STG-12.seg-40",
-          "STG-7.seg-12",
-          "LATAM-2.seg-12"
+          "STG-12.seg-41",
+          "STG-7.seg-13",
+          "LATAM-2.seg-13"
         ],
-        "argument": "El segmento STG-12.seg-40 muestra a la supervisora insistiendo en una explicación que el contexto del caso califica como 'narrativa falsa'. El pasajero declara haber sido 'humillado' (STG-7.seg-12). Sin embargo, los segmentos disponibles no contienen el contenido específico de las alegaciones falsas ni su refutación probatoria directa, lo que hace que este elemento dependa de verificación adicional.",
+        "argument": "El segmento STG-12.seg-41 muestra a la supervisora insistiendo en una explicación que el contexto del caso califica como 'narrativa falsa'. El pasajero declara haber sido 'humillado' (STG-7.seg-13). Sin embargo, los segmentos disponibles no contienen el contenido específico de las alegaciones falsas ni su refutación probatoria directa, lo que hace que este elemento dependa de verificación adicional.",
         "element_id": "CL.CONST.Art.19.4.elem.conducta_lesiva_honra",
         "doctrinal_basis": "La honra se afecta cuando se imputan hechos falsos o se persiste en afirmaciones desmentidas que menoscaban la reputación o dignidad de una persona. La doctrina distingue entre honra objetiva (reputación) y honra subjetiva (autoestima/dignidad).",
         "weaknesses": [
           "Los segmentos no transcriben textualmente cuáles son las 'alegaciones desmentidas' ni aportan la prueba que las desmiente.",
-          "El segmento STG-12.seg-40 es genérico ('yo estoy explicando exactamente esto') y no revela el contenido de la narrativa falsa."
+          "El segmento STG-12.seg-41 es genérico ('yo estoy explicando exactamente esto') y no revela el contenido de la narrativa falsa."
         ],
         "open_questions": [
           "¿Cuál es el contenido preciso de la narrativa falsa que LATAM habría mantenido?",
@@ -814,8 +814,8 @@
         "element_name": "Falsedad objetiva de las alegaciones mantenidas",
         "status": "weak",
         "evidence": [
-          "STG-12.seg-40",
-          "STG-7.seg-12"
+          "STG-12.seg-41",
+          "STG-7.seg-13"
         ],
         "argument": "Los segmentos disponibles no contienen prueba directa de la falsedad de las alegaciones de LATAM. El pasajero afirma haber sido humillado y haber perdido su vuelo, y la supervisora insiste en 'explicar' su versión, pero no se dispone de evidencia que demuestre que la versión de la aerolínea es objetivamente falsa. Este es el elemento más débil del caso con la evidencia segmentaria disponible.",
         "element_id": "CL.CONST.Art.19.4.elem.falsedad_alegaciones",
@@ -834,11 +834,11 @@
         "element_name": "Resultado: menoscabo efectivo de la honra (objetiva y/o subjetiva)",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-12",
-          "STG-12.seg-40",
-          "LATAM-2.seg-12"
+          "STG-7.seg-13",
+          "STG-12.seg-41",
+          "LATAM-2.seg-13"
         ],
-        "argument": "El pasajero declara expresamente haber sido 'humillado' (STG-7.seg-12), lo que acredita afectación a la honra subjetiva. La insistencia de la aerolínea en una narrativa cuestionada frente a terceros (supervisores, DGAC) y la derivación al área legal sin rectificación (LATAM-2.seg-12) sugieren un menoscabo sostenido. La presencia de la autoridad aeronáutica (DGAC) como testigo de la situación amplifica el potencial daño a la honra objetiva.",
+        "argument": "El pasajero declara expresamente haber sido 'humillado' (STG-7.seg-13), lo que acredita afectación a la honra subjetiva. La insistencia de la aerolínea en una narrativa cuestionada frente a terceros (supervisores, DGAC) y la derivación al área legal sin rectificación (LATAM-2.seg-13) sugieren un menoscabo sostenido. La presencia de la autoridad aeronáutica (DGAC) como testigo de la situación amplifica el potencial daño a la honra objetiva.",
         "element_id": "CL.CONST.Art.19.4.elem.resultado_menoscabo_honra",
         "doctrinal_basis": "Debe acreditarse un perjuicio concreto a la reputación (honra objetiva) o a la dignidad y autoestima (honra subjetiva) del afectado. El daño puede ser moral y no requiere cuantificación patrimonial para la tutela constitucional.",
         "weaknesses": [
@@ -853,11 +853,11 @@
         "element_name": "Nexo causal entre la conducta de LATAM y el menoscabo a la honra",
         "status": "strong",
         "evidence": [
-          "STG-12.seg-40",
-          "STG-7.seg-12",
-          "LATAM-2.seg-12"
+          "STG-12.seg-41",
+          "STG-7.seg-13",
+          "LATAM-2.seg-13"
         ],
-        "argument": "La secuencia temporal y lógica de los segmentos muestra que la humillación declarada por el pasajero es consecuencia directa de la conducta de las supervisoras de LATAM, quienes insisten en su versión sin ofrecer rectificación y derivan al área legal. La DGAC, por su parte, defiere al procedimiento sin verificar los hechos (STG-7.seg-40), lo que perpetúa el efecto lesivo originado por LATAM.",
+        "argument": "La secuencia temporal y lógica de los segmentos muestra que la humillación declarada por el pasajero es consecuencia directa de la conducta de las supervisoras de LATAM, quienes insisten en su versión sin ofrecer rectificación y derivan al área legal. La DGAC, por su parte, defiere al procedimiento sin verificar los hechos (STG-7.seg-41), lo que perpetúa el efecto lesivo originado por LATAM.",
         "element_id": "CL.CONST.Art.19.4.elem.nexo_causal",
         "doctrinal_basis": "Debe existir relación de causalidad directa entre la mantención de alegaciones falsas por parte de la aerolínea y el daño a la honra del pasajero.",
         "weaknesses": [
@@ -872,11 +872,11 @@
         "element_name": "Antijuridicidad: ausencia de causal de justificación",
         "status": "contested",
         "evidence": [
-          "STG-12.seg-40",
-          "LATAM-2.seg-12",
-          "STG-7.seg-40"
+          "STG-12.seg-41",
+          "LATAM-2.seg-13",
+          "STG-7.seg-41"
         ],
-        "argument": "LATAM podría argumentar que sus declaraciones se realizaron en ejercicio de sus obligaciones de seguridad aeronáutica. Sin embargo, la persistencia en alegaciones supuestamente desmentidas ('continued reliance on disproven allegations') excedería el ejercicio legítimo de ese deber. La derivación al área legal sin rectificación (LATAM-2.seg-12) sugiere una estrategia defensiva más que un deber de seguridad, lo que debilitaría la justificación. Este punto requiere verificación del contenido exacto de las alegaciones.",
+        "argument": "LATAM podría argumentar que sus declaraciones se realizaron en ejercicio de sus obligaciones de seguridad aeronáutica. Sin embargo, la persistencia en alegaciones supuestamente desmentidas ('continued reliance on disproven allegations') excedería el ejercicio legítimo de ese deber. La derivación al área legal sin rectificación (LATAM-2.seg-13) sugiere una estrategia defensiva más que un deber de seguridad, lo que debilitaría la justificación. Este punto requiere verificación del contenido exacto de las alegaciones.",
         "element_id": "CL.CONST.Art.19.4.elem.antijuridicidad",
         "doctrinal_basis": "La afectación a la honra es lícita cuando se ampara en el ejercicio legítimo de un derecho (v.gr., libertad de expresión, deber de informar a la autoridad). LATAM podría invocar que sus alegaciones fueron realizadas de buena fe en cumplimiento de protocolos de seguridad.",
         "weaknesses": [
@@ -895,7 +895,7 @@
         "element_name": "Sujeto obligado (proveedor)",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-12"
+          "LATAM-2.seg-13"
         ],
         "argument": "LATAM Airlines actúa como proveedor del servicio de transporte aéreo. La supervisora Antonela se identifica como representante de la aerolínea y ejerce funciones de atención al pasajero, confirmando la calidad de proveedor obligado.",
         "element_id": "CL.LPDC.Art.3.b.elem.sujeto_obligado",
@@ -908,8 +908,8 @@
         "element_name": "Sujeto titular del derecho (consumidor)",
         "status": "established",
         "evidence": [
-          "STG-7.seg-12",
-          "LATAM-2.seg-1"
+          "STG-7.seg-13",
+          "LATAM-2.seg-2"
         ],
         "argument": "Leandro Disconzi es pasajero que adquirió un servicio de transporte aéreo para uso personal. Su condición de consumidor se acredita por su interacción directa con la aerolínea reclamando sobre su vuelo perdido.",
         "element_id": "CL.LPDC.Art.3.b.elem.sujeto_titular",
@@ -922,8 +922,8 @@
         "element_name": "Objeto de la información (bien o servicio, condiciones relevantes)",
         "status": "strong",
         "evidence": [
-          "LATAM-2.seg-12",
-          "STG-12.seg-12"
+          "LATAM-2.seg-13",
+          "STG-12.seg-13"
         ],
         "argument": "La información debida se refiere a las razones de la denegación de embarque, los derechos del pasajero y las condiciones del servicio contratado. El pasajero solicita explicaciones y documentación escrita sobre lo ocurrido, lo que demuestra que la información relevante versa sobre las condiciones del servicio y los motivos de su interrupción.",
         "element_id": "CL.LPDC.Art.3.b.elem.objeto_informacion",
@@ -940,8 +940,8 @@
         "element_name": "Veracidad de la información entregada",
         "status": "strong",
         "evidence": [
-          "STG-12.seg-40",
-          "STG-7.seg-12"
+          "STG-12.seg-41",
+          "STG-7.seg-13"
         ],
         "argument": "La supervisora insiste en una narrativa que el pasajero identifica como falsa ('yo estoy explicando exactamente esto'), mientras el pasajero afirma haber sido humillado y haber perdido su vuelo. La persistencia en una versión desmentida por los hechos configura falta de veracidad. El título de la violación ('False Narrative Persists') refuerza que la aerolínea mantiene alegaciones ya desvirtuadas.",
         "element_id": "CL.LPDC.Art.3.b.elem.veracidad",
@@ -959,8 +959,8 @@
         "element_name": "Oportunidad de la información",
         "status": "strong",
         "evidence": [
-          "LATAM-2.seg-12",
-          "STG-12.seg-12"
+          "LATAM-2.seg-13",
+          "STG-12.seg-13"
         ],
         "argument": "La aerolínea difiere toda explicación al 'área legal' sin plazo definido, privando al consumidor de información oportuna en el momento en que la necesita para ejercer sus derechos. El pasajero establece que los hechos ocurrieron 'ayer a la una de la tarde' y aún no ha recibido información adecuada, evidenciando dilación.",
         "element_id": "CL.LPDC.Art.3.b.elem.oportunidad",
@@ -977,8 +977,8 @@
         "element_name": "Deber del consumidor de informarse responsablemente",
         "status": "not_applicable",
         "evidence": [
-          "LATAM-2.seg-1",
-          "STG-7.seg-12"
+          "LATAM-2.seg-2",
+          "STG-7.seg-13"
         ],
         "argument": "El consumidor demuestra diligencia al solicitar su carta de reclamo ('hay mi carta? Déjame ver') y al exigir explicaciones. No se advierte incumplimiento del deber correlativo del consumidor, por lo que este elemento no opera como defensa del proveedor.",
         "element_id": "CL.LPDC.Art.3.b.elem.deber_informarse",
@@ -991,8 +991,8 @@
         "element_name": "Perjuicio al consumidor derivado de la infracción informativa",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-12",
-          "STG-7.seg-40"
+          "STG-7.seg-13",
+          "STG-7.seg-41"
         ],
         "argument": "El pasajero declara haber perdido su vuelo y haber sido humillado. La autoridad (DGAC) se limita a referir procedimientos sin verificar hechos, lo que sugiere que la narrativa falsa de la aerolínea impidió al consumidor obtener remedio oportuno. El perjuicio patrimonial (vuelo perdido) y moral (humillación) se vinculan causalmente a la desinformación.",
         "element_id": "CL.LPDC.Art.3.b.elem.perjuicio_consumidor",
@@ -1011,7 +1011,7 @@
         "element_name": "Sujeto activo: proveedor",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-12"
+          "LATAM-2.seg-13"
         ],
         "argument": "LATAM Airlines actúa como proveedor de servicios de transporte aéreo de pasajeros. La supervisora Antonela se identifica como representante de la aerolínea y refiere al pasajero al 'área legal' de la empresa, confirmando la relación proveedor-consumidor.",
         "element_id": "CL.LPDC.Art.23.elem.sujeto_activo_proveedor",
@@ -1024,8 +1024,8 @@
         "element_name": "Sujeto pasivo: consumidor",
         "status": "established",
         "evidence": [
-          "STG-7.seg-12",
-          "LATAM-2.seg-1"
+          "STG-7.seg-13",
+          "LATAM-2.seg-2"
         ],
         "argument": "Leandro Disconzi es pasajero que adquirió un servicio de transporte aéreo para uso personal. Su condición de consumidor se evidencia en que reclama la pérdida de su vuelo y solicita constancia escrita de los hechos.",
         "element_id": "CL.LPDC.Art.23.elem.sujeto_pasivo_consumidor",
@@ -1038,8 +1038,8 @@
         "element_name": "Contexto: venta de bien o prestación de servicio",
         "status": "established",
         "evidence": [
-          "STG-7.seg-12",
-          "LATAM-2.seg-12"
+          "STG-7.seg-13",
+          "LATAM-2.seg-13"
         ],
         "argument": "El contexto es la prestación del servicio de transporte aéreo. El pasajero declara haber perdido su vuelo y la supervisora de LATAM gestiona el reclamo en el marco de dicha prestación, derivándolo al área legal de la aerolínea.",
         "element_id": "CL.LPDC.Art.23.elem.prestacion_de_servicio",
@@ -1052,11 +1052,11 @@
         "element_name": "Elemento subjetivo: actuación con negligencia",
         "status": "strong",
         "evidence": [
-          "STG-12.seg-40",
-          "STG-7.seg-40",
-          "LATAM-2.seg-12"
+          "STG-12.seg-41",
+          "STG-7.seg-41",
+          "LATAM-2.seg-13"
         ],
-        "argument": "La aerolínea insiste en una narrativa falsa (seg-40 STG-12) sin verificar los hechos, la autoridad DGAC defiere al procedimiento sin contrastar la versión del proveedor, y la supervisora se limita a derivar al área legal sin resolver la situación. La persistencia en alegaciones desmentidas sin corrección evidencia falta de diligencia debida.",
+        "argument": "La aerolínea insiste en una narrativa falsa (seg-41 STG-12) sin verificar los hechos, la autoridad DGAC defiere al procedimiento sin contrastar la versión del proveedor, y la supervisora se limita a derivar al área legal sin resolver la situación. La persistencia en alegaciones desmentidas sin corrección evidencia falta de diligencia debida.",
         "element_id": "CL.LPDC.Art.23.elem.negligencia",
         "doctrinal_basis": "El Art. 23 exige que el proveedor haya actuado 'con negligencia', es decir, con falta de diligencia debida en la prestación del servicio. La doctrina acepta que la persistencia en información falsa o no verificada constituye negligencia grave.",
         "weaknesses": [
@@ -1071,11 +1071,11 @@
         "element_name": "Modalidad típica: fallas o deficiencias en calidad/identidad/sustancia del servicio",
         "status": "strong",
         "evidence": [
-          "STG-12.seg-40",
-          "LATAM-2.seg-12",
-          "STG-7.seg-12"
+          "STG-12.seg-41",
+          "LATAM-2.seg-13",
+          "STG-7.seg-13"
         ],
-        "argument": "La aerolínea mantiene una narrativa falsa sobre los hechos que motivaron la denegación de embarque (STG-12.seg-40), no proporciona información veraz al consumidor y lo deriva sin solución (LATAM-2.seg-12). El pasajero declara haber sido humillado y haber perdido su vuelo (STG-7.seg-12), lo que evidencia una prestación deficiente del servicio contratado.",
+        "argument": "La aerolínea mantiene una narrativa falsa sobre los hechos que motivaron la denegación de embarque (STG-12.seg-41), no proporciona información veraz al consumidor y lo deriva sin solución (LATAM-2.seg-13). El pasajero declara haber sido humillado y haber perdido su vuelo (STG-7.seg-13), lo que evidencia una prestación deficiente del servicio contratado.",
         "element_id": "CL.LPDC.Art.23.elem.falla_deficiencia_calidad",
         "doctrinal_basis": "La norma enumera fallas en calidad, cantidad, identidad, sustancia, procedencia, seguridad, peso o medida. En servicios, la jurisprudencia SERNAC ha interpretado que la falta de veracidad en la información y el incumplimiento de condiciones contratadas constituyen deficiencias en la calidad e identidad del servicio.",
         "weaknesses": [
@@ -1090,10 +1090,10 @@
         "element_name": "Resultado: menoscabo al consumidor",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-12",
-          "STG-12.seg-12"
+          "STG-7.seg-13",
+          "STG-12.seg-13"
         ],
-        "argument": "El pasajero declara expresamente haber perdido su vuelo y haber sido humillado (STG-7.seg-12), lo que configura menoscabo tanto patrimonial (pérdida del servicio contratado) como extrapatrimonial (afectación a la dignidad). El evento se sitúa temporalmente el día anterior a la una de la tarde (STG-12.seg-12), estableciendo un perjuicio concreto y fechado.",
+        "argument": "El pasajero declara expresamente haber perdido su vuelo y haber sido humillado (STG-7.seg-13), lo que configura menoscabo tanto patrimonial (pérdida del servicio contratado) como extrapatrimonial (afectación a la dignidad). El evento se sitúa temporalmente el día anterior a la una de la tarde (STG-12.seg-13), estableciendo un perjuicio concreto y fechado.",
         "element_id": "CL.LPDC.Art.23.elem.menoscabo_consumidor",
         "doctrinal_basis": "Debe acreditarse un menoscabo efectivo al consumidor, que puede ser patrimonial (pérdida del pasaje, gastos adicionales) o extrapatrimonial (daño moral por humillación, angustia).",
         "weaknesses": [
@@ -1108,9 +1108,9 @@
         "element_name": "Nexo causal entre la negligencia y el menoscabo",
         "status": "contested",
         "evidence": [
-          "STG-12.seg-40",
-          "STG-7.seg-12",
-          "LATAM-2.seg-12"
+          "STG-12.seg-41",
+          "STG-7.seg-13",
+          "LATAM-2.seg-13"
         ],
         "argument": "El pasajero perdió su vuelo y fue humillado en el contexto de una actuación de LATAM que insiste en una narrativa no verificada. Sin embargo, los segmentos disponibles no establecen de forma inequívoca que la pérdida del vuelo fue consecuencia directa de la narrativa falsa, o si la narrativa falsa es posterior al hecho dañoso y agrava el perjuicio.",
         "element_id": "CL.LPDC.Art.23.elem.nexo_causal",
@@ -1126,7 +1126,7 @@
       }
     ]
   },
-  "legal_reasoning": "**Framework**: CPCL Art. 412 (calumnia — two duplicate citations), CHIPENCOD Arts. 211–212 (false imputation, false complaint), CONST Art. 19 N°4 (honra), LPDC Arts. 3.b and 23 (consumer information, provider negligence). The 7-article framing is structurally overbroad — the criminal articles are weak because no formal complaint/denuncia is evidenced.\n\n**Factual Subsumption**: (1) PDI CCTV exonerated the passenger on July 5 (STG-7 context). (2) On July 6, LATAM staff continued to reference disproven allegations as grounds for boarding denial. (3) Supervisor [[SPK-antonela-latam-agent]] deflected accountability to the legal department (LATAM-2.seg-12). (4) Another supervisor insisted on her own narrative without correction (STG-12.seg-40).\n\n**Nexus**: The false narrative persistence theory is strongest under LPDC 23 (negligent service — 0.671) and LPDC 3.b (false consumer information — 0.575). The criminal framing is structurally weak — the lowest legal anchor is Art. 212 at 0.129 which should likely be removed.\n\n**Evidentiary Strength**: 9 segments, 3 transcripts, 50 nexus entries. Confidence 0.35 is the lowest in Lote F — driven by the 4 sub-0.40 criminal articles.\n\n**Severity**: HIGH — continuing to rely on disproven allegations 24h after CCTV exoneration demonstrates institutional bad faith.\n\n---",
+  "legal_reasoning": "**Framework**: CPCL Art. 412 (calumnia — two duplicate citations), CHIPENCOD Arts. 211–212 (false imputation, false complaint), CONST Art. 19 N°4 (honra), LPDC Arts. 3.b and 23 (consumer information, provider negligence). The 7-article framing is structurally overbroad — the criminal articles are weak because no formal complaint/denuncia is evidenced.\n\n**Factual Subsumption**: (1) PDI CCTV exonerated the passenger on July 5 (STG-7 context). (2) On July 6, LATAM staff continued to reference disproven allegations as grounds for boarding denial. (3) Supervisor [[SPK-antonela-latam-agent]] deflected accountability to the legal department (LATAM-2.seg-13). (4) Another supervisor insisted on her own narrative without correction (STG-12.seg-41).\n\n**Nexus**: The false narrative persistence theory is strongest under LPDC 23 (negligent service — 0.671) and LPDC 3.b (false consumer information — 0.575). The criminal framing is structurally weak — the lowest legal anchor is Art. 212 at 0.129 which should likely be removed.\n\n**Evidentiary Strength**: 9 segments, 3 transcripts, 50 nexus entries. Confidence 0.35 is the lowest in Lote F — driven by the 4 sub-0.40 criminal articles.\n\n**Severity**: HIGH — continuing to rely on disproven allegations 24h after CCTV exoneration demonstrates institutional bad faith.\n\n---",
   "authorities": [],
   "open_questions": [
     {
@@ -1270,7 +1270,7 @@
         "check": "V01",
         "name": "",
         "result": "❌ fail",
-        "detail": "1 segment unresolved (LATAM-2.seg-40)"
+        "detail": "1 segment unresolved (LATAM-2.seg-41)"
       },
       {
         "check": "V02",
@@ -1318,7 +1318,7 @@
         "check": "V09",
         "name": "",
         "result": "⚠️ warn",
-        "detail": "LATAM-2.seg-40 missing es/en"
+        "detail": "LATAM-2.seg-41 missing es/en"
       },
       {
         "check": "V10",
@@ -1381,7 +1381,7 @@
   "note": "Full JSON reconstruction from markdown – includes all key admissions, legal reasoning, candidate articles, and cross-references.",
   "full_segments": [
     {
-      "segment_id": "LATAM-2.seg-1",
+      "segment_id": "LATAM-2.seg-2",
       "role_in_argument": "passenger_requests_written_record",
       "audio_offset_start": 11.43,
       "audio_offset_end": 13.47,
@@ -1390,12 +1390,12 @@
       "verbatim_sha256": "f41b518296af0ca97417972f45f299609a028e434a63a17ddec69db665b74dce",
       "translation_en": "Is there my letter? Let me see.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-1",
+      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-2",
       "source_sha256": "781f3f1267a4474986366f4f81bb3ce37ccd5d26e335b485023b5bd3e5f6d178",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-2.seg-12",
+      "segment_id": "LATAM-2.seg-13",
       "role_in_argument": "airline_deflects_accountability_to_legal",
       "audio_offset_start": 81.49,
       "audio_offset_end": 90.69,
@@ -1404,12 +1404,12 @@
       "verbatim_sha256": "a7a0119396747b10d8585f34d18596df29104fed422a897d5690201c28227eae",
       "translation_en": "You'll have to take that up later with the legal department when they contact you. We don't handle that; the legal department does.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-12",
+      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-13",
       "source_sha256": "781f3f1267a4474986366f4f81bb3ce37ccd5d26e335b485023b5bd3e5f6d178",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-12.seg-1",
+      "segment_id": "STG-12.seg-2",
       "role_in_argument": "conversational_opening",
       "audio_offset_start": 11.61,
       "audio_offset_end": 12.16,
@@ -1418,12 +1418,12 @@
       "verbatim_sha256": "4967d44d913b4ec67fe8ed2bf70dc487eddc5f70b29cd8ee1c9bf032fa20bb72",
       "translation_en": "How are you?",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_12.html#seg-1",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_12.html#seg-2",
       "source_sha256": "ba95ff95bb5dd5642bedcef2def451183b27989b17fb601b179d3bad92ec2560",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-12.seg-12",
+      "segment_id": "STG-12.seg-13",
       "role_in_argument": "passenger_establishes_timeline",
       "audio_offset_start": 35.37,
       "audio_offset_end": 37.46,
@@ -1432,12 +1432,12 @@
       "verbatim_sha256": "6305a206db9e2fed47ac9e17ba5e53fc06052ad658ea3eec310145a3e6af1386",
       "translation_en": "That happened yesterday at one in the afternoon.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_12.html#seg-12",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_12.html#seg-13",
       "source_sha256": "ba95ff95bb5dd5642bedcef2def451183b27989b17fb601b179d3bad92ec2560",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-12.seg-40",
+      "segment_id": "STG-12.seg-41",
       "role_in_argument": "airline_insists_on_false_narrative",
       "audio_offset_start": 160.38,
       "audio_offset_end": 163.99,
@@ -1446,12 +1446,12 @@
       "verbatim_sha256": "e28f527618ad5cf5d64fb9e3f80176ac03eb9d95aa44d82ce84656a46018492d",
       "translation_en": "No, I am explaining, I am explaining exactly this.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_12.html#seg-40",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_12.html#seg-41",
       "source_sha256": "ba95ff95bb5dd5642bedcef2def451183b27989b17fb601b179d3bad92ec2560",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-1",
+      "segment_id": "STG-7.seg-2",
       "role_in_argument": "conversational_clarification",
       "audio_offset_start": 95.2,
       "audio_offset_end": 95.84,
@@ -1460,12 +1460,12 @@
       "verbatim_sha256": "9ddfe645de780cea07e59a43d69ee290e78309025673af740107ee7c89ee9b83",
       "translation_en": "Him?",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-1",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-2",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-12",
+      "segment_id": "STG-7.seg-13",
       "role_in_argument": "passenger_asserts_calm_demeanor_despite_mistreatment",
       "audio_offset_start": 136.98,
       "audio_offset_end": 142.53,
@@ -1474,12 +1474,12 @@
       "verbatim_sha256": "b46dccc4cf0984ac0fee1143e9b8c5f7e226614e59820d2e472a6f0b220bbfcc",
       "translation_en": "I am completely calm because I am very angry because I lost my flight, I was humiliated.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-12",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-13",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-40",
+      "segment_id": "STG-7.seg-41",
       "role_in_argument": "authority_defers_to_procedure_without_verifying_facts",
       "audio_offset_start": 393.23,
       "audio_offset_end": 395.77,
@@ -1488,12 +1488,12 @@
       "verbatim_sha256": "522e6311e121960970cad020ccaf5c5b9fe04ed531da9f55a3dc732ed1450129",
       "translation_en": "In that case you should know how the procedures work.",
       "transcription_notes": "Original contains non-standard spelling: 'deve' for 'debe', 'procedimentos' for 'procedimientos'.",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-40",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-41",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-2.seg-40",
+      "segment_id": "LATAM-2.seg-41",
       "role_in_argument": "empty_segment_no_probative_value",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -1502,7 +1502,7 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "Segment contains no audible speech; no transcription available.",
-      "source_uri": "legacy://CL-023/LATAM-2.seg-40",
+      "source_uri": "legacy://CL-023/LATAM-2.seg-41",
       "source_sha256": "047bde2be5034314634616b8a7b2c36aec5773ebdf92436f668f63ef0377e3e5",
       "audio_uri": null
     }
@@ -1732,7 +1732,7 @@
   ],
   "nexus_matrix": [
     {
-      "fact_id": "STG-12.seg-40",
+      "fact_id": "STG-12.seg-41",
       "norm_id": "CL.CPCL.C1.Art.412",
       "element_id": "CL.CPCL.C1.Art.412.elem.sujeto_activo",
       "nexus_type": "speaker_identification",
@@ -1740,7 +1740,7 @@
       "rationale_oneline": "Airline agent is the speaker insisting on a narrative, identifying the agent as the active subject making the imputation."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.CPCL.C1.Art.412",
       "element_id": "CL.CPCL.C1.Art.412.elem.sujeto_pasivo",
       "nexus_type": "direct_admission",
@@ -1748,7 +1748,7 @@
       "rationale_oneline": "Passenger self-identifies as the person humiliated and who lost his flight, establishing him as the calumniated subject."
     },
     {
-      "fact_id": "STG-12.seg-40",
+      "fact_id": "STG-12.seg-41",
       "norm_id": "CL.CPCL.C1.Art.412",
       "element_id": "CL.CPCL.C1.Art.412.elem.imputacion_de_delito_determinado",
       "nexus_type": "active_concealment_directive",
@@ -1756,7 +1756,7 @@
       "rationale_oneline": "Agent insists on a specific false narrative, corroborating that a determinate imputation was being maintained against the passenger."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.CPCL.C1.Art.412",
       "element_id": "CL.CPCL.C1.Art.412.elem.falsedad_de_la_imputacion",
       "nexus_type": "corroborating_admission",
@@ -1764,7 +1764,7 @@
       "rationale_oneline": "Passenger states he was calm yet humiliated, contradicting any imputation of disruptive conduct and evidencing falsity."
     },
     {
-      "fact_id": "STG-7.seg-40",
+      "fact_id": "STG-7.seg-41",
       "norm_id": "CL.CPCL.C1.Art.412",
       "element_id": "CL.CPCL.C1.Art.412.elem.falsedad_de_la_imputacion",
       "nexus_type": "circumstantial_omission",
@@ -1772,7 +1772,7 @@
       "rationale_oneline": "Authority defers to procedure without verifying facts, suggesting no independent basis existed for the imputation."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.CPCL.C1.Art.412",
       "element_id": "CL.CPCL.C1.Art.412.elem.perseguibilidad_de_oficio",
       "nexus_type": "functional_context",
@@ -1780,7 +1780,7 @@
       "rationale_oneline": "Deflection to legal department implies the airline treated the matter as a formal legal dispute involving prosecutable conduct."
     },
     {
-      "fact_id": "STG-12.seg-40",
+      "fact_id": "STG-12.seg-41",
       "norm_id": "CL.CPCL.C1.Art.412",
       "element_id": "CL.CPCL.C1.Art.412.elem.modalidad_tipica",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -1788,7 +1788,7 @@
       "rationale_oneline": "Agent's insistence on 'explaining exactly this' constitutes the act of imputing — the typical modality of attributing a false offense."
     },
     {
-      "fact_id": "STG-12.seg-40",
+      "fact_id": "STG-12.seg-41",
       "norm_id": "CL.CPCL.C1.Art.412",
       "element_id": "CL.CPCL.C1.Art.412.elem.tipicidad_subjetiva_dolo",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -1796,7 +1796,7 @@
       "rationale_oneline": "Repeated insistence on a false narrative shows deliberate knowledge and will to maintain the false imputation."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.CPCL.C1.Art.412",
       "element_id": "CL.CPCL.C1.Art.412.elem.resultado_perjuicio",
       "nexus_type": "harm_crystallization",
@@ -1804,7 +1804,7 @@
       "rationale_oneline": "Passenger lost his flight and was humiliated — concrete prejudice directly resulting from the calumnious imputation."
     },
     {
-      "fact_id": "STG-12.seg-40",
+      "fact_id": "STG-12.seg-41",
       "norm_id": "CL.CPCL.T2.P6.Art.412",
       "element_id": "CL.CPCL.T2.P6.Art.412.elem.sujeto_activo",
       "nexus_type": "speaker_identification",
@@ -1812,7 +1812,7 @@
       "rationale_oneline": "Airline agent insisting on the false explanation is identifiable as the active subject performing the imputation."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.CPCL.T2.P6.Art.412",
       "element_id": "CL.CPCL.T2.P6.Art.412.elem.sujeto_pasivo",
       "nexus_type": "direct_admission",
@@ -1820,7 +1820,7 @@
       "rationale_oneline": "Passenger identifies himself as the person who was humiliated and denied boarding, establishing passive-subject status."
     },
     {
-      "fact_id": "STG-12.seg-40",
+      "fact_id": "STG-12.seg-41",
       "norm_id": "CL.CPCL.T2.P6.Art.412",
       "element_id": "CL.CPCL.T2.P6.Art.412.elem.imputacion_de_delito_determinado",
       "nexus_type": "active_concealment_directive",
@@ -1828,7 +1828,7 @@
       "rationale_oneline": "Agent's insistence on a specific false narrative evidences the attribution of a determinate offense to the passenger."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.CPCL.T2.P6.Art.412",
       "element_id": "CL.CPCL.T2.P6.Art.412.elem.falsedad_de_la_imputacion",
       "nexus_type": "corroborating_admission",
@@ -1836,7 +1836,7 @@
       "rationale_oneline": "Passenger's calm demeanor contradicts any imputation of disruptive behavior, proving the falsity of the allegation."
     },
     {
-      "fact_id": "STG-7.seg-40",
+      "fact_id": "STG-7.seg-41",
       "norm_id": "CL.CPCL.T2.P6.Art.412",
       "element_id": "CL.CPCL.T2.P6.Art.412.elem.perseguibilidad_de_oficio",
       "nexus_type": "functional_context",
@@ -1844,7 +1844,7 @@
       "rationale_oneline": "Authority's procedural deference implies the imputed conduct was treated as an offense prosecutable ex officio."
     },
     {
-      "fact_id": "STG-12.seg-40",
+      "fact_id": "STG-12.seg-41",
       "norm_id": "CL.CPCL.T2.P6.Art.412",
       "element_id": "CL.CPCL.T2.P6.Art.412.elem.modalidad_tipica",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -1852,7 +1852,7 @@
       "rationale_oneline": "The act of 'explaining exactly this' constitutes the verb rector — imputing — as the agent attributes false facts."
     },
     {
-      "fact_id": "STG-12.seg-40",
+      "fact_id": "STG-12.seg-41",
       "norm_id": "CL.CPCL.T2.P6.Art.412",
       "element_id": "CL.CPCL.T2.P6.Art.412.elem.dolo",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -1860,7 +1860,7 @@
       "rationale_oneline": "Deliberate repetition of the false narrative demonstrates direct intent and knowledge of the falsity."
     },
     {
-      "fact_id": "STG-12.seg-40",
+      "fact_id": "STG-12.seg-41",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.elem.sujeto_activo",
       "nexus_type": "speaker_identification",
@@ -1868,7 +1868,7 @@
       "rationale_oneline": "Airline agent making the false explanation is identifiable as the active subject of the calumny."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.elem.sujeto_pasivo",
       "nexus_type": "direct_admission",
@@ -1876,7 +1876,7 @@
       "rationale_oneline": "Passenger identifies himself as the determined person who was humiliated and denied his flight."
     },
     {
-      "fact_id": "STG-12.seg-40",
+      "fact_id": "STG-12.seg-41",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.elem.imputacion_falsa",
       "nexus_type": "active_concealment_directive",
@@ -1884,7 +1884,7 @@
       "rationale_oneline": "Agent insists on a false narrative attributing wrongful conduct to the passenger, constituting a false imputation."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.elem.falsedad_objetiva",
       "nexus_type": "corroborating_admission",
@@ -1892,7 +1892,7 @@
       "rationale_oneline": "Passenger's statement of being calm directly contradicts the imputed disruptive conduct, proving objective falsity."
     },
     {
-      "fact_id": "STG-12.seg-40",
+      "fact_id": "STG-12.seg-41",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.elem.dolo_conocimiento_falsedad",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -1900,7 +1900,7 @@
       "rationale_oneline": "Repeated insistence on the false explanation shows the agent knew the narrative was false and persisted deliberately."
     },
     {
-      "fact_id": "STG-12.seg-40",
+      "fact_id": "STG-12.seg-41",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.elem.modalidad_tipica",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -1908,7 +1908,7 @@
       "rationale_oneline": "The act of 'explaining exactly this' is the verb rector — imputing false conduct to the passenger."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.elem.resultado_perjuicio",
       "nexus_type": "harm_crystallization",
@@ -1916,7 +1916,7 @@
       "rationale_oneline": "Loss of flight and humiliation constitute concrete prejudice suffered by the calumniated passenger."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.212",
       "element_id": "CL.CHIPENCOD.Art.212.elem.sujeto_activo",
       "nexus_type": "speaker_identification",
@@ -1924,7 +1924,7 @@
       "rationale_oneline": "Airline agent deflecting to legal department identifies the institutional actor as the denouncing/simulating subject."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.212",
       "element_id": "CL.CHIPENCOD.Art.212.elem.sujeto_pasivo",
       "nexus_type": "direct_admission",
@@ -1932,7 +1932,7 @@
       "rationale_oneline": "Passenger who was humiliated and lost his flight is the innocent person falsely implicated."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.212",
       "element_id": "CL.CHIPENCOD.Art.212.elem.acto_de_denuncia_o_parte",
       "nexus_type": "functional_context",
@@ -1940,7 +1940,7 @@
       "rationale_oneline": "Referral to legal department implies a formal report or parte was generated against the passenger."
     },
     {
-      "fact_id": "STG-12.seg-40",
+      "fact_id": "STG-12.seg-41",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.212",
       "element_id": "CL.CHIPENCOD.Art.212.elem.modalidad_tipica_suposicion_falsa",
       "nexus_type": "active_concealment_directive",
@@ -1948,7 +1948,7 @@
       "rationale_oneline": "Agent insists on a false narrative, supposing participation of an innocent person in conduct that did not occur."
     },
     {
-      "fact_id": "LATAM-2.seg-1",
+      "fact_id": "LATAM-2.seg-2",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.212",
       "element_id": "CL.CHIPENCOD.Art.212.elem.objeto_material",
       "nexus_type": "system_state_corroboration",
@@ -1956,7 +1956,7 @@
       "rationale_oneline": "Passenger's request for 'my letter' suggests a written document (parte) exists as the material object of the false report."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.212",
       "element_id": "CL.CHIPENCOD.Art.212.elem.falsedad_de_la_imputacion",
       "nexus_type": "corroborating_admission",
@@ -1964,7 +1964,7 @@
       "rationale_oneline": "Passenger's calm demeanor and account of humiliation contradict the reported facts, proving objective falsity."
     },
     {
-      "fact_id": "STG-7.seg-40",
+      "fact_id": "STG-7.seg-41",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.212",
       "element_id": "CL.CHIPENCOD.Art.212.elem.resultado_induccion_a_error",
       "nexus_type": "system_state_corroboration",
@@ -1972,7 +1972,7 @@
       "rationale_oneline": "Authority defers to procedure without verifying facts, showing the false report successfully induced error."
     },
     {
-      "fact_id": "STG-12.seg-40",
+      "fact_id": "STG-12.seg-41",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.212",
       "element_id": "CL.CHIPENCOD.Art.212.elem.tipicidad_subjetiva_dolo",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -1980,7 +1980,7 @@
       "rationale_oneline": "Deliberate insistence on the false explanation demonstrates knowledge of falsity and intent to maintain the report."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.CONST.T1.C3.P3.Art.19.4",
       "element_id": "CL.CONST.Art.19.4.elem.titularidad_derecho",
       "nexus_type": "direct_admission",
@@ -1988,7 +1988,7 @@
       "rationale_oneline": "Passenger identifies himself as the person whose honor was affected by humiliation and denial of boarding."
     },
     {
-      "fact_id": "STG-12.seg-40",
+      "fact_id": "STG-12.seg-41",
       "norm_id": "CL.CONST.T1.C3.P3.Art.19.4",
       "element_id": "CL.CONST.Art.19.4.elem.sujeto_activo_afectacion",
       "nexus_type": "speaker_identification",
@@ -1996,7 +1996,7 @@
       "rationale_oneline": "Airline agent insisting on the false narrative is the agent actively injuring the passenger's honor."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.CONST.T1.C3.P3.Art.19.4",
       "element_id": "CL.CONST.Art.19.4.elem.sujeto_activo_afectacion",
       "nexus_type": "functional_context",
@@ -2004,7 +2004,7 @@
       "rationale_oneline": "Deflection to legal department shows institutional maintenance of false allegations, identifying LATAM as the active agent."
     },
     {
-      "fact_id": "STG-12.seg-40",
+      "fact_id": "STG-12.seg-41",
       "norm_id": "CL.CONST.T1.C3.P3.Art.19.4",
       "element_id": "CL.CONST.Art.19.4.elem.conducta_lesiva_honra",
       "nexus_type": "active_concealment_directive",
@@ -2012,7 +2012,7 @@
       "rationale_oneline": "Insistence on a false narrative constitutes maintenance and diffusion of disproven allegations injuring honor."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.CONST.T1.C3.P3.Art.19.4",
       "element_id": "CL.CONST.Art.19.4.elem.falsedad_alegaciones",
       "nexus_type": "corroborating_admission",
@@ -2020,7 +2020,7 @@
       "rationale_oneline": "Passenger's calm state contradicts the airline's allegations, establishing their objective falsity."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.CONST.T1.C3.P3.Art.19.4",
       "element_id": "CL.CONST.Art.19.4.elem.resultado_menoscabo_honra",
       "nexus_type": "harm_crystallization",
@@ -2028,7 +2028,7 @@
       "rationale_oneline": "Passenger expressly states he was humiliated, evidencing effective injury to subjective and objective honor."
     },
     {
-      "fact_id": "STG-12.seg-12",
+      "fact_id": "STG-12.seg-13",
       "norm_id": "CL.CONST.T1.C3.P3.Art.19.4",
       "element_id": "CL.CONST.Art.19.4.elem.nexo_causal",
       "nexus_type": "functional_context",
@@ -2036,7 +2036,7 @@
       "rationale_oneline": "Timeline establishes that the airline's conduct at 1 PM preceded and caused the honor injury to the passenger."
     },
     {
-      "fact_id": "STG-7.seg-40",
+      "fact_id": "STG-7.seg-41",
       "norm_id": "CL.CONST.T1.C3.P3.Art.19.4",
       "element_id": "CL.CONST.Art.19.4.elem.antijuridicidad",
       "nexus_type": "circumstantial_omission",
@@ -2044,7 +2044,7 @@
       "rationale_oneline": "Authority deferred to procedure without verifying facts, showing no justification existed for the honor-injuring conduct."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.sujeto_obligado",
       "nexus_type": "speaker_identification",
@@ -2052,7 +2052,7 @@
       "rationale_oneline": "Airline agent speaking on behalf of LATAM identifies the airline as the obligated provider under consumer law."
     },
     {
-      "fact_id": "LATAM-2.seg-1",
+      "fact_id": "LATAM-2.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.sujeto_titular",
       "nexus_type": "direct_admission",
@@ -2060,7 +2060,7 @@
       "rationale_oneline": "Passenger requesting his letter identifies himself as the consumer and rights-holder seeking information."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.objeto_informacion",
       "nexus_type": "functional_context",
@@ -2068,7 +2068,7 @@
       "rationale_oneline": "Deflection to legal department concerns the service conditions and reasons for denial of boarding — the information object."
     },
     {
-      "fact_id": "STG-12.seg-40",
+      "fact_id": "STG-12.seg-41",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.veracidad",
       "nexus_type": "active_concealment_directive",
@@ -2076,7 +2076,7 @@
       "rationale_oneline": "Agent insists on a false narrative, directly violating the duty to provide truthful information to the consumer."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.oportunidad",
       "nexus_type": "circumstantial_omission",
@@ -2084,7 +2084,7 @@
       "rationale_oneline": "Deferring all information to a future legal contact denies timely information at the moment the consumer needs it."
     },
     {
-      "fact_id": "LATAM-2.seg-1",
+      "fact_id": "LATAM-2.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.deber_informarse",
       "nexus_type": "corroborating_admission",
@@ -2092,7 +2092,7 @@
       "rationale_oneline": "Passenger actively requests his letter, demonstrating responsible effort to inform himself as required by the statute."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.perjuicio_consumidor",
       "nexus_type": "harm_crystallization",
@@ -2100,7 +2100,7 @@
       "rationale_oneline": "Loss of flight and humiliation are concrete consumer harms derived from the informational breach."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.sujeto_activo_proveedor",
       "nexus_type": "speaker_identification",
@@ -2108,7 +2108,7 @@
       "rationale_oneline": "Airline agent acting for LATAM identifies the provider as the active subject of the negligent service provision."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.sujeto_pasivo_consumidor",
       "nexus_type": "direct_admission",
@@ -2116,7 +2116,7 @@
       "rationale_oneline": "Passenger who lost his flight and was humiliated is the affected consumer."
     },
     {
-      "fact_id": "STG-12.seg-12",
+      "fact_id": "STG-12.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.prestacion_de_servicio",
       "nexus_type": "functional_context",
@@ -2124,7 +2124,7 @@
       "rationale_oneline": "Timeline reference to events at 1 PM establishes the context of air transport service provision."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.negligencia",
       "nexus_type": "active_concealment_directive",
@@ -2132,7 +2132,7 @@
       "rationale_oneline": "Institutional deflection to legal without resolving the issue compounds the negligent failure in service delivery."
     },
     {
-      "fact_id": "STG-12.seg-40",
+      "fact_id": "STG-12.seg-41",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.falla_deficiencia_calidad",
       "nexus_type": "active_concealment_directive",
@@ -2140,7 +2140,7 @@
       "rationale_oneline": "Insistence on a false narrative constitutes a deficiency in the quality and substance of the service provided."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.menoscabo_consumidor",
       "nexus_type": "harm_crystallization",
@@ -2148,7 +2148,7 @@
       "rationale_oneline": "Passenger lost his flight and was humiliated — direct menoscabo resulting from the provider's negligent conduct."
     },
     {
-      "fact_id": "STG-12.seg-12",
+      "fact_id": "STG-12.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.nexo_causal",
       "nexus_type": "functional_context",
@@ -2156,7 +2156,7 @@
       "rationale_oneline": "Timeline establishes temporal sequence linking the airline's negligent acts to the consumer's concrete harm."
     },
     {
-      "fact_id": "STG-7.seg-40",
+      "fact_id": "STG-7.seg-41",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.falla_deficiencia_calidad",
       "nexus_type": "system_state_corroboration",

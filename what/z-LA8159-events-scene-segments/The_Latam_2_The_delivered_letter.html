@@ -1,0 +1,260 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>The delivered letter</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;800&amp;family=Source+Serif+4:ital,wght@0,400;0,600;1,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Oswald:wght@600;700&amp;display=swap">
+<style>
+:root{--bg:#faf8f3;--fg:#111;--mut:#5a5750;--line:#d9d4c7;--card:#fff;--acc:#c0281f;--pil:#24405f;--disp:Inter,system-ui,sans-serif;--dw:800;--tt:none;--oth:#3b8c5e;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14161a;--fg:#ebe8e1;--mut:#a8a49a;--line:#33363c;--card:#1b1e23;--acc:#ff7a6e;--pil:#86aee0;--disp:Oswald,Inter,sans-serif;--dw:700;--tt:uppercase;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14161a;--fg:#ebe8e1;--mut:#a8a49a;--line:#33363c;--card:#1b1e23;--acc:#ff7a6e;--pil:#86aee0;--disp:Oswald,Inter,sans-serif;--dw:700;--tt:uppercase;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 120px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 "Source Serif 4",Georgia,serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
+.w{max-width:760px;margin:0 auto;padding:0 22px}
+.mono,.k{font:500 11px/1.4 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase}
+.k{color:var(--acc)}
+h1,h2{font-family:var(--disp);font-weight:var(--dw);text-transform:var(--tt);line-height:1.04;margin:0}
+h1{font-size:clamp(44px,9vw,84px);margin:14px 0 18px;letter-spacing:-.01em}
+h2{font-size:clamp(26px,5vw,36px);margin:6px 0 10px}
+.hero{padding:56px 0 26px;border-top:6px solid var(--fg);margin-top:18px}
+.sub{font-size:19px;color:var(--mut);max-width:34em;margin:0 0 20px}
+.ctl{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;font:500 13px Inter,sans-serif}
+.ctl label{display:flex;gap:7px;align-items:center;min-height:44px;cursor:pointer}
+.btn{font:700 14px Inter,sans-serif;background:var(--fg);color:var(--bg);border:0;border-radius:3px;padding:0 22px;min-height:46px;cursor:pointer;letter-spacing:.03em}
+.btn:disabled{opacity:.45;cursor:wait}
+.btn:focus-visible,.line:focus-visible,canvas:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+#bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
+#bar .w{display:grid;gap:6px}
+canvas{width:100%;height:72px;display:block;cursor:pointer;touch-action:manipulation}
+.leg{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--mut)}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.beat{padding:54px 0 8px;border-top:1px solid var(--line)}
+.beat p{margin:0 0 16px;max-width:36em}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+.line{display:grid;grid-template-columns:1fr auto;gap:4px 12px;text-align:left;width:100%;margin:0 0 12px;padding:14px 16px;background:var(--card);color:var(--fg);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:3px;font:inherit;cursor:pointer;transition:transform .25s,box-shadow .25s}
+.line:hover{transform:translateX(3px)}
+.line.on{box-shadow:0 0 0 2px var(--c),0 8px 24px rgba(0,0,0,.18);transform:translateX(6px)}
+.so{--c:var(--oth)}.sp{--c:var(--acc)}.sl{--c:var(--pil)}
+.who{font:500 11px "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--c)}
+.tm{font:400 11px "IBM Plex Mono",monospace;color:var(--mut);text-align:right}
+.orig{grid-column:1/-1;font-size:19px;font-style:normal;line-height:1.4}
+.en{grid-column:1/-1;color:var(--mut);font-size:15px;font-style:italic;display:none}
+body.tr .en{display:block}
+.big{font:var(--dw) clamp(70px,16vw,130px)/1 var(--disp);text-transform:var(--tt);color:var(--acc);margin:6px 0 14px}
+.big small{display:block;font:500 12px "IBM Plex Mono",monospace;letter-spacing:.1em;color:var(--mut);text-transform:uppercase;margin-top:6px}
+.bars{display:grid;gap:12px;margin:18px 0}
+.bar{display:grid;grid-template-columns:130px 1fr 50px;gap:12px;align-items:center;font:500 13px Inter,sans-serif}
+.bar i{display:block;height:16px;width:0;background:var(--c);transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.chain{display:grid;gap:0;margin:20px 0}
+.node{border:1px solid var(--line);background:var(--card);padding:14px 16px;border-radius:3px}
+.node.later{border-style:dashed;color:var(--mut)}
+.arr{text-align:center;color:var(--acc);font:700 20px/1.6 Inter}
+.cav{border-left:4px solid var(--acc);padding:4px 0 4px 14px;color:var(--mut);font-size:15px;margin:14px 0}
+table{border-collapse:collapse;width:100%;font:14px Inter,sans-serif}td{padding:8px 0;border-top:1px solid var(--line);vertical-align:top}td:first-child{color:var(--mut);width:34%}
+footer{padding:40px 0 70px;border-top:6px solid var(--fg);margin-top:60px;color:var(--mut);font-size:14px}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.line,.bar i{transition:none}}
+
+.lg{font-style:italic}.tag{display:inline-block;font:500 11px "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--line);padding:2px 8px;margin:0 6px 6px 0;color:var(--mut)}.tag.ok{color:var(--pil);border-color:var(--pil)}.tag.no{color:var(--acc);border-color:var(--acc)}
+.hero{padding:56px 22px 26px}details{margin:14px 0;border:1px solid var(--line);padding:8px 14px}summary{cursor:pointer;font:600 14px Inter,sans-serif;padding:6px 0}.line.na{opacity:.8;border-style:dashed}
+.full-audio{margin-top:14px;padding:12px 14px;border:1px solid var(--line);border-radius:4px;background:var(--card);display:grid;gap:8px}
+.full-audio-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;font:500 12px "IBM Plex Mono",monospace;color:var(--mut)}
+.full-audio-top strong{color:var(--fg);font-size:12px;letter-spacing:.04em}
+.full-audio-links{display:flex;gap:12px;flex-wrap:wrap}
+.full-audio-links a{color:var(--pil);text-decoration:none;border-bottom:1px solid currentColor}
+.full-audio-links a:hover{color:var(--acc)}
+.full-audio audio{width:100%;height:40px}
+
+.flag{grid-column:1/-1;justify-self:start;font:500 10px "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);border:1px solid currentColor;padding:2px 7px}
+.seg-n{grid-column:1/-1;font:400 10px "IBM Plex Mono",monospace;color:var(--mut);text-align:right}
+</style></head><body>
+<header class="w hero"><div class="k">NAR_LATAM · STG_2 · The delivered letter</div>
+<h1>The delivered letter</h1>
+<p class="sub">Two minutes and six seconds: the letter is handed over and read aloud, and the supervisor says they cannot change the information. Recorded on 5 July 2024, stamped 10:59 p.m., at Santiago’s Arturo Merino Benítez airport. Press play, or tap any line to hear that moment.</p><div class="ctl"><button class="btn" id="all" disabled>▶ Play the full recording</button><label><input type="checkbox" id="trc" checked> English translation</label><label><input type="checkbox" id="fol" checked> Follow along</label><span class="mono" id="st" role="status">Loading audio…</span></div>
+<div class="full-audio" id="full-audio-box">
+  <div class="full-audio-top">
+    <span><strong>Full recording:</strong> latam_STG_2.m4a</span>
+    <span class="full-audio-links">
+      <a id="dl-full-audio" target="_blank" rel="noopener">Open audio</a>
+      <a id="dl-csv" target="_blank" rel="noopener">Segments CSV</a>
+      <a id="dl-json" target="_blank" rel="noopener">Transcript JSON</a>
+    </span>
+  </div>
+  <audio id="full-aud" controls preload="metadata" aria-label="Full recording audio player"></audio>
+</div></header>
+<div id="bar"><div class="w"><canvas id="cv" tabindex="0" aria-label="Timeline of the recording. Activate to play from that point."></canvas>
+<div class="leg mono"><span><i class="dot" style="background:var(--acc);margin-right:6px"></i>Passenger &nbsp; <i class="dot" style="background:var(--pil);margin-right:6px"></i>Supervisor Antonela &nbsp; </span><span id="wv">Bars show speech timing</span><span id="clk">0:00 / 2:05</span></div></div></div>
+<main class="w" id="story"><section class="beat rv"><div class="k">0:08</div><h2>“Your letter is ready”</h2><p>She says the letter is ready. He asks to read it.</p><button class="line sl" data-i="0" aria-label="Play: Supervisor Antonela, 0:08"><span class="who">Supervisor Antonela</span><span class="tm">0:08 ▶</span><q class="orig" lang="es">Ta listo su carta don Leandro.</q><span class="en">Your letter is ready, Don Leandro.</span><span class="seg-n">segment 0</span></button><button class="line sp" data-i="1" aria-label="Play: Passenger, 0:11"><span class="who">Passenger</span><span class="tm">0:11 ▶</span><q class="orig" lang="es">Hay mi carta?</q><span class="en">Is there my letter?</span><span class="seg-n">segment 1</span></button><button class="line sl" data-i="2" aria-label="Play: Supervisor Antonela, 0:12"><span class="who">Supervisor Antonela</span><span class="tm">0:12 ▶</span><q class="orig" lang="es">Sí,</q><span class="en">Yes,</span><span class="seg-n">segment 2</span></button><button class="line sp" data-i="3" aria-label="Play: Passenger, 0:12"><span class="who">Passenger</span><span class="tm">0:12 ▶</span><q class="orig" lang="es">Déjame leer.</q><span class="en">Let me read.</span><span class="seg-n">segment 3</span></button></section><section class="beat rv"><div class="k">0:16</div><h2>He reads it aloud</h2><p>He reads a denial of boarding and the reasons given, then asks whether she knows the PDI verified that it did not happen.</p><button class="line sp" data-i="4" aria-label="Play: Passenger, 0:16"><span class="who">Passenger</span><span class="tm">0:16 ▶</span><q class="orig" lang="es">LATAM declara que el día del vuelo operado hasta allá</q><span class="en">LATAM declares that on the day of the flight operated to there</span><span class="flag">read aloud from the letter</span><span class="seg-n">segment 4</span></button><button class="line sp" data-i="5" aria-label="Play: Passenger, 0:22"><span class="who">Passenger</span><span class="tm">0:22 ▶</span><q class="orig" lang="es">ocurrió un desvío a lo planificado. El motivo del desvío fue denegación de embarque.</q><span class="en">a deviation from what was planned occurred. The reason for the deviation was denied boarding.</span><span class="seg-n">segment 5</span></button><button class="line sp" data-i="6" aria-label="Play: Passenger, 0:29"><span class="who">Passenger</span><span class="tm">0:29 ▶</span><q class="orig" lang="es">Se le niega embarque por la seguinte razon. Agresion al personal de LATAM.</q><span class="en">You are denied boarding for the following reason. Aggression against LATAM staff.</span><span class="flag">read aloud from the letter</span><span class="seg-n">segment 6</span></button><button class="line sp" data-i="7" aria-label="Play: Passenger, 0:34"><span class="who">Passenger</span><span class="tm">0:34 ▶</span><q class="orig" lang="es">Ingresa a la aeronave sin autorización. No respeta las instruciones.</q><span class="en">Boards the aircraft without authorisation. Does not respect instructions.</span><span class="flag">read aloud from the letter</span><span class="seg-n">segment 7</span></button><button class="line sp" data-i="8" aria-label="Play: Passenger, 0:39"><span class="who">Passenger</span><span class="tm">0:39 ▶</span><q class="orig" lang="es">Tu sabes que eso fue comprobado por la PDI que eso no pasó?</q><span class="en">Do you know that that was verified by the PDI, that that didn’t happen?</span><span class="seg-n">segment 8</span></button></section><section class="beat rv"><div class="k">0:43</div><h2>“The letter you asked for”</h2><p>He says he asked for what happened. She says this is the information they have and they cannot change it.</p><button class="line sl" data-i="9" aria-label="Play: Supervisor Antonela, 0:43"><span class="who">Supervisor Antonela</span><span class="tm">0:43 ▶</span><q class="orig" lang="es">esa es la carta que usted pedio.</q><span class="en">That is the letter you asked for.</span><span class="seg-n">segment 9</span></button><button class="line sl" data-i="10" aria-label="Play: Supervisor Antonela, 0:45"><span class="who">Supervisor Antonela</span><span class="tm">0:45 ▶</span><q class="orig" lang="es">Y por lo cual se le...</q><span class="en">And for which you are…</span><span class="flag">sentence unfinished · transcriber note</span><span class="seg-n">segment 10</span></button><button class="line sp" data-i="11" aria-label="Play: Passenger, 0:46"><span class="who">Passenger</span><span class="tm">0:46 ▶</span><q class="orig" lang="es">La carta yo pedí lo que pasó.</q><span class="en">The letter — I asked for what happened.</span><span class="seg-n">segment 11</span></button><button class="line sp" data-i="12" aria-label="Play: Passenger, 0:49"><span class="who">Passenger</span><span class="tm">0:49 ▶</span><q class="orig" lang="es">Esas son las acusaciones que fueron desprovadas.</q><span class="en">Those are the accusations that were disproven.</span><span class="seg-n">segment 12</span></button><button class="line sl" data-i="13" aria-label="Play: Supervisor Antonela, 0:52"><span class="who">Supervisor Antonela</span><span class="tm">0:52 ▶</span><q class="orig" lang="es">Señor, esa es la información que nosotros tenemos De lo sucedido, no podemos cambiar La información que tenemos...</q><span class="en">Sir, that is the information we have about what happened. We cannot change the information we have…</span><span class="seg-n">segment 13</span></button></section><section class="beat rv"><div class="k">0:57</div><h2>“Do you have proof?”</h2><p>He asks about proof. She asks him not to shout or raise his voice.</p><button class="line sp" data-i="15" aria-label="Play: Passenger, 0:57"><span class="who">Passenger</span><span class="tm">0:57 ▶</span><q class="orig" lang="es">Perfecto. ¿Tiene pruebas para eso?</q><span class="en">Perfect. Do you have proof of that?</span><span class="seg-n">segment 15</span></button><button class="line sl" data-i="16" aria-label="Play: Supervisor Antonela, 0:59"><span class="who">Supervisor Antonela</span><span class="tm">0:59 ▶</span><q class="orig" lang="es">Señor, esa es la información,</q><span class="en">Sir, that is the information,</span><span class="seg-n">segment 16</span></button><button class="line sp" data-i="17" aria-label="Play: Passenger, 1:01"><span class="who">Passenger</span><span class="tm">1:01 ▶</span><q class="orig" lang="es">Yo estoy preguntando si tiene pruebas para eso.</q><span class="en">I’m asking whether you have proof of that.</span><span class="seg-n">segment 17</span></button><button class="line sl" data-i="18" aria-label="Play: Supervisor Antonela, 1:03"><span class="who">Supervisor Antonela</span><span class="tm">1:03 ▶</span><q class="orig" lang="es">no me grite porque yo no lo estoy</q><span class="en">Don’t shout at me, because I’m not</span><span class="seg-n">segment 18</span></button><button class="line sp" data-i="19" aria-label="Play: Passenger, 1:04"><span class="who">Passenger</span><span class="tm">1:04 ▶</span><q class="orig" lang="es">No estoy de gritar.</q><span class="en">I’m not shouting.</span><span class="seg-n">segment 19</span></button><button class="line sl" data-i="20" aria-label="Play: Supervisor Antonela, 1:05"><span class="who">Supervisor Antonela</span><span class="tm">1:05 ▶</span><q class="orig" lang="es">Ta subiendo la voz...</q><span class="en">You’re raising your voice…</span><span class="seg-n">segment 20</span></button><button class="line sl" data-i="21" aria-label="Play: Supervisor Antonela, 1:06"><span class="who">Supervisor Antonela</span><span class="tm">1:06 ▶</span><q class="orig" lang="es">Le voy a pedir que no lo haga</q><span class="en">I’m going to ask you not to do that.</span><span class="seg-n">segment 21</span></button><button class="line sp" data-i="22" aria-label="Play: Passenger, 1:08"><span class="who">Passenger</span><span class="tm">1:08 ▶</span><q class="orig" lang="es">Pero yo estoy preguntando si la agresion</q><span class="en">But I’m asking whether the aggression</span><span class="seg-n">segment 22</span></button><button class="line sp" data-i="23" aria-label="Play: Passenger, 1:15"><span class="who">Passenger</span><span class="tm">1:15 ▶</span><q class="orig" lang="es">y la entrada, ingresar a la aeronave sin autorización si tiene alguna prueba para eso.</q><span class="en">and the entry, entering the aircraft without authorization, whether you have any proof of that.</span><span class="seg-n">segment 23</span></button></section><section class="beat rv"><div class="k">1:21</div><h2>“The legal area”</h2><p>She refers him to the legal area, and says it has the camera images of aggression.</p><button class="line sl" data-i="24" aria-label="Play: Supervisor Antonela, 1:21"><span class="who">Supervisor Antonela</span><span class="tm">1:21 ▶</span><q class="orig" lang="es">Eso lo tiene que ver después con el área legal Cuando lo contactan</q><span class="en">You’ll have to take that up afterwards with the legal area, when they contact you.</span><span class="seg-n">segment 24</span></button><button class="line sl" data-i="25" aria-label="Play: Supervisor Antonela, 1:25"><span class="who">Supervisor Antonela</span><span class="tm">1:25 ▶</span><q class="orig" lang="es">Eso no lo vemos nosotros, no lo vemos el área legal</q><span class="en">We don’t see that, the legal area doesn’t see that. [unclear: the “no” may be a mishearing]</span><span class="seg-n">segment 25</span></button><button class="line sp" data-i="26" aria-label="Play: Passenger, 1:27"><span class="who">Passenger</span><span class="tm">1:27 ▶</span><q class="orig" lang="es">Ah, entonces ¿quién llegó a esa conclusión entonces?</q><span class="en">Ah, so who reached that conclusion, then?</span><span class="seg-n">segment 26</span></button><button class="line sl" data-i="27" aria-label="Play: Supervisor Antonela, 1:30"><span class="who">Supervisor Antonela</span><span class="tm">1:30 ▶</span><q class="orig" lang="es">Eso lo vas a ver la área legal Ellos tienen en este momento las imágenes las cameras de agresion.</q><span class="en">The legal area will see to that. At this moment they have the images, the camera footage of aggression.</span><span class="seg-n">segment 27</span></button></section><section class="beat rv"><div class="k">1:36</div><h2>“Left stranded”</h2><p>He says he is left without his ticket and banned from LATAM. She says they can give him no other option.</p><button class="line sp" data-i="28" aria-label="Play: Passenger, 1:36"><span class="who">Passenger</span><span class="tm">1:36 ▶</span><q class="orig" lang="es">Bacana. Y yo como pasajero?</q><span class="en">Great. And me, as a passenger?</span><span class="seg-n">segment 28</span></button><button class="line sp" data-i="29" aria-label="Play: Passenger, 1:39"><span class="who">Passenger</span><span class="tm">1:39 ▶</span><q class="orig" lang="es">como cliente, me quedo botado</q><span class="en">as a customer, am left stranded</span><span class="seg-n">segment 29</span></button><button class="line sp" data-i="30" aria-label="Play: Passenger, 1:42"><span class="who">Passenger</span><span class="tm">1:42 ▶</span><q class="orig" lang="es">sin mi pasaje. Prohibido de volar con la LATAM.</q><span class="en">without my ticket. Banned from flying with LATAM.</span><span class="seg-n">segment 30</span></button><button class="line sl" data-i="31" aria-label="Play: Supervisor Antonela, 1:46"><span class="who">Supervisor Antonela</span><span class="tm">1:46 ▶</span><q class="orig" lang="es">Señor, con la informaciones que nosotros tenemos No le podemos dar otra opción</q><span class="en">Sir, with the information we have, we cannot give you another option.</span><span class="seg-n">segment 31</span></button><button class="line sp" data-i="32" aria-label="Play: Passenger, 1:51"><span class="who">Passenger</span><span class="tm">1:51 ▶</span><q class="orig" lang="es">Muchas gracias. Buenas noches.</q><span class="en">Thank you very much. Good night.</span><span class="seg-n">segment 32</span></button></section></main>
+<section class="w beat rv"><div class="k">The recording in numbers</div><h2>Who spoke, and for how long</h2><p>Transcribed speaking time by speaker label. Overlaps count twice.</p><div class="bars" id="bars"></div></section><section class="w beat rv"><div class="k">Checking the evidence notes against the transcript</div><h2>What the transcript supports, and what it does not</h2><p><span class="tag ok">on the tape</span><b>LS2-1, three allegations.</b> Aggression against staff, boarding without authorisation and not respecting instructions (0:29 to 0:38), as read aloud. That the PDI disproved them is the passenger’s account (0:39); the CCTV review is not on this tape.</p><p><span class="tag ok">on the tape</span><b>LS2-2, information not changed.</b> “No podemos cambiar la información que tenemos” (0:52). She does not address the PDI point.</p><p><span class="tag no">needs a fix</span><b>LS2-2, “contradicting Diego’s instruction”.</b> Nothing in this recording refers to Diego or an instruction. It needs STG_29.</p><p><span class="tag no">needs a fix</span><b>LS2-3 and LS2-4.</b> “Calumnia”, “falsified” and “fabrication pipeline” are legal conclusions. The tape shows delivery and a reading of the letter.</p><p><span class="tag ok">on the tape</span><b>Camera images (correction note).</b> She says the legal area has them (1:30). This is her statement; it does not show what the images contain.</p><p><span class="tag no">needs a fix</span><b>“Victimization” (note on segment 18).</b> An interpretation. The words are a request not to shout (1:03 to 1:08).</p><p><span class="tag no">needs a fix</span><b>Segment text.</b> Segment 10 has an English editorial remark inside the Spanish text. It is left off the quoted line here and should be moved to a note in the file. Segment 14 is empty and is not shown.</p><p><span class="tag no">needs a fix</span><b>Exact wording.</b> The letter lines are a spoken reading. Quote the letter itself. The file is not marked reviewed.</p></section><section class="w beat rv"><div class="k">What this recording adds</div><h2>Where it sits in the sequence</h2><div class="chain"><div class="node"><b>NAR-21_STG_29 · not reviewed here</b></div><div class="arr">↓</div><div class="node"><b>The letter is delivered and read aloud</b></div><div class="arr">↓</div><div class="node later"><b>NAR_LATAM_STG_3 · the unsigned letter</b></div></div></section><footer class="w"><table><tr><td>Recording</td><td>latam_STG_2.m4a · 2:05 · 5 July 2024, stamped 22:59 (UTC−4)</td></tr><tr><td>Transcript</td><td>I-002_18_NAR_LATAM_STG_2</td></tr><tr><td>Participants</td><td>Leandro Disconzi (passenger) · Supervisor Antonela (name from the transcript file)</td></tr><tr><td>Sequence</td><td>Follows NAR-21_STG_29 · precedes NAR_LATAM_STG_3</td></tr><tr><td>Classification</td><td>Attorney Work Product — Privileged and Confidential</td></tr><tr><td>Translations</td><td>English lines were translated by Claude (AI) from the transcript text, not from the audio. They are not certified. The original text is as it appears in the transcript file.</td></tr></table></footer>
+<script>
+const D={"dur": 125.525, "seg": [{"i": 0, "sp": "LS", "a": 8.845, "b": 11.325, "e": 11.325, "x": 0, "f": "latam_STG_2_0001_airline_supervisor.wav"}, {"i": 1, "sp": "P", "a": 11.465, "b": 12.325, "e": 12.325, "x": 0, "f": "latam_STG_2_0002_passenger.wav"}, {"i": 2, "sp": "LS", "a": 12.325, "b": 12.665, "e": 12.665, "x": 0, "f": "latam_STG_2_0003_airline_supervisor.wav"}, {"i": 3, "sp": "P", "a": 12.765, "b": 13.505, "e": 13.505, "x": 0, "f": "latam_STG_2_0004_passenger.wav"}, {"i": 4, "sp": "P", "a": 16.925, "b": 21.845, "e": 21.845, "x": 0, "f": "latam_STG_2_0005_passenger.wav"}, {"i": 5, "sp": "P", "a": 22.485, "b": 28.245, "e": 28.245, "x": 0, "f": "latam_STG_2_0006_passenger.wav"}, {"i": 6, "sp": "P", "a": 29.845, "b": 34.545, "e": 34.545, "x": 0, "f": "latam_STG_2_0007_passenger.wav"}, {"i": 7, "sp": "P", "a": 34.885, "b": 38.705, "e": 38.705, "x": 0, "f": "latam_STG_2_0008_passenger.wav"}, {"i": 8, "sp": "P", "a": 39.165, "b": 42.385, "e": 42.385, "x": 0, "f": "latam_STG_2_0009_passenger.wav"}, {"i": 9, "sp": "LS", "a": 43.265, "b": 44.565, "e": 44.565, "x": 0, "f": "latam_STG_2_0010_airline_supervisor.wav"}, {"i": 10, "sp": "LS", "a": 45.085, "b": 46.265, "e": 46.265, "x": 0, "f": "latam_STG_2_0011_airline_supervisor.wav"}, {"i": 11, "sp": "P", "a": 46.265, "b": 48.585, "e": 48.585, "x": 0, "f": "latam_STG_2_0012_passenger.wav"}, {"i": 12, "sp": "P", "a": 49.085, "b": 52.305, "e": 52.305, "x": 0, "f": "latam_STG_2_0013_passenger.wav"}, {"i": 13, "sp": "LS", "a": 52.305, "b": 58.705, "e": 58.705, "x": 0, "f": "latam_STG_2_0014_airline_supervisor.wav"}, {"i": 14, "sp": "LS", "a": 57.105, "b": 57.945, "e": 57.945, "x": 1, "f": "latam_STG_2_0015_airline_supervisor.wav"}, {"i": 15, "sp": "P", "a": 57.945, "b": 59.965, "e": 59.965, "x": 0, "f": "latam_STG_2_0016_passenger.wav"}, {"i": 16, "sp": "LS", "a": 59.965, "b": 61.145, "e": 61.145, "x": 0, "f": "latam_STG_2_0017_airline_supervisor.wav"}, {"i": 17, "sp": "P", "a": 61.145, "b": 63.065, "e": 63.065, "x": 0, "f": "latam_STG_2_0018_passenger.wav"}, {"i": 18, "sp": "LS", "a": 63.065, "b": 64.565, "e": 64.565, "x": 0, "f": "latam_STG_2_0019_airline_supervisor.wav"}, {"i": 19, "sp": "P", "a": 64.565, "b": 65.5, "e": 65.5, "x": 0, "f": "latam_STG_2_0020_passenger.wav"}, {"i": 20, "sp": "LS", "a": 65.305, "b": 66.5, "e": 66.5, "x": 0, "f": "latam_STG_2_0021_airline_supervisor.wav"}, {"i": 21, "sp": "LS", "a": 66.585, "b": 68.145, "e": 68.145, "x": 0, "f": "latam_STG_2_0022_airline_supervisor.wav"}, {"i": 22, "sp": "P", "a": 68.805, "b": 74.565, "e": 74.565, "x": 0, "f": "latam_STG_2_0023_passenger.wav"}, {"i": 23, "sp": "P", "a": 75.645, "b": 81.545, "e": 81.545, "x": 0, "f": "latam_STG_2_0024_passenger.wav"}, {"i": 24, "sp": "LS", "a": 81.545, "b": 84.865, "e": 84.865, "x": 0, "f": "latam_STG_2_0025_airline_supervisor.wav"}, {"i": 25, "sp": "LS", "a": 85.225, "b": 87.465, "e": 87.465, "x": 0, "f": "latam_STG_2_0026_airline_supervisor.wav"}, {"i": 26, "sp": "P", "a": 87.465, "b": 90.345, "e": 90.345, "x": 0, "f": "latam_STG_2_0027_passenger.wav"}, {"i": 27, "sp": "LS", "a": 90.465, "b": 95.0, "e": 95.0, "x": 0, "f": "latam_STG_2_0028_airline_supervisor.wav"}, {"i": 28, "sp": "P", "a": 96.285, "b": 99.125, "e": 99.125, "x": 0, "f": "latam_STG_2_0029_passenger.wav"}, {"i": 29, "sp": "P", "a": 99.385, "b": 102.245, "e": 102.245, "x": 0, "f": "latam_STG_2_0030_passenger.wav"}, {"i": 30, "sp": "P", "a": 102.625, "b": 105.725, "e": 105.725, "x": 0, "f": "latam_STG_2_0031_passenger.wav"}, {"i": 31, "sp": "LS", "a": 106.0, "b": 110.845, "e": 110.845, "x": 0, "f": "latam_STG_2_0032_airline_supervisor.wav"}, {"i": 32, "sp": "P", "a": 111.0, "b": 114.745, "e": 114.745, "x": 0, "f": "latam_STG_2_0033_passenger.wav"}], "audioDir": "Latam_2", "fullAudio": "latam_STG_2.m4a", "segmentsDir": "I-002_18_NAR_LATAM_STG_2_segments_all/audio_segments", "segmentsCsv": "I-002_18_NAR_LATAM_STG_2_segments_all/I-002_18_NAR_LATAM_STG_2_segments.csv", "transcriptJson": "I-002_18_NAR_LATAM_STG_2.json"};
+let AUDIO_ROOT=(location.protocol==="file:"?"../../audios/":"/audios/")+D.audioDir+"/";
+const encPath=p=>p.split("/").map(encodeURIComponent).join("/");
+let FULL_AUDIO_URL=AUDIO_ROOT+encPath(D.fullAudio);
+const segUrl=s=>AUDIO_ROOT+encPath(D.segmentsDir+"/"+s.f);
+let CSV_URL=AUDIO_ROOT+encPath(D.segmentsCsv);
+let JSON_URL=AUDIO_ROOT+encPath(D.transcriptJson);
+
+const seg=D.seg,G={"Passenger": ["P"], "Supervisor Antonela": ["LS"]},col={"Passenger": "var(--acc)", "Supervisor Antonela": "var(--pil)"};
+const tot={};Object.keys(G).forEach(k=>tot[k]=0);seg.forEach(s=>{if(!s.x)for(const k in G)if(G[k].includes(s.sp))tot[k]+=Math.max(0,s.e-s.a)});
+const sum=Object.values(tot).reduce((a,b)=>a+b,0);
+const $=q=>document.querySelector(q);
+$("#bars").innerHTML=Object.keys(G).map(k=>`<div class="bar"><span>${k}</span><i style="--c:${col[k]}" data-w="${(tot[k]/sum*100).toFixed(1)}%"></i><span>${Math.round(tot[k])} s</span></div>`).join("");
+const fmt=s=>{s=Math.max(0,s);return Math.floor(s/60)+":"+String(Math.floor(s%60)).padStart(2,"0")};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");e.target.querySelectorAll(".bar i").forEach(i=>i.style.width=i.dataset.w);io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+$("#trc").onchange=e=>document.body.classList.toggle("tr",e.target.checked);
+document.body.classList.add("tr");
+
+// Wire full audio player and external asset links
+const fullAud=$("#full-aud");
+fullAud.src=FULL_AUDIO_URL;
+$("#dl-full-audio").href=FULL_AUDIO_URL;
+$("#dl-csv").href=CSV_URL;
+$("#dl-json").href=JSON_URL;
+
+// Fallback: the page sits inside the STG_26 folder itself
+fullAud.addEventListener("error",()=>{
+  if(AUDIO_ROOT==="./")return;
+  AUDIO_ROOT="./";
+  FULL_AUDIO_URL=AUDIO_ROOT+encPath(D.fullAudio);CSV_URL=AUDIO_ROOT+encPath(D.segmentsCsv);JSON_URL=AUDIO_ROOT+encPath(D.transcriptJson);
+  fullAud.src=$("#dl-full-audio").href=FULL_AUDIO_URL;$("#dl-csv").href=CSV_URL;$("#dl-json").href=JSON_URL;
+});
+
+// Lightweight external audio controller (per-segment WAV + full recording M4A fallback)
+const segAud=new Audio();
+segAud.preload="none";
+let mode=null,activeSeg=null,playing=false,full=false,cur=-1,tNow=0,end=0,raf=0,mq=0;
+
+const cv=$("#cv"),cx=cv.getContext("2d");
+let peaks=Array.from({length:240},(_,i)=>{const a=i*D.dur/240,b=a+D.dur/240;let t=0;seg.forEach(s=>{if(!s.x)t+=Math.max(0,Math.min(b,s.b)-Math.max(a,s.a))});return .06+.7*Math.min(1,t/(b-a))});
+// Real waveform when the page is served over http(s); file:// cannot read the audio bytes.
+async function loadPeaks(){
+  if(location.protocol==="file:")return;
+  try{
+    const r=await fetch(FULL_AUDIO_URL);if(!r.ok)return;
+    const C=window.OfflineAudioContext||window.webkitOfflineAudioContext;
+    const buf=await new C(1,1,8000).decodeAudioData(await r.arrayBuffer());
+    const ch=buf.getChannelData(0),step=Math.floor(ch.length/240);
+    const rms=Array.from({length:240},(_,i)=>{let t=0;for(let k=i*step;k<(i+1)*step;k++)t+=ch[k]*ch[k];return Math.sqrt(t/step)});
+    const max=Math.max(...rms)||1;
+    peaks=rms.map(v=>v/max);$("#wv").textContent="Bars show audio level";draw();
+  }catch(e){}
+}
+function draw(){
+  const dpr=devicePixelRatio||1,W=cv.width=cv.clientWidth*dpr,H=cv.height=72*dpr,cs=getComputedStyle(document.documentElement);
+  const c=v=>cs.getPropertyValue(v).trim();
+  cx.clearRect(0,0,W,H);
+  seg.forEach(s=>{
+    if(s.x)return;
+    const k=Object.keys(G).find(g=>G[g].includes(s.sp));
+    cx.fillStyle=c(col[k].slice(4,-1));
+    cx.globalAlpha=.2;
+    cx.fillRect(s.a/D.dur*W,0,Math.max(1,(s.b-s.a)/D.dur*W),H);
+  });
+  cx.globalAlpha=1;
+  const n=peaks.length,bw=W/n;
+  peaks.forEach((p,i)=>{
+    const h=Math.max(3*dpr,p*H*.92);
+    cx.fillStyle=c(i/n*D.dur<=tNow?"--fg":"--mut");
+    cx.fillRect(i*bw+dpr*.5,(H-h)/2,Math.max(1,bw-dpr),h);
+  });
+  cx.fillStyle=c("--acc");
+  cx.fillRect(tNow/D.dur*W-dpr,0,2*dpr,H);
+  $("#clk").textContent=fmt(tNow)+" / "+fmt(D.dur);
+}
+function mark(){
+  let i=-1;
+  if(mode==="seg"&&activeSeg)i=activeSeg.i;
+  else for(let k=0;k<seg.length;k++)if(!seg[k].x&&tNow>=seg[k].a&&tNow<seg[k].b)i=k;
+  if(i!==cur){
+    cur=i;
+    document.querySelectorAll(".line.on").forEach(b=>b.classList.remove("on"));
+    if(i>=0){
+      const bs=document.querySelectorAll(`.line[data-i="${i}"]`);
+      bs.forEach(b=>b.classList.add("on"));
+      const b=bs[0];
+      if(b&&full&&$("#fol").checked)b.scrollIntoView({block:"center",behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});
+    }
+  }
+}
+function stop(){
+  segAud.pause();
+  fullAud.pause();
+  cancelAnimationFrame(raf);
+  playing=false;full=false;mode=null;activeSeg=null;
+  $("#all").textContent="▶ Play the full recording";
+  cur=-2;mark();draw();
+}
+function tick(){
+  if(mode==="seg"){
+    if(activeSeg)tNow=Math.min(activeSeg.e,activeSeg.a+segAud.currentTime);
+    if(segAud.ended){stop();return}
+  }else if(mode==="full"){
+    tNow=fullAud.currentTime||tNow;
+    if(fullAud.ended||(end>0&&tNow>=end)){if(end>=D.dur-.05)tNow=0;stop();return}
+  }
+  mark();draw();
+  if(playing)raf=requestAnimationFrame(tick);
+}
+function playFull(from,to){
+  stop();
+  tNow=from;end=to||D.dur;full=true;playing=true;mode="full";
+  $("#all").textContent="■ Stop";
+  $("#st").textContent="Playing full recording";
+  const go=()=>{
+    fullAud.currentTime=Math.max(0,from);
+    fullAud.play().catch(()=>{$("#st").textContent="Audio can’t play in this browser"});
+  };
+  if(fullAud.readyState>=1)go();
+  else{fullAud.addEventListener("loadedmetadata",go,{once:true});fullAud.load()}
+  raf=requestAnimationFrame(tick);
+}
+function playSeg(idx){
+  const s=seg[idx];
+  if(!s)return;
+  stop();
+  tNow=s.a;end=s.e;full=false;playing=true;mode="seg";activeSeg=s;
+  document.querySelectorAll(`.line[data-i="${idx}"]`).forEach(b=>b.classList.add("on"));
+  $("#st").textContent="Playing segment "+s.i+" (WAV)";
+  if(s.f){
+    segAud.src=segUrl(s);
+    segAud.currentTime=0;
+    segAud.play().catch(()=>{
+      // Fallback to seeking inside full recording M4A
+      if(s.a<D.dur-.2){
+        $("#st").textContent="Playing from full recording";
+        playFull(Math.max(0,s.a-.2),Math.min(s.e+.2,D.dur));
+        full=false;
+      }else{
+        $("#st").textContent="Could not play segment audio";
+        stop();
+      }
+    });
+    raf=requestAnimationFrame(tick);
+  }else{
+    playFull(Math.max(0,s.a-.2),Math.min(s.e+.2,D.dur));
+    full=false;
+  }
+}
+segAud.addEventListener("ended",()=>{if(mode==="seg"){$("#st").textContent="Audio ready";stop()}});
+fullAud.addEventListener("loadedmetadata",()=>{
+  if(isFinite(fullAud.duration)&&fullAud.duration>0)D.dur=fullAud.duration;
+  $("#all").disabled=false;
+  $("#st").textContent="Audio ready";
+  draw();
+});
+fullAud.addEventListener("play",()=>{if(mode!=="full"){segAud.pause();mode="full";full=true;playing=true;end=D.dur;$("#all").textContent="■ Stop";$("#st").textContent="Playing full recording";raf=requestAnimationFrame(tick)}});
+fullAud.addEventListener("pause",()=>{if(mode==="full"&&playing&&!fullAud.ended){playing=false;cancelAnimationFrame(raf);$("#all").textContent="▶ Play the full recording"}});
+fullAud.addEventListener("timeupdate",()=>{if(mode==="full"){tNow=fullAud.currentTime;mark();draw()}});
+
+document.addEventListener("click",e=>{
+  const b=e.target.closest(".line[data-i]");
+  if(b)playSeg(+b.dataset.i);
+});
+$("#all").onclick=()=>playing?stop():playFull(0,D.dur);
+cv.onclick=e=>{const r=cv.getBoundingClientRect();playFull(Math.max(0,(e.clientX-r.left)/r.width*D.dur),D.dur)};
+cv.onkeydown=e=>{if(e.key==" "||e.key=="Enter"){e.preventDefault();$("#all").click()}};
+addEventListener("resize",draw);
+matchMedia("(prefers-color-scheme:dark)").addEventListener("change",draw);
+draw();
+loadPeaks();
+$("#all").disabled=false;
+$("#st").textContent="Audio ready (external files)";
+</script></body></html>

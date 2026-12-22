@@ -35,7 +35,7 @@
   },
   "incident_timestamp": "2024-07-05T11:00:00-04:00",
   "incident_timestamp_display": "2024-07-05 — Voo LA8159 — Aeroporto SCL",
-  "allegation_summary": "PDI officers, after reviewing CCTV footage and concluding that no aggression occurred (STG-7.seg-55: 'una agresión a una persona... no hay'), systematically concealed this exculpatory finding. Instead of recording the exoneration in the official police report (parte), PDI officers: (a) coached LATAM staff to file complaints in the passenger's personal name rather than against LATAM, shielding the airline from liability (STG-7.seg-45, seg-62); (b) allowed a DGAC report to be issued attributing the removal to process non-compliance while omitting the CCTV exoneration (STG-7.seg-75); and (c) failed to preserve or disclose the CCTV recording as evidence. This multi-layered cover-up implicates falsedad ideológica (Arts. 193-194 CP), encubrimiento (Art. 17 CP), vejación injusta (Art. 255 CP), transparency violations (Ley 20.285 Art. 5), and consumer protection violations (LPDC Arts. 3.b, 23).",
+  "allegation_summary": "PDI officers, after reviewing CCTV footage and concluding that no aggression occurred (STG-7.seg-56: 'una agresión a una persona... no hay'), systematically concealed this exculpatory finding. Instead of recording the exoneration in the official police report (parte), PDI officers: (a) coached LATAM staff to file complaints in the passenger's personal name rather than against LATAM, shielding the airline from liability (STG-7.seg-46, seg-63); (b) allowed a DGAC report to be issued attributing the removal to process non-compliance while omitting the CCTV exoneration (STG-7.seg-76); and (c) failed to preserve or disclose the CCTV recording as evidence. This multi-layered cover-up implicates falsedad ideológica (Arts. 193-194 CP), encubrimiento (Art. 17 CP), vejación injusta (Art. 255 CP), transparency violations (Ley 20.285 Art. 5), and consumer protection violations (LPDC Arts. 3.b, 23).",
   "evidentiary_strength": "10 transcript segments spanning STG-7 (PDI CCTV review, coaching LATAM, DGAC report issuance) and STG-29 (passenger confrontation). The pipeline-assigned confidence of 68% is the weighted average of 7 article-level scores (0.688–0.863) discounted by the 0.85 authorities factor. The highest-scoring articles are LPDC (0.863) and Art. 255 (0.814); the lowest is Art. 193 (0.688) due to contested elements around the acto del oficio and objeto material.",
   "legal_theory": "Encubrimiento Sistemático de Evidencia Exculpatoria — Falsedad Ideológica y Encubrimiento",
   "required_elements_status": "ENRICHED",
@@ -190,9 +190,9 @@
         "element_name": "Sujeto activo calificado (empleado público)",
         "status": "established",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-7.seg-55",
-          "STG-7.seg-75"
+          "STG-7.seg-45",
+          "STG-7.seg-56",
+          "STG-7.seg-76"
         ],
         "argument": "Los segmentos identifican a oficiales de la PDI como los actores que revisaron las cámaras y emitieron el parte. La PDI es un órgano del Estado y sus funcionarios son empleados públicos conforme al Art. 260 CP, cumpliendo el requisito de sujeto activo calificado.",
         "element_id": "CL.CHIPENCOD.Art.193.4.elem.sujeto_activo",
@@ -207,9 +207,9 @@
         "element_name": "Abuso del oficio",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-7.seg-62",
-          "STG-7.seg-75"
+          "STG-7.seg-45",
+          "STG-7.seg-63",
+          "STG-7.seg-76"
         ],
         "argument": "Los funcionarios PDI actuaron en ejercicio de sus funciones policiales aeroportuarias (revisión de CCTV, toma de denuncias, emisión de partes a la DGAC). La desviación consiste en que, tras constatar la inexistencia de agresión, procedieron igualmente a emitir documentación oficial contraria a lo observado y a orientar la denuncia de modo engañoso.",
         "element_id": "CL.CHIPENCOD.Art.193.4.elem.abuso_del_oficio",
@@ -226,10 +226,10 @@
         "element_name": "Acto del oficio (documento público en que recae la falsedad)",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-75",
-          "LATAM-2.seg-4"
+          "STG-7.seg-76",
+          "LATAM-2.seg-5"
         ],
-        "argument": "El segmento STG-7.seg-75 refiere expresamente la emisión del 'parte de la Dirección General de Aeronáutica Civil', documento oficial que fundamentó la remoción del pasajero. LATAM-2.seg-4 confirma la existencia de documentación escrita con la narrativa de los hechos que fue entregada al pasajero como versión oficial.",
+        "argument": "El segmento STG-7.seg-76 refiere expresamente la emisión del 'parte de la Dirección General de Aeronáutica Civil', documento oficial que fundamentó la remoción del pasajero. LATAM-2.seg-5 confirma la existencia de documentación escrita con la narrativa de los hechos que fue entregada al pasajero como versión oficial.",
         "element_id": "CL.CHIPENCOD.Art.193.4.elem.acto_del_oficio",
         "doctrinal_basis": "La falsedad debe recaer sobre un documento público otorgado en el ejercicio de las funciones del empleado. El parte policial y el informe a la DGAC constituyen documentos públicos.",
         "weaknesses": [
@@ -244,11 +244,11 @@
         "element_name": "Modalidad típica: faltar a la verdad en la narración de hechos sustanciales (N° 4)",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-7.seg-55",
-          "LATAM-4.seg-84"
+          "STG-7.seg-45",
+          "STG-7.seg-56",
+          "LATAM-4.seg-85"
         ],
-        "argument": "El funcionario PDI reconoce explícitamente que 'no hay ninguna agresión' según el CCTV (seg-44, seg-55). Sin embargo, la documentación oficial mantuvo la narrativa de agresión como fundamento de la remoción. El segmento LATAM-4.seg-84 evidencia que la 'realidad' sería 'ajustada' posteriormente, confirmando que la narración documental no correspondía a los hechos observados.",
+        "argument": "El funcionario PDI reconoce explícitamente que 'no hay ninguna agresión' según el CCTV (seg-45, seg-56). Sin embargo, la documentación oficial mantuvo la narrativa de agresión como fundamento de la remoción. El segmento LATAM-4.seg-85 evidencia que la 'realidad' sería 'ajustada' posteriormente, confirmando que la narración documental no correspondía a los hechos observados.",
         "element_id": "CL.CHIPENCOD.Art.193.4.elem.modalidad_tipica_faltar_verdad",
         "doctrinal_basis": "Consiste en consignar en el documento público hechos que no ocurrieron o negar hechos que sí ocurrieron, siempre que sean sustanciales al sentido del instrumento.",
         "weaknesses": [
@@ -263,11 +263,11 @@
         "element_name": "Modalidad típica: ocultar documento oficial (N° 8)",
         "status": "contested",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-7.seg-55",
-          "LATAM-4.seg-21"
+          "STG-7.seg-45",
+          "STG-7.seg-56",
+          "LATAM-4.seg-22"
         ],
-        "argument": "El DVD del CCTV que exoneraba al pasajero constituye un documento oficial (registro de seguridad aeroportuaria). Los segmentos demuestran que los funcionarios vieron su contenido exculpatorio pero no lo incorporaron al expediente ni lo pusieron a disposición del afectado. LATAM-4.seg-21 sugiere una práctica de documentación sin firma que dificulta la trazabilidad. No obstante, no existe un segmento que declare expresamente la destrucción o sustracción física del DVD.",
+        "argument": "El DVD del CCTV que exoneraba al pasajero constituye un documento oficial (registro de seguridad aeroportuaria). Los segmentos demuestran que los funcionarios vieron su contenido exculpatorio pero no lo incorporaron al expediente ni lo pusieron a disposición del afectado. LATAM-4.seg-22 sugiere una práctica de documentación sin firma que dificulta la trazabilidad. No obstante, no existe un segmento que declare expresamente la destrucción o sustracción física del DVD.",
         "element_id": "CL.CHIPENCOD.Art.193.8.elem.modalidad_ocultacion",
         "doctrinal_basis": "Consiste en sustraer del conocimiento de quien tiene derecho a acceder a él un documento oficial, impidiendo que produzca sus efectos legítimos.",
         "weaknesses": [
@@ -284,8 +284,8 @@
         "element_name": "Objeto material (documento oficial ocultado)",
         "status": "contested",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-7.seg-55"
+          "STG-7.seg-45",
+          "STG-7.seg-56"
         ],
         "argument": "El registro CCTV del aeropuerto es un instrumento de seguridad aeroportuaria bajo custodia de organismos estatales (DGAC/PDI). Los segmentos confirman su existencia y contenido exculpatorio. Sin embargo, la calificación jurídica precisa como 'documento oficial' en el sentido del Art. 193 N° 8 requiere verificación doctrinal, pues podría argumentarse que es un registro técnico y no un documento en sentido estricto.",
         "element_id": "CL.CHIPENCOD.Art.193.8.elem.objeto_material",
@@ -302,11 +302,11 @@
         "element_name": "Resultado: perjuicio del Estado o de un particular",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-13",
-          "STG-7.seg-75",
-          "STG-29.seg-43"
+          "LATAM-2.seg-14",
+          "STG-7.seg-76",
+          "STG-29.seg-44"
         ],
-        "argument": "El pasajero fue removido de su vuelo, perdió su pasaje y fue prohibido de volar con LATAM (seg-13), todo ello como consecuencia directa de la ocultación de la evidencia exculpatoria. El perjuicio patrimonial y moral al particular está plenamente acreditado por los segmentos. Adicionalmente, el Estado sufre perjuicio institucional al emitirse un parte oficial basado en hechos falsos.",
+        "argument": "El pasajero fue removido de su vuelo, perdió su pasaje y fue prohibido de volar con LATAM (seg-14), todo ello como consecuencia directa de la ocultación de la evidencia exculpatoria. El perjuicio patrimonial y moral al particular está plenamente acreditado por los segmentos. Adicionalmente, el Estado sufre perjuicio institucional al emitirse un parte oficial basado en hechos falsos.",
         "element_id": "CL.CHIPENCOD.Art.193.8.elem.perjuicio",
         "doctrinal_basis": "El N° 8 exige que la ocultación sea 'en perjuicio del Estado o de un particular'. Es un elemento de resultado que requiere acreditar daño efectivo o potencial.",
         "weaknesses": [],
@@ -319,12 +319,12 @@
         "element_name": "Tipicidad subjetiva / dolo (conocimiento y voluntad de falsear)",
         "status": "established",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-7.seg-55",
-          "STG-7.seg-62",
-          "LATAM-4.seg-84"
+          "STG-7.seg-45",
+          "STG-7.seg-56",
+          "STG-7.seg-63",
+          "LATAM-4.seg-85"
         ],
-        "argument": "El dolo está plenamente acreditado: el funcionario PDI declara expresamente haber visto en la cámara que no hubo agresión (seg-44, seg-55), y pese a ello procede a orientar la denuncia de modo que sostenga la narrativa falsa (seg-62). El segmento LATAM-4.seg-84 confirma la conciencia de que la narrativa oficial no correspondía a la realidad y que sería 'ajustada' posteriormente, evidenciando voluntad deliberada de mantener la falsedad.",
+        "argument": "El dolo está plenamente acreditado: el funcionario PDI declara expresamente haber visto en la cámara que no hubo agresión (seg-45, seg-56), y pese a ello procede a orientar la denuncia de modo que sostenga la narrativa falsa (seg-63). El segmento LATAM-4.seg-85 confirma la conciencia de que la narrativa oficial no correspondía a la realidad y que sería 'ajustada' posteriormente, evidenciando voluntad deliberada de mantener la falsedad.",
         "element_id": "CL.CHIPENCOD.Art.193.4.elem.tipicidad_subjetiva_dolo",
         "doctrinal_basis": "El delito de falsedad documental del Art. 193 es doloso. Requiere que el funcionario actúe con conocimiento de la falsedad y voluntad de incorporarla al documento.",
         "weaknesses": [],
@@ -337,11 +337,11 @@
         "element_name": "Sujeto activo: particular (no funcionario público)",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-62",
-          "LATAM-2.seg-4",
-          "LATAM-4.seg-21"
+          "STG-7.seg-63",
+          "LATAM-2.seg-5",
+          "LATAM-4.seg-22"
         ],
-        "argument": "El personal de LATAM (Antonela, Diego y otros supervisores) actúa en calidad de particular, no como funcionario público. El segmento STG-7.seg-62 confirma que la denuncia se canaliza como persona natural, no institucional, y los segmentos LATAM-2.seg-4 y LATAM-4.seg-21 muestran que es personal de la aerolínea quien genera y entrega la documentación cuestionada.",
+        "argument": "El personal de LATAM (Antonela, Diego y otros supervisores) actúa en calidad de particular, no como funcionario público. El segmento STG-7.seg-63 confirma que la denuncia se canaliza como persona natural, no institucional, y los segmentos LATAM-2.seg-5 y LATAM-4.seg-22 muestran que es personal de la aerolínea quien genera y entrega la documentación cuestionada.",
         "element_id": "CL.CHIPENCOD.Art.194.elem.sujeto_activo_particular",
         "doctrinal_basis": "Art. 194 exige que el autor sea un particular, a diferencia del Art. 193 que requiere empleado público. La calidad de particular es elemento constitutivo del tipo.",
         "weaknesses": [
@@ -356,10 +356,10 @@
         "element_name": "Sujeto pasivo: fe pública y perjudicado directo",
         "status": "strong",
         "evidence": [
-          "LATAM-2.seg-13",
-          "STG-29.seg-43"
+          "LATAM-2.seg-14",
+          "STG-29.seg-44"
         ],
-        "argument": "El pasajero Leandro Disconzi es el perjudicado directo: fue impedido de volar y quedó 'botado sin pasaje, prohibido de volar' (LATAM-2.seg-13). La fe pública se ve afectada al incorporarse hechos falsos en documentación que ingresa al circuito oficial (denuncia, parte DGAC). El segmento STG-29.seg-43 muestra que las acusaciones falsas fueron 'confirmadas' oficialmente, amplificando el daño.",
+        "argument": "El pasajero Leandro Disconzi es el perjudicado directo: fue impedido de volar y quedó 'botado sin pasaje, prohibido de volar' (LATAM-2.seg-14). La fe pública se ve afectada al incorporarse hechos falsos en documentación que ingresa al circuito oficial (denuncia, parte DGAC). El segmento STG-29.seg-44 muestra que las acusaciones falsas fueron 'confirmadas' oficialmente, amplificando el daño.",
         "element_id": "CL.CHIPENCOD.Art.194.elem.sujeto_pasivo",
         "doctrinal_basis": "El bien jurídico protegido es la fe pública. El perjudicado directo es quien sufre las consecuencias de la falsedad documental.",
         "weaknesses": [],
@@ -370,17 +370,17 @@
         "element_name": "Objeto material: documento público o auténtico",
         "status": "contested",
         "evidence": [
-          "STG-7.seg-62",
-          "STG-7.seg-75",
-          "LATAM-2.seg-4",
-          "LATAM-4.seg-21"
+          "STG-7.seg-63",
+          "STG-7.seg-76",
+          "LATAM-2.seg-5",
+          "LATAM-4.seg-22"
         ],
-        "argument": "La denuncia personal tomada por la PDI (STG-7.seg-62) constituye un documento público al ser recibida por funcionario competente y producir efectos en el proceso penal/administrativo. El parte de la DGAC (STG-7.seg-75) es igualmente documento público. Sin embargo, la carta interna de LATAM (LATAM-2.seg-4) podría no calificar como documento público, y la propia supervisora admite que 'ninguno de nuestros documentos tiene firma' (LATAM-4.seg-21), lo que debilita su carácter de instrumento auténtico.",
+        "argument": "La denuncia personal tomada por la PDI (STG-7.seg-63) constituye un documento público al ser recibida por funcionario competente y producir efectos en el proceso penal/administrativo. El parte de la DGAC (STG-7.seg-76) es igualmente documento público. Sin embargo, la carta interna de LATAM (LATAM-2.seg-5) podría no calificar como documento público, y la propia supervisora admite que 'ninguno de nuestros documentos tiene firma' (LATAM-4.seg-22), lo que debilita su carácter de instrumento auténtico.",
         "element_id": "CL.CHIPENCOD.Art.194.elem.objeto_material_documento_publico",
         "doctrinal_basis": "Art. 194 requiere que la falsedad recaiga sobre un 'documento público o auténtico'. La doctrina chilena (Garrido Montt, Etcheberry) exige que el documento tenga aptitud para producir efectos jurídicos en el tráfico oficial.",
         "weaknesses": [
           "La carta de LATAM podría calificarse como documento privado, no público, lo que excluiría la aplicación del Art. 194.",
-          "La ausencia de firma (LATAM-4.seg-21) podría cuestionar la existencia misma de un documento en sentido jurídico-penal."
+          "La ausencia de firma (LATAM-4.seg-22) podría cuestionar la existencia misma de un documento en sentido jurídico-penal."
         ],
         "open_questions": [
           "¿La denuncia personal ante la PDI fue reducida a acta formal? De ser así, el acta policial sí constituye documento público.",
@@ -392,12 +392,12 @@
         "element_name": "Modalidad típica: comisión de alguna de las falsedades del Art. 193",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-7.seg-55",
-          "STG-7.seg-62",
-          "LATAM-4.seg-84"
+          "STG-7.seg-45",
+          "STG-7.seg-56",
+          "STG-7.seg-63",
+          "LATAM-4.seg-85"
         ],
-        "argument": "La PDI reconoce explícitamente que no hubo agresión ('una agresión a una persona… no hay', STG-7.seg-55) tras revisar las cámaras CCTV (STG-7.seg-44). Pese a ello, se instruye al personal de LATAM a presentar una denuncia personal (STG-7.seg-62) que necesariamente narra hechos falsos —una agresión inexistente— constituyendo la modalidad de 'faltar a la verdad en la narración de hechos sustanciales' (Art. 193 N°4). Además, la supervisora admite que la narrativa será 'ajustada' (LATAM-4.seg-84), lo que evidencia manipulación consciente del contenido fáctico del documento.",
+        "argument": "La PDI reconoce explícitamente que no hubo agresión ('una agresión a una persona… no hay', STG-7.seg-56) tras revisar las cámaras CCTV (STG-7.seg-45). Pese a ello, se instruye al personal de LATAM a presentar una denuncia personal (STG-7.seg-63) que necesariamente narra hechos falsos —una agresión inexistente— constituyendo la modalidad de 'faltar a la verdad en la narración de hechos sustanciales' (Art. 193 N°4). Además, la supervisora admite que la narrativa será 'ajustada' (LATAM-4.seg-85), lo que evidencia manipulación consciente del contenido fáctico del documento.",
         "element_id": "CL.CHIPENCOD.Art.194.elem.modalidad_tipica_falsedad_art193",
         "doctrinal_basis": "Art. 194 es un tipo de reenvío: el particular debe cometer alguna de las ocho modalidades del Art. 193 (alterar sentido, simular documento, faltar a la verdad en la narración de hechos sustanciales, etc.). Las modalidades más relevantes aquí serían el N°4 (faltar a la verdad en la narración de hechos sustanciales) y posiblemente el N°8 (ocultar en perjuicio del Estado o de un particular).",
         "weaknesses": [
@@ -413,12 +413,12 @@
         "element_name": "Modalidad típica complementaria: ocultación de evidencia exculpatoria (Art. 193 N°8 por reenvío)",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-7.seg-55",
-          "LATAM-4.seg-84",
-          "LATAM-4.seg-21"
+          "STG-7.seg-45",
+          "STG-7.seg-56",
+          "LATAM-4.seg-85",
+          "LATAM-4.seg-22"
         ],
-        "argument": "La evidencia CCTV revisada por la PDI demostró la inexistencia de agresión (STG-7.seg-44, STG-7.seg-55). Sin embargo, esta prueba exculpatoria no fue incorporada al expediente ni comunicada al pasajero; en su lugar, se generó documentación con narrativa contraria. La admisión de que se irá 'ajustando la realidad' (LATAM-4.seg-84) y la práctica de emitir documentos sin firma (LATAM-4.seg-21) sugieren un método sistemático de ocultación que impide la trazabilidad y la contradicción.",
+        "argument": "La evidencia CCTV revisada por la PDI demostró la inexistencia de agresión (STG-7.seg-45, STG-7.seg-56). Sin embargo, esta prueba exculpatoria no fue incorporada al expediente ni comunicada al pasajero; en su lugar, se generó documentación con narrativa contraria. La admisión de que se irá 'ajustando la realidad' (LATAM-4.seg-85) y la práctica de emitir documentos sin firma (LATAM-4.seg-22) sugieren un método sistemático de ocultación que impide la trazabilidad y la contradicción.",
         "element_id": "CL.CHIPENCOD.Art.194.elem.ocultacion_prueba_exculpatoria",
         "doctrinal_basis": "Art. 193 N°8 sanciona 'ocultar en perjuicio del Estado o de un particular cualquier documento'. La supresión u ocultación de la evidencia CCTV exculpatoria, combinada con la presentación de una narrativa falsa, podría configurar esta modalidad.",
         "weaknesses": [
@@ -434,11 +434,11 @@
         "element_name": "Resultado / perjuicio efectivo",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-13",
-          "STG-7.seg-75",
-          "STG-29.seg-43"
+          "LATAM-2.seg-14",
+          "STG-7.seg-76",
+          "STG-29.seg-44"
         ],
-        "argument": "El perjuicio es concreto y múltiple: el pasajero perdió su vuelo (STG-7.seg-75), fue prohibido de volar con LATAM y quedó 'botado sin pasaje' (LATAM-2.seg-13). Las acusaciones falsas fueron 'confirmadas' oficialmente (STG-29.seg-43), generando un registro adverso basado en hechos inexistentes. El daño patrimonial (pérdida del pasaje y vuelo) y extrapatrimonial (estigmatización, restricción de libertad de desplazamiento) están acreditados por los propios segmentos.",
+        "argument": "El perjuicio es concreto y múltiple: el pasajero perdió su vuelo (STG-7.seg-76), fue prohibido de volar con LATAM y quedó 'botado sin pasaje' (LATAM-2.seg-14). Las acusaciones falsas fueron 'confirmadas' oficialmente (STG-29.seg-44), generando un registro adverso basado en hechos inexistentes. El daño patrimonial (pérdida del pasaje y vuelo) y extrapatrimonial (estigmatización, restricción de libertad de desplazamiento) están acreditados por los propios segmentos.",
         "element_id": "CL.CHIPENCOD.Art.194.elem.resultado_perjuicio",
         "doctrinal_basis": "Si bien el delito de falsedad documental es de peligro abstracto contra la fe pública, la existencia de perjuicio concreto agrava la antijuridicidad y es relevante para la determinación de la pena y la acción civil.",
         "weaknesses": [],
@@ -451,12 +451,12 @@
         "element_name": "Tipicidad subjetiva: dolo directo",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-7.seg-55",
-          "STG-7.seg-62",
-          "LATAM-4.seg-84"
+          "STG-7.seg-45",
+          "STG-7.seg-56",
+          "STG-7.seg-63",
+          "LATAM-4.seg-85"
         ],
-        "argument": "El dolo se infiere de la secuencia probatoria: primero se revisan las cámaras y se constata que 'no hay agresión' (STG-7.seg-55); luego, con pleno conocimiento de esa realidad, se instruye la presentación de una denuncia personal (STG-7.seg-62) que necesariamente contiene hechos contrarios a lo observado. La admisión de que se irá 'ajustando la realidad' (LATAM-4.seg-84) demuestra conciencia y voluntad de alterar la narrativa fáctica. No cabe error de tipo: los intervinientes sabían que los hechos denunciados eran falsos.",
+        "argument": "El dolo se infiere de la secuencia probatoria: primero se revisan las cámaras y se constata que 'no hay agresión' (STG-7.seg-56); luego, con pleno conocimiento de esa realidad, se instruye la presentación de una denuncia personal (STG-7.seg-63) que necesariamente contiene hechos contrarios a lo observado. La admisión de que se irá 'ajustando la realidad' (LATAM-4.seg-85) demuestra conciencia y voluntad de alterar la narrativa fáctica. No cabe error de tipo: los intervinientes sabían que los hechos denunciados eran falsos.",
         "element_id": "CL.CHIPENCOD.Art.194.elem.tipicidad_subjetiva_dolo",
         "doctrinal_basis": "La falsedad documental requiere dolo directo: conocimiento de la falsedad del contenido y voluntad de incorporarlo al documento. No se admite comisión culposa.",
         "weaknesses": [
@@ -471,12 +471,12 @@
         "element_name": "Nexo causal: inducción/coaching por funcionario público",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-7.seg-55",
-          "STG-7.seg-62",
-          "STG-7.seg-75"
+          "STG-7.seg-45",
+          "STG-7.seg-56",
+          "STG-7.seg-63",
+          "STG-7.seg-76"
         ],
-        "argument": "La secuencia de segmentos muestra que el funcionario PDI: (1) revisó las cámaras y constató la inexistencia de agresión (STG-7.seg-44, STG-7.seg-55); (2) pese a ello, instruyó al personal de LATAM a presentar una denuncia personal (STG-7.seg-62); y (3) paralelamente se emitió un parte DGAC (STG-7.seg-75). Este coaching constituye el nexo causal entre el conocimiento de la falsedad y la materialización del documento falso por el particular.",
+        "argument": "La secuencia de segmentos muestra que el funcionario PDI: (1) revisó las cámaras y constató la inexistencia de agresión (STG-7.seg-45, STG-7.seg-56); (2) pese a ello, instruyó al personal de LATAM a presentar una denuncia personal (STG-7.seg-63); y (3) paralelamente se emitió un parte DGAC (STG-7.seg-76). Este coaching constituye el nexo causal entre el conocimiento de la falsedad y la materialización del documento falso por el particular.",
         "element_id": "CL.CHIPENCOD.Art.194.elem.nexo_causal_coaching_falsedad",
         "doctrinal_basis": "Si bien Art. 194 sanciona al particular, la participación de un funcionario público como inductor o cómplice puede configurar coautoría o autoría mediata bajo Art. 193, y es relevante para establecer el iter criminis completo.",
         "weaknesses": [
@@ -494,10 +494,10 @@
         "element_name": "Sujeto activo: empleado público",
         "status": "established",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-7.seg-75"
+          "STG-7.seg-45",
+          "STG-7.seg-76"
         ],
-        "argument": "Los segmentos muestran que quienes ejecutan la acción son oficiales de la PDI y un funcionario de la DGAC, ambos empleados públicos conforme al art. 260 CP. El seg-44 identifica al oficial PDI revisando las cámaras y el seg-75 al funcionario que emite el parte de la DGAC.",
+        "argument": "Los segmentos muestran que quienes ejecutan la acción son oficiales de la PDI y un funcionario de la DGAC, ambos empleados públicos conforme al art. 260 CP. El seg-45 identifica al oficial PDI revisando las cámaras y el seg-76 al funcionario que emite el parte de la DGAC.",
         "element_id": "CL.CHIPENCOD.Art.255.elem.sujeto_activo",
         "doctrinal_basis": "El tipo exige que el autor sea un empleado público en el sentido de los arts. 260 y ss. del Código Penal chileno. Los funcionarios de la PDI y de la DGAC revisten tal calidad.",
         "weaknesses": [],
@@ -510,10 +510,10 @@
         "element_name": "Sujeto pasivo: persona natural afectada",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-13",
-          "STG-7.seg-75"
+          "LATAM-2.seg-14",
+          "STG-7.seg-76"
         ],
-        "argument": "El pasajero Leandro Disconzi es la persona sobre quien recae la vejación: se le impide volar, se le retira del vuelo y queda 'botado sin pasaje' (seg-13). El seg-75 lo identifica por nombre.",
+        "argument": "El pasajero Leandro Disconzi es la persona sobre quien recae la vejación: se le impide volar, se le retira del vuelo y queda 'botado sin pasaje' (seg-14). El seg-76 lo identifica por nombre.",
         "element_id": "CL.CHIPENCOD.Art.255.elem.sujeto_pasivo",
         "doctrinal_basis": "La vejación debe recaer sobre 'las personas'; basta cualquier persona natural.",
         "weaknesses": [],
@@ -524,11 +524,11 @@
         "element_name": "Desempeñando un acto del servicio",
         "status": "established",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-7.seg-75",
-          "STG-7.seg-62"
+          "STG-7.seg-45",
+          "STG-7.seg-76",
+          "STG-7.seg-63"
         ],
-        "argument": "Los oficiales PDI actuaban en funciones policiales aeroportuarias: revisaron cámaras CCTV (seg-44), ofrecieron tomar denuncia (seg-62) y emitieron un parte oficial de la DGAC (seg-75). Todo ello constituye actos del servicio policial y de control aeronáutico.",
+        "argument": "Los oficiales PDI actuaban en funciones policiales aeroportuarias: revisaron cámaras CCTV (seg-45), ofrecieron tomar denuncia (seg-63) y emitieron un parte oficial de la DGAC (seg-76). Todo ello constituye actos del servicio policial y de control aeronáutico.",
         "element_id": "CL.CHIPENCOD.Art.255.elem.acto_del_servicio",
         "doctrinal_basis": "El tipo requiere nexo funcional: la conducta debe ejecutarse mientras el empleado público desempeña un acto propio de su función. No basta la mera calidad de funcionario; debe actuar en ejercicio efectivo del cargo.",
         "weaknesses": [],
@@ -539,15 +539,15 @@
         "element_name": "Modalidad típica: cometer vejación injusta",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-55",
-          "STG-7.seg-75",
-          "LATAM-2.seg-13"
+          "STG-7.seg-56",
+          "STG-7.seg-76",
+          "LATAM-2.seg-14"
         ],
-        "argument": "Tras confirmar que 'una agresión a una persona… no hay' (seg-55), los funcionarios igualmente prosiguieron con la remoción del pasajero y la emisión del parte (seg-75), dejándolo sin vuelo y prohibido de volar (seg-13). Continuar un procedimiento coercitivo cuando se ha verificado la inexistencia del hecho que lo motivaba constituye un trato arbitrario y vejatorio.",
+        "argument": "Tras confirmar que 'una agresión a una persona… no hay' (seg-56), los funcionarios igualmente prosiguieron con la remoción del pasajero y la emisión del parte (seg-76), dejándolo sin vuelo y prohibido de volar (seg-14). Continuar un procedimiento coercitivo cuando se ha verificado la inexistencia del hecho que lo motivaba constituye un trato arbitrario y vejatorio.",
         "element_id": "CL.CHIPENCOD.Art.255.elem.modalidad_tipica_vejacion",
         "doctrinal_basis": "La 'vejación injusta' comprende todo trato degradante, humillante o arbitrario que exceda las facultades legales del funcionario. La doctrina (Etcheberry, Garrido Montt) incluye actos de hostigamiento procesal o administrativo sin fundamento legal.",
         "weaknesses": [
-          "La defensa podría argumentar que la decisión de remoción fue adoptada por LATAM y no por los funcionarios públicos, según la frase 'esta decisión no la decidimos nosotros' (seg-75)."
+          "La defensa podría argumentar que la decisión de remoción fue adoptada por LATAM y no por los funcionarios públicos, según la frase 'esta decisión no la decidimos nosotros' (seg-76)."
         ],
         "open_questions": [
           "Determinar si la PDI/DGAC tenía facultad legal autónoma para revertir la remoción una vez constatada la inexistencia de agresión."
@@ -558,11 +558,11 @@
         "element_name": "Carácter injusto de la vejación (antijuridicidad material)",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-55",
-          "STG-7.seg-44",
-          "STG-7.seg-75"
+          "STG-7.seg-56",
+          "STG-7.seg-45",
+          "STG-7.seg-76"
         ],
-        "argument": "La revisión de las cámaras CCTV descartó toda agresión (seg-44, seg-55). A partir de ese momento, cualquier medida coercitiva contra el pasajero carecía de base fáctica y, por tanto, de justificación legal. La continuación del procedimiento de remoción (seg-75) deviene injusta por ausencia del presupuesto habilitante.",
+        "argument": "La revisión de las cámaras CCTV descartó toda agresión (seg-45, seg-56). A partir de ese momento, cualquier medida coercitiva contra el pasajero carecía de base fáctica y, por tanto, de justificación legal. La continuación del procedimiento de remoción (seg-76) deviene injusta por ausencia del presupuesto habilitante.",
         "element_id": "CL.CHIPENCOD.Art.255.elem.injusticia_de_la_vejacion",
         "doctrinal_basis": "La vejación debe ser 'injusta', es decir, carente de justificación legal. Si el funcionario actúa dentro de sus atribuciones legítimas, la conducta es atípica. La injusticia se configura cuando el acto excede o contradice el fundamento fáctico que lo habilitaba.",
         "weaknesses": [
@@ -577,10 +577,10 @@
         "element_name": "Resultado: perjuicio efectivo al sujeto pasivo",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-13",
-          "STG-7.seg-75"
+          "LATAM-2.seg-14",
+          "STG-7.seg-76"
         ],
-        "argument": "El pasajero perdió su vuelo, quedó 'botado sin pasaje' y fue prohibido de volar con LATAM (seg-13). El propio funcionario reconoce 'lamentamos que tenga perdido tu vuelo' (seg-75). El perjuicio patrimonial y de libertad de desplazamiento es concreto y acreditado.",
+        "argument": "El pasajero perdió su vuelo, quedó 'botado sin pasaje' y fue prohibido de volar con LATAM (seg-14). El propio funcionario reconoce 'lamentamos que tenga perdido tu vuelo' (seg-76). El perjuicio patrimonial y de libertad de desplazamiento es concreto y acreditado.",
         "element_id": "CL.CHIPENCOD.Art.255.elem.resultado_perjuicio",
         "doctrinal_basis": "Si bien el art. 255 es un delito de mera actividad, la existencia de perjuicio concreto refuerza la tipicidad y es relevante para la determinación de la pena.",
         "weaknesses": [],
@@ -591,11 +591,11 @@
         "element_name": "Tipicidad subjetiva: dolo (al menos eventual)",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-55",
-          "STG-7.seg-44",
-          "STG-7.seg-62"
+          "STG-7.seg-56",
+          "STG-7.seg-45",
+          "STG-7.seg-63"
         ],
-        "argument": "El oficial PDI expresamente reconoció la inexistencia de agresión tras revisar las cámaras (seg-44, seg-55), lo que demuestra conocimiento pleno de que el fundamento fáctico de la medida había desaparecido. Pese a ello, continuó el procedimiento y ofreció reconducir la denuncia como 'personal' (seg-62), evidenciando conciencia de la arbitrariedad y voluntad de proseguir.",
+        "argument": "El oficial PDI expresamente reconoció la inexistencia de agresión tras revisar las cámaras (seg-45, seg-56), lo que demuestra conocimiento pleno de que el fundamento fáctico de la medida había desaparecido. Pese a ello, continuó el procedimiento y ofreció reconducir la denuncia como 'personal' (seg-63), evidenciando conciencia de la arbitrariedad y voluntad de proseguir.",
         "element_id": "CL.CHIPENCOD.Art.255.elem.tipicidad_subjetiva_dolo",
         "doctrinal_basis": "El tipo requiere dolo: conocimiento de que se está ejecutando un acto vejatorio injusto. Basta dolo eventual: representarse la posibilidad de que la conducta constituya vejación y aceptar ese resultado.",
         "weaknesses": [
@@ -610,12 +610,12 @@
         "element_name": "Circunstancia contextual: ocultamiento sistemático de evidencia exculpatoria",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-62",
-          "LATAM-4.seg-84",
-          "LATAM-4.seg-21",
-          "LATAM-2.seg-4"
+          "STG-7.seg-63",
+          "LATAM-4.seg-85",
+          "LATAM-4.seg-22",
+          "LATAM-2.seg-5"
         ],
-        "argument": "Tras la exoneración, se recondujo la denuncia como 'personal' para evitar que constara la ausencia de agresión (seg-62). Posteriormente se emitieron documentos sin firma (seg-21) con una narrativa falsa que sería 'ajustada' (seg-84), perpetuando la versión de agresión inexistente (seg-4). Este patrón de ocultamiento refuerza el carácter doloso de la vejación y puede constituir agravante o delito autónomo.",
+        "argument": "Tras la exoneración, se recondujo la denuncia como 'personal' para evitar que constara la ausencia de agresión (seg-63). Posteriormente se emitieron documentos sin firma (seg-22) con una narrativa falsa que sería 'ajustada' (seg-85), perpetuando la versión de agresión inexistente (seg-5). Este patrón de ocultamiento refuerza el carácter doloso de la vejación y puede constituir agravante o delito autónomo.",
         "element_id": "CL.CHIPENCOD.Art.255.elem.ocultamiento_como_agravante_contextual",
         "doctrinal_basis": "Si bien no es elemento típico del art. 255, el ocultamiento posterior de la evidencia CCTV que exoneraba al pasajero puede configurar una circunstancia agravante genérica (art. 12 N° 12 CP: emplear medios para asegurar la impunidad) o un concurso con encubrimiento/obstrucción.",
         "weaknesses": [
@@ -633,10 +633,10 @@
         "element_name": "Conocimiento de la perpetración de un crimen o simple delito previo",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-7.seg-55"
+          "STG-7.seg-45",
+          "STG-7.seg-56"
         ],
-        "argument": "El funcionario PDI reconoce expresamente haber revisado las cámaras CCTV y concluido que 'una agresión a una persona… no hay' (seg-55), lo que demuestra que sabía que la acusación de agresión era falsa. Este conocimiento de la falsedad de la denuncia implica conocimiento de que se estaba perpetrando un delito (acusación falsa/calumnia) contra el pasajero.",
+        "argument": "El funcionario PDI reconoce expresamente haber revisado las cámaras CCTV y concluido que 'una agresión a una persona… no hay' (seg-56), lo que demuestra que sabía que la acusación de agresión era falsa. Este conocimiento de la falsedad de la denuncia implica conocimiento de que se estaba perpetrando un delito (acusación falsa/calumnia) contra el pasajero.",
         "element_id": "CL.CPCL.Art.17.2.elem.conocimiento_delito_previo",
         "doctrinal_basis": "El encubridor debe actuar 'con conocimiento de la perpetración de un crimen o de un simple delito o de los actos ejecutados para llevarlo a cabo'. Se exige conocimiento efectivo —no meramente potencial— del hecho punible antecedente.",
         "weaknesses": [
@@ -652,10 +652,10 @@
         "element_name": "Ausencia de participación como autor o cómplice en el delito previo",
         "status": "contested",
         "evidence": [
-          "STG-7.seg-62",
-          "STG-7.seg-75"
+          "STG-7.seg-63",
+          "STG-7.seg-76"
         ],
-        "argument": "Los segmentos sugieren que los funcionarios PDI y DGAC intervinieron con posterioridad a la acusación falsa original formulada por personal de LATAM, actuando en funciones de control policial/aeronáutico y no como instigadores de la denuncia inicial. Sin embargo, la línea entre complicidad y encubrimiento es difusa: el coaching sobre cómo reformular la denuncia (seg-62) podría interpretarse como participación activa en el delito y no mero encubrimiento posterior.",
+        "argument": "Los segmentos sugieren que los funcionarios PDI y DGAC intervinieron con posterioridad a la acusación falsa original formulada por personal de LATAM, actuando en funciones de control policial/aeronáutico y no como instigadores de la denuncia inicial. Sin embargo, la línea entre complicidad y encubrimiento es difusa: el coaching sobre cómo reformular la denuncia (seg-63) podría interpretarse como participación activa en el delito y no mero encubrimiento posterior.",
         "element_id": "CL.CPCL.Art.17.2.elem.no_participacion_previa",
         "doctrinal_basis": "El encubridor debe no haber tenido participación en el delito antecedente 'como autores ni como cómplices'. Si participó como autor o cómplice, su conducta posterior queda absorbida por esa participación principal.",
         "weaknesses": [
@@ -664,7 +664,7 @@
         ],
         "open_questions": [
           "¿Los funcionarios PDI participaron en la formulación original de la acusación falsa o solo intervinieron después de que LATAM la articuló?",
-          "¿Puede el coaching posterior (seg-62) reconducirse a complicidad en vez de encubrimiento?"
+          "¿Puede el coaching posterior (seg-63) reconducirse a complicidad en vez de encubrimiento?"
         ],
         "article_short": "Art. 17 N° 2 y 3 — Encubrimiento (Código Penal de Chile)"
       },
@@ -672,12 +672,12 @@
         "element_name": "Intervención con posterioridad a la ejecución del delito",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-7.seg-55",
-          "LATAM-2.seg-4",
-          "LATAM-4.seg-84"
+          "STG-7.seg-45",
+          "STG-7.seg-56",
+          "LATAM-2.seg-5",
+          "LATAM-4.seg-85"
         ],
-        "argument": "La secuencia temporal muestra que primero se formuló la acusación de agresión (delito antecedente), luego se revisaron las cámaras CCTV que la desmentían (seg-44, seg-55), y con posterioridad a ello se mantuvo y perpetuó la narrativa falsa mediante documentos oficiales (seg LATAM-2.seg-4) y se instruyó 'ajustar la realidad' (seg LATAM-4.seg-84). La intervención encubridora es claramente posterior.",
+        "argument": "La secuencia temporal muestra que primero se formuló la acusación de agresión (delito antecedente), luego se revisaron las cámaras CCTV que la desmentían (seg-45, seg-56), y con posterioridad a ello se mantuvo y perpetuó la narrativa falsa mediante documentos oficiales (seg LATAM-2.seg-5) y se instruyó 'ajustar la realidad' (seg LATAM-4.seg-85). La intervención encubridora es claramente posterior.",
         "element_id": "CL.CPCL.Art.17.2.elem.intervencion_posterior",
         "doctrinal_basis": "La conducta encubridora debe ser posterior a la ejecución del delito antecedente. El encubrimiento es por definición un actus post delictum.",
         "weaknesses": [],
@@ -688,12 +688,12 @@
         "element_name": "Modalidad típica N°2: Ocultar o inutilizar el cuerpo, efectos o instrumentos del delito para impedir su descubrimiento",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-7.seg-55",
-          "LATAM-4.seg-21",
-          "LATAM-4.seg-84"
+          "STG-7.seg-45",
+          "STG-7.seg-56",
+          "LATAM-4.seg-22",
+          "LATAM-4.seg-85"
         ],
-        "argument": "La evidencia CCTV que demostraba la inexistencia de agresión constituye un 'instrumento' o 'efecto' probatorio del delito de acusación falsa. Al no incorporar ni revelar dicha evidencia exculpatoria —pese a haberla revisado y confirmado que no existía agresión (seg-44, seg-55)— los funcionarios ocultaron activamente un instrumento clave para el descubrimiento del delito. La emisión de documentos sin firma (seg LATAM-4.seg-21) y la instrucción de 'ajustar la realidad' (seg LATAM-4.seg-84) refuerzan la conducta de ocultación sistemática.",
+        "argument": "La evidencia CCTV que demostraba la inexistencia de agresión constituye un 'instrumento' o 'efecto' probatorio del delito de acusación falsa. Al no incorporar ni revelar dicha evidencia exculpatoria —pese a haberla revisado y confirmado que no existía agresión (seg-45, seg-56)— los funcionarios ocultaron activamente un instrumento clave para el descubrimiento del delito. La emisión de documentos sin firma (seg LATAM-4.seg-22) y la instrucción de 'ajustar la realidad' (seg LATAM-4.seg-85) refuerzan la conducta de ocultación sistemática.",
         "element_id": "CL.CPCL.Art.17.2.elem.modalidad_ocultacion_efectos",
         "doctrinal_basis": "Art. 17 N°2: 'Ocultando o inutilizando el cuerpo, los efectos o instrumentos del crimen o simple delito para impedir su descubrimiento.' Se requiere una conducta activa de ocultación o inutilización dirigida a impedir el descubrimiento del delito.",
         "weaknesses": [
@@ -710,11 +710,11 @@
         "element_name": "Modalidad típica N°3: Albergar, ocultar o proporcionar la fuga del culpable",
         "status": "contested",
         "evidence": [
-          "STG-7.seg-62",
-          "LATAM-2.seg-4",
-          "LATAM-4.seg-84"
+          "STG-7.seg-63",
+          "LATAM-2.seg-5",
+          "LATAM-4.seg-85"
         ],
-        "argument": "Al redirigir la denuncia hacia el pasajero como persona natural (seg-62) y mantener la narrativa falsa institucional (seg LATAM-2.seg-4), los funcionarios efectivamente 'ocultaron' al verdadero culpable de la acusación falsa (el personal de LATAM que la formuló), desviando la atención investigativa y protegiendo su identidad e impunidad. La instrucción de 'ajustar la realidad' (seg LATAM-4.seg-84) sugiere una estrategia coordinada para proteger a los responsables.",
+        "argument": "Al redirigir la denuncia hacia el pasajero como persona natural (seg-63) y mantener la narrativa falsa institucional (seg LATAM-2.seg-5), los funcionarios efectivamente 'ocultaron' al verdadero culpable de la acusación falsa (el personal de LATAM que la formuló), desviando la atención investigativa y protegiendo su identidad e impunidad. La instrucción de 'ajustar la realidad' (seg LATAM-4.seg-85) sugiere una estrategia coordinada para proteger a los responsables.",
         "element_id": "CL.CPCL.Art.17.3.elem.modalidad_ocultacion_culpable",
         "doctrinal_basis": "Art. 17 N°3: 'Albergando, ocultando o proporcionando la fuga del culpable.' Se protege al autor del delito antecedente sustrayéndolo de la acción de la justicia.",
         "weaknesses": [
@@ -731,12 +731,12 @@
         "element_name": "Objeto material: cuerpo, efectos o instrumentos del delito (N°2) / el culpable (N°3)",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-7.seg-55",
-          "LATAM-2.seg-4",
-          "LATAM-4.seg-21"
+          "STG-7.seg-45",
+          "STG-7.seg-56",
+          "LATAM-2.seg-5",
+          "LATAM-4.seg-22"
         ],
-        "argument": "El objeto material principal es la grabación CCTV que constituye evidencia exculpatoria y, simultáneamente, prueba de la falsedad de la acusación (instrumento para descubrir el delito). Los segmentos acreditan que los funcionarios revisaron dicha grabación (seg-44, seg-55), confirmaron que no existía agresión, y sin embargo emitieron documentos oficiales que perpetuaban la narrativa falsa (seg LATAM-2.seg-4) sin firma ni trazabilidad (seg LATAM-4.seg-21).",
+        "argument": "El objeto material principal es la grabación CCTV que constituye evidencia exculpatoria y, simultáneamente, prueba de la falsedad de la acusación (instrumento para descubrir el delito). Los segmentos acreditan que los funcionarios revisaron dicha grabación (seg-45, seg-56), confirmaron que no existía agresión, y sin embargo emitieron documentos oficiales que perpetuaban la narrativa falsa (seg LATAM-2.seg-5) sin firma ni trazabilidad (seg LATAM-4.seg-22).",
         "element_id": "CL.CPCL.Art.17.2.elem.objeto_material",
         "doctrinal_basis": "En el N°2, el objeto material es el cuerpo del delito, sus efectos o instrumentos. En el N°3, es la persona del culpable. Ambos deben estar vinculados causalmente al delito antecedente.",
         "weaknesses": [
@@ -752,11 +752,11 @@
         "element_name": "Elemento finalístico: para impedir el descubrimiento del delito (N°2)",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-62",
-          "LATAM-4.seg-84",
-          "LATAM-2.seg-4"
+          "STG-7.seg-63",
+          "LATAM-4.seg-85",
+          "LATAM-2.seg-5"
         ],
-        "argument": "La finalidad de impedir el descubrimiento se infiere de la conducta coordinada: tras confirmar la inexistencia de agresión, los funcionarios no solo omitieron revelar la verdad sino que activamente redirigieron la denuncia (seg-62), mantuvieron la narrativa falsa en documentos oficiales (seg LATAM-2.seg-4) y expresamente instruyeron 'ajustar la realidad' (seg LATAM-4.seg-84). Esta secuencia de actos no tiene otra explicación razonable que la voluntad deliberada de impedir que se descubriera la falsedad de la acusación.",
+        "argument": "La finalidad de impedir el descubrimiento se infiere de la conducta coordinada: tras confirmar la inexistencia de agresión, los funcionarios no solo omitieron revelar la verdad sino que activamente redirigieron la denuncia (seg-63), mantuvieron la narrativa falsa en documentos oficiales (seg LATAM-2.seg-5) y expresamente instruyeron 'ajustar la realidad' (seg LATAM-4.seg-85). Esta secuencia de actos no tiene otra explicación razonable que la voluntad deliberada de impedir que se descubriera la falsedad de la acusación.",
         "element_id": "CL.CPCL.Art.17.2.elem.finalidad_impedir_descubrimiento",
         "doctrinal_basis": "El N°2 exige que la ocultación o inutilización se realice 'para impedir su descubrimiento'. Se trata de un elemento subjetivo del tipo que va más allá del dolo genérico: requiere la finalidad específica de evitar que el delito sea descubierto.",
         "weaknesses": [
@@ -771,12 +771,12 @@
         "element_name": "Tipicidad subjetiva: dolo de encubrimiento",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-7.seg-55",
-          "STG-7.seg-62",
-          "LATAM-4.seg-84"
+          "STG-7.seg-45",
+          "STG-7.seg-56",
+          "STG-7.seg-63",
+          "LATAM-4.seg-85"
         ],
-        "argument": "El dolo se acredita por la convergencia de: (1) conocimiento positivo de que no existía agresión tras revisar las cámaras (seg-44, seg-55); (2) decisión consciente de no revelar esta información y en cambio redirigir la denuncia (seg-62); y (3) instrucción deliberada de 'ajustar la realidad' (seg LATAM-4.seg-84). El conjunto evidencia una voluntad clara y reflexiva de ocultar la verdad, incompatible con error o negligencia.",
+        "argument": "El dolo se acredita por la convergencia de: (1) conocimiento positivo de que no existía agresión tras revisar las cámaras (seg-45, seg-56); (2) decisión consciente de no revelar esta información y en cambio redirigir la denuncia (seg-63); y (3) instrucción deliberada de 'ajustar la realidad' (seg LATAM-4.seg-85). El conjunto evidencia una voluntad clara y reflexiva de ocultar la verdad, incompatible con error o negligencia.",
         "element_id": "CL.CPCL.Art.17.elem.tipicidad_subjetiva_dolo",
         "doctrinal_basis": "El encubrimiento requiere dolo directo: conocimiento de la perpetración del delito antecedente y voluntad de realizar la conducta encubridora. No se admite encubrimiento culposo.",
         "weaknesses": [
@@ -791,11 +791,11 @@
         "element_name": "Resultado / perjuicio derivado del encubrimiento",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-13",
-          "STG-7.seg-75",
-          "STG-29.seg-43"
+          "LATAM-2.seg-14",
+          "STG-7.seg-76",
+          "STG-29.seg-44"
         ],
-        "argument": "El perjuicio concreto está acreditado por las propias declaraciones: el pasajero quedó 'botado sin mi pasaje, prohibido de volar' (seg LATAM-2.seg-13), perdió su vuelo por una decisión basada en la narrativa falsa encubierta (seg STG-7.seg-75), y las acusaciones falsas fueron 'confirmadas' institucionalmente (seg STG-29.seg-43), perpetuando el daño. El encubrimiento no solo impidió el descubrimiento del delito sino que causó consecuencias patrimoniales y de libertad de movimiento al afectado.",
+        "argument": "El perjuicio concreto está acreditado por las propias declaraciones: el pasajero quedó 'botado sin mi pasaje, prohibido de volar' (seg LATAM-2.seg-14), perdió su vuelo por una decisión basada en la narrativa falsa encubierta (seg STG-7.seg-76), y las acusaciones falsas fueron 'confirmadas' institucionalmente (seg STG-29.seg-44), perpetuando el daño. El encubrimiento no solo impidió el descubrimiento del delito sino que causó consecuencias patrimoniales y de libertad de movimiento al afectado.",
         "element_id": "CL.CPCL.Art.17.elem.resultado_perjuicio",
         "doctrinal_basis": "Si bien el encubrimiento es un delito de mera actividad (no requiere resultado), la existencia de perjuicio efectivo es relevante para la determinación de la pena y para acreditar la gravedad de la conducta.",
         "weaknesses": [],
@@ -808,12 +808,12 @@
         "element_name": "Sujeto activo: tercero no participante en el delito previo",
         "status": "contested",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-7.seg-62",
-          "STG-7.seg-75",
-          "LATAM-4.seg-84"
+          "STG-7.seg-45",
+          "STG-7.seg-63",
+          "STG-7.seg-76",
+          "LATAM-4.seg-85"
         ],
-        "argument": "Se identifican al menos tres categorías de sujetos activos potenciales: funcionarios PDI (seg-44, seg-55, seg-62), funcionarios DGAC (seg-75) y supervisores LATAM (seg LATAM-4.seg-84, LATAM-2.seg-4). La calidad de funcionario público de los primeros dos grupos podría generar agravantes. Sin embargo, respecto de los supervisores LATAM, su calificación como encubridores depende de que no hayan sido autores o cómplices del delito antecedente (la acusación falsa original), lo cual es precisamente el punto más debatido.",
+        "argument": "Se identifican al menos tres categorías de sujetos activos potenciales: funcionarios PDI (seg-45, seg-56, seg-63), funcionarios DGAC (seg-76) y supervisores LATAM (seg LATAM-4.seg-85, LATAM-2.seg-5). La calidad de funcionario público de los primeros dos grupos podría generar agravantes. Sin embargo, respecto de los supervisores LATAM, su calificación como encubridores depende de que no hayan sido autores o cómplices del delito antecedente (la acusación falsa original), lo cual es precisamente el punto más debatido.",
         "element_id": "CL.CPCL.Art.17.elem.sujeto_activo",
         "doctrinal_basis": "El encubridor es un sujeto activo común (cualquier persona), pero debe ser distinto del autor o cómplice del delito antecedente. Si es funcionario público, puede concurrir con agravantes especiales.",
         "weaknesses": [
@@ -832,15 +832,15 @@
         "element_name": "Órgano de la Administración del Estado como sujeto obligado",
         "status": "established",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-7.seg-75"
+          "STG-7.seg-45",
+          "STG-7.seg-76"
         ],
         "argument": "La PDI es un órgano de la Administración del Estado conforme al Art. 1 de la Ley 18.575. Los segmentos muestran que fue la PDI quien realizó la revisión de CCTV y emitió conclusiones oficiales, actuando en ejercicio de funciones públicas.",
         "element_id": "CL.L20285.Art.5.elem.organo_administracion_estado",
         "doctrinal_basis": "El artículo 5° exige que el sujeto obligado sea un órgano de la Administración del Estado. La PDI (Policía de Investigaciones) es un servicio público dependiente del Ministerio del Interior, por lo que califica como órgano obligado.",
         "weaknesses": [],
         "open_questions": [
-          "Determinar si la DGAC también es co-obligada en cuanto al parte emitido (seg-75)."
+          "Determinar si la DGAC también es co-obligada en cuanto al parte emitido (seg-76)."
         ],
         "article_short": "Art. 5 — Carácter público de la información administrativa (Ley 20.285)"
       },
@@ -848,11 +848,11 @@
         "element_name": "Existencia de un acto o resolución administrativa",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-7.seg-55",
-          "STG-7.seg-75"
+          "STG-7.seg-45",
+          "STG-7.seg-56",
+          "STG-7.seg-76"
         ],
-        "argument": "El oficial PDI declara explícitamente el resultado de la revisión CCTV: 'no hay ninguna agresión' (seg-44, seg-55). Además, se emite un 'parte de la Dirección General de Aeronáutica' (seg-75), lo que evidencia la existencia de actos administrativos formales derivados de la diligencia.",
+        "argument": "El oficial PDI declara explícitamente el resultado de la revisión CCTV: 'no hay ninguna agresión' (seg-45, seg-56). Además, se emite un 'parte de la Dirección General de Aeronáutica' (seg-76), lo que evidencia la existencia de actos administrativos formales derivados de la diligencia.",
         "element_id": "CL.L20285.Art.5.elem.acto_resolucion_publica",
         "doctrinal_basis": "La norma declara públicos 'los actos y resoluciones' de los órganos. La conclusión oficial de la PDI tras revisar las cámaras CCTV —determinando que no hubo agresión— constituye un acto administrativo de constatación.",
         "weaknesses": [
@@ -867,11 +867,11 @@
         "element_name": "Documentos de sustento o complemento directo y esencial",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-7.seg-55",
-          "LATAM-2.seg-4"
+          "STG-7.seg-45",
+          "STG-7.seg-56",
+          "LATAM-2.seg-5"
         ],
-        "argument": "La revisión de cámaras CCTV fue el fundamento directo de la conclusión de inexistencia de agresión. Estos registros audiovisuales son documentos de sustento esencial del acto administrativo. El seg LATAM-2.seg-4 muestra que se emitió una carta con 'información que tenemos de lo sucedido', evidenciando documentación formal que debería reflejar la conclusión exoneratoria.",
+        "argument": "La revisión de cámaras CCTV fue el fundamento directo de la conclusión de inexistencia de agresión. Estos registros audiovisuales son documentos de sustento esencial del acto administrativo. El seg LATAM-2.seg-5 muestra que se emitió una carta con 'información que tenemos de lo sucedido', evidenciando documentación formal que debería reflejar la conclusión exoneratoria.",
         "element_id": "CL.L20285.Art.5.elem.documentos_sustento_complemento",
         "doctrinal_basis": "Son públicos los documentos que sirvan de sustento o complemento directo y esencial al acto. Las grabaciones CCTV revisadas por la PDI y cualquier informe derivado constituyen documentos de sustento de la conclusión exoneratoria.",
         "weaknesses": [
@@ -886,11 +886,11 @@
         "element_name": "Vulneración del principio de transparencia de la función pública",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-62",
-          "LATAM-2.seg-4",
-          "LATAM-4.seg-84"
+          "STG-7.seg-63",
+          "LATAM-2.seg-5",
+          "LATAM-4.seg-85"
         ],
-        "argument": "En lugar de comunicar la conclusión exoneratoria, el oficial PDI redirige la situación hacia una denuncia personal (seg-62), ocultando el resultado favorable al pasajero. LATAM perpetúa una narrativa falsa mediante documentos sin firma (seg LATAM-4.seg-21) y admite que 'irá ajustando la realidad' (seg-84). La información pública exoneratoria nunca fue comunicada al afectado ni puesta a disposición pública.",
+        "argument": "En lugar de comunicar la conclusión exoneratoria, el oficial PDI redirige la situación hacia una denuncia personal (seg-63), ocultando el resultado favorable al pasajero. LATAM perpetúa una narrativa falsa mediante documentos sin firma (seg LATAM-4.seg-22) y admite que 'irá ajustando la realidad' (seg-85). La información pública exoneratoria nunca fue comunicada al afectado ni puesta a disposición pública.",
         "element_id": "CL.L20285.Art.5.elem.principio_transparencia_vulnerado",
         "doctrinal_basis": "El Art. 5° consagra el principio de transparencia como regla general. La ocultación deliberada de información pública constituye una infracción directa a este principio cuando no media causal legal de reserva.",
         "weaknesses": [
@@ -905,10 +905,10 @@
         "element_name": "Ausencia de causal legal de reserva o secreto",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-62",
-          "STG-7.seg-75"
+          "STG-7.seg-63",
+          "STG-7.seg-76"
         ],
-        "argument": "No consta en los segmentos que la PDI ni la DGAC hayan invocado causal alguna de reserva para negar acceso a la conclusión exoneratoria. La redirección hacia una denuncia personal (seg-62) y la emisión de un parte sin mencionar la exoneración (seg-75) evidencian ocultamiento sin fundamento legal.",
+        "argument": "No consta en los segmentos que la PDI ni la DGAC hayan invocado causal alguna de reserva para negar acceso a la conclusión exoneratoria. La redirección hacia una denuncia personal (seg-63) y la emisión de un parte sin mencionar la exoneración (seg-76) evidencian ocultamiento sin fundamento legal.",
         "element_id": "CL.L20285.Art.5.elem.inexistencia_causal_reserva",
         "doctrinal_basis": "La publicidad es la regla; las excepciones deben estar establecidas en la propia Ley 20.285 o en leyes de quórum calificado. La carga de invocar y acreditar la excepción recae en el órgano que deniega el acceso.",
         "weaknesses": [
@@ -923,12 +923,12 @@
         "element_name": "Conducta activa de ocultamiento o supresión de la información",
         "status": "established",
         "evidence": [
-          "STG-7.seg-62",
-          "LATAM-2.seg-4",
-          "LATAM-4.seg-21",
-          "LATAM-4.seg-84"
+          "STG-7.seg-63",
+          "LATAM-2.seg-5",
+          "LATAM-4.seg-22",
+          "LATAM-4.seg-85"
         ],
-        "argument": "El oficial PDI, conociendo la exoneración por CCTV, no la comunica al pasajero y en cambio ofrece una denuncia 'como persona' (seg-62), desviando la atención del resultado oficial. LATAM emite documentos sin firma (seg LATAM-4.seg-21) con narrativa contraria a la conclusión PDI, y admite que 'irá ajustando la realidad' (seg-84). Esto configura un ocultamiento sistemático y deliberado.",
+        "argument": "El oficial PDI, conociendo la exoneración por CCTV, no la comunica al pasajero y en cambio ofrece una denuncia 'como persona' (seg-63), desviando la atención del resultado oficial. LATAM emite documentos sin firma (seg LATAM-4.seg-22) con narrativa contraria a la conclusión PDI, y admite que 'irá ajustando la realidad' (seg-85). Esto configura un ocultamiento sistemático y deliberado.",
         "element_id": "CL.L20285.Art.5.elem.ocultamiento_deliberado",
         "doctrinal_basis": "La infracción al Art. 5° se configura no solo por denegación formal de acceso, sino también por la supresión activa de información que debería ser pública, impidiendo su conocimiento por el interesado o el público.",
         "weaknesses": [],
@@ -939,10 +939,10 @@
         "element_name": "Perjuicio concreto derivado de la falta de acceso a la información pública",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-13",
-          "STG-29.seg-43"
+          "LATAM-2.seg-14",
+          "STG-29.seg-44"
         ],
-        "argument": "El pasajero quedó 'botado sin pasaje, prohibido de volar' (seg LATAM-2.seg-13) como consecuencia directa de que la conclusión exoneratoria nunca le fue comunicada ni incorporada al expediente. El pasajero incluso cree que 'las dos acusaciones fueron confirmadas' (seg STG-29.seg-43), demostrando que la información pública exoneratoria fue efectivamente suprimida de su conocimiento.",
+        "argument": "El pasajero quedó 'botado sin pasaje, prohibido de volar' (seg LATAM-2.seg-14) como consecuencia directa de que la conclusión exoneratoria nunca le fue comunicada ni incorporada al expediente. El pasajero incluso cree que 'las dos acusaciones fueron confirmadas' (seg STG-29.seg-44), demostrando que la información pública exoneratoria fue efectivamente suprimida de su conocimiento.",
         "element_id": "CL.L20285.Art.5.elem.perjuicio_al_afectado",
         "doctrinal_basis": "Si bien la infracción al Art. 5° no requiere perjuicio como elemento típico (es una norma de publicidad), la existencia de daño concreto refuerza la gravedad de la infracción y habilita acciones reparatorias.",
         "weaknesses": [
@@ -957,10 +957,10 @@
         "element_name": "Existencia de relación de consumo (proveedor–consumidor)",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-13",
-          "STG-29.seg-43"
+          "LATAM-2.seg-14",
+          "STG-29.seg-44"
         ],
-        "argument": "El pasajero se identifica expresamente como 'pasajero' y 'cliente' de LATAM (LATAM-2.seg-13), y LATAM actúa como operador aéreo que presta el servicio de transporte. La relación proveedor-consumidor queda plenamente acreditada por la existencia del contrato de transporte aéreo y la interacción documentada entre ambas partes.",
+        "argument": "El pasajero se identifica expresamente como 'pasajero' y 'cliente' de LATAM (LATAM-2.seg-14), y LATAM actúa como operador aéreo que presta el servicio de transporte. La relación proveedor-consumidor queda plenamente acreditada por la existencia del contrato de transporte aéreo y la interacción documentada entre ambas partes.",
         "element_id": "CL.LPDC.Art.3.b.elem.relacion_de_consumo",
         "doctrinal_basis": "Para invocar Art. 3 b) LPDC debe acreditarse que el reclamante es consumidor final y el reclamado es proveedor en los términos de los Arts. 1 Nos 1 y 2 de la Ley 19.496.",
         "weaknesses": [],
@@ -971,11 +971,11 @@
         "element_name": "Deber del proveedor de entregar información veraz",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-4",
-          "LATAM-4.seg-84",
-          "STG-7.seg-55"
+          "LATAM-2.seg-5",
+          "LATAM-4.seg-85",
+          "STG-7.seg-56"
         ],
-        "argument": "LATAM entregó al consumidor una carta con una versión de los hechos que no correspondía a la realidad verificada por CCTV. La supervisora Antonela reconoce que la información contenida en el documento 'no se puede cambiar' (LATAM-2.seg-4), pese a que la propia PDI había constatado la inexistencia de agresión (STG-7.seg-55). Más aún, la misma supervisora admite que la narrativa se irá 'ajustando a la realidad' (LATAM-4.seg-84), lo que evidencia que la información inicialmente entregada no era veraz.",
+        "argument": "LATAM entregó al consumidor una carta con una versión de los hechos que no correspondía a la realidad verificada por CCTV. La supervisora Antonela reconoce que la información contenida en el documento 'no se puede cambiar' (LATAM-2.seg-5), pese a que la propia PDI había constatado la inexistencia de agresión (STG-7.seg-56). Más aún, la misma supervisora admite que la narrativa se irá 'ajustando a la realidad' (LATAM-4.seg-85), lo que evidencia que la información inicialmente entregada no era veraz.",
         "element_id": "CL.LPDC.Art.3.b.elem.deber_informacion_veraz",
         "doctrinal_basis": "El Art. 3 b) impone al proveedor el deber de suministrar información veraz sobre los servicios ofrecidos y sus condiciones. La veracidad exige correspondencia entre lo informado y la realidad objetiva de los hechos.",
         "weaknesses": [
@@ -990,12 +990,12 @@
         "element_name": "Deber del proveedor de entregar información oportuna",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-7.seg-55",
-          "STG-7.seg-75",
-          "LATAM-2.seg-13"
+          "STG-7.seg-45",
+          "STG-7.seg-56",
+          "STG-7.seg-76",
+          "LATAM-2.seg-14"
         ],
-        "argument": "La exoneración por CCTV fue conocida antes de la ejecución del desembarco (STG-7.seg-44, STG-7.seg-55), pero LATAM no comunicó oportunamente al pasajero que la acusación carecía de sustento. En lugar de informar, se procedió a la remoción del vuelo (STG-7.seg-75), privando al consumidor de toda posibilidad de ejercer sus derechos a tiempo. El pasajero quedó 'botado sin pasaje' y prohibido de volar (LATAM-2.seg-13).",
+        "argument": "La exoneración por CCTV fue conocida antes de la ejecución del desembarco (STG-7.seg-45, STG-7.seg-56), pero LATAM no comunicó oportunamente al pasajero que la acusación carecía de sustento. En lugar de informar, se procedió a la remoción del vuelo (STG-7.seg-76), privando al consumidor de toda posibilidad de ejercer sus derechos a tiempo. El pasajero quedó 'botado sin pasaje' y prohibido de volar (LATAM-2.seg-14).",
         "element_id": "CL.LPDC.Art.3.b.elem.deber_informacion_oportuna",
         "doctrinal_basis": "La oportunidad de la información exige que el proveedor la entregue en tiempo útil para que el consumidor pueda ejercer sus derechos, especialmente antes de que se materialice un perjuicio irreversible.",
         "weaknesses": [
@@ -1010,13 +1010,13 @@
         "element_name": "Conducta infractora: entrega de información falsa u ocultación de información relevante",
         "status": "established",
         "evidence": [
-          "STG-7.seg-55",
-          "STG-7.seg-62",
-          "LATAM-2.seg-4",
-          "LATAM-4.seg-21",
-          "LATAM-4.seg-84"
+          "STG-7.seg-56",
+          "STG-7.seg-63",
+          "LATAM-2.seg-5",
+          "LATAM-4.seg-22",
+          "LATAM-4.seg-85"
         ],
-        "argument": "La PDI constató que no existió agresión (STG-7.seg-55), pero se orientó a la tripulante a denunciar a título personal y no como LATAM (STG-7.seg-62), lo que evidencia una estrategia de ocultación del resultado exoneratorio. LATAM emitió un documento sin firma (LATAM-4.seg-21) con una narrativa que no reflejaba la realidad, y la propia supervisora reconoció que dicha narrativa se iría 'ajustando a la realidad' (LATAM-4.seg-84), confirmando que la información entregada al consumidor era conscientemente inexacta.",
+        "argument": "La PDI constató que no existió agresión (STG-7.seg-56), pero se orientó a la tripulante a denunciar a título personal y no como LATAM (STG-7.seg-63), lo que evidencia una estrategia de ocultación del resultado exoneratorio. LATAM emitió un documento sin firma (LATAM-4.seg-22) con una narrativa que no reflejaba la realidad, y la propia supervisora reconoció que dicha narrativa se iría 'ajustando a la realidad' (LATAM-4.seg-85), confirmando que la información entregada al consumidor era conscientemente inexacta.",
         "element_id": "CL.LPDC.Art.3.b.elem.falsedad_u_ocultacion_de_informacion",
         "doctrinal_basis": "La infracción al Art. 3 b) se configura tanto por la entrega de información positivamente falsa como por la omisión deliberada de información relevante que el consumidor necesita para tomar decisiones informadas.",
         "weaknesses": [
@@ -1032,11 +1032,11 @@
         "element_name": "Objeto material: información sobre condiciones del servicio y características relevantes",
         "status": "strong",
         "evidence": [
-          "LATAM-2.seg-4",
-          "LATAM-2.seg-13",
-          "STG-29.seg-43"
+          "LATAM-2.seg-5",
+          "LATAM-2.seg-14",
+          "STG-29.seg-44"
         ],
-        "argument": "La información falsa recayó sobre las razones de la remoción del vuelo y la prohibición de volar, es decir, sobre condiciones esenciales de la prestación del servicio de transporte aéreo. La carta entregada (LATAM-2.seg-4) contenía la versión oficial de LATAM sobre 'lo sucedido', y el pasajero fue dejado sin pasaje y prohibido de volar (LATAM-2.seg-13), todo fundado en acusaciones que el propio pasajero señala fueron 'confirmadas' como falsas (STG-29.seg-43).",
+        "argument": "La información falsa recayó sobre las razones de la remoción del vuelo y la prohibición de volar, es decir, sobre condiciones esenciales de la prestación del servicio de transporte aéreo. La carta entregada (LATAM-2.seg-5) contenía la versión oficial de LATAM sobre 'lo sucedido', y el pasajero fue dejado sin pasaje y prohibido de volar (LATAM-2.seg-14), todo fundado en acusaciones que el propio pasajero señala fueron 'confirmadas' como falsas (STG-29.seg-44).",
         "element_id": "CL.LPDC.Art.3.b.elem.objeto_material_informacion",
         "doctrinal_basis": "El Art. 3 b) protege el derecho a información veraz sobre 'bienes y servicios ofrecidos, su precio, condiciones de contratación y otras características relevantes'. En transporte aéreo, las causales de denegación de embarque y las razones de remoción constituyen 'características relevantes' del servicio.",
         "weaknesses": [],
@@ -1049,10 +1049,10 @@
         "element_name": "Perjuicio concreto al consumidor derivado de la información falsa",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-13",
-          "STG-7.seg-75"
+          "LATAM-2.seg-14",
+          "STG-7.seg-76"
         ],
-        "argument": "El consumidor sufrió perjuicios concretos y graves: pérdida del vuelo (STG-7.seg-75), pérdida del pasaje y prohibición de volar con LATAM (LATAM-2.seg-13). Estos daños son consecuencia directa de la información falsa mantenida por el proveedor, quien ejecutó la remoción pese a conocer la inexistencia de la agresión imputada.",
+        "argument": "El consumidor sufrió perjuicios concretos y graves: pérdida del vuelo (STG-7.seg-76), pérdida del pasaje y prohibición de volar con LATAM (LATAM-2.seg-14). Estos daños son consecuencia directa de la información falsa mantenida por el proveedor, quien ejecutó la remoción pese a conocer la inexistencia de la agresión imputada.",
         "element_id": "CL.LPDC.Art.3.b.elem.perjuicio_al_consumidor",
         "doctrinal_basis": "Si bien el Art. 3 b) no exige perjuicio como elemento típico de la infracción, la existencia de daño efectivo es relevante para la determinación de indemnizaciones conforme al Art. 3 e) LPDC y para calificar la gravedad de la infracción.",
         "weaknesses": [],
@@ -1066,12 +1066,12 @@
         "element_name": "Elemento subjetivo: dolo o culpa del proveedor en la entrega de información falsa",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-7.seg-55",
-          "LATAM-4.seg-84",
-          "LATAM-2.seg-4"
+          "STG-7.seg-45",
+          "STG-7.seg-56",
+          "LATAM-4.seg-85",
+          "LATAM-2.seg-5"
         ],
-        "argument": "La revisión de CCTV demostró la inexistencia de agresión (STG-7.seg-44, STG-7.seg-55) antes de que se ejecutara la remoción. LATAM, no obstante, mantuvo la narrativa falsa en el documento entregado al pasajero (LATAM-2.seg-4). La admisión de la supervisora de que la realidad se iría 'ajustando' (LATAM-4.seg-84) evidencia conocimiento de la discrepancia entre lo informado y la verdad, configurando al menos dolo eventual respecto de la entrega de información no veraz.",
+        "argument": "La revisión de CCTV demostró la inexistencia de agresión (STG-7.seg-45, STG-7.seg-56) antes de que se ejecutara la remoción. LATAM, no obstante, mantuvo la narrativa falsa en el documento entregado al pasajero (LATAM-2.seg-5). La admisión de la supervisora de que la realidad se iría 'ajustando' (LATAM-4.seg-85) evidencia conocimiento de la discrepancia entre lo informado y la verdad, configurando al menos dolo eventual respecto de la entrega de información no veraz.",
         "element_id": "CL.LPDC.Art.3.b.elem.elemento_subjetivo_dolo_o_culpa",
         "doctrinal_basis": "La responsabilidad infraccional bajo la LPDC admite culpa o dolo. El conocimiento previo de la falsedad de la información eleva la conducta a dolo directo, agravando la responsabilidad del proveedor.",
         "weaknesses": [
@@ -1088,13 +1088,13 @@
         "element_name": "Circunstancia agravante: carácter sistemático de la ocultación",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-62",
-          "LATAM-2.seg-4",
-          "LATAM-4.seg-21",
-          "LATAM-4.seg-84",
-          "STG-29.seg-63"
+          "STG-7.seg-63",
+          "LATAM-2.seg-5",
+          "LATAM-4.seg-22",
+          "LATAM-4.seg-85",
+          "STG-29.seg-64"
         ],
-        "argument": "La ocultación no fue un acto aislado sino una secuencia coordinada: (1) se reorientó la denuncia para desvincular a LATAM del resultado exoneratorio (STG-7.seg-62); (2) se emitió un documento sin firma para dificultar la trazabilidad (LATAM-4.seg-21); (3) se entregó al pasajero una carta con información que LATAM sabía no correspondía a la realidad (LATAM-2.seg-4); (4) se admitió que la narrativa se ajustaría posteriormente (LATAM-4.seg-84); y (5) se negó cualquier motivación personal en la decisión (STG-29.seg-63), cerrando el circuito de ocultación.",
+        "argument": "La ocultación no fue un acto aislado sino una secuencia coordinada: (1) se reorientó la denuncia para desvincular a LATAM del resultado exoneratorio (STG-7.seg-63); (2) se emitió un documento sin firma para dificultar la trazabilidad (LATAM-4.seg-22); (3) se entregó al pasajero una carta con información que LATAM sabía no correspondía a la realidad (LATAM-2.seg-5); (4) se admitió que la narrativa se ajustaría posteriormente (LATAM-4.seg-85); y (5) se negó cualquier motivación personal en la decisión (STG-29.seg-64), cerrando el circuito de ocultación.",
         "element_id": "CL.LPDC.Art.3.b.elem.sistematicidad_de_la_ocultacion",
         "doctrinal_basis": "La reiteración o sistematicidad de la conducta infractora es relevante para la determinación de multas conforme al Art. 24 LPDC y para calificar la gravedad de la infracción.",
         "weaknesses": [
@@ -1112,9 +1112,9 @@
         "element_name": "Calidad de proveedor",
         "status": "established",
         "evidence": [
-          "STG-7.seg-62",
-          "LATAM-2.seg-4",
-          "LATAM-2.seg-13"
+          "STG-7.seg-63",
+          "LATAM-2.seg-5",
+          "LATAM-2.seg-14"
         ],
         "argument": "LATAM Airlines es una aerolínea comercial que presta servicios de transporte aéreo de pasajeros de forma habitual y profesional, calificando inequívocamente como proveedor. Los segmentos muestran a supervisores de LATAM actuando en representación de la empresa frente al consumidor, emitiendo documentos oficiales y ejecutando decisiones operacionales.",
         "element_id": "CL.LPDC.Art.23.elem.calidad_proveedor",
@@ -1127,7 +1127,7 @@
         "element_name": "Calidad de consumidor del afectado",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-13"
+          "LATAM-2.seg-14"
         ],
         "argument": "El pasajero Leandro Disconzi se autoidentifica expresamente como 'pasajero' y 'cliente' de LATAM, habiendo adquirido un pasaje aéreo como destinatario final del servicio de transporte. Su calidad de consumidor es indiscutible.",
         "element_id": "CL.LPDC.Art.23.elem.calidad_consumidor",
@@ -1140,8 +1140,8 @@
         "element_name": "Prestación de un servicio (relación de consumo)",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-13",
-          "STG-7.seg-75"
+          "LATAM-2.seg-14",
+          "STG-7.seg-76"
         ],
         "argument": "Existía un contrato de transporte aéreo vigente (pasaje adquirido). El pasajero fue removido de su vuelo y posteriormente se le prohibió volar con LATAM, todo dentro de la ejecución del servicio de transporte aéreo contratado.",
         "element_id": "CL.LPDC.Art.23.elem.prestacion_servicio",
@@ -1154,12 +1154,12 @@
         "element_name": "Actuación con negligencia (culpa del proveedor)",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-7.seg-55",
-          "LATAM-2.seg-4",
-          "LATAM-4.seg-84"
+          "STG-7.seg-45",
+          "STG-7.seg-56",
+          "LATAM-2.seg-5",
+          "LATAM-4.seg-85"
         ],
-        "argument": "La negligencia se configura porque LATAM mantuvo una narrativa de 'agresión' pese a que la revisión de CCTV por la PDI descartó toda agresión (seg-44, seg-55). La supervisora admitió que no podían 'cambiar la información' (seg-4) y luego reconoció que la realidad se iría 'ajustando' (seg-84), evidenciando que el proveedor conocía o debía conocer la falsedad de la información y no actuó con la diligencia mínima para corregirla.",
+        "argument": "La negligencia se configura porque LATAM mantuvo una narrativa de 'agresión' pese a que la revisión de CCTV por la PDI descartó toda agresión (seg-45, seg-56). La supervisora admitió que no podían 'cambiar la información' (seg-5) y luego reconoció que la realidad se iría 'ajustando' (seg-85), evidenciando que el proveedor conocía o debía conocer la falsedad de la información y no actuó con la diligencia mínima para corregirla.",
         "element_id": "CL.LPDC.Art.23.elem.negligencia",
         "doctrinal_basis": "El Art. 23 exige que el proveedor haya actuado 'con negligencia'. La doctrina y jurisprudencia del SERNAC interpretan esto como falta de diligencia debida en la prestación del servicio, incluyendo omisiones culpables en la verificación de información y en la corrección de errores conocidos.",
         "weaknesses": [
@@ -1175,12 +1175,12 @@
         "element_name": "Falla o deficiencia en la calidad del servicio",
         "status": "strong",
         "evidence": [
-          "LATAM-2.seg-4",
-          "LATAM-4.seg-21",
-          "LATAM-4.seg-84",
-          "STG-7.seg-55"
+          "LATAM-2.seg-5",
+          "LATAM-4.seg-22",
+          "LATAM-4.seg-85",
+          "STG-7.seg-56"
         ],
-        "argument": "La deficiencia del servicio se manifiesta en múltiples dimensiones: (1) emisión de documentos sin firma que contienen información falsa sobre una supuesta agresión (seg-4, seg-21); (2) mantenimiento de una narrativa desmentida por evidencia objetiva de CCTV (seg-55); (3) reconocimiento implícito de que la información será 'ajustada' a la realidad posteriormente (seg-84), confirmando que al momento de la prestación del servicio la información era deficiente.",
+        "argument": "La deficiencia del servicio se manifiesta en múltiples dimensiones: (1) emisión de documentos sin firma que contienen información falsa sobre una supuesta agresión (seg-5, seg-22); (2) mantenimiento de una narrativa desmentida por evidencia objetiva de CCTV (seg-56); (3) reconocimiento implícito de que la información será 'ajustada' a la realidad posteriormente (seg-85), confirmando que al momento de la prestación del servicio la información era deficiente.",
         "element_id": "CL.LPDC.Art.23.elem.falla_deficiencia_servicio",
         "doctrinal_basis": "El servicio debe presentar 'fallas o deficiencias en la calidad, cantidad, identidad, sustancia, procedencia, seguridad, peso o medida'. En servicios, la falta de veracidad en la información proporcionada y la ejecución de sanciones basadas en hechos falsos constituyen deficiencia en la calidad del servicio.",
         "weaknesses": [
@@ -1195,10 +1195,10 @@
         "element_name": "Menoscabo causado al consumidor (daño)",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-13",
-          "STG-7.seg-75"
+          "LATAM-2.seg-14",
+          "STG-7.seg-76"
         ],
-        "argument": "El menoscabo está acreditado directamente por las propias palabras del consumidor y las circunstancias: perdió su vuelo (seg-75), quedó 'botado sin su pasaje' y fue 'prohibido de volar' con LATAM (seg-13). Esto constituye un perjuicio patrimonial concreto (pérdida del servicio contratado y pagado) y un menoscabo adicional por la prohibición de vuelo impuesta.",
+        "argument": "El menoscabo está acreditado directamente por las propias palabras del consumidor y las circunstancias: perdió su vuelo (seg-76), quedó 'botado sin su pasaje' y fue 'prohibido de volar' con LATAM (seg-14). Esto constituye un perjuicio patrimonial concreto (pérdida del servicio contratado y pagado) y un menoscabo adicional por la prohibición de vuelo impuesta.",
         "element_id": "CL.LPDC.Art.23.elem.menoscabo_consumidor",
         "doctrinal_basis": "El Art. 23 requiere que la falla o deficiencia 'cause menoscabo al consumidor'. El menoscabo puede ser patrimonial (pérdida del pasaje, gastos adicionales) o extrapatrimonial (daño moral por la situación vejatoria).",
         "weaknesses": [],
@@ -1211,16 +1211,16 @@
         "element_name": "Nexo causal entre la deficiencia y el menoscabo",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-55",
-          "STG-7.seg-75",
-          "LATAM-2.seg-13",
-          "STG-7.seg-62"
+          "STG-7.seg-56",
+          "STG-7.seg-76",
+          "LATAM-2.seg-14",
+          "STG-7.seg-63"
         ],
-        "argument": "La cadena causal es clara: LATAM formuló acusaciones de agresión → la PDI verificó por CCTV que no hubo agresión (seg-55) → pese a ello, se mantuvo la decisión de remoción y se emitió el parte de la DGAC (seg-75) → el pasajero perdió su vuelo y fue prohibido de volar (seg-13). La deficiencia informativa (mantener acusación falsa) es causa directa y necesaria del menoscabo, pues sin la acusación infundada no se habría ejecutado la remoción ni la prohibición.",
+        "argument": "La cadena causal es clara: LATAM formuló acusaciones de agresión → la PDI verificó por CCTV que no hubo agresión (seg-56) → pese a ello, se mantuvo la decisión de remoción y se emitió el parte de la DGAC (seg-76) → el pasajero perdió su vuelo y fue prohibido de volar (seg-14). La deficiencia informativa (mantener acusación falsa) es causa directa y necesaria del menoscabo, pues sin la acusación infundada no se habría ejecutado la remoción ni la prohibición.",
         "element_id": "CL.LPDC.Art.23.elem.nexo_causal",
         "doctrinal_basis": "Debe existir relación de causalidad directa entre la falla o deficiencia del servicio y el menoscabo sufrido por el consumidor.",
         "weaknesses": [
-          "Podría argumentarse que la decisión final fue de la DGAC/PDI y no de LATAM, según seg-75 ('esta decisión no la decidimos nosotros')."
+          "Podría argumentarse que la decisión final fue de la DGAC/PDI y no de LATAM, según seg-76 ('esta decisión no la decidimos nosotros')."
         ],
         "open_questions": [
           "¿Quién tomó formalmente la decisión de remoción: LATAM, la PDI o la DGAC? ¿Fue LATAM quien solicitó la intervención policial basándose en información falsa?"
@@ -1231,17 +1231,17 @@
         "element_name": "Ocultamiento sistemático de evidencia exoneratoria (agravante de la deficiencia)",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-7.seg-55",
-          "STG-7.seg-62",
-          "LATAM-4.seg-84",
-          "LATAM-4.seg-21"
+          "STG-7.seg-45",
+          "STG-7.seg-56",
+          "STG-7.seg-63",
+          "LATAM-4.seg-85",
+          "LATAM-4.seg-22"
         ],
-        "argument": "El ocultamiento se evidencia en que: (1) la PDI reconoció ante el pasajero que las cámaras no mostraban agresión (seg-44, seg-55); (2) se sugirió reconducir la denuncia como personal y no como LATAM (seg-62), separando a la aerolínea de la responsabilidad; (3) LATAM emitió documentos sin firma (seg-21) conteniendo la narrativa falsa; (4) la supervisora reconoció que la 'realidad' se ajustaría después (seg-84), evidenciando conocimiento de la discrepancia entre los hechos y la versión oficial mantenida.",
+        "argument": "El ocultamiento se evidencia en que: (1) la PDI reconoció ante el pasajero que las cámaras no mostraban agresión (seg-45, seg-56); (2) se sugirió reconducir la denuncia como personal y no como LATAM (seg-63), separando a la aerolínea de la responsabilidad; (3) LATAM emitió documentos sin firma (seg-22) conteniendo la narrativa falsa; (4) la supervisora reconoció que la 'realidad' se ajustaría después (seg-85), evidenciando conocimiento de la discrepancia entre los hechos y la versión oficial mantenida.",
         "element_id": "CL.LPDC.Art.23.elem.ocultamiento_sistematico",
         "doctrinal_basis": "Si bien no es un elemento típico autónomo del Art. 23, el ocultamiento deliberado de evidencia que exonera al consumidor agrava la calificación de negligencia y puede elevarla a dolo eventual, además de configurar infracción al deber de información veraz (Arts. 3 letra b y 12 LPC).",
         "weaknesses": [
-          "El segmento seg-62 proviene de la PDI, no directamente de LATAM, lo que podría debilitar la atribución del ocultamiento al proveedor.",
+          "El segmento seg-63 proviene de la PDI, no directamente de LATAM, lo que podría debilitar la atribución del ocultamiento al proveedor.",
           "No hay evidencia directa de una instrucción interna de LATAM ordenando ocultar la evidencia de CCTV."
         ],
         "open_questions": [
@@ -1413,7 +1413,7 @@
   "note": "Full JSON reconstruction from markdown – includes all key admissions, legal reasoning, candidate articles, and cross-references.",
   "full_segments": [
     {
-      "segment_id": "STG-7.seg-44",
+      "segment_id": "STG-7.seg-45",
       "role_in_argument": "cctv_review_exoneration_admission",
       "audio_offset_start": 403.07,
       "audio_offset_end": 406.41,
@@ -1422,12 +1422,12 @@
       "verbatim_sha256": "717cb02e2e593a04e477689421146e9cdc6f85f5e53a98d767684306d98d2fa6",
       "translation_en": "When you tell her that there is no aggression, as you have seen on the camera and all that…",
       "transcription_notes": "Speaker uses informal 'tu' and Chilean/Portuguese-influenced phrasing ('quando', 'hai')",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-44",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-45",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-55",
+      "segment_id": "STG-7.seg-56",
       "role_in_argument": "core_exoneration_admission_no_aggression",
       "audio_offset_start": 445,
       "audio_offset_end": 450.1,
@@ -1436,12 +1436,12 @@
       "verbatim_sha256": "d70e1866257182fa570b2ef324155131c50e07dc6f721cc0df6e31753b5c3596",
       "translation_en": "But in itself, an aggression against a person… there is none.",
       "transcription_notes": "Emphatic statement confirming CCTV finding of no assault",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-55",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-56",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-62",
+      "segment_id": "STG-7.seg-63",
       "role_in_argument": "concealment_coaching_personal_complaint",
       "audio_offset_start": 482,
       "audio_offset_end": 489.25,
@@ -1450,12 +1450,12 @@
       "verbatim_sha256": "7a78dfe560e4a1c7ff0937326a78de2fe8fa0a1e8541cde81b36c9f024c62d12",
       "translation_en": "For that reason we can take a complaint from you, but it would be as your person, not as LATAM.",
       "transcription_notes": "PDI officer coaching LATAM staff to file a personal (not corporate) complaint despite knowing no aggression occurred",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-62",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-63",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-75",
+      "segment_id": "STG-7.seg-76",
       "role_in_argument": "removal_enforcement_despite_exoneration",
       "audio_offset_start": 565,
       "audio_offset_end": 573.69,
@@ -1464,12 +1464,12 @@
       "verbatim_sha256": "f5dc716aa00e245eff0dcd19d4064fe9eebec3c6319de7d2c50c05c48774b713",
       "translation_en": "Alright Leandro, I am going to issue the report from the Civil Aviation Authority; we regret that you have lost your flight, this decision was not made by us.",
       "transcription_notes": "Speaker attribution uncertain (PDI/DGAC); deflects responsibility while enforcing removal after exoneration",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-75",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-76",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-29.seg-43",
+      "segment_id": "STG-29.seg-44",
       "role_in_argument": "passenger_assertion_accusations_confirmed",
       "audio_offset_start": 300.91,
       "audio_offset_end": 305.87,
@@ -1478,12 +1478,12 @@
       "verbatim_sha256": "a9563e26bf5a1727c7e517128ddc655dae964c32f67bb861a9ee56cad8cfcb5e",
       "translation_en": "Both accusations were confirmed. Please confirm that with the PDI.",
       "transcription_notes": "Passenger states that the false accusations were upheld despite CCTV exoneration",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-43",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-44",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-29.seg-63",
+      "segment_id": "STG-29.seg-64",
       "role_in_argument": "latam_denial_personal_motive",
       "audio_offset_start": 401.98,
       "audio_offset_end": 403.23,
@@ -1492,12 +1492,12 @@
       "verbatim_sha256": "a0ebd5d529767e206e1039b79b0f2f1d007936ec8301bfcf35cd325dc8f7d0df",
       "translation_en": "No, I don't think it's personal.",
       "transcription_notes": "LATAM supervisor deflects suggestion of personal targeting",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-63",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-64",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-2.seg-4",
+      "segment_id": "LATAM-2.seg-5",
       "role_in_argument": "false_narrative_perpetuation_via_document",
       "audio_offset_start": 43.22,
       "audio_offset_end": 68.41,
@@ -1506,12 +1506,12 @@
       "verbatim_sha256": "bd3edf393728a1fe418e69b979b63f71041dd7897bc2b667068e79f40a7f4ea0",
       "translation_en": "This is the letter you requested. Sir, that is the information we have about what happened. We cannot change the information we have. Sir, that is the information that…",
       "transcription_notes": "Supervisor refuses to correct the record despite known exoneration, perpetuating false narrative in official documentation",
-      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-4",
+      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-5",
       "source_sha256": "781f3f1267a4474986366f4f81bb3ce37ccd5d26e335b485023b5bd3e5f6d178",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-2.seg-13",
+      "segment_id": "LATAM-2.seg-14",
       "role_in_argument": "passenger_harm_from_concealment",
       "audio_offset_start": 96.24,
       "audio_offset_end": 106.54,
@@ -1520,12 +1520,12 @@
       "verbatim_sha256": "06a1442a9340ac2cd2fc95c907724b281dcc7a0596d56aea843331a8cd9f76f3",
       "translation_en": "I, as a passenger, as a customer, am left stranded without my ticket, banned from flying LATAM.",
       "transcription_notes": "Documents concrete harm resulting from the concealment of exoneration evidence",
-      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-13",
+      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-14",
       "source_sha256": "781f3f1267a4474986366f4f81bb3ce37ccd5d26e335b485023b5bd3e5f6d178",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-21",
+      "segment_id": "LATAM-4.seg-22",
       "role_in_argument": "unsigned_document_concealment_method",
       "audio_offset_start": 75.85,
       "audio_offset_end": 77.77,
@@ -1534,12 +1534,12 @@
       "verbatim_sha256": "6bbcbcec7a7e42d4fca8ddfb62aaeee8d55092c4c7e8897e855f781c6e843b0e",
       "translation_en": "None of our documents have a signature.",
       "transcription_notes": "Reveals systematic practice of issuing unsigned documents, facilitating deniability and concealment",
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-21",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-22",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-84",
+      "segment_id": "LATAM-4.seg-85",
       "role_in_argument": "admission_narrative_will_be_adjusted",
       "audio_offset_start": 251.21,
       "audio_offset_end": 254.97,
@@ -1548,7 +1548,7 @@
       "verbatim_sha256": "c1c15a9d0c7fdb2cf15d72b4a75135a527a6a6dbb75f5fab0ab38db899fc4e15",
       "translation_en": "When you see it there, obviously, you will be adjusting the reality…",
       "transcription_notes": "Supervisor acknowledges that the documented 'reality' is subject to adjustment — implies awareness that current narrative is false",
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-84",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-85",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     }
@@ -1728,7 +1728,7 @@
         "Fetch verbatim text for Art. 211 Código Penal from bcn.cl/leychile",
         "Verify whether the article requires the denuncia to have been formally filed with a tribunal or whether filing with police suffices"
       ],
-      "preliminary_view": "Applicable to the LATAM crew member who was coached by PDI to file a personal complaint alleging aggression despite the CCTV having shown no aggression. The PDI officer's coaching (seg-62) makes both the filer and the coach potentially liable as author and instigator respectively.",
+      "preliminary_view": "Applicable to the LATAM crew member who was coached by PDI to file a personal complaint alleging aggression despite the CCTV having shown no aggression. The PDI officer's coaching (seg-63) makes both the filer and the coach potentially liable as author and instigator respectively.",
       "history_note": "Proposed because the audio explicitly shows PDI coaching a personal complaint after confirming no aggression existed on camera."
     },
     {
@@ -1888,7 +1888,7 @@
   ],
   "nexus_matrix": [
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.sujeto_activo",
       "nexus_type": "speaker_identification",
@@ -1896,7 +1896,7 @@
       "rationale_oneline": "Officer issuing DGAC report identifies himself as public authority acting in official capacity."
     },
     {
-      "fact_id": "STG-7.seg-44",
+      "fact_id": "STG-7.seg-45",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.abuso_del_oficio",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -1904,7 +1904,7 @@
       "rationale_oneline": "Officer acknowledges CCTV shows no aggression yet proceeds to file official report contrary to that finding."
     },
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.acto_del_oficio",
       "nexus_type": "direct_admission",
@@ -1912,7 +1912,7 @@
       "rationale_oneline": "Officer explicitly states he will issue the DGAC official report — the public document bearing the falsehood."
     },
     {
-      "fact_id": "STG-7.seg-55",
+      "fact_id": "STG-7.seg-56",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.modalidad_tipica_faltar_verdad",
       "nexus_type": "direct_admission",
@@ -1920,7 +1920,7 @@
       "rationale_oneline": "Officer admits 'there is no aggression' yet the official narrative states otherwise — direct falsehood in narration."
     },
     {
-      "fact_id": "LATAM-4.seg-21",
+      "fact_id": "LATAM-4.seg-22",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.8.elem.modalidad_ocultacion",
       "nexus_type": "system_state_corroboration",
@@ -1928,7 +1928,7 @@
       "rationale_oneline": "Admission that no documents bear signatures reveals systematic method of concealing traceable official records."
     },
     {
-      "fact_id": "LATAM-4.seg-21",
+      "fact_id": "LATAM-4.seg-22",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.8.elem.objeto_material",
       "nexus_type": "system_state_corroboration",
@@ -1936,7 +1936,7 @@
       "rationale_oneline": "Unsigned documents are the official records being concealed from accountability and verification."
     },
     {
-      "fact_id": "LATAM-2.seg-13",
+      "fact_id": "LATAM-2.seg-14",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.8.elem.perjuicio",
       "nexus_type": "harm_crystallization",
@@ -1944,7 +1944,7 @@
       "rationale_oneline": "Passenger left stranded and banned from airline — concrete harm resulting from the falsified official document."
     },
     {
-      "fact_id": "LATAM-4.seg-84",
+      "fact_id": "LATAM-4.seg-85",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.tipicidad_subjetiva_dolo",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -1952,7 +1952,7 @@
       "rationale_oneline": "Statement 'adjusting the reality' demonstrates conscious and deliberate intent to falsify the narrative."
     },
     {
-      "fact_id": "STG-7.seg-44",
+      "fact_id": "STG-7.seg-45",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.tipicidad_subjetiva_dolo",
       "nexus_type": "corroborating_admission",
@@ -1960,7 +1960,7 @@
       "rationale_oneline": "Officer's awareness of exculpatory CCTV before filing proves knowledge that the narrative is false."
     },
     {
-      "fact_id": "LATAM-2.seg-4",
+      "fact_id": "LATAM-2.seg-5",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.194",
       "element_id": "CL.CHIPENCOD.Art.194.elem.sujeto_activo_particular",
       "nexus_type": "speaker_identification",
@@ -1968,7 +1968,7 @@
       "rationale_oneline": "LATAM employee (private party) delivers and maintains the false narrative document to the passenger."
     },
     {
-      "fact_id": "LATAM-2.seg-13",
+      "fact_id": "LATAM-2.seg-14",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.194",
       "element_id": "CL.CHIPENCOD.Art.194.elem.sujeto_pasivo",
       "nexus_type": "harm_crystallization",
@@ -1976,7 +1976,7 @@
       "rationale_oneline": "Passenger is the direct victim whose rights and public faith are injured by the false document."
     },
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.194",
       "element_id": "CL.CHIPENCOD.Art.194.elem.objeto_material_documento_publico",
       "nexus_type": "direct_admission",
@@ -1984,7 +1984,7 @@
       "rationale_oneline": "The DGAC report referenced is a public/authentic document upon which the falsification is committed."
     },
     {
-      "fact_id": "LATAM-2.seg-4",
+      "fact_id": "LATAM-2.seg-5",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.194",
       "element_id": "CL.CHIPENCOD.Art.194.elem.modalidad_tipica_falsedad_art193",
       "nexus_type": "false_narrative_perpetuation_via_document",
@@ -1992,7 +1992,7 @@
       "rationale_oneline": "LATAM perpetuates the Art. 193 falsehood by refusing to correct information known to be false."
     },
     {
-      "fact_id": "STG-7.seg-44",
+      "fact_id": "STG-7.seg-45",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.194",
       "element_id": "CL.CHIPENCOD.Art.194.elem.ocultacion_prueba_exculpatoria",
       "nexus_type": "active_concealment_directive",
@@ -2000,7 +2000,7 @@
       "rationale_oneline": "CCTV evidence proving no aggression is acknowledged but suppressed from the official record."
     },
     {
-      "fact_id": "LATAM-2.seg-13",
+      "fact_id": "LATAM-2.seg-14",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.194",
       "element_id": "CL.CHIPENCOD.Art.194.elem.resultado_perjuicio",
       "nexus_type": "harm_crystallization",
@@ -2008,7 +2008,7 @@
       "rationale_oneline": "Passenger stranded and banned — direct prejudice flowing from the perpetuated false document."
     },
     {
-      "fact_id": "LATAM-4.seg-84",
+      "fact_id": "LATAM-4.seg-85",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.194",
       "element_id": "CL.CHIPENCOD.Art.194.elem.tipicidad_subjetiva_dolo",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -2016,7 +2016,7 @@
       "rationale_oneline": "Explicit statement about 'adjusting the reality' proves direct intent to maintain falsehood."
     },
     {
-      "fact_id": "STG-7.seg-62",
+      "fact_id": "STG-7.seg-63",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.194",
       "element_id": "CL.CHIPENCOD.Art.194.elem.nexo_causal_coaching_falsedad",
       "nexus_type": "active_concealment_directive",
@@ -2024,7 +2024,7 @@
       "rationale_oneline": "Officer coaches complaint to be filed personally not as LATAM — directing the private party's false narrative."
     },
     {
-      "fact_id": "STG-7.seg-55",
+      "fact_id": "STG-7.seg-56",
       "norm_id": "CL.CHIPENCOD.T5.C2.Art.255",
       "element_id": "CL.CHIPENCOD.Art.255.elem.sujeto_activo",
       "nexus_type": "speaker_identification",
@@ -2032,7 +2032,7 @@
       "rationale_oneline": "The officer making the exoneration admission is the same public employee who enforces the removal."
     },
     {
-      "fact_id": "LATAM-2.seg-13",
+      "fact_id": "LATAM-2.seg-14",
       "norm_id": "CL.CHIPENCOD.T5.C2.Art.255",
       "element_id": "CL.CHIPENCOD.Art.255.elem.sujeto_pasivo",
       "nexus_type": "harm_crystallization",
@@ -2040,7 +2040,7 @@
       "rationale_oneline": "Passenger identifies himself as the natural person left stranded — the direct victim of the vexation."
     },
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.CHIPENCOD.T5.C2.Art.255",
       "element_id": "CL.CHIPENCOD.Art.255.elem.acto_del_servicio",
       "nexus_type": "direct_admission",
@@ -2048,7 +2048,7 @@
       "rationale_oneline": "Officer states he is issuing the DGAC report — performing an official act of service when the vexation occurs."
     },
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.CHIPENCOD.T5.C2.Art.255",
       "element_id": "CL.CHIPENCOD.Art.255.elem.modalidad_tipica_vejacion",
       "nexus_type": "direct_admission",
@@ -2056,7 +2056,7 @@
       "rationale_oneline": "Enforcing flight loss and DGAC report despite known innocence constitutes an unjust vexation against the person."
     },
     {
-      "fact_id": "STG-7.seg-55",
+      "fact_id": "STG-7.seg-56",
       "norm_id": "CL.CHIPENCOD.T5.C2.Art.255",
       "element_id": "CL.CHIPENCOD.Art.255.elem.injusticia_de_la_vejacion",
       "nexus_type": "direct_admission",
@@ -2064,7 +2064,7 @@
       "rationale_oneline": "Admission that no aggression exists proves the removal and report are materially unjustified."
     },
     {
-      "fact_id": "LATAM-2.seg-13",
+      "fact_id": "LATAM-2.seg-14",
       "norm_id": "CL.CHIPENCOD.T5.C2.Art.255",
       "element_id": "CL.CHIPENCOD.Art.255.elem.resultado_perjuicio",
       "nexus_type": "harm_crystallization",
@@ -2072,7 +2072,7 @@
       "rationale_oneline": "Passenger stranded without ticket and banned — concrete prejudice resulting from the unjust vexation."
     },
     {
-      "fact_id": "STG-7.seg-44",
+      "fact_id": "STG-7.seg-45",
       "norm_id": "CL.CHIPENCOD.T5.C2.Art.255",
       "element_id": "CL.CHIPENCOD.Art.255.elem.tipicidad_subjetiva_dolo",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -2080,7 +2080,7 @@
       "rationale_oneline": "Officer's awareness of exculpatory CCTV before acting proves at minimum eventual intent to vex unjustly."
     },
     {
-      "fact_id": "LATAM-4.seg-21",
+      "fact_id": "LATAM-4.seg-22",
       "norm_id": "CL.CHIPENCOD.T5.C2.Art.255",
       "element_id": "CL.CHIPENCOD.Art.255.elem.ocultamiento_como_agravante_contextual",
       "nexus_type": "system_state_corroboration",
@@ -2088,7 +2088,7 @@
       "rationale_oneline": "Unsigned documents reveal systematic concealment method aggravating the vexation's unjust character."
     },
     {
-      "fact_id": "STG-7.seg-44",
+      "fact_id": "STG-7.seg-45",
       "norm_id": "CL.CPCL.C1.Art.17",
       "element_id": "CL.CPCL.Art.17.2.elem.conocimiento_delito_previo",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -2096,7 +2096,7 @@
       "rationale_oneline": "Officer's CCTV review shows knowledge that the underlying false accusation constitutes a prior crime."
     },
     {
-      "fact_id": "STG-7.seg-62",
+      "fact_id": "STG-7.seg-63",
       "norm_id": "CL.CPCL.C1.Art.17",
       "element_id": "CL.CPCL.Art.17.2.elem.no_participacion_previa",
       "nexus_type": "functional_context",
@@ -2104,7 +2104,7 @@
       "rationale_oneline": "Officer coaching the complaint was not the original accuser — intervenes after the initial false accusation."
     },
     {
-      "fact_id": "LATAM-2.seg-4",
+      "fact_id": "LATAM-2.seg-5",
       "norm_id": "CL.CPCL.C1.Art.17",
       "element_id": "CL.CPCL.Art.17.2.elem.intervencion_posterior",
       "nexus_type": "functional_context",
@@ -2112,7 +2112,7 @@
       "rationale_oneline": "LATAM's post-incident delivery of false narrative letter constitutes intervention after the original crime."
     },
     {
-      "fact_id": "LATAM-4.seg-21",
+      "fact_id": "LATAM-4.seg-22",
       "norm_id": "CL.CPCL.C1.Art.17",
       "element_id": "CL.CPCL.Art.17.2.elem.modalidad_ocultacion_efectos",
       "nexus_type": "active_concealment_directive",
@@ -2120,7 +2120,7 @@
       "rationale_oneline": "Unsigned documents conceal instruments of the crime, preventing discovery of the falsification."
     },
     {
-      "fact_id": "STG-7.seg-62",
+      "fact_id": "STG-7.seg-63",
       "norm_id": "CL.CPCL.C1.Art.17",
       "element_id": "CL.CPCL.Art.17.3.elem.modalidad_ocultacion_culpable",
       "nexus_type": "active_concealment_directive",
@@ -2128,7 +2128,7 @@
       "rationale_oneline": "Coaching complaint as personal rather than LATAM shields the corporate culpable from identification."
     },
     {
-      "fact_id": "STG-7.seg-44",
+      "fact_id": "STG-7.seg-45",
       "norm_id": "CL.CPCL.C1.Art.17",
       "element_id": "CL.CPCL.Art.17.2.elem.objeto_material",
       "nexus_type": "system_state_corroboration",
@@ -2136,7 +2136,7 @@
       "rationale_oneline": "CCTV footage is the exculpatory instrument of the crime being concealed from the record."
     },
     {
-      "fact_id": "LATAM-4.seg-21",
+      "fact_id": "LATAM-4.seg-22",
       "norm_id": "CL.CPCL.C1.Art.17",
       "element_id": "CL.CPCL.Art.17.2.elem.finalidad_impedir_descubrimiento",
       "nexus_type": "circumstantial_omission",
@@ -2144,7 +2144,7 @@
       "rationale_oneline": "Unsigned documents serve the specific purpose of preventing traceability and discovery of the crime."
     },
     {
-      "fact_id": "LATAM-4.seg-84",
+      "fact_id": "LATAM-4.seg-85",
       "norm_id": "CL.CPCL.C1.Art.17",
       "element_id": "CL.CPCL.Art.17.elem.tipicidad_subjetiva_dolo",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -2152,7 +2152,7 @@
       "rationale_oneline": "Statement about 'adjusting the reality' proves deliberate intent to conceal the underlying crime."
     },
     {
-      "fact_id": "LATAM-2.seg-13",
+      "fact_id": "LATAM-2.seg-14",
       "norm_id": "CL.CPCL.C1.Art.17",
       "element_id": "CL.CPCL.Art.17.elem.resultado_perjuicio",
       "nexus_type": "harm_crystallization",
@@ -2160,7 +2160,7 @@
       "rationale_oneline": "Passenger banned and stranded — concrete harm resulting from the successful concealment of the crime."
     },
     {
-      "fact_id": "STG-29.seg-63",
+      "fact_id": "STG-29.seg-64",
       "norm_id": "CL.CPCL.C1.Art.17",
       "element_id": "CL.CPCL.Art.17.elem.sujeto_activo",
       "nexus_type": "speaker_identification",
@@ -2168,7 +2168,7 @@
       "rationale_oneline": "LATAM representative denying personal motive identifies as third party distinct from original perpetrator."
     },
     {
-      "fact_id": "STG-7.seg-44",
+      "fact_id": "STG-7.seg-45",
       "norm_id": "CL.L20285.T1.C2.Art.5",
       "element_id": "CL.L20285.Art.5.elem.organo_administracion_estado",
       "nexus_type": "speaker_identification",
@@ -2176,7 +2176,7 @@
       "rationale_oneline": "Officer referencing CCTV review acts as agent of DGAC — a state administration organ."
     },
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.L20285.T1.C2.Art.5",
       "element_id": "CL.L20285.Art.5.elem.acto_resolucion_publica",
       "nexus_type": "direct_admission",
@@ -2184,7 +2184,7 @@
       "rationale_oneline": "The DGAC report is an administrative resolution that should be transparent and accessible."
     },
     {
-      "fact_id": "LATAM-4.seg-21",
+      "fact_id": "LATAM-4.seg-22",
       "norm_id": "CL.L20285.T1.C2.Art.5",
       "element_id": "CL.L20285.Art.5.elem.documentos_sustento_complemento",
       "nexus_type": "system_state_corroboration",
@@ -2192,7 +2192,7 @@
       "rationale_oneline": "Unsigned supporting documents are essential complements to the administrative act being concealed."
     },
     {
-      "fact_id": "STG-7.seg-55",
+      "fact_id": "STG-7.seg-56",
       "norm_id": "CL.L20285.T1.C2.Art.5",
       "element_id": "CL.L20285.Art.5.elem.principio_transparencia_vulnerado",
       "nexus_type": "direct_admission",
@@ -2200,7 +2200,7 @@
       "rationale_oneline": "Admitting no aggression while filing contrary report violates the transparency principle of public function."
     },
     {
-      "fact_id": "STG-7.seg-62",
+      "fact_id": "STG-7.seg-63",
       "norm_id": "CL.L20285.T1.C2.Art.5",
       "element_id": "CL.L20285.Art.5.elem.inexistencia_causal_reserva",
       "nexus_type": "circumstantial_omission",
@@ -2208,7 +2208,7 @@
       "rationale_oneline": "No legal basis for secrecy is invoked; coaching to file personally implies awareness no reserve applies."
     },
     {
-      "fact_id": "LATAM-4.seg-84",
+      "fact_id": "LATAM-4.seg-85",
       "norm_id": "CL.L20285.T1.C2.Art.5",
       "element_id": "CL.L20285.Art.5.elem.ocultamiento_deliberado",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -2216,7 +2216,7 @@
       "rationale_oneline": "'Adjusting the reality' is an explicit admission of deliberate suppression of truthful public information."
     },
     {
-      "fact_id": "LATAM-2.seg-13",
+      "fact_id": "LATAM-2.seg-14",
       "norm_id": "CL.L20285.T1.C2.Art.5",
       "element_id": "CL.L20285.Art.5.elem.perjuicio_al_afectado",
       "nexus_type": "harm_crystallization",
@@ -2224,7 +2224,7 @@
       "rationale_oneline": "Passenger banned and stranded due to inability to access truthful public information about his case."
     },
     {
-      "fact_id": "LATAM-2.seg-13",
+      "fact_id": "LATAM-2.seg-14",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.relacion_de_consumo",
       "nexus_type": "functional_context",
@@ -2232,7 +2232,7 @@
       "rationale_oneline": "Passenger self-identifies as customer/consumer of LATAM's air transport service."
     },
     {
-      "fact_id": "LATAM-2.seg-4",
+      "fact_id": "LATAM-2.seg-5",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.deber_informacion_veraz",
       "nexus_type": "direct_admission",
@@ -2240,7 +2240,7 @@
       "rationale_oneline": "LATAM delivers information it knows is false and refuses to correct it — breaching duty of truthfulness."
     },
     {
-      "fact_id": "STG-29.seg-43",
+      "fact_id": "STG-29.seg-44",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.deber_informacion_oportuna",
       "nexus_type": "circumstantial_omission",
@@ -2248,7 +2248,7 @@
       "rationale_oneline": "Passenger must independently verify accusations with PDI — LATAM failed to provide timely accurate info."
     },
     {
-      "fact_id": "LATAM-2.seg-4",
+      "fact_id": "LATAM-2.seg-5",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.falsedad_u_ocultacion_de_informacion",
       "nexus_type": "direct_admission",
@@ -2256,7 +2256,7 @@
       "rationale_oneline": "LATAM states 'we cannot change the information' — actively maintaining false information to consumer."
     },
     {
-      "fact_id": "LATAM-4.seg-84",
+      "fact_id": "LATAM-4.seg-85",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.objeto_material_informacion",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -2264,7 +2264,7 @@
       "rationale_oneline": "The 'reality' being adjusted is the service condition information provided to the consumer."
     },
     {
-      "fact_id": "LATAM-2.seg-13",
+      "fact_id": "LATAM-2.seg-14",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.perjuicio_al_consumidor",
       "nexus_type": "harm_crystallization",
@@ -2272,7 +2272,7 @@
       "rationale_oneline": "Consumer left stranded without ticket and banned — direct harm from false information."
     },
     {
-      "fact_id": "LATAM-4.seg-84",
+      "fact_id": "LATAM-4.seg-85",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.elemento_subjetivo_dolo_o_culpa",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -2280,7 +2280,7 @@
       "rationale_oneline": "Deliberate 'adjusting the reality' proves dolo directo in delivering false information to consumer."
     },
     {
-      "fact_id": "LATAM-4.seg-21",
+      "fact_id": "LATAM-4.seg-22",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.sistematicidad_de_la_ocultacion",
       "nexus_type": "system_state_corroboration",
@@ -2288,7 +2288,7 @@
       "rationale_oneline": "Policy of unsigned documents reveals systematic corporate method of concealing information from consumers."
     },
     {
-      "fact_id": "LATAM-2.seg-4",
+      "fact_id": "LATAM-2.seg-5",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.calidad_proveedor",
       "nexus_type": "speaker_identification",
@@ -2296,7 +2296,7 @@
       "rationale_oneline": "LATAM employee delivering the letter acts in capacity as service provider to the consumer."
     },
     {
-      "fact_id": "LATAM-2.seg-13",
+      "fact_id": "LATAM-2.seg-14",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.calidad_consumidor",
       "nexus_type": "functional_context",
@@ -2304,7 +2304,7 @@
       "rationale_oneline": "Passenger explicitly identifies as 'cliente' (customer) — establishing consumer status."
     },
     {
-      "fact_id": "LATAM-2.seg-13",
+      "fact_id": "LATAM-2.seg-14",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.prestacion_servicio",
       "nexus_type": "functional_context",
@@ -2312,7 +2312,7 @@
       "rationale_oneline": "Air transport ticket constitutes the service relationship within which the deficiency occurs."
     },
     {
-      "fact_id": "LATAM-4.seg-84",
+      "fact_id": "LATAM-4.seg-85",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.negligencia",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -2320,7 +2320,7 @@
       "rationale_oneline": "Deliberate 'adjusting reality' exceeds negligence — constitutes intentional deficiency in service quality."
     },
     {
-      "fact_id": "LATAM-2.seg-4",
+      "fact_id": "LATAM-2.seg-5",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.falla_deficiencia_servicio",
       "nexus_type": "direct_admission",
@@ -2328,7 +2328,7 @@
       "rationale_oneline": "Refusing to correct known false information constitutes a deficiency in the quality of service provided."
     },
     {
-      "fact_id": "LATAM-2.seg-13",
+      "fact_id": "LATAM-2.seg-14",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.menoscabo_consumidor",
       "nexus_type": "harm_crystallization",
@@ -2336,7 +2336,7 @@
       "rationale_oneline": "Passenger stranded without ticket and banned from airline — concrete menoscabo from service deficiency."
     },
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.nexo_causal",
       "nexus_type": "direct_admission",
@@ -2344,7 +2344,7 @@
       "rationale_oneline": "Officer confirms passenger lost flight due to the decision — establishing causal link to harm."
     },
     {
-      "fact_id": "LATAM-4.seg-21",
+      "fact_id": "LATAM-4.seg-22",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.ocultamiento_sistematico",
       "nexus_type": "system_state_corroboration",
@@ -2352,7 +2352,7 @@
       "rationale_oneline": "Corporate policy of unsigned documents constitutes systematic concealment aggravating the service deficiency."
     },
     {
-      "fact_id": "STG-7.seg-44",
+      "fact_id": "STG-7.seg-45",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.ocultamiento_sistematico",
       "nexus_type": "active_concealment_directive",

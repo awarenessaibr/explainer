@@ -95,10 +95,10 @@
         "element_name": "Sujeto activo (imputador)",
         "status": "contested",
         "evidence": [
-          "LATAM-4.seg-102",
-          "LATAM-4.seg-101"
+          "LATAM-4.seg-103",
+          "LATAM-4.seg-102"
         ],
-        "argument": "Antonela entregó personalmente el documento que contiene la imputación (seg-102), y hay indicios de que participó en su redacción (seg-101), aunque ella niega la autoría material.",
+        "argument": "Antonela entregó personalmente el documento que contiene la imputación (seg-103), y hay indicios de que participó en su redacción (seg-102), aunque ella niega la autoría material.",
         "element_id": "CL.CHIPENCOD.Art.211.elem.sujeto_activo_imputador",
         "doctrinal_basis": "Cualquier persona puede ser sujeto activo del delito de calumnia.",
         "weaknesses": [
@@ -113,11 +113,11 @@
         "element_name": "Sujeto pasivo (persona imputada)",
         "status": "strong",
         "evidence": [
-          "LATAM-4.seg-28",
-          "LATAM-4.seg-22",
-          "LATAM-4.seg-27"
+          "LATAM-4.seg-29",
+          "LATAM-4.seg-23",
+          "LATAM-4.seg-28"
         ],
-        "argument": "El pasajero Leandro Disconzi es la persona sobre quien recae la imputación, lo que se desprende del contexto de su expulsión forzosa del vuelo (seg-28) y su insistencia en identificar al autor del documento (seg-22, seg-27).",
+        "argument": "El pasajero Leandro Disconzi es la persona sobre quien recae la imputación, lo que se desprende del contexto de su expulsión forzosa del vuelo (seg-29) y su insistencia en identificar al autor del documento (seg-23, seg-28).",
         "element_id": "CL.CHIPENCOD.Art.211.elem.sujeto_pasivo_imputado",
         "doctrinal_basis": "El sujeto pasivo es la persona a quien se le atribuye falsamente un crimen o simple delito.",
         "weaknesses": [],
@@ -128,11 +128,11 @@
         "element_name": "Modalidad típica (imputación falsa de delito)",
         "status": "contested",
         "evidence": [
-          "LATAM-4.seg-101",
           "LATAM-4.seg-102",
-          "LATAM-4.seg-99"
+          "LATAM-4.seg-103",
+          "LATAM-4.seg-100"
         ],
-        "argument": "Existen fuertes indicios de que el documento entregado contenía una imputación falsa contra el pasajero, pues se acusa que fue escrito o modificado a pedido de otra persona (seg-99, seg-101) y Antonela admitió haberlo entregado personalmente (seg-102). No obstante, el contenido exacto de la imputación no obra en el expediente.",
+        "argument": "Existen fuertes indicios de que el documento entregado contenía una imputación falsa contra el pasajero, pues se acusa que fue escrito o modificado a pedido de otra persona (seg-100, seg-102) y Antonela admitió haberlo entregado personalmente (seg-103). No obstante, el contenido exacto de la imputación no obra en el expediente.",
         "element_id": "CL.CHIPENCOD.Art.211.elem.modalidad_imputacion_falsa",
         "doctrinal_basis": "El artículo 211 exige imputar falsamente a otro un crimen o simple delito, ya sea a sabiendas de la falsedad o con malicia.",
         "weaknesses": [],
@@ -145,10 +145,10 @@
         "element_name": "Objeto material (la imputación delictiva)",
         "status": "contested",
         "evidence": [
-          "LATAM-4.seg-101",
-          "LATAM-4.seg-99"
+          "LATAM-4.seg-102",
+          "LATAM-4.seg-100"
         ],
-        "argument": "La acusación de que se le pidió a Antonela escribir y modificar la carta (seg-99, seg-101) sugiere que el documento contenía una imputación falsa de suficiente gravedad para justificar la expulsión, pero se desconoce la tipicidad penal exacta de la conducta atribuida.",
+        "argument": "La acusación de que se le pidió a Antonela escribir y modificar la carta (seg-100, seg-102) sugiere que el documento contenía una imputación falsa de suficiente gravedad para justificar la expulsión, pero se desconoce la tipicidad penal exacta de la conducta atribuida.",
         "element_id": "CL.CHIPENCOD.Art.211.elem.objeto_material_imputacion_delictiva",
         "doctrinal_basis": "La imputación debe referirse a un crimen o simple delito, no a una mera falta o contravención.",
         "weaknesses": [],
@@ -161,12 +161,12 @@
         "element_name": "Dolo (conocimiento de falsedad o malicia)",
         "status": "strong",
         "evidence": [
-          "LATAM-4.seg-24",
-          "LATAM-4.seg-27",
-          "LATAM-4.seg-98",
-          "LATAM-4.seg-23"
+          "LATAM-4.seg-25",
+          "LATAM-4.seg-28",
+          "LATAM-4.seg-99",
+          "LATAM-4.seg-24"
         ],
-        "argument": "La reiterada negativa de Antonela a autenticar el documento con su firma (seg-24, seg-27) y su insistencia en que se trata de un formato estándar (seg-98) revelan que conocía la falsedad o actuó con malicia, eludiendo además la responsabilidad personal (seg-23).",
+        "argument": "La reiterada negativa de Antonela a autenticar el documento con su firma (seg-25, seg-28) y su insistencia en que se trata de un formato estándar (seg-99) revelan que conocía la falsedad o actuó con malicia, eludiendo además la responsabilidad personal (seg-24).",
         "element_id": "CL.CHIPENCOD.Art.211.elem.dolo_conocimiento_o_malicia",
         "doctrinal_basis": "El tipo subjetivo exige que el autor sepa que la imputación es falsa (sabedor) o actúe con malicia.",
         "weaknesses": [
@@ -272,7 +272,7 @@
   "note": "Full JSON reconstruction from markdown – includes all key admissions, legal reasoning, candidate articles, and cross-references.",
   "full_segments": [
     {
-      "segment_id": "LATAM-4.seg-22",
+      "segment_id": "LATAM-4.seg-23",
       "role_in_argument": "demand_for_author_identification",
       "audio_offset_start": 79.36,
       "audio_offset_end": 81.4,
@@ -281,12 +281,12 @@
       "verbatim_sha256": "e18a65b1f9b73ee8ebd7a27e3563321dcaaadcbf2df68fb3830639ea1645eb47",
       "translation_en": "Who wrote that?",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-22",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-23",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-23",
+      "segment_id": "LATAM-4.seg-24",
       "role_in_argument": "corporate_responsibility_deflection",
       "audio_offset_start": 81.4,
       "audio_offset_end": 83.54,
@@ -295,12 +295,12 @@
       "verbatim_sha256": "4b3739d54ffc7f401dce38d0f77d293ae46cd33463bb94f85374ca5a7095fb4c",
       "translation_en": "LATAM, LATAM is taking responsibility for that.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-23",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-24",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-24",
+      "segment_id": "LATAM-4.seg-25",
       "role_in_argument": "refusal_to_accompany_signature",
       "audio_offset_start": 85.42,
       "audio_offset_end": 87.51,
@@ -309,12 +309,12 @@
       "verbatim_sha256": "cc99bc86ce31ff3114f6612908718eb84cb225b2ed92d1daec9025b1e6944cc0",
       "translation_en": "We don't provide it; it has the logo.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-24",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-25",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-27",
+      "segment_id": "LATAM-4.seg-28",
       "role_in_argument": "dismissive_authentication_refusal",
       "audio_offset_start": 91.28,
       "audio_offset_end": 94.66,
@@ -323,12 +323,12 @@
       "verbatim_sha256": "06e2260634c0f2d45f4f526c615f9ccf594ba3b55ad007264e2a0f6414e80442",
       "translation_en": "No one is going to do it for you, sir. You're going to waste your time here.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-27",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-28",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-28",
+      "segment_id": "LATAM-4.seg-29",
       "role_in_argument": "forced_removal_context",
       "audio_offset_start": 94.66,
       "audio_offset_end": 101.42,
@@ -337,12 +337,12 @@
       "verbatim_sha256": "7c46936b82b8197f42badd5d727b148002797b79b49a644a85779b7d37e8b69f",
       "translation_en": "I already wasted my time since 11 am that I've been here. Yeah, because they forcibly removed me from the flight.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-28",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-29",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-98",
+      "segment_id": "LATAM-4.seg-99",
       "role_in_argument": "format_based_authentication_defense",
       "audio_offset_start": 291.94,
       "audio_offset_end": 293.2,
@@ -351,12 +351,12 @@
       "verbatim_sha256": "863181e354fb3d9fc3475dcd28e915a4c70038ee708b128145ecfa10997f9fc4",
       "translation_en": "That's the format.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-98",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-99",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-99",
+      "segment_id": "LATAM-4.seg-100",
       "role_in_argument": "recording_based_rebuttal",
       "audio_offset_start": 293.47,
       "audio_offset_end": 300.64,
@@ -365,12 +365,12 @@
       "verbatim_sha256": "5cdfc9889a592c7acc32489aba09f49a65f027655b5a94188b37a8b1a4b8dd35",
       "translation_en": "The format... because what I have recorded is that the other person",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-99",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-100",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-101",
+      "segment_id": "LATAM-4.seg-102",
       "role_in_argument": "direct_fabrication_accusation",
       "audio_offset_start": 301.98,
       "audio_offset_end": 305.14,
@@ -379,12 +379,12 @@
       "verbatim_sha256": "d04fc754aa4550649a613977e603d9025c20f01fac5d07ff29e88f698b8197ea",
       "translation_en": "asked you to write and modify the letter.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-101",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-102",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-102",
+      "segment_id": "LATAM-4.seg-103",
       "role_in_argument": "admission_of_mere_delivery",
       "audio_offset_start": 294.13,
       "audio_offset_end": 295.41,
@@ -393,12 +393,12 @@
       "verbatim_sha256": "1cbd236833bd3b570312ecbb8569d421f9329d9f31d9b9fb1b7e57fdc1bf445a",
       "translation_en": "asked me to deliver it to you.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-102",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-103",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-103",
+      "segment_id": "LATAM-4.seg-104",
       "role_in_argument": "evidentiary_recording_disclosure",
       "audio_offset_start": 305.65,
       "audio_offset_end": 307.16,
@@ -407,7 +407,7 @@
       "verbatim_sha256": "3881a57e628f42d71a03b6fedbfdfab54697cc6119a76b226d5328fd2493fe8f",
       "translation_en": "Okay, look, I have it recorded.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-103",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-104",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     }
@@ -455,7 +455,7 @@
         "Check whether Art. 197 penalizes any person who, with intent to cause harm, commits falsehood in a private document (e.g., fabricating or modifying a letter).",
         "Review doctrinal sources to determine if 'entregar' a false document with knowledge of its falsehood qualifies as coautoría under Art. 197."
       ],
-      "preliminary_view": "Antonela admitted delivering the document that she knew was modified (seg-101/102). Art. 197 applies to anyone who, with perjuicio de tercero, commits a falsehood in a private document; her role may constitute direct falsification or co‑authorship.",
+      "preliminary_view": "Antonela admitted delivering the document that she knew was modified (seg-102/102). Art. 197 applies to anyone who, with perjuicio de tercero, commits a falsehood in a private document; her role may constitute direct falsification or co‑authorship.",
       "history_note": "Proposed because the incident describes delivery of a document whose content was identified as coming from Antonela, and she refused to authenticate it, which raises an independent penal hypothesis beyond calumnia."
     },
     {
@@ -485,7 +485,7 @@
   ],
   "nexus_matrix": [
     {
-      "fact_id": "LATAM-4.seg-101",
+      "fact_id": "LATAM-4.seg-102",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.elem.sujeto_activo_imputador",
       "nexus_type": "direct_accusation_of_fabrication",
@@ -493,7 +493,7 @@
       "rationale_oneline": "Directly accuses hearer of being asked to write the letter, identifying them as the active subject."
     },
     {
-      "fact_id": "LATAM-4.seg-23",
+      "fact_id": "LATAM-4.seg-24",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.elem.sujeto_activo_imputador",
       "nexus_type": "responsibility_deflection",
@@ -501,7 +501,7 @@
       "rationale_oneline": "Deflects responsibility to LATAM corporate entity, potentially identifying the imputer."
     },
     {
-      "fact_id": "LATAM-4.seg-28",
+      "fact_id": "LATAM-4.seg-29",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.elem.sujeto_pasivo_imputado",
       "nexus_type": "harm_crystallization",
@@ -509,7 +509,7 @@
       "rationale_oneline": "Forced removal from flight indicates speaker is the person affected by the false accusation."
     },
     {
-      "fact_id": "LATAM-4.seg-22",
+      "fact_id": "LATAM-4.seg-23",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.elem.sujeto_pasivo_imputado",
       "nexus_type": "speaker_identification",
@@ -517,7 +517,7 @@
       "rationale_oneline": "Asking about the document's origin implies the speaker is the person concerned, potentially the imputed."
     },
     {
-      "fact_id": "LATAM-4.seg-101",
+      "fact_id": "LATAM-4.seg-102",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.elem.modalidad_imputacion_falsa",
       "nexus_type": "direct_accusation_of_fabrication",
@@ -525,7 +525,7 @@
       "rationale_oneline": "Accusation that the letter was written at someone's request implies the imputation is fabricated."
     },
     {
-      "fact_id": "LATAM-4.seg-103",
+      "fact_id": "LATAM-4.seg-104",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.elem.modalidad_imputacion_falsa",
       "nexus_type": "evidentiary_recording_disclosure",
@@ -533,7 +533,7 @@
       "rationale_oneline": "Recording disclosure corroborates that the imputation was fabricated, supporting falsity."
     },
     {
-      "fact_id": "LATAM-4.seg-24",
+      "fact_id": "LATAM-4.seg-25",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.elem.objeto_material_imputacion_delictiva",
       "nexus_type": "document_authentication_refusal",
@@ -541,7 +541,7 @@
       "rationale_oneline": "Speaker refuses to authenticate but acknowledges document has a logo, identifying the material object."
     },
     {
-      "fact_id": "LATAM-4.seg-98",
+      "fact_id": "LATAM-4.seg-99",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.elem.objeto_material_imputacion_delictiva",
       "nexus_type": "format_defense",
@@ -549,7 +549,7 @@
       "rationale_oneline": "Describes the document as a format, indicating the material object is a templated letter."
     },
     {
-      "fact_id": "LATAM-4.seg-101",
+      "fact_id": "LATAM-4.seg-102",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.elem.dolo_conocimiento_o_malicia",
       "nexus_type": "fabrication_request_evidence",
@@ -557,7 +557,7 @@
       "rationale_oneline": "Accusation that the letter was requested to be written demonstrates the requestor's knowledge of falsity."
     },
     {
-      "fact_id": "LATAM-4.seg-27",
+      "fact_id": "LATAM-4.seg-28",
       "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
       "element_id": "CL.CHIPENCOD.Art.211.elem.dolo_conocimiento_o_malicia",
       "nexus_type": "active_concealment_directive",

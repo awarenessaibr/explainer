@@ -141,9 +141,9 @@
         "element_name": "Sujeto obligado: transportador aéreo",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-0",
-          "LATAM-4.seg-79",
-          "LATAM-4.seg-123"
+          "LATAM-2.seg-1",
+          "LATAM-4.seg-80",
+          "LATAM-4.seg-124"
         ],
         "argument": "LATAM actúa inequívocamente como transportador: sus supervisores entregan documentación, reconocen la versión 'de la empresa' y describen procedimientos internos de la aerolínea. No existe controversia sobre la calidad de transportador de LATAM.",
         "element_id": "CL.CACH.Art.133.1.elem.sujeto_obligado_transportador",
@@ -156,10 +156,10 @@
         "element_name": "Hecho base: denegación de embarque contra la voluntad del pasajero",
         "status": "strong",
         "evidence": [
-          "LATAM-4.seg-123",
-          "LATAM-2.seg-0",
-          "STG-7.seg-55",
-          "LATAM-4.seg-79"
+          "LATAM-4.seg-124",
+          "LATAM-2.seg-1",
+          "STG-7.seg-56",
+          "LATAM-4.seg-80"
         ],
         "argument": "La supervisora reconoce la existencia de una 'carta de desembarque' elaborada por ASEC, lo que presupone que hubo denegación de embarque. PDI confirma que no existió agresión que justificara la medida. El pasajero recibió un documento post-denegación, lo que implica que fue bajado del vuelo involuntariamente.",
         "element_id": "CL.CACH.Art.133.1.elem.denegacion_embarque_involuntaria",
@@ -176,9 +176,9 @@
         "element_name": "Omisión de ofrecer embarque en siguiente vuelo o transporte alternativo (Art. 133 N°1 letra a)",
         "status": "strong",
         "evidence": [
-          "LATAM-3.seg-0-3",
-          "LATAM-4.seg-97-98",
-          "LATAM-2.seg-4"
+          "LATAM-3.seg-1-3",
+          "LATAM-4.seg-98-98",
+          "LATAM-2.seg-5"
         ],
         "argument": "Los segmentos relativos a la omisión de derechos estatutarios en el documento entregado y la falta de comunicación de derechos al pasajero evidencian que nunca se ofreció la opción de reembarque. La supervisora se limita a entregar un documento con contenido falso sin mencionar alternativas de vuelo.",
         "element_id": "CL.CACH.Art.133.1.elem.omision_opcion_reembarque",
@@ -193,9 +193,9 @@
         "element_name": "Omisión de ofrecer reembolso del billete (Art. 133 N°1 letra b)",
         "status": "strong",
         "evidence": [
-          "LATAM-3.seg-0-3",
-          "LATAM-4.seg-97-98",
-          "LATAM-2.seg-4"
+          "LATAM-3.seg-1-3",
+          "LATAM-4.seg-98-98",
+          "LATAM-2.seg-5"
         ],
         "argument": "No consta en ningún segmento que se haya ofrecido reembolso al pasajero. Los segmentos sobre derechos estatutarios omitidos del documento y la falta de comunicación de derechos confirman que esta opción nunca fue presentada.",
         "element_id": "CL.CACH.Art.133.1.elem.omision_opcion_reembolso",
@@ -210,9 +210,9 @@
         "element_name": "Omisión de ofrecer compensación en UF (Art. 133 N°2)",
         "status": "strong",
         "evidence": [
-          "LATAM-3.seg-10-11",
-          "LATAM-4.seg-97-98",
-          "LATAM-2.seg-4"
+          "LATAM-3.seg-11-11",
+          "LATAM-4.seg-98-98",
+          "LATAM-2.seg-5"
         ],
         "argument": "El segmento sobre información de compensación retenida demuestra que el transportador no comunicó al pasajero su derecho a compensación en UF. El documento entregado no contiene mención alguna de montos compensatorios según lo exige la norma.",
         "element_id": "CL.CACH.Art.133.2.elem.omision_compensacion",
@@ -229,12 +229,12 @@
         "element_name": "Documento entregado no constituye cumplimiento: sin firma, sin derechos, con contenido falso",
         "status": "established",
         "evidence": [
-          "LATAM-4.seg-21",
-          "LATAM-4.seg-66",
-          "LATAM-2.seg-4",
-          "STG-7.seg-55",
-          "LATAM-4.seg-79",
-          "LATAM-4.seg-50-52"
+          "LATAM-4.seg-22",
+          "LATAM-4.seg-67",
+          "LATAM-2.seg-5",
+          "STG-7.seg-56",
+          "LATAM-4.seg-80",
+          "LATAM-4.seg-51-52"
         ],
         "argument": "La supervisora admite que 'ninguno de nuestros documentos tiene firma' y que 'nadie lo va a hacer' (firmar). PDI desmiente la agresión alegada en el documento. La supervisora impone unilateralmente la versión de la empresa sin ofrecer las opciones legales. El documento entregado es manifiestamente inválido como instrumento de cumplimiento del Art. 133.",
         "element_id": "CL.CACH.Art.133.1.elem.documento_invalido_como_cumplimiento",
@@ -247,11 +247,11 @@
         "element_name": "Fabricación deliberada de documento con contenido falso mediante proceso irregular",
         "status": "established",
         "evidence": [
-          "STG-29.seg-14",
-          "STG-29.seg-12",
-          "LATAM-2.seg-4",
-          "STG-7.seg-55",
-          "STG-29.seg-27-30"
+          "STG-29.seg-15",
+          "STG-29.seg-13",
+          "LATAM-2.seg-5",
+          "STG-7.seg-56",
+          "STG-29.seg-28-30"
         ],
         "argument": "El supervisor Diego revela que el documento fue elaborado por Antonela según dictado ('escribe lo que dice la ANTO'), enviado a Ventas como 'borrador' y luego impreso — un proceso off-book ajeno a canales oficiales. Se pregunta si puede 'ajustar' el contenido de la carta de contingencia. PDI desmiente las alegaciones contenidas en el documento. Esto demuestra fabricación deliberada.",
         "element_id": "CL.CACH.Art.133.1.elem.fabricacion_documento_fraudulento",
@@ -266,11 +266,11 @@
         "element_name": "Elemento subjetivo: dolo o negligencia inexcusable en el incumplimiento",
         "status": "established",
         "evidence": [
-          "STG-29.seg-14",
-          "STG-29.seg-12",
-          "LATAM-4.seg-79",
-          "LATAM-2.seg-4",
-          "LATAM-4.seg-41"
+          "STG-29.seg-15",
+          "STG-29.seg-13",
+          "LATAM-4.seg-80",
+          "LATAM-2.seg-5",
+          "LATAM-4.seg-42"
         ],
         "argument": "El proceso de fabricación del documento revela actuación deliberada y coordinada. La negativa a mostrar CCTV, la imposición unilateral de una versión falsa, y la negativa a corregir el contenido demuestran que el incumplimiento del Art. 133 no fue un error sino una decisión consciente de sustituir las obligaciones legales por un documento fraudulento.",
         "element_id": "CL.CACH.Art.133.2.elem.elemento_subjetivo_dolo",
@@ -287,7 +287,7 @@
         "evidence": [
           "ID: `CL.CACH.Art.133.1.elem.denegacion_embarque_involuntaria`",
           "Status: 🟡 strong",
-          "Evidence: LATAM-4.seg-79, STG-7.seg-55",
+          "Evidence: LATAM-4.seg-80, STG-7.seg-56",
           "Argument: Company admits imposing unilateral version while passenger protests. PDI officer confirms no aggression occurred — removal was involuntary and without lawful basis."
         ],
         "argument": "Company admits imposing unilateral version while passenger protests. PDI officer confirms no aggression occurred — removal was involuntary and without lawful basis.",
@@ -303,7 +303,7 @@
         "evidence": [
           "ID: `CL.CACH.Art.133.1.elem.omision_opcion_reembarque`",
           "Status: 🟡 strong",
-          "Evidence: LATAM-3.seg-10-11, LATAM-4.seg-97-98",
+          "Evidence: LATAM-3.seg-11-11, LATAM-4.seg-98-98",
           "Argument: Compensation information withheld from passenger; passenger rights never communicated. Art. 133 N°1(a) option never offered.",
           "OQ: `OQ-016-REEMBARQUE-POSTERIOR`"
         ],
@@ -320,7 +320,7 @@
         "evidence": [
           "ID: `CL.CACH.Art.133.1.elem.omision_opcion_reembolso`",
           "Status: 🟡 strong",
-          "Evidence: LATAM-3.seg-10-11, LATAM-3.seg-0-3",
+          "Evidence: LATAM-3.seg-11-11, LATAM-3.seg-1-3",
           "Argument: Compensation information withheld; statutory rights omitted from document. Art. 133 N°1(b) refund option never presented."
         ],
         "argument": "Compensation information withheld; statutory rights omitted from document. Art. 133 N°1(b) refund option never presented.",
@@ -336,7 +336,7 @@
         "evidence": [
           "ID: `CL.CACH.Art.133.2.elem.omision_compensacion`",
           "Status: 🟡 strong",
-          "Evidence: LATAM-3.seg-0-3, LATAM-4.seg-97-98",
+          "Evidence: LATAM-3.seg-1-3, LATAM-4.seg-98-98",
           "Argument: Document delivered omits all statutory rights including UF compensation required by Art. 133 N°2."
         ],
         "argument": "Document delivered omits all statutory rights including UF compensation required by Art. 133 N°2.",
@@ -352,7 +352,7 @@
         "evidence": [
           "ID: `CL.CACH.Art.133.1.elem.documento_invalido_como_cumplimiento`",
           "Status: ✅ established",
-          "Evidence: LATAM-2.seg-1, LATAM-4.seg-21, LATAM-4.seg-51-53",
+          "Evidence: LATAM-2.seg-2, LATAM-4.seg-22, LATAM-4.seg-52-53",
           "Argument: Delivered document is unsigned (\"ninguno de nuestros documentos tiene firma\"), uses wrong template (certificado de contingencia for cancellations), and contains disproven allegations. Cannot constitute compliance with Art. 133 documentation requirements."
         ],
         "argument": "Delivered document is unsigned (\"ninguno de nuestros documentos tiene firma\"), uses wrong template (certificado de contingencia for cancellations), and contains disproven allegations. Cannot constitute compliance with Art. 133 documentation requirements.",
@@ -368,7 +368,7 @@
         "evidence": [
           "ID: `CL.CACH.Art.133.1.elem.fabricacion_documento_fraudulento`",
           "Status: ✅ established",
-          "Evidence: STG-29.seg-14, STG-29.seg-12, STG-29.seg-36",
+          "Evidence: STG-29.seg-15, STG-29.seg-13, STG-29.seg-37",
           "Argument: [[SPK-diego-latam-supervisor]] instructed document be \"adjusted\" via Sales (Ventas). Routing through off-book channels, admitting \"nadie estuvo en el hecho.\" Deliberate fabrication process, not a procedural error.",
           "OQ: `OQ-016-FLUJO-INTERNO`"
         ],
@@ -385,7 +385,7 @@
         "evidence": [
           "ID: `CL.CACH.Art.133.2.elem.elemento_subjetivo_dolo`",
           "Status: ✅ established",
-          "Evidence: STG-29.seg-58-63, LATAM-4.seg-51-53",
+          "Evidence: STG-29.seg-59-63, LATAM-4.seg-52-53",
           "Argument: [[SPK-diego-latam-supervisor]] knew nobody writing was present. [[SPK-antonela-latam-agent]] knew PDI disproved allegations yet refused to correct. Intent (dolo) established by post-CCTV persistence.",
           "OQ: `OQ-016-IMPUTACION-PJ`"
         ],
@@ -857,7 +857,7 @@
   "note": "Full JSON reconstruction from markdown – includes all key admissions, legal reasoning, candidate articles, and cross-references.",
   "full_segments": [
     {
-      "segment_id": "STG-29.seg-14",
+      "segment_id": "STG-29.seg-15",
       "role_in_argument": "document_fabrication_process_exposed",
       "audio_offset_start": 97.75,
       "audio_offset_end": 110.35,
@@ -866,12 +866,12 @@
       "verbatim_sha256": "db7523976ad422d6b205ec5afa9953b729b58bf0be0bedfba741d9a99e891959",
       "translation_en": "The thing is, the form says she [Antonela] is writing what ANTO says, nothing more, and then she sends it to Sales; she tells you it's a draft and then prints it out here for you. Okay? Okay buddy, now yes!",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-14",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-15",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-29.seg-12",
+      "segment_id": "STG-29.seg-13",
       "role_in_argument": "contingency_letter_content_manipulation",
       "audio_offset_start": 86.29,
       "audio_offset_end": 92.54,
@@ -880,12 +880,12 @@
       "verbatim_sha256": "1745f9057ad71117cf50ee6db4c1edccfb77497d406086a95241104a68e3e4d0",
       "translation_en": "And in that contingency letter, could she adjust it so that — how do I put it to you?",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-12",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-13",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-55",
+      "segment_id": "STG-7.seg-56",
       "role_in_argument": "allegation_disproven_no_aggression",
       "audio_offset_start": 445,
       "audio_offset_end": 450.1,
@@ -894,12 +894,12 @@
       "verbatim_sha256": "d70e1866257182fa570b2ef324155131c50e07dc6f721cc0df6e31753b5c3596",
       "translation_en": "But in itself, an aggression against a person… there is none.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-55",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-56",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-2.seg-0",
+      "segment_id": "LATAM-2.seg-1",
       "role_in_argument": "unsigned_document_delivery",
       "audio_offset_start": 9.82,
       "audio_offset_end": 11.13,
@@ -908,12 +908,12 @@
       "verbatim_sha256": "2a7229712013f6e3c882dc9abb9443e6ea8b0fe78f21e518855568eace547073",
       "translation_en": "Is your letter here, Mr. Leandro?",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-0",
+      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-1",
       "source_sha256": "781f3f1267a4474986366f4f81bb3ce37ccd5d26e335b485023b5bd3e5f6d178",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-2.seg-4",
+      "segment_id": "LATAM-2.seg-5",
       "role_in_argument": "refusal_to_correct_false_content",
       "audio_offset_start": 43.22,
       "audio_offset_end": 68.41,
@@ -922,12 +922,12 @@
       "verbatim_sha256": "bd3edf393728a1fe418e69b979b63f71041dd7897bc2b667068e79f40a7f4ea0",
       "translation_en": "This is the letter you requested. Sir, that is the information we have about what happened. We cannot change the information we have. Sir, that is the information that…",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-4",
+      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-5",
       "source_sha256": "781f3f1267a4474986366f4f81bb3ce37ccd5d26e335b485023b5bd3e5f6d178",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-21",
+      "segment_id": "LATAM-4.seg-22",
       "role_in_argument": "unsigned_document_policy_admission",
       "audio_offset_start": 75.85,
       "audio_offset_end": 77.77,
@@ -936,12 +936,12 @@
       "verbatim_sha256": "6bbcbcec7a7e42d4fca8ddfb62aaeee8d55092c4c7e8897e855f781c6e843b0e",
       "translation_en": "None of our documents have a signature.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-21",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-22",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-41",
+      "segment_id": "LATAM-4.seg-42",
       "role_in_argument": "cctv_evidence_access_denied",
       "audio_offset_start": 139.43,
       "audio_offset_end": 139.47,
@@ -950,12 +950,12 @@
       "verbatim_sha256": "bf95a92b951274fe2e171f3644e94bd86f6c63eb265658ce9fce17d690ebfce5",
       "translation_en": "No, that one cannot be shown. That's not it.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-41",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-42",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-66",
+      "segment_id": "LATAM-4.seg-67",
       "role_in_argument": "refusal_to_sign_document",
       "audio_offset_start": 192.98,
       "audio_offset_end": 195.2,
@@ -964,12 +964,12 @@
       "verbatim_sha256": "fcc6d5ec92f97aec6b022a4414694a74ee5bca12d9db3a538c8b7b8b7069f257",
       "translation_en": "Nobody is going to do that.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-66",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-67",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-79",
+      "segment_id": "LATAM-4.seg-80",
       "role_in_argument": "unilateral_version_imposed",
       "audio_offset_start": 236.24,
       "audio_offset_end": 241.38,
@@ -978,12 +978,12 @@
       "verbatim_sha256": "ec0ffdec23fa068ba1e784131cb0b94707ee1a77f781e80605cb5c79a47d362d",
       "translation_en": "Exactly! That is what the company saw. You can tell me your version of reality!",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-79",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-80",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-123",
+      "segment_id": "LATAM-4.seg-124",
       "role_in_argument": "document_nature_admission_private_not_passenger",
       "audio_offset_start": 342.23,
       "audio_offset_end": 352.35,
@@ -992,12 +992,12 @@
       "verbatim_sha256": "6fe99fe66883be4fe751431ce0a2ddba552b81076107428784ae7dd1106d84d7",
       "translation_en": "The ASEC personnel, who are the aeronautical authority, they make the disembarkation letter. It is a private document. It is not for passengers. Now, if you require that letter…",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-123",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-124",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-124",
+      "segment_id": "LATAM-4.seg-125",
       "role_in_argument": "access_to_document_obstructed",
       "audio_offset_start": 352.78,
       "audio_offset_end": 357.44,
@@ -1006,12 +1006,12 @@
       "verbatim_sha256": "528cc8068d02355321c8924e5a73b664e6615d6771a4985c25dd06636326883a",
       "translation_en": "Go to PDI, ask if they will allow you to enter Stapsack and you can request your letter.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-124",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-125",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-29.seg-27-30",
+      "segment_id": "STG-29.seg-28-30",
       "role_in_argument": "document_fabrication_process_context",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -1020,12 +1020,12 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "legacy-unanchored",
-      "source_uri": "legacy://CL-016/STG-29.seg-27-30",
+      "source_uri": "legacy://CL-016/STG-29.seg-28-30",
       "source_sha256": "88aac5a7da74e8c70210ecec16af64594b80d135dab7fed5af80ace12369460e",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-44-48",
+      "segment_id": "STG-7.seg-45-48",
       "role_in_argument": "pdi_allegation_disproven_context",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -1034,12 +1034,12 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "legacy-unanchored",
-      "source_uri": "legacy://CL-016/STG-7.seg-44-48",
+      "source_uri": "legacy://CL-016/STG-7.seg-45-48",
       "source_sha256": "c96ddb507a9f4769e372a5870d13a119ca89409d1a1c40c2f51b55da655e205d",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-2.seg-2-3",
+      "segment_id": "LATAM-2.seg-3-3",
       "role_in_argument": "document_delivery_exchange",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -1048,12 +1048,12 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "legacy-unanchored",
-      "source_uri": "legacy://CL-016/LATAM-2.seg-2-3",
+      "source_uri": "legacy://CL-016/LATAM-2.seg-3-3",
       "source_sha256": "d8434dad428e3f192b909c4a4852d46c1384a8a1482b876f0766937e0565f82a",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-2.seg-11-12",
+      "segment_id": "LATAM-2.seg-12-12",
       "role_in_argument": "document_content_dispute",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -1062,12 +1062,12 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "legacy-unanchored",
-      "source_uri": "legacy://CL-016/LATAM-2.seg-11-12",
+      "source_uri": "legacy://CL-016/LATAM-2.seg-12-12",
       "source_sha256": "12b3e61837cd08984db912d98e8df32236912a2229b398cc2af8cf74bb09a199",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-2.seg-13-14",
+      "segment_id": "LATAM-2.seg-14-14",
       "role_in_argument": "false_allegations_challenged",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -1076,12 +1076,12 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "legacy-unanchored",
-      "source_uri": "legacy://CL-016/LATAM-2.seg-13-14",
+      "source_uri": "legacy://CL-016/LATAM-2.seg-14-14",
       "source_sha256": "251525172620650fb0c0e25ceaec27b6427e49cdd3443ab9dc090a6ba0b6a597",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-3.seg-0-3",
+      "segment_id": "LATAM-3.seg-1-3",
       "role_in_argument": "statutory_rights_omitted_from_document",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -1090,12 +1090,12 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "legacy-unanchored",
-      "source_uri": "legacy://CL-016/LATAM-3.seg-0-3",
+      "source_uri": "legacy://CL-016/LATAM-3.seg-1-3",
       "source_sha256": "2cac5ef8b2528fd5a27fa26a2a3d6f28463f9b99d1f7ba38ccce6eb6db47aa77",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-3.seg-10-11",
+      "segment_id": "LATAM-3.seg-11-11",
       "role_in_argument": "compensation_information_withheld",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -1104,12 +1104,12 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "legacy-unanchored",
-      "source_uri": "legacy://CL-016/LATAM-3.seg-10-11",
+      "source_uri": "legacy://CL-016/LATAM-3.seg-11-11",
       "source_sha256": "7343fe4599cc7eaeca5d9d2f9cfe74be3775f8aafe4aa0abc4b01f4734ebf576",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-50-52",
+      "segment_id": "LATAM-4.seg-51-52",
       "role_in_argument": "document_validity_challenged",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -1118,12 +1118,12 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "legacy-unanchored",
-      "source_uri": "legacy://CL-016/LATAM-4.seg-50-52",
+      "source_uri": "legacy://CL-016/LATAM-4.seg-51-52",
       "source_sha256": "b4a1ca215d37681a133412e61ddb2c8711a41e4a72fe0eaf89eff824e8998652",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-97-98",
+      "segment_id": "LATAM-4.seg-98-98",
       "role_in_argument": "passenger_rights_not_communicated",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -1132,7 +1132,7 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "legacy-unanchored",
-      "source_uri": "legacy://CL-016/LATAM-4.seg-97-98",
+      "source_uri": "legacy://CL-016/LATAM-4.seg-98-98",
       "source_sha256": "5d935c0d1314996a36b0a6ab92c8fcd824d77b45000087d46bc9e34928e3ff64",
       "audio_uri": null
     }
@@ -1169,7 +1169,7 @@
   ],
   "nexus_matrix": [
     {
-      "fact_id": "LATAM-4.seg-79",
+      "fact_id": "LATAM-4.seg-80",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.sujeto_obligado_transportador",
       "nexus_type": "speaker_identification",
@@ -1177,7 +1177,7 @@
       "rationale_oneline": "Speaker identifies themselves as 'the company' imposing its version, confirming LATAM is the obligated carrier."
     },
     {
-      "fact_id": "LATAM-4.seg-123",
+      "fact_id": "LATAM-4.seg-124",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.sujeto_obligado_transportador",
       "nexus_type": "functional_context",
@@ -1185,7 +1185,7 @@
       "rationale_oneline": "LATAM personnel describe their own role in generating disembarkation documents, confirming carrier status."
     },
     {
-      "fact_id": "LATAM-4.seg-79",
+      "fact_id": "LATAM-4.seg-80",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.denegacion_embarque_involuntaria",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -1193,7 +1193,7 @@
       "rationale_oneline": "Company admits imposing its unilateral version while passenger protests, proving denial was involuntary."
     },
     {
-      "fact_id": "STG-7.seg-55",
+      "fact_id": "STG-7.seg-56",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.denegacion_embarque_involuntaria",
       "nexus_type": "corroborating_admission",
@@ -1201,7 +1201,7 @@
       "rationale_oneline": "PDI officer confirms no aggression occurred, disproving justification for involuntary denial of boarding."
     },
     {
-      "fact_id": "LATAM-3.seg-10-11",
+      "fact_id": "LATAM-3.seg-11-11",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.omision_opcion_reembarque",
       "nexus_type": "circumstantial_omission",
@@ -1209,7 +1209,7 @@
       "rationale_oneline": "Compensation information withheld from passenger demonstrates no re-boarding option was ever offered."
     },
     {
-      "fact_id": "LATAM-4.seg-97-98",
+      "fact_id": "LATAM-4.seg-98-98",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.omision_opcion_reembarque",
       "nexus_type": "circumstantial_omission",
@@ -1217,7 +1217,7 @@
       "rationale_oneline": "Passenger rights were never communicated, confirming alternative transport was never offered."
     },
     {
-      "fact_id": "LATAM-3.seg-10-11",
+      "fact_id": "LATAM-3.seg-11-11",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.omision_opcion_reembolso",
       "nexus_type": "circumstantial_omission",
@@ -1225,7 +1225,7 @@
       "rationale_oneline": "Compensation information withheld confirms refund option was never presented to the passenger."
     },
     {
-      "fact_id": "LATAM-3.seg-0-3",
+      "fact_id": "LATAM-3.seg-1-3",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.omision_opcion_reembolso",
       "nexus_type": "circumstantial_omission",
@@ -1233,7 +1233,7 @@
       "rationale_oneline": "Statutory rights omitted from the document show refund option was systematically excluded."
     },
     {
-      "fact_id": "LATAM-3.seg-0-3",
+      "fact_id": "LATAM-3.seg-1-3",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.2.elem.omision_compensacion",
       "nexus_type": "circumstantial_omission",
@@ -1241,7 +1241,7 @@
       "rationale_oneline": "Document delivered omits all statutory rights including UF compensation required by Art. 133 N°2."
     },
     {
-      "fact_id": "LATAM-4.seg-97-98",
+      "fact_id": "LATAM-4.seg-98-98",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.2.elem.omision_compensacion",
       "nexus_type": "circumstantial_omission",
@@ -1249,7 +1249,7 @@
       "rationale_oneline": "Passenger rights not communicated at any point confirms UF compensation was never offered."
     },
     {
-      "fact_id": "LATAM-4.seg-21",
+      "fact_id": "LATAM-4.seg-22",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.documento_invalido_como_cumplimiento",
       "nexus_type": "direct_admission",
@@ -1257,7 +1257,7 @@
       "rationale_oneline": "LATAM admits none of their documents bear signatures, rendering the delivered letter formally invalid."
     },
     {
-      "fact_id": "LATAM-4.seg-66",
+      "fact_id": "LATAM-4.seg-67",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.documento_invalido_como_cumplimiento",
       "nexus_type": "direct_admission",
@@ -1265,7 +1265,7 @@
       "rationale_oneline": "Staff categorically refuses to sign the document, confirming it lacks authentication required for validity."
     },
     {
-      "fact_id": "LATAM-2.seg-4",
+      "fact_id": "LATAM-2.seg-5",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.documento_invalido_como_cumplimiento",
       "nexus_type": "refusal_to_correct_false_content",
@@ -1273,7 +1273,7 @@
       "rationale_oneline": "Staff refuses to correct false information in the letter, confirming document contains fabricated content."
     },
     {
-      "fact_id": "LATAM-2.seg-13-14",
+      "fact_id": "LATAM-2.seg-14-14",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.documento_invalido_como_cumplimiento",
       "nexus_type": "harm_crystallization",
@@ -1281,7 +1281,7 @@
       "rationale_oneline": "Passenger challenges false allegations in the document, proving its content is untruthful."
     },
     {
-      "fact_id": "LATAM-4.seg-50-52",
+      "fact_id": "LATAM-4.seg-51-52",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.documento_invalido_como_cumplimiento",
       "nexus_type": "system_state_corroboration",
@@ -1289,7 +1289,7 @@
       "rationale_oneline": "Document validity is directly challenged, corroborating its lack of legal standing."
     },
     {
-      "fact_id": "STG-29.seg-14",
+      "fact_id": "STG-29.seg-15",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.fabricacion_documento_fraudulento",
       "nexus_type": "direct_admission",
@@ -1297,7 +1297,7 @@
       "rationale_oneline": "Insider describes the irregular fabrication process: dictation, draft labeling, and printing as final document."
     },
     {
-      "fact_id": "STG-29.seg-12",
+      "fact_id": "STG-29.seg-13",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.fabricacion_documento_fraudulento",
       "nexus_type": "active_concealment_directive",
@@ -1305,7 +1305,7 @@
       "rationale_oneline": "Speaker asks whether contingency letter content can be 'adjusted,' revealing deliberate manipulation."
     },
     {
-      "fact_id": "STG-29.seg-27-30",
+      "fact_id": "STG-29.seg-28-30",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.fabricacion_documento_fraudulento",
       "nexus_type": "functional_context",
@@ -1313,7 +1313,7 @@
       "rationale_oneline": "Broader context of the fabrication process conversation corroborates the irregular document creation."
     },
     {
-      "fact_id": "STG-29.seg-14",
+      "fact_id": "STG-29.seg-15",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.2.elem.elemento_subjetivo_dolo",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -1321,7 +1321,7 @@
       "rationale_oneline": "Detailed knowledge of fabrication process proves intentional, not negligent, misconduct."
     },
     {
-      "fact_id": "STG-29.seg-12",
+      "fact_id": "STG-29.seg-13",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.2.elem.elemento_subjetivo_dolo",
       "nexus_type": "active_concealment_directive",
@@ -1329,7 +1329,7 @@
       "rationale_oneline": "Request to 'adjust' contingency letter content demonstrates premeditated intent to deceive."
     },
     {
-      "fact_id": "LATAM-2.seg-4",
+      "fact_id": "LATAM-2.seg-5",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.2.elem.elemento_subjetivo_dolo",
       "nexus_type": "corroborating_admission",
@@ -1337,7 +1337,7 @@
       "rationale_oneline": "Refusal to correct known false information shows conscious decision to maintain fraudulent content."
     },
     {
-      "fact_id": "LATAM-4.seg-41",
+      "fact_id": "LATAM-4.seg-42",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.2.elem.elemento_subjetivo_dolo",
       "nexus_type": "active_concealment_directive",
@@ -1345,7 +1345,7 @@
       "rationale_oneline": "Denial of CCTV access suggests intentional concealment of evidence contradicting false narrative."
     },
     {
-      "fact_id": "LATAM-4.seg-124",
+      "fact_id": "LATAM-4.seg-125",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.2.elem.elemento_subjetivo_dolo",
       "nexus_type": "active_concealment_directive",
@@ -1353,7 +1353,7 @@
       "rationale_oneline": "Directing passenger to PDI for document access obstructs rights and reveals deliberate evasion strategy."
     },
     {
-      "fact_id": "LATAM-2.seg-0",
+      "fact_id": "LATAM-2.seg-1",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.documento_invalido_como_cumplimiento",
       "nexus_type": "functional_context",
@@ -1361,7 +1361,7 @@
       "rationale_oneline": "Delivery of unsigned letter establishes the moment the invalid document was presented as compliance."
     },
     {
-      "fact_id": "LATAM-4.seg-123",
+      "fact_id": "LATAM-4.seg-124",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.documento_invalido_como_cumplimiento",
       "nexus_type": "direct_admission",
@@ -1369,7 +1369,7 @@
       "rationale_oneline": "Admission that disembarkation letter is 'private' and 'not for passengers' confirms it cannot serve as compliance."
     },
     {
-      "fact_id": "STG-7.seg-44-48",
+      "fact_id": "STG-7.seg-45-48",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.denegacion_embarque_involuntaria",
       "nexus_type": "system_state_corroboration",
@@ -1377,7 +1377,7 @@
       "rationale_oneline": "PDI context confirms allegations used to justify denial were unfounded, proving involuntary nature."
     },
     {
-      "fact_id": "LATAM-2.seg-11-12",
+      "fact_id": "LATAM-2.seg-12-12",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.fabricacion_documento_fraudulento",
       "nexus_type": "harm_crystallization",
@@ -1385,7 +1385,7 @@
       "rationale_oneline": "Dispute over document content confirms the letter contains fabricated information challenged by passenger."
     },
     {
-      "fact_id": "LATAM-2.seg-2-3",
+      "fact_id": "LATAM-2.seg-3-3",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.documento_invalido_como_cumplimiento",
       "nexus_type": "functional_context",

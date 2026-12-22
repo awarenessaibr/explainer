@@ -140,7 +140,7 @@
   "note": "Full JSON reconstruction from markdown – includes all key admissions, legal reasoning, candidate articles, and cross-references.",
   "full_segments": [
     {
-      "segment_id": "STG-29.seg-39",
+      "segment_id": "STG-29.seg-40",
       "role_in_argument": "off_book_routing_admission",
       "audio_offset_start": 253.98,
       "audio_offset_end": 254,
@@ -149,12 +149,12 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-39",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-40",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-5.seg-100",
+      "segment_id": "STG-5.seg-101",
       "role_in_argument": "institutional_pattern_confirmation",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -163,7 +163,7 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "legacy-unanchored",
-      "source_uri": "legacy://CL-034/STG-5.seg-100",
+      "source_uri": "legacy://CL-034/STG-5.seg-101",
       "source_sha256": "db63b0c006798fefed25a8f68731cbf56e53181f997c6c7b21204c7015a39257",
       "audio_uri": null
     }

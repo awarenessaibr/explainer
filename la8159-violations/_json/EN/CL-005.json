@@ -29,7 +29,7 @@
   },
   "incident_timestamp": "2024-07-05T11:00:00-04:00",
   "incident_timestamp_display": "2024-07-05 — Voo LA8159 — Aeroporto SCL",
-  "allegation_summary": "PDI officers reviewed CCTV footage of the boarding area and conclusively determined that no aggression occurred (STG-7.seg-55: 'una agresión a una persona... no hay'). Despite this finding, PDI failed to record the exoneration in the official police report (parte). Instead, officers: (a) instructed LATAM's boss 'Vas a ser como tu persona... NO COMO LATAM' (STG-7.seg-45), redirecting liability; (b) acknowledged 'lesiones no hay' (STG-7.seg-47) but did not document this; and (c) permitted a DGAC report that attributed the removal to process non-compliance while concealing the CCTV finding. The conduct constitutes falsedad ideológica under Art. 193 N°8 CP (ocultación de documento oficial) and is a predicate fact for Art. 211 CP (denuncia calumniosa).",
+  "allegation_summary": "PDI officers reviewed CCTV footage of the boarding area and conclusively determined that no aggression occurred (STG-7.seg-56: 'una agresión a una persona... no hay'). Despite this finding, PDI failed to record the exoneration in the official police report (parte). Instead, officers: (a) instructed LATAM's boss 'Vas a ser como tu persona... NO COMO LATAM' (STG-7.seg-46), redirecting liability; (b) acknowledged 'lesiones no hay' (STG-7.seg-48) but did not document this; and (c) permitted a DGAC report that attributed the removal to process non-compliance while concealing the CCTV finding. The conduct constitutes falsedad ideológica under Art. 193 N°8 CP (ocultación de documento oficial) and is a predicate fact for Art. 211 CP (denuncia calumniosa).",
   "evidentiary_strength": "10 transcript segments from STG-7 documenting the PDI CCTV review, the explicit 'NO COMO LATAM' instruction, the acknowledgment of no injuries, and the DGAC report issuance. The pipeline-assigned confidence of 57% reflects the single-article score of 67.1% discounted by the 0.85 authorities factor. 3 of 7 elements are contested due to uncertainty about the contents of the official report (parte).",
   "legal_theory": "Falsedad Ideológica por Ocultación — Art. 193 N°8 CP",
   "required_elements_status": "ENRICHED",
@@ -44,7 +44,7 @@
       ],
       "duty_bearer": "state",
       "norm_type": "penalty",
-      "applicability_rationale": "PDI officers had a duty to memorialise the CCTV-review finding in an official parte. The verbal finding at seg-55, made in execution of their office, was an act of the office; its non-inclusion in the parte mentioned at seg-75, combined with the immediately preceding coaching at seg-45/seg-62, supports the modality of ocultación under numeral 8.",
+      "applicability_rationale": "PDI officers had a duty to memorialise the CCTV-review finding in an official parte. The verbal finding at seg-56, made in execution of their office, was an act of the office; its non-inclusion in the parte mentioned at seg-76, combined with the immediately preceding coaching at seg-46/seg-63, supports the modality of ocultación under numeral 8.",
       "framework_code": "CHIPENCOD",
       "framework_cache_status": "verified_in_bundle",
       "verbatim_text": "8.° Ocultando en perjuicio del Estado o de un particular cualquier documento oficial."
@@ -56,7 +56,7 @@
       "applicability": "indirect_predicate",
       "duty_bearer": "state",
       "norm_type": "penalty",
-      "applicability_rationale": "Invoked not against PDI but as the predicate offence whose falsity was established by PDI's own CCTV review (seg-55). Anchors materiality of the Art. 193(8) concealment.",
+      "applicability_rationale": "Invoked not against PDI but as the predicate offence whose falsity was established by PDI's own CCTV review (seg-56). Anchors materiality of the Art. 193(8) concealment.",
       "framework_code": "CHIPENCOD",
       "framework_cache_status": "verified_in_bundle",
       "verbatim_text": "El que imputare falsamente a alguna persona haber cometido un crimen o simple delito, siendo sabedor de la falsedad de la imputación, o el que la hiciere de malicia, incurrirá en las penas de reclusión menor en sus grados mínimo a medio y multa de once a quince unidades tributarias mensuales."
@@ -103,9 +103,9 @@
         "element_name": "Sujeto activo: empleado público",
         "status": "established",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-7.seg-55",
-          "STG-7.seg-75"
+          "STG-7.seg-45",
+          "STG-7.seg-56",
+          "STG-7.seg-76"
         ],
         "argument": "Los segmentos muestran que el oficial PDI (PDI-OF) actúa en calidad de funcionario policial durante una diligencia oficial en el aeropuerto, revisando cámaras CCTV y emitiendo conclusiones en el marco de su función investigativa. Su calidad de empleado público no admite controversia.",
         "element_id": "CL.CHIPENCOD.Art.193.8.elem.sujeto_activo",
@@ -118,12 +118,12 @@
         "element_name": "Abuso del oficio: actuación en ejercicio de funciones públicas",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-7.seg-55",
-          "STG-7.seg-61",
-          "STG-7.seg-75"
+          "STG-7.seg-45",
+          "STG-7.seg-56",
+          "STG-7.seg-62",
+          "STG-7.seg-76"
         ],
-        "argument": "El oficial PDI revisa las cámaras CCTV como parte de su función investigativa (seg-44, seg-55), emite conclusiones oficiales sobre la inexistencia de agresión y pasajero disruptivo (seg-61), y luego participa en la emisión del parte (seg-75). Todo ello ocurre dentro de su competencia funcional como policía de investigaciones en un procedimiento aeroportuario.",
+        "argument": "El oficial PDI revisa las cámaras CCTV como parte de su función investigativa (seg-45, seg-56), emite conclusiones oficiales sobre la inexistencia de agresión y pasajero disruptivo (seg-62), y luego participa en la emisión del parte (seg-76). Todo ello ocurre dentro de su competencia funcional como policía de investigaciones en un procedimiento aeroportuario.",
         "element_id": "CL.CHIPENCOD.Art.193.8.elem.abuso_del_oficio",
         "doctrinal_basis": "La falsedad del Art. 193 requiere que el acto se cometa 'abusando de su oficio', es decir, que el funcionario actúe dentro del ámbito de competencia que le confiere su cargo, desviando dicha competencia hacia un fin ilícito.",
         "weaknesses": [
@@ -138,19 +138,19 @@
         "element_name": "Acto del oficio: deber de consignar hallazgo exculpatorio en parte oficial",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-55",
-          "STG-7.seg-61",
-          "STG-7.seg-75",
-          "STG-7.seg-177"
+          "STG-7.seg-56",
+          "STG-7.seg-62",
+          "STG-7.seg-76",
+          "STG-7.seg-178"
         ],
-        "argument": "El oficial PDI constató verbalmente que no existía agresión (seg-55) ni pasajero disruptivo (seg-61), hallazgos que debían quedar plasmados en el parte oficial mencionado en seg-75. El seg-177 confirma que verbalmente se comunicó al afectado que no había denuncia en su contra, pero dicha conclusión no fue incorporada al documento oficial.",
+        "argument": "El oficial PDI constató verbalmente que no existía agresión (seg-56) ni pasajero disruptivo (seg-62), hallazgos que debían quedar plasmados en el parte oficial mencionado en seg-76. El seg-178 confirma que verbalmente se comunicó al afectado que no había denuncia en su contra, pero dicha conclusión no fue incorporada al documento oficial.",
         "element_id": "CL.CHIPENCOD.Art.193.8.elem.acto_del_oficio",
         "doctrinal_basis": "El funcionario policial tiene el deber legal de consignar fielmente en el parte o informe policial todos los hallazgos relevantes de su diligencia, incluyendo aquellos que favorezcan al investigado (arts. 79, 80 y 228 CPP; Protocolo de Actuación PDI).",
         "weaknesses": [
           "No se dispone del texto del parte emitido para verificar su contenido exacto."
         ],
         "open_questions": [
-          "¿Qué contenido específico tiene el parte DGAC/PDI emitido en seg-75?",
+          "¿Qué contenido específico tiene el parte DGAC/PDI emitido en seg-76?",
           "¿Se puede obtener copia del parte para contrastar con los hallazgos verbales?"
         ],
         "article_short": "Art. 193 N° 8 — Ocultación de documento oficial por empleado público (Código Penal)"
@@ -159,12 +159,12 @@
         "element_name": "Modalidad típica: ocultar documento oficial",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-55",
-          "STG-7.seg-61",
+          "STG-7.seg-56",
           "STG-7.seg-62",
-          "STG-7.seg-75"
+          "STG-7.seg-63",
+          "STG-7.seg-76"
         ],
-        "argument": "La ocultación se configura por la omisión deliberada de incluir en el parte oficial (seg-75) el hallazgo exculpatorio derivado de la revisión de CCTV (seg-55, seg-61). La secuencia temporal muestra que inmediatamente antes de emitir el parte, el oficial instruyó a personal LATAM para reformular la denuncia como personal (seg-62), lo que evidencia una estrategia consciente de suprimir del registro oficial la conclusión favorable al afectado.",
+        "argument": "La ocultación se configura por la omisión deliberada de incluir en el parte oficial (seg-76) el hallazgo exculpatorio derivado de la revisión de CCTV (seg-56, seg-62). La secuencia temporal muestra que inmediatamente antes de emitir el parte, el oficial instruyó a personal LATAM para reformular la denuncia como personal (seg-63), lo que evidencia una estrategia consciente de suprimir del registro oficial la conclusión favorable al afectado.",
         "element_id": "CL.CHIPENCOD.Art.193.8.elem.modalidad_ocultacion",
         "doctrinal_basis": "El numeral 8 del Art. 193 sanciona al empleado público que oculta 'cualquier documento oficial'. La doctrina (Etcheberry, Garrido Montt) entiende que la ocultación puede consistir tanto en suprimir materialmente un documento ya existente como en omitir deliberadamente la confección o inclusión de un acto que debía constar documentalmente.",
         "weaknesses": [
@@ -179,11 +179,11 @@
         "element_name": "Objeto material: documento oficial (parte policial / hallazgo CCTV)",
         "status": "contested",
         "evidence": [
-          "STG-7.seg-75",
-          "STG-7.seg-55",
-          "STG-7.seg-177"
+          "STG-7.seg-76",
+          "STG-7.seg-56",
+          "STG-7.seg-178"
         ],
-        "argument": "El parte mencionado en seg-75 es indiscutiblemente un documento oficial. La cuestión controvertida es si el hallazgo verbal de seg-55 (no agresión tras revisión CCTV) debía materializarse como documento oficial autónomo o como contenido del parte. El seg-177 sugiere que la conclusión exculpatoria quedó solo en el plano verbal, sin soporte documental.",
+        "argument": "El parte mencionado en seg-76 es indiscutiblemente un documento oficial. La cuestión controvertida es si el hallazgo verbal de seg-56 (no agresión tras revisión CCTV) debía materializarse como documento oficial autónomo o como contenido del parte. El seg-178 sugiere que la conclusión exculpatoria quedó solo en el plano verbal, sin soporte documental.",
         "element_id": "CL.CHIPENCOD.Art.193.8.elem.objeto_material",
         "doctrinal_basis": "El objeto material del numeral 8 es 'cualquier documento oficial'. La doctrina incluye partes policiales, informes de diligencias y actas de constatación como documentos oficiales en sentido amplio.",
         "weaknesses": [
@@ -200,11 +200,11 @@
         "element_name": "Resultado: perjuicio al Estado o a un particular",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-22",
-          "STG-7.seg-75",
-          "STG-7.seg-177"
+          "STG-7.seg-23",
+          "STG-7.seg-76",
+          "STG-7.seg-178"
         ],
-        "argument": "El perjuicio al particular (pasajero Leandro) se manifiesta en: (1) pérdida del vuelo sin que constara oficialmente su exoneración (seg-75); (2) mantenimiento de un registro adverso en el sistema cuando la investigación lo había exculpado (seg-177); (3) privación de un medio probatorio oficial para ejercer acciones civiles o administrativas contra LATAM. El seg-22 muestra que se le prometió que si tenía razón 'no sería afectado', promesa incumplida por la ocultación.",
+        "argument": "El perjuicio al particular (pasajero Leandro) se manifiesta en: (1) pérdida del vuelo sin que constara oficialmente su exoneración (seg-76); (2) mantenimiento de un registro adverso en el sistema cuando la investigación lo había exculpado (seg-178); (3) privación de un medio probatorio oficial para ejercer acciones civiles o administrativas contra LATAM. El seg-23 muestra que se le prometió que si tenía razón 'no sería afectado', promesa incumplida por la ocultación.",
         "element_id": "CL.CHIPENCOD.Art.193.8.elem.resultado_perjuicio",
         "doctrinal_basis": "El numeral 8 exige que la ocultación sea 'en perjuicio del Estado o de un particular'. El perjuicio puede ser actual o potencial, material o moral, e incluye la afectación de derechos procesales del particular.",
         "weaknesses": [
@@ -219,13 +219,13 @@
         "element_name": "Tipicidad subjetiva: dolo directo de ocultación",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-44",
           "STG-7.seg-45",
-          "STG-7.seg-55",
-          "STG-7.seg-62",
-          "STG-7.seg-75"
+          "STG-7.seg-46",
+          "STG-7.seg-56",
+          "STG-7.seg-63",
+          "STG-7.seg-76"
         ],
-        "argument": "La secuencia probatoria demuestra dolo directo: (1) el oficial conoce el hallazgo exculpatorio porque él mismo lo enuncia (seg-44, seg-55); (2) inmediatamente después instruye a LATAM para reformular la denuncia como personal y no corporativa (seg-45, seg-62), evidenciando conciencia de que el hallazgo oficial contradice la narrativa; (3) pese a ello, emite el parte sin incluir la conclusión exculpatoria (seg-75). La coordinación previa (coaching) descarta error o negligencia.",
+        "argument": "La secuencia probatoria demuestra dolo directo: (1) el oficial conoce el hallazgo exculpatorio porque él mismo lo enuncia (seg-45, seg-56); (2) inmediatamente después instruye a LATAM para reformular la denuncia como personal y no corporativa (seg-46, seg-63), evidenciando conciencia de que el hallazgo oficial contradice la narrativa; (3) pese a ello, emite el parte sin incluir la conclusión exculpatoria (seg-76). La coordinación previa (coaching) descarta error o negligencia.",
         "element_id": "CL.CHIPENCOD.Art.193.8.elem.tipicidad_subjetiva_dolo",
         "doctrinal_basis": "El delito de falsedad documental del Art. 193 es doloso. Se requiere dolo directo: conocimiento de la calidad oficial del documento y voluntad de ocultarlo, con conciencia del perjuicio que se causa.",
         "weaknesses": [
@@ -247,7 +247,7 @@
         "Fetch verbatim text for CL.CHIPENCOD.Art.194 from bcn.cl/leychile to confirm it covers falsedad in partes or informes oficiales by public officials acting in their functions",
         "Confirm whether Art.194 operates as a residual or alternative to Art.193 when the falsedad consists of omitting material facts rather than altering existing text"
       ],
-      "preliminary_view": "Art.194 penalises the same agent class (empleado público) but for falsedades committed in documents other than those enumerated in Art.193. If the DGAC parte at seg-75 is classified as an 'informe' rather than a 'documento público' stricto sensu, Art.194 may be the more precise provision. The PDI officer's omission of the exoneration finding from the parte could fall here if Art.193(8) is held inapplicable on documentary-type grounds.",
+      "preliminary_view": "Art.194 penalises the same agent class (empleado público) but for falsedades committed in documents other than those enumerated in Art.193. If the DGAC parte at seg-76 is classified as an 'informe' rather than a 'documento público' stricto sensu, Art.194 may be the more precise provision. The PDI officer's omission of the exoneration finding from the parte could fall here if Art.193(8) is held inapplicable on documentary-type grounds.",
       "history_note": "Proposed as alternative framing to established Art.193(8); not previously analysed."
     },
     {
@@ -256,7 +256,7 @@
       "framework_cache_status": "not_in_bundle",
       "verification_required": [
         "Fetch verbatim text for CL.CHIPENCOD.Art.196 from bcn.cl/leychile",
-        "Determine whether the parte issued at seg-75 — which omits the CCTV exoneration — qualifies as a 'documento público falso' whose subsequent use (e.g. filing with DGAC or airline records) triggers Art.196 liability for the issuing officer or for LATAM if it later relied on the parte"
+        "Determine whether the parte issued at seg-76 — which omits the CCTV exoneration — qualifies as a 'documento público falso' whose subsequent use (e.g. filing with DGAC or airline records) triggers Art.196 liability for the issuing officer or for LATAM if it later relied on the parte"
       ],
       "preliminary_view": "If the parte was subsequently used by LATAM or DGAC to justify the deplaning or to maintain a 'disruptive passenger' record, the person who knowingly used the incomplete parte could face Art.196 liability. Requires verification of the parte's downstream use.",
       "history_note": "New candidate; complements Art.193(8) on the 'use' side of the falsedad chain."
@@ -267,9 +267,9 @@
       "framework_cache_status": "not_in_bundle",
       "verification_required": [
         "Fetch verbatim text for CL.CHIPENCOD.Art.148 from bcn.cl/leychile",
-        "Assess whether the passenger's continued detention at the airport after PDI confirmed no aggression (seg-55) and no disruptive-passenger classification (seg-61) constitutes an unlawful deprivation of liberty by a public official"
+        "Assess whether the passenger's continued detention at the airport after PDI confirmed no aggression (seg-56) and no disruptive-passenger classification (seg-62) constitutes an unlawful deprivation of liberty by a public official"
       ],
-      "preliminary_view": "After PDI verbally cleared the passenger (seg-55, seg-61, seg-177), any continued restriction on his movement by state agents (PDI/DGAC) without lawful basis could engage Art.148. Requires factual confirmation of whether the passenger was physically prevented from leaving or re-boarding after the exoneration.",
+      "preliminary_view": "After PDI verbally cleared the passenger (seg-56, seg-62, seg-178), any continued restriction on his movement by state agents (PDI/DGAC) without lawful basis could engage Art.148. Requires factual confirmation of whether the passenger was physically prevented from leaving or re-boarding after the exoneration.",
       "history_note": "New candidate; addresses the liberty dimension post-exoneration."
     },
     {
@@ -278,9 +278,9 @@
       "framework_cache_status": "not_in_bundle",
       "verification_required": [
         "Fetch verbatim text for CL.CHIPENCOD.Art.155 from bcn.cl/leychile",
-        "Determine whether the PDI officer's coaching of LATAM personnel (seg-45, seg-62) to file a personal rather than corporate complaint — after confirming no aggression — constitutes an 'apremio ilegítimo' or 'vejación injusta' against the passenger"
+        "Determine whether the PDI officer's coaching of LATAM personnel (seg-46, seg-63) to file a personal rather than corporate complaint — after confirming no aggression — constitutes an 'apremio ilegítimo' or 'vejación injusta' against the passenger"
       ],
-      "preliminary_view": "The coaching sequence (seg-45/seg-62) appears designed to preserve a complaint pathway against the passenger despite the exoneration finding. If this coaching prolonged the passenger's ordeal or facilitated a baseless accusation, it may constitute an abuse of authority under Art.155. Agent-fit is correct: duty bearer is a public official (PDI).",
+      "preliminary_view": "The coaching sequence (seg-46/seg-63) appears designed to preserve a complaint pathway against the passenger despite the exoneration finding. If this coaching prolonged the passenger's ordeal or facilitated a baseless accusation, it may constitute an abuse of authority under Art.155. Agent-fit is correct: duty bearer is a public official (PDI).",
       "history_note": "New candidate; targets the coaching conduct specifically."
     },
     {
@@ -302,7 +302,7 @@
         "Fetch verbatim text for CL.CHIPENCOD.Art.269ter from bcn.cl/leychile (if it exists as a separate provision)",
         "Determine whether the CCTV footage reviewed by PDI was preserved or whether its non-preservation could constitute a separate offence"
       ],
-      "preliminary_view": "If the CCTV footage that PDI reviewed (seg-44) was not preserved or its existence was not documented in the parte, this could constitute concealment or destruction of evidence. Requires verification that Art.269ter exists as a distinct provision and covers this conduct.",
+      "preliminary_view": "If the CCTV footage that PDI reviewed (seg-45) was not preserved or its existence was not documented in the parte, this could constitute concealment or destruction of evidence. Requires verification that Art.269ter exists as a distinct provision and covers this conduct.",
       "history_note": "New candidate; speculative — existence of this specific article number needs confirmation."
     },
     {
@@ -311,7 +311,7 @@
       "framework_cache_status": "not_in_bundle",
       "verification_required": [
         "Fetch verbatim text for CL.CHIPENCOD.Art.228 from bcn.cl/leychile",
-        "Assess whether the issuance of the DGAC parte (seg-75) without the exoneration finding constitutes a 'resolución manifiestamente injusta' or whether Art.228 is limited to judicial officers"
+        "Assess whether the issuance of the DGAC parte (seg-76) without the exoneration finding constitutes a 'resolución manifiestamente injusta' or whether Art.228 is limited to judicial officers"
       ],
       "preliminary_view": "Art.228 may be limited to judges and judicial officers, in which case agent-fit would fail for PDI/DGAC officials. However, some Chilean doctrine extends prevaricación administrativa to non-judicial public officials who knowingly issue unjust administrative acts. Requires careful verification of the article's subjective scope.",
       "history_note": "New candidate; agent-fit is uncertain and must be verified."
@@ -324,7 +324,7 @@
         "Fetch verbatim text for CL.CHIPENCOD.Art.229 from bcn.cl/leychile",
         "Determine whether the negligent failure to include the exoneration in the parte could fall under Art.229 as an alternative to the dolus-based Art.228"
       ],
-      "preliminary_view": "Same agent-fit concern as Art.228. If prevaricación administrativa applies to DGAC/PDI, the negligence variant could serve as a fallback if intent to conceal cannot be proven. The coaching at seg-45/seg-62 strongly suggests intent, making Art.229 a secondary option.",
+      "preliminary_view": "Same agent-fit concern as Art.228. If prevaricación administrativa applies to DGAC/PDI, the negligence variant could serve as a fallback if intent to conceal cannot be proven. The coaching at seg-46/seg-63 strongly suggests intent, making Art.229 a secondary option.",
       "history_note": "New candidate; fallback to Art.228."
     },
     {
@@ -333,7 +333,7 @@
       "framework_cache_status": "not_in_bundle",
       "verification_required": [
         "Fetch verbatim text for CL.CHIPENCOD.Art.206 from bcn.cl/leychile",
-        "Assess whether any subsequent written statement by LATAM personnel (filed as a personal complaint per seg-45/seg-62 coaching) could constitute false testimony if it contradicted the CCTV findings"
+        "Assess whether any subsequent written statement by LATAM personnel (filed as a personal complaint per seg-46/seg-63 coaching) could constitute false testimony if it contradicted the CCTV findings"
       ],
       "preliminary_view": "If the LATAM employee, coached by PDI to file a personal complaint, made statements contradicting the CCTV-confirmed absence of aggression, those statements could constitute falso testimonio. Requires confirmation that a denuncia or declaración in an administrative proceeding triggers Art.206.",
       "history_note": "New candidate; downstream consequence of the coaching conduct."
@@ -357,7 +357,7 @@
         "Fetch verbatim text for CL.CC.Art.2320 from bcn.cl/leychile",
         "Assess whether LATAM as employer is vicariously liable for the acts of its employee who participated in the coaching sequence and filed or facilitated a complaint contradicting the CCTV findings"
       ],
-      "preliminary_view": "Art.2320 establishes vicarious liability for employers. LATAM would be liable for the acts of its personnel (the 'LATAM BOSS' at seg-45) who participated in the scheme to reframe the complaint as personal. The State (Fisco) would similarly be liable for PDI officers under Ley 18.575 Art.42.",
+      "preliminary_view": "Art.2320 establishes vicarious liability for employers. LATAM would be liable for the acts of its personnel (the 'LATAM BOSS' at seg-46) who participated in the scheme to reframe the complaint as personal. The State (Fisco) would similarly be liable for PDI officers under Ley 18.575 Art.42.",
       "history_note": "New candidate; vicarious liability chain."
     },
     {
@@ -423,7 +423,7 @@
         "Fetch verbatim text for CL.CPR.Art.19 numeral 3 from bcn.cl/leychile",
         "Assess whether the concealment of the exoneration finding and the issuance of a parte without it violated the passenger's right to due process"
       ],
-      "preliminary_view": "The DGAC officer at seg-22 explicitly promised that PDI would 'corroborate the truth and give the appropriate resolution' and that if the passenger was right, he would 'not be affected.' PDI did corroborate the truth (seg-55, seg-61) but then concealed it. This violated the passenger's constitutional right to due process and equal protection of the law.",
+      "preliminary_view": "The DGAC officer at seg-23 explicitly promised that PDI would 'corroborate the truth and give the appropriate resolution' and that if the passenger was right, he would 'not be affected.' PDI did corroborate the truth (seg-56, seg-62) but then concealed it. This violated the passenger's constitutional right to due process and equal protection of the law.",
       "history_note": "New candidate; constitutional dimension."
     },
     {
@@ -490,7 +490,7 @@
         "Fetch verbatim text for Ley 19.628 Art.2 and Art.9 from bcn.cl/leychile",
         "Determine whether LATAM or DGAC maintaining a record of the passenger as 'disruptive' — contradicted by PDI's CCTV finding — constitutes unlawful processing of personal data"
       ],
-      "preliminary_view": "If LATAM or DGAC databases record the passenger as 'disruptive' or as having been deplaned for cause, when PDI confirmed no aggression and declined to classify him as disruptive (seg-61), maintaining such records would involve inaccurate personal data. Ley 19.628 Art.6 (right to rectification) and Art.9 (data must be accurate) could be engaged. Exact article numbers require verification.",
+      "preliminary_view": "If LATAM or DGAC databases record the passenger as 'disruptive' or as having been deplaned for cause, when PDI confirmed no aggression and declined to classify him as disruptive (seg-62), maintaining such records would involve inaccurate personal data. Ley 19.628 Art.6 (right to rectification) and Art.9 (data must be accurate) could be engaged. Exact article numbers require verification.",
       "history_note": "New candidate; data protection dimension — article numbers within Ley 19.628 need precise verification."
     },
     {
@@ -551,7 +551,7 @@
     },
     {
       "id": "OQ-CL005-PARTE-CONTENIDO",
-      "question": "¿Cuál es el contenido textual íntegro del parte DGAC/PDI emitido durante la diligencia (referido en seg-75), y en particular, incluye o excluye mención alguna al resultado de la revisión de cámaras CCTV?",
+      "question": "¿Cuál es el contenido textual íntegro del parte DGAC/PDI emitido durante la diligencia (referido en seg-76), y en particular, incluye o excluye mención alguna al resultado de la revisión de cámaras CCTV?",
       "blocks_element": "CL.CHIPENCOD.Art.193.8.elem.acto_del_oficio",
       "priority": "critical",
       "obtaining_method": "Solicitud de acceso a información pública (Ley 20.285) dirigida a la DGAC y/o a la PDI, requiriendo copia íntegra del parte policial o informe de diligencia emitido en la fecha y lugar de los hechos. Subsidiariamente, solicitud al Ministerio Público si existe carpeta investigativa abierta."
@@ -593,7 +593,7 @@
     },
     {
       "id": "OQ-CL005-HALLAZGO-DOC-OFICIAL",
-      "question": "¿La conclusión verbal del oficial PDI sobre la inexistencia de agresión (seg-55, seg-61) constituye, conforme a la normativa administrativa y penal chilena, un hallazgo que debía materializarse como documento oficial autónomo, o bastaba con su inclusión en el parte general?",
+      "question": "¿La conclusión verbal del oficial PDI sobre la inexistencia de agresión (seg-56, seg-62) constituye, conforme a la normativa administrativa y penal chilena, un hallazgo que debía materializarse como documento oficial autónomo, o bastaba con su inclusión en el parte general?",
       "blocks_element": "CL.CHIPENCOD.Art.193.8.elem.objeto_material",
       "priority": "high",
       "obtaining_method": "Análisis doctrinario y normativo: revisar el Reglamento de la PDI, el Manual de Procedimientos Policiales, y los arts. 79, 80 y 228 del CPP sobre obligaciones de documentación de diligencias policiales. Solicitar dictamen o informe a un perito en derecho administrativo policial sobre la obligación de formalizar hallazgos de revisión de CCTV."
@@ -798,7 +798,7 @@
   "note": "Full JSON reconstruction from markdown – includes all key admissions, legal reasoning, candidate articles, and cross-references.",
   "full_segments": [
     {
-      "segment_id": "STG-7.seg-22",
+      "segment_id": "STG-7.seg-23",
       "role_in_argument": "dgac_procedural_framing_pre_investigation",
       "audio_offset_start": 193.93,
       "audio_offset_end": 246.79,
@@ -807,12 +807,12 @@
       "verbatim_sha256": "2b9ad43717f197279145956e53c4f9d940b54e8ed5bce45aa6ec88cbaa000e75",
       "translation_en": "What happens — I'll explain again so you understand — the people in charge of the process, speaking generally, the people in charge of the process indicate that a certain person did NOT follow the procedures. We go and explain that you have to FOLLOW the procedures because you cannot be on the aircraft because you did NOT follow a certain procedure, and unfortunately you cannot be on the aircraft because you have to FOLLOW all the procedures… LET ME FINISH, THIS IS HOW IT WORKS: and then subsequently if you don't want to deplane, the captain gives the order to deplane, and then as you saw, a security person came and deplaned you, based on what you were told you did not comply with. Now, if you tell me that all of that is incorrect, that you DID comply, that you did everything right — now that the police are on the case, they will look at the situation, corroborate the truth, and give the appropriate resolution. If indeed you are right about everything, you will not be affected, afterwards you'll be able to take… [Passenger: I'm already affected.] No, but as I say, I mean legally, and afterwards they will take the appropriate measure, and I believe it falls to you, given that you've been affected in the way you're telling me.",
       "transcription_notes": "Speaker is DGAC official explaining the removal process and promising that police investigation (PDI) will 'corroborate the truth.' This sets the baseline expectation that the CCTV review outcome would be officially recorded.",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-22",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-23",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-44",
+      "segment_id": "STG-7.seg-45",
       "role_in_argument": "cctv_review_no_aggression_finding",
       "audio_offset_start": 403.07,
       "audio_offset_end": 406.41,
@@ -821,12 +821,12 @@
       "verbatim_sha256": "717cb02e2e593a04e477689421146e9cdc6f85f5e53a98d767684306d98d2fa6",
       "translation_en": "When I tell you that there is no aggression, as you've seen on the camera and all that…",
       "transcription_notes": "PDI officer addressing LATAM boss, referencing the completed CCTV review and its exonerating conclusion. Core evidentiary finding later concealed from the official parte.",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-44",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-45",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-45",
+      "segment_id": "STG-7.seg-46",
       "role_in_argument": "coaching_latam_personal_not_corporate_complaint",
       "audio_offset_start": 406.41,
       "audio_offset_end": 411.72,
@@ -835,12 +835,12 @@
       "verbatim_sha256": "1e3db8678acfb66b21764a3b166b2b04b4391a7445456fc62f75108264a9e280",
       "translation_en": "You're going to do it as yourself personally… NOT AS LATAM… understood?!",
       "transcription_notes": "PDI or interlocutor coaching the LATAM boss to file any complaint in a personal capacity rather than as a LATAM representative, effectively stripping the complaint of corporate-backed evidentiary weight and distancing the airline from the false accusation.",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-45",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-46",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-47",
+      "segment_id": "STG-7.seg-48",
       "role_in_argument": "pdi_confirms_no_injuries",
       "audio_offset_start": 418,
       "audio_offset_end": 421.18,
@@ -849,12 +849,12 @@
       "verbatim_sha256": "a9a295997490899fd6c9b1c9f47f26312fcab4bef99eb67d7e70b82729ba2f2a",
       "translation_en": "In this case, on that front, there are no injuries.",
       "transcription_notes": "PDI instructing LATAM boss; explicit official finding of no injuries, reinforcing the absence of any aggression.",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-47",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-48",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-55",
+      "segment_id": "STG-7.seg-56",
       "role_in_argument": "core_exoneration_no_aggression_confirmed",
       "audio_offset_start": 445,
       "audio_offset_end": 450.1,
@@ -863,12 +863,12 @@
       "verbatim_sha256": "d70e1866257182fa570b2ef324155131c50e07dc6f721cc0df6e31753b5c3596",
       "translation_en": "But in itself, an aggression against a person… there is none.",
       "transcription_notes": "Central exonerating statement by PDI officer after CCTV review. This is the finding whose omission from the official parte grounds the Art. 193(8) concealment charge.",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-55",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-56",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-57",
+      "segment_id": "STG-7.seg-58",
       "role_in_argument": "icao_disruptive_passenger_framing_questioned",
       "audio_offset_start": 454,
       "audio_offset_end": 465,
@@ -877,12 +877,12 @@
       "verbatim_sha256": "15422873ff64152b93d9f285dfa1e540a8cd81c9fb9440aa0c5c0b5eb24a513e",
       "translation_en": "And the issue obviously of… the deplaning and that… for him to be a disruptive passenger… as declared… (ICAO?)…",
       "transcription_notes": "PDI officer raising the ICAO disruptive-passenger framework and questioning whether the deplaning meets that threshold. Partial/unclear transcription of 'ICAO' reference.",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-57",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-58",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-61",
+      "segment_id": "STG-7.seg-62",
       "role_in_argument": "disruptive_passenger_classification_rejected",
       "audio_offset_start": 475.3,
       "audio_offset_end": 482.5,
@@ -891,12 +891,12 @@
       "verbatim_sha256": "4c57f63ca340e02e87cda696fa4880ae8d3b70260a179b199b6718f3e62a8ab6",
       "translation_en": "Uhh, right, in that sense… right, disruptive passenger… I didn't see it… I don't declare it.",
       "transcription_notes": "PDI officer explicitly declining to classify the passenger as disruptive, directly negating the airline's stated justification for the removal.",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-61",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-62",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-62",
+      "segment_id": "STG-7.seg-63",
       "role_in_argument": "coaching_complaint_as_personal_not_corporate",
       "audio_offset_start": 482,
       "audio_offset_end": 489.25,
@@ -904,13 +904,13 @@
       "verbatim_es": "**** Por ese motivo podemos tomarte una denuncia pero es como tu persona, no como LATAM..",
       "verbatim_sha256": "7a78dfe560e4a1c7ff0937326a78de2fe8fa0a1e8541cde81b36c9f024c62d12",
       "translation_en": "For that reason we can take a complaint from you, but it would be as yourself personally, not as LATAM.",
-      "transcription_notes": "PDI officer reiterating the coaching from seg-45: any complaint must be filed personally, not on behalf of LATAM, consistent with the finding that no corporate-level offence (aggression/disruption) occurred.",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-62",
+      "transcription_notes": "PDI officer reiterating the coaching from seg-46: any complaint must be filed personally, not on behalf of LATAM, consistent with the finding that no corporate-level offence (aggression/disruption) occurred.",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-63",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-75",
+      "segment_id": "STG-7.seg-76",
       "role_in_argument": "parte_issued_without_exoneration_finding",
       "audio_offset_start": 565,
       "audio_offset_end": 573.69,
@@ -918,13 +918,13 @@
       "verbatim_es": "Ya Leandro, ja voy dar el parte de la direcion general de aeronautica, lamentamos que tenga perdido tu vuelo, que esta decicion no la decidimos nosotros",
       "verbatim_sha256": "f5dc716aa00e245eff0dcd19d4064fe9eebec3c6319de7d2c50c05c48774b713",
       "translation_en": "Alright Leandro, I'm going to issue the report from the General Directorate of Civil Aeronautics. We're sorry you lost your flight; this decision was not made by us.",
-      "transcription_notes": "Official parte is announced but the CCTV exoneration findings (seg-44, seg-55, seg-61) are not mentioned as included. This is the act of omission grounding the Art. 193(8) ocultación charge.",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-75",
+      "transcription_notes": "Official parte is announced but the CCTV exoneration findings (seg-45, seg-56, seg-62) are not mentioned as included. This is the act of omission grounding the Art. 193(8) ocultación charge.",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-76",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-177",
+      "segment_id": "STG-7.seg-178",
       "role_in_argument": "pdi_verbal_clearance_not_memorialised",
       "audio_offset_start": 1084.28,
       "audio_offset_end": 1102.71,
@@ -933,7 +933,7 @@
       "verbatim_sha256": "098a3b1fd9e258070f279e08f0cece90112ec44c66c2ccfbc7cd7d8fa04d6308",
       "translation_en": "They in the system will have that you arrived on time, that everything was fine with you, that there is no complaint against you, okay? And you'll say, very well. Here there is a problem — the problem perhaps is particular, but with the person who dealt with you — but there's nothing about you arriving late, you had no problem…",
       "transcription_notes": "PDI verbally confirms full clearance of the passenger — on time, no complaint, no issue — yet this comprehensive exoneration was never reduced to writing in the official parte, reinforcing the concealment pattern.",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-177",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-178",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     }
@@ -973,7 +973,7 @@
   ],
   "nexus_matrix": [
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.8.elem.sujeto_activo",
       "nexus_type": "speaker_identification",
@@ -981,7 +981,7 @@
       "rationale_oneline": "DGAC officer self-identifies as issuing the official report, confirming public-employee status."
     },
     {
-      "fact_id": "STG-7.seg-22",
+      "fact_id": "STG-7.seg-23",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.8.elem.sujeto_activo",
       "nexus_type": "functional_context",
@@ -989,7 +989,7 @@
       "rationale_oneline": "Speaker exercises DGAC procedural authority over deplaning, establishing public-function role."
     },
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.8.elem.abuso_del_oficio",
       "nexus_type": "functional_context",
@@ -997,7 +997,7 @@
       "rationale_oneline": "Officer issues DGAC parte in exercise of official aeronautical-authority functions."
     },
     {
-      "fact_id": "STG-7.seg-22",
+      "fact_id": "STG-7.seg-23",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.8.elem.abuso_del_oficio",
       "nexus_type": "functional_context",
@@ -1005,7 +1005,7 @@
       "rationale_oneline": "DGAC agent explains he administers the deplaning process under official aeronautical mandate."
     },
     {
-      "fact_id": "STG-7.seg-55",
+      "fact_id": "STG-7.seg-56",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.8.elem.acto_del_oficio",
       "nexus_type": "system_state_corroboration",
@@ -1013,7 +1013,7 @@
       "rationale_oneline": "PDI confirms no aggression occurred — an exculpatory finding that should have been recorded in the parte."
     },
     {
-      "fact_id": "STG-7.seg-61",
+      "fact_id": "STG-7.seg-62",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.8.elem.acto_del_oficio",
       "nexus_type": "system_state_corroboration",
@@ -1021,7 +1021,7 @@
       "rationale_oneline": "PDI officer refuses to classify passenger as disruptive — exculpatory conclusion requiring official memorialization."
     },
     {
-      "fact_id": "STG-7.seg-177",
+      "fact_id": "STG-7.seg-178",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.8.elem.acto_del_oficio",
       "nexus_type": "circumstantial_omission",
@@ -1029,7 +1029,7 @@
       "rationale_oneline": "PDI verbally clears passenger but acknowledges clearance will not appear in any written record."
     },
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.8.elem.modalidad_ocultacion",
       "nexus_type": "circumstantial_omission",
@@ -1037,7 +1037,7 @@
       "rationale_oneline": "DGAC parte is issued without incorporating the exoneration findings, effectively concealing them."
     },
     {
-      "fact_id": "STG-7.seg-177",
+      "fact_id": "STG-7.seg-178",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.8.elem.modalidad_ocultacion",
       "nexus_type": "circumstantial_omission",
@@ -1045,7 +1045,7 @@
       "rationale_oneline": "Verbal clearance is deliberately not memorialized, suppressing exculpatory evidence from official records."
     },
     {
-      "fact_id": "STG-7.seg-44",
+      "fact_id": "STG-7.seg-45",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.8.elem.objeto_material",
       "nexus_type": "system_state_corroboration",
@@ -1053,7 +1053,7 @@
       "rationale_oneline": "CCTV review confirms no aggression — this finding constitutes the official document content that was suppressed."
     },
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.8.elem.objeto_material",
       "nexus_type": "direct_admission",
@@ -1061,7 +1061,7 @@
       "rationale_oneline": "Officer explicitly references issuing the DGAC parte — the official document from which findings were omitted."
     },
     {
-      "fact_id": "STG-7.seg-47",
+      "fact_id": "STG-7.seg-48",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.8.elem.resultado_perjuicio",
       "nexus_type": "harm_crystallization",
@@ -1069,7 +1069,7 @@
       "rationale_oneline": "Despite confirmed absence of injuries, passenger remains subject to deplaning consequences — harm from omission."
     },
     {
-      "fact_id": "STG-7.seg-22",
+      "fact_id": "STG-7.seg-23",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.8.elem.resultado_perjuicio",
       "nexus_type": "harm_crystallization",
@@ -1077,7 +1077,7 @@
       "rationale_oneline": "Passenger states 'I'm already affected'; officer acknowledges legal harm yet proceeds without recording exoneration."
     },
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.8.elem.resultado_perjuicio",
       "nexus_type": "harm_crystallization",
@@ -1085,7 +1085,7 @@
       "rationale_oneline": "Parte issued without exoneration causes passenger to lose flight and face unresolved official record of non-compliance."
     },
     {
-      "fact_id": "STG-7.seg-45",
+      "fact_id": "STG-7.seg-46",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.8.elem.tipicidad_subjetiva_dolo",
       "nexus_type": "active_concealment_directive",
@@ -1093,7 +1093,7 @@
       "rationale_oneline": "Coaching LATAM employee to file personally, not corporately, reveals deliberate intent to keep exoneration off official records."
     },
     {
-      "fact_id": "STG-7.seg-62",
+      "fact_id": "STG-7.seg-63",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.8.elem.tipicidad_subjetiva_dolo",
       "nexus_type": "active_concealment_directive",
@@ -1101,7 +1101,7 @@
       "rationale_oneline": "Repeated instruction to file as personal not LATAM demonstrates conscious strategy to avoid official documentation of findings."
     },
     {
-      "fact_id": "STG-7.seg-57",
+      "fact_id": "STG-7.seg-58",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.8.elem.tipicidad_subjetiva_dolo",
       "nexus_type": "contemporaneous_admission_of_intent",

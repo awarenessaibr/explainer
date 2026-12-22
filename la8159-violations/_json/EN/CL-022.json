@@ -87,10 +87,10 @@
         "element_name": "Sujeto obligado: transportador aéreo",
         "status": "established",
         "evidence": [
-          "STG-7.seg-22",
-          "STG-7.seg-75"
+          "STG-7.seg-23",
+          "STG-7.seg-76"
         ],
-        "argument": "El segmento STG-7.seg-22 muestra que la DGAC estaba presente en el momento de la denegación de embarque y actuó como intermediaria entre el transportador y el pasajero. El segmento STG-7.seg-75 confirma que la DGAC emitió un parte oficial, reconociendo su intervención institucional en el evento. Queda acreditado que existía un transportador que denegó el embarque y que la DGAC tenía conocimiento directo del hecho.",
+        "argument": "El segmento STG-7.seg-23 muestra que la DGAC estaba presente en el momento de la denegación de embarque y actuó como intermediaria entre el transportador y el pasajero. El segmento STG-7.seg-76 confirma que la DGAC emitió un parte oficial, reconociendo su intervención institucional en el evento. Queda acreditado que existía un transportador que denegó el embarque y que la DGAC tenía conocimiento directo del hecho.",
         "element_id": "CL.CACH.Art.133.1.elem.sujeto_obligado_transportador",
         "doctrinal_basis": "Art. 133 impone obligaciones al 'transportador' que deniega el embarque. La DGAC, como autoridad fiscalizadora conforme al Código Aeronáutico y la Ley 16.752, tiene el deber de velar por el cumplimiento de estas obligaciones por parte del transportador.",
         "weaknesses": [],
@@ -103,10 +103,10 @@
         "element_name": "Hecho material: denegación efectiva de embarque",
         "status": "established",
         "evidence": [
-          "STG-7.seg-22",
-          "STG-7.seg-75"
+          "STG-7.seg-23",
+          "STG-7.seg-76"
         ],
-        "argument": "El segmento STG-7.seg-22 describe explícitamente que el pasajero fue descendido del aeronave por orden del capitán y con intervención de personal de seguridad. El segmento STG-7.seg-75 confirma que el pasajero 'perdió su vuelo'. Ambos segmentos acreditan de manera dispositiva que se produjo una denegación efectiva de embarque (remoción forzada equivalente).",
+        "argument": "El segmento STG-7.seg-23 describe explícitamente que el pasajero fue descendido del aeronave por orden del capitán y con intervención de personal de seguridad. El segmento STG-7.seg-76 confirma que el pasajero 'perdió su vuelo'. Ambos segmentos acreditan de manera dispositiva que se produjo una denegación efectiva de embarque (remoción forzada equivalente).",
         "element_id": "CL.CACH.Art.133.1.elem.denegacion_de_embarque",
         "doctrinal_basis": "El supuesto de hecho del Art. 133 es que el transportador 'deniegue el embarque' a un pasajero con billete válido. La denegación puede ser directa o mediante remoción forzada del pasajero ya embarcado, lo que constituye una denegación de facto.",
         "weaknesses": [],
@@ -117,10 +117,10 @@
         "element_name": "Obligación N°1: ofrecimiento de alternativas a elección del pasajero (embarque alternativo o reembolso)",
         "status": "missing",
         "evidence": [
-          "STG-7.seg-22",
-          "STG-7.seg-75"
+          "STG-7.seg-23",
+          "STG-7.seg-76"
         ],
-        "argument": "Ninguno de los segmentos disponibles evidencia que el transportador haya ofrecido al pasajero la opción de embarcar en un vuelo alternativo ni el reembolso del billete. El segmento STG-7.seg-22 muestra que la DGAC se limitó a explicar el procedimiento de remoción sin mencionar derechos compensatorios. El segmento STG-7.seg-75 confirma la pérdida del vuelo sin referencia a alternativas ofrecidas. La ausencia de este ofrecimiento constituye un incumplimiento del Art. 133 N°1 que la DGAC debió fiscalizar.",
+        "argument": "Ninguno de los segmentos disponibles evidencia que el transportador haya ofrecido al pasajero la opción de embarcar en un vuelo alternativo ni el reembolso del billete. El segmento STG-7.seg-23 muestra que la DGAC se limitó a explicar el procedimiento de remoción sin mencionar derechos compensatorios. El segmento STG-7.seg-76 confirma la pérdida del vuelo sin referencia a alternativas ofrecidas. La ausencia de este ofrecimiento constituye un incumplimiento del Art. 133 N°1 que la DGAC debió fiscalizar.",
         "element_id": "CL.CACH.Art.133.1.elem.ofrecimiento_alternativas_pasajero",
         "doctrinal_basis": "Art. 133 N°1 exige que, producida la denegación, el transportador ofrezca al pasajero, a su elección: (a) embarque en el siguiente vuelo disponible o transporte alternativo, o (b) reembolso total del billete si desiste del contrato.",
         "weaknesses": [
@@ -135,10 +135,10 @@
         "element_name": "Obligación N°2: ofrecimiento de compensación por el transportador",
         "status": "missing",
         "evidence": [
-          "STG-7.seg-22",
-          "STG-7.seg-75"
+          "STG-7.seg-23",
+          "STG-7.seg-76"
         ],
-        "argument": "No existe en los segmentos disponibles evidencia alguna de que el transportador haya ofrecido compensación al pasajero. La DGAC, presente durante todo el incidente según STG-7.seg-22, no exigió ni verificó el cumplimiento de esta obligación. El segmento STG-7.seg-75 muestra que la DGAC se limitó a lamentar la pérdida del vuelo sin referencia a compensación alguna.",
+        "argument": "No existe en los segmentos disponibles evidencia alguna de que el transportador haya ofrecido compensación al pasajero. La DGAC, presente durante todo el incidente según STG-7.seg-23, no exigió ni verificó el cumplimiento de esta obligación. El segmento STG-7.seg-76 muestra que la DGAC se limitó a lamentar la pérdida del vuelo sin referencia a compensación alguna.",
         "element_id": "CL.CACH.Art.133.2.elem.ofrecimiento_compensacion",
         "doctrinal_basis": "Art. 133 N°2 establece que el transportador deberá ofrecer una compensación al pasajero cuyo embarque fue denegado, adicional a las alternativas del N°1.",
         "weaknesses": [
@@ -153,10 +153,10 @@
         "element_name": "Deber de fiscalización de la DGAC sobre cumplimiento del Art. 133",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-22",
-          "STG-7.seg-75"
+          "STG-7.seg-23",
+          "STG-7.seg-76"
         ],
-        "argument": "El segmento STG-7.seg-22 demuestra que la DGAC estaba presente y participó activamente en la gestión del incidente, explicando al pasajero los procedimientos. El segmento STG-7.seg-75 confirma que la DGAC emitió un parte oficial. Pese a esta presencia activa, no consta que la DGAC haya exigido al transportador el cumplimiento de las obligaciones del Art. 133 N°1 y N°2. La presencia institucional sin fiscalización efectiva configura una omisión del deber de supervisión.",
+        "argument": "El segmento STG-7.seg-23 demuestra que la DGAC estaba presente y participó activamente en la gestión del incidente, explicando al pasajero los procedimientos. El segmento STG-7.seg-76 confirma que la DGAC emitió un parte oficial. Pese a esta presencia activa, no consta que la DGAC haya exigido al transportador el cumplimiento de las obligaciones del Art. 133 N°1 y N°2. La presencia institucional sin fiscalización efectiva configura una omisión del deber de supervisión.",
         "element_id": "CL.CACH.Art.133.elem.deber_fiscalizador_dgac",
         "doctrinal_basis": "La DGAC, conforme a la Ley 16.752 y el Código Aeronáutico, es la autoridad encargada de fiscalizar el cumplimiento de las normas aeronáuticas, incluyendo los derechos de los pasajeros establecidos en el Art. 133. Su presencia en el evento genera un deber activo de intervención.",
         "weaknesses": [
@@ -171,15 +171,15 @@
         "element_name": "Falsedad de la causal invocada para la denegación de embarque",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-29.seg-43"
+          "STG-7.seg-45",
+          "STG-29.seg-44"
         ],
-        "argument": "El segmento STG-7.seg-44 registra que un oficial de la PDI confirmó, tras revisión de cámaras CCTV, que no hubo agresión alguna por parte del pasajero. El segmento STG-29.seg-43 recoge la afirmación del pasajero de que ambas acusaciones fueron confirmadas como falsas, instando a verificar con la PDI. La convergencia de estos segmentos indica fuertemente que las causales invocadas por el transportador para la remoción eran infundadas, lo que hace aún más grave la omisión de la DGAC en fiscalizar y exigir el cumplimiento del Art. 133.",
+        "argument": "El segmento STG-7.seg-45 registra que un oficial de la PDI confirmó, tras revisión de cámaras CCTV, que no hubo agresión alguna por parte del pasajero. El segmento STG-29.seg-44 recoge la afirmación del pasajero de que ambas acusaciones fueron confirmadas como falsas, instando a verificar con la PDI. La convergencia de estos segmentos indica fuertemente que las causales invocadas por el transportador para la remoción eran infundadas, lo que hace aún más grave la omisión de la DGAC en fiscalizar y exigir el cumplimiento del Art. 133.",
         "element_id": "CL.CACH.Art.133.elem.falsedad_causal_denegacion",
         "doctrinal_basis": "Si la causal invocada por el transportador para denegar el embarque resulta ser falsa, la denegación carece de justificación legítima, reforzando la obligatoriedad de las compensaciones del Art. 133 y agravando la omisión fiscalizadora de la DGAC.",
         "weaknesses": [
-          "El segmento STG-7.seg-44 es una declaración parcial del oficial PDI, no un informe formal completo.",
-          "El segmento STG-29.seg-43 proviene del propio pasajero afectado."
+          "El segmento STG-7.seg-45 es una declaración parcial del oficial PDI, no un informe formal completo.",
+          "El segmento STG-29.seg-44 proviene del propio pasajero afectado."
         ],
         "open_questions": [
           "¿Existe un informe formal de la PDI que documente la revisión de CCTV y sus conclusiones?",
@@ -191,11 +191,11 @@
         "element_name": "Conocimiento de la DGAC sobre la falsedad de las causales",
         "status": "contested",
         "evidence": [
-          "STG-7.seg-22",
-          "STG-7.seg-44",
-          "STG-7.seg-75"
+          "STG-7.seg-23",
+          "STG-7.seg-45",
+          "STG-7.seg-76"
         ],
-        "argument": "El segmento STG-7.seg-22 muestra que la DGAC fue informada por el pasajero de que las acusaciones eran incorrectas, y el propio funcionario reconoció que la policía 'va a corroborar la verdad'. El segmento STG-7.seg-44 indica que la PDI confirmó la ausencia de agresión tras revisar cámaras, información que presumiblemente fue compartida con la DGAC presente en el lugar. Sin embargo, el segmento STG-7.seg-75 muestra que la DGAC procedió a emitir su parte sin modificar su posición. Queda en disputa si la DGAC tuvo conocimiento efectivo y oportuno de la confirmación de falsedad antes de cerrar su actuación.",
+        "argument": "El segmento STG-7.seg-23 muestra que la DGAC fue informada por el pasajero de que las acusaciones eran incorrectas, y el propio funcionario reconoció que la policía 'va a corroborar la verdad'. El segmento STG-7.seg-45 indica que la PDI confirmó la ausencia de agresión tras revisar cámaras, información que presumiblemente fue compartida con la DGAC presente en el lugar. Sin embargo, el segmento STG-7.seg-76 muestra que la DGAC procedió a emitir su parte sin modificar su posición. Queda en disputa si la DGAC tuvo conocimiento efectivo y oportuno de la confirmación de falsedad antes de cerrar su actuación.",
         "element_id": "CL.CACH.Art.133.elem.conocimiento_dgac_de_falsedad",
         "doctrinal_basis": "El conocimiento por parte de la DGAC de que las causales de denegación eran falsas transforma su omisión de mera negligencia en una abdicación consciente de su mandato fiscalizador, agravando la infracción.",
         "weaknesses": [
@@ -212,10 +212,10 @@
         "element_name": "Perjuicio sufrido por el pasajero",
         "status": "established",
         "evidence": [
-          "STG-7.seg-22",
-          "STG-7.seg-75"
+          "STG-7.seg-23",
+          "STG-7.seg-76"
         ],
-        "argument": "El segmento STG-7.seg-75 confirma expresamente que el pasajero perdió su vuelo. En el segmento STG-7.seg-22, el propio pasajero declara 'Yo ya estoy afectado', y el funcionario DGAC reconoce implícitamente el perjuicio al referirse a medidas legales posteriores. La pérdida del vuelo sin ofrecimiento de alternativas ni compensación constituye un perjuicio acreditado.",
+        "argument": "El segmento STG-7.seg-76 confirma expresamente que el pasajero perdió su vuelo. En el segmento STG-7.seg-23, el propio pasajero declara 'Yo ya estoy afectado', y el funcionario DGAC reconoce implícitamente el perjuicio al referirse a medidas legales posteriores. La pérdida del vuelo sin ofrecimiento de alternativas ni compensación constituye un perjuicio acreditado.",
         "element_id": "CL.CACH.Art.133.elem.perjuicio_pasajero",
         "doctrinal_basis": "El incumplimiento del Art. 133 genera un perjuicio directo al pasajero que pierde su vuelo sin recibir las alternativas ni la compensación legalmente establecidas.",
         "weaknesses": [],
@@ -324,7 +324,7 @@
       "history_note": "Proposed as the specific enforcement-powers article. Exact numbering uncertain — verification needed against the actual CACH text."
     }
   ],
-  "legal_reasoning": "**Applicable Framework**: Código Aeronáutico de Chile (CACH), Art. 133 — carrier obligations upon denied boarding. DGAC's organic law (Ley 16.752) and Ley 18.575 (Bases de la Administración del Estado) establish its enforcement mandate. The claim is not that the carrier denied boarding (a separate violation) but that DGAC abdicated its oversight duty.\n\n**Factual Subsumption**: (1) A DGAC agent was present at the airport and narrated the carrier's removal process in detail (STG-7.seg-22). (2) The agent deferred entirely to the carrier's version and redirected the passenger to police (STG-7.seg-22). (3) PDI CCTV review confirmed no aggression occurred (STG-7.seg-44) — exculpatory evidence available to DGAC. (4) The passenger demanded PDI confirmation of disproven accusations (STG-29.seg-43) — DGAC did not act. (5) DGAC expressly disclaimed decision-making authority: \"esta decisión no la decidimos nosotros\" (STG-7.seg-75). (6) The passenger suffered concrete harm — missed flight (STG-7.seg-75, STG-7.seg-22).\n\n**Nexus Fact-Norm**: DGAC's express abdication confession + CCTV evidence of passenger exoneration + failure to offer Art. 133 statutory options to the passenger = regulatory oversight failure. The nexus is stronger than in CL-008 (which covers parallel DGAC conduct under a different theory) because CL-022 has the direct admission.\n\n**Evidentiary Strength**: 4 segments, 2 transcripts, 20 nexus entries, single strong article (0.713). Confidence 0.61. The two weak elements (omisión de opciones §1, omisión compensación §2) are natural candidates for strengthening through discovery.\n\n**Severity Assessment**: HIGH — (1) DGAC is the sole regulatory authority for civil aviation in Chile, (2) its abdication creates systemic immunity for carrier non-compliance, (3) the \"no signatures\" / lifetime ban scheme could not have proceeded without DGAC passivity, (4) express admission of non-exercise of authority.\n\n---",
+  "legal_reasoning": "**Applicable Framework**: Código Aeronáutico de Chile (CACH), Art. 133 — carrier obligations upon denied boarding. DGAC's organic law (Ley 16.752) and Ley 18.575 (Bases de la Administración del Estado) establish its enforcement mandate. The claim is not that the carrier denied boarding (a separate violation) but that DGAC abdicated its oversight duty.\n\n**Factual Subsumption**: (1) A DGAC agent was present at the airport and narrated the carrier's removal process in detail (STG-7.seg-23). (2) The agent deferred entirely to the carrier's version and redirected the passenger to police (STG-7.seg-23). (3) PDI CCTV review confirmed no aggression occurred (STG-7.seg-45) — exculpatory evidence available to DGAC. (4) The passenger demanded PDI confirmation of disproven accusations (STG-29.seg-44) — DGAC did not act. (5) DGAC expressly disclaimed decision-making authority: \"esta decisión no la decidimos nosotros\" (STG-7.seg-76). (6) The passenger suffered concrete harm — missed flight (STG-7.seg-76, STG-7.seg-23).\n\n**Nexus Fact-Norm**: DGAC's express abdication confession + CCTV evidence of passenger exoneration + failure to offer Art. 133 statutory options to the passenger = regulatory oversight failure. The nexus is stronger than in CL-008 (which covers parallel DGAC conduct under a different theory) because CL-022 has the direct admission.\n\n**Evidentiary Strength**: 4 segments, 2 transcripts, 20 nexus entries, single strong article (0.713). Confidence 0.61. The two weak elements (omisión de opciones §1, omisión compensación §2) are natural candidates for strengthening through discovery.\n\n**Severity Assessment**: HIGH — (1) DGAC is the sole regulatory authority for civil aviation in Chile, (2) its abdication creates systemic immunity for carrier non-compliance, (3) the \"no signatures\" / lifetime ban scheme could not have proceeded without DGAC passivity, (4) express admission of non-exercise of authority.\n\n---",
   "authorities": [],
   "open_questions": [
     {
@@ -335,13 +335,13 @@
     },
     {
       "id": "`OQ-022-DGAC-PARTE-FORMAL`",
-      "question": "¿Existe el parte formal DGAC de STG-7.seg-75? ¿Contenido íntegro?",
+      "question": "¿Existe el parte formal DGAC de STG-7.seg-76? ¿Contenido íntegro?",
       "blocks_element": "abdication_dgac_oversight",
       "priority": "critical"
     },
     {
       "id": "`OQ-022-DGAC-SPEAKER-IDENTITY`",
-      "question": "¿El hablante en STG-7.seg-75 es DGAC o exclusivamente PDI?",
+      "question": "¿El hablante en STG-7.seg-76 es DGAC o exclusivamente PDI?",
       "blocks_element": "abdication_dgac_oversight",
       "priority": "high"
     },
@@ -377,7 +377,7 @@
     },
     {
       "id": "`OQ-022-PDI-CAMERA-REVIEW-FORMAL`",
-      "question": "¿Acta formal de revisión de cámaras PDI mencionada en STG-7.seg-44?",
+      "question": "¿Acta formal de revisión de cámaras PDI mencionada en STG-7.seg-45?",
       "blocks_element": "modalidad_incumplimiento_proceso",
       "priority": "medium"
     },
@@ -622,7 +622,7 @@
   "note": "Full JSON reconstruction from markdown – includes all key admissions, legal reasoning, candidate articles, and cross-references.",
   "full_segments": [
     {
-      "segment_id": "STG-7.seg-22",
+      "segment_id": "STG-7.seg-23",
       "role_in_argument": "dgac_deference_to_carrier_narrative",
       "audio_offset_start": 193.93,
       "audio_offset_end": 246.79,
@@ -631,12 +631,12 @@
       "verbatim_sha256": "2b9ad43717f197279145956e53c4f9d940b54e8ed5bce45aa6ec88cbaa000e75",
       "translation_en": "What happens is — let me explain again so you understand — the people in charge of the process, speaking generally, the people in charge of the process indicate that a certain person did NOT FOLLOW the procedures. We go and explain to you that you must FOLLOW the procedures because you cannot be on the aircraft because you did NOT FOLLOW a certain procedure, and unfortunately you cannot be on the aircraft because you must FOLLOW all the procedures… LET ME FINISH, THIS IS HOW IT WORKS: and then subsequently if you do not want to deplane, the captain gives the order for you to deplane, and then as you saw, a security person comes and deplaned you, based on what you were being told — that you did not comply. Now, if you tell me that all of this is incorrect, that you DID COMPLY, that you did everything right — now that the police are on the case, they will look at the situation, corroborate the truth, and provide the appropriate resolution. If indeed you are right about everything, you will not be affected; afterwards you will be able to take… [Passenger: I am already affected.] No, but as I say, I mean something legal, and afterwards the appropriate measure will be taken, and I believe it falls to you, given that you have been affected in the way you are telling me.",
       "transcription_notes": "Speaker is DGAC official. Passage shows DGAC uncritically relaying the carrier's version of events ('the people in charge of the process indicate…') rather than conducting an independent regulatory assessment, then deferring resolution entirely to police.",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-22",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-23",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-44",
+      "segment_id": "STG-7.seg-45",
       "role_in_argument": "cctv_review_no_aggression_confirmed",
       "audio_offset_start": 403.07,
       "audio_offset_end": 406.41,
@@ -645,12 +645,12 @@
       "verbatim_sha256": "717cb02e2e593a04e477689421146e9cdc6f85f5e53a98d767684306d98d2fa6",
       "translation_en": "When you tell them that there was no aggression, as you have seen on the camera and all that…",
       "transcription_notes": "Speaker is PDI officer. Phonetic/informal spelling in original ('quando', 'hai'). Statement acknowledges that CCTV review showed no aggression, undermining the carrier's stated basis for removal — yet DGAC took no corrective action.",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-44",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-45",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-75",
+      "segment_id": "STG-7.seg-76",
       "role_in_argument": "dgac_disclaims_own_decision_authority",
       "audio_offset_start": 565,
       "audio_offset_end": 573.69,
@@ -659,12 +659,12 @@
       "verbatim_sha256": "f5dc716aa00e245eff0dcd19d4064fe9eebec3c6319de7d2c50c05c48774b713",
       "translation_en": "Alright Leandro, I am going to issue the report from the Directorate General of Civil Aviation. We regret that you lost your flight; this decision was not made by us.",
       "transcription_notes": "Speaker attribution uncertain (PDI or DGAC). Phonetic/informal spelling ('ja voy', 'direcion', 'decicion'). The statement explicitly disclaims DGAC's decisional role, evidencing abdication of the oversight authority vested in the agency.",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-75",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-76",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-29.seg-43",
+      "segment_id": "STG-29.seg-44",
       "role_in_argument": "passenger_asserts_allegations_confirmed_false",
       "audio_offset_start": 300.91,
       "audio_offset_end": 305.87,
@@ -673,7 +673,7 @@
       "verbatim_sha256": "a9563e26bf5a1727c7e517128ddc655dae964c32f67bb861a9ee56cad8cfcb5e",
       "translation_en": "Both accusations were confirmed [to be false]. Please confirm that with the PDI.",
       "transcription_notes": "Speaker is the passenger. He states that both allegations underlying his removal were confirmed as unfounded and directs the interlocutor to verify with PDI — reinforcing that DGAC had knowledge the carrier's justifications were baseless yet failed to exercise its regulatory authority.",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-43",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-44",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     }
@@ -710,7 +710,7 @@
   ],
   "nexus_matrix": [
     {
-      "fact_id": "STG-7.seg-22",
+      "fact_id": "STG-7.seg-23",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.sujeto_obligado_transportador",
       "nexus_type": "functional_context",
@@ -718,7 +718,7 @@
       "rationale_oneline": "DGAC officer explicitly attributes the deplaning decision to 'the people in charge of the process' — the carrier's personnel."
     },
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.sujeto_obligado_transportador",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -726,7 +726,7 @@
       "rationale_oneline": "DGAC officer states 'this decision was not made by us,' confirming the carrier is the entity that decided to deny boarding."
     },
     {
-      "fact_id": "STG-7.seg-22",
+      "fact_id": "STG-7.seg-23",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.denegacion_de_embarque",
       "nexus_type": "direct_admission",
@@ -734,7 +734,7 @@
       "rationale_oneline": "Officer narrates the full deplaning sequence: refusal, captain's order, security removal — constituting effective denial of boarding."
     },
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.denegacion_de_embarque",
       "nexus_type": "corroborating_admission",
@@ -742,7 +742,7 @@
       "rationale_oneline": "DGAC officer expressly acknowledges the passenger 'lost your flight,' confirming the denial of boarding was consummated."
     },
     {
-      "fact_id": "STG-7.seg-22",
+      "fact_id": "STG-7.seg-23",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.ofrecimiento_alternativas_pasajero",
       "nexus_type": "circumstantial_omission",
@@ -750,7 +750,7 @@
       "rationale_oneline": "Entire DGAC explanation of the process mentions no alternative flight or reembolso offered, evidencing total omission of Art. 133 N°1."
     },
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.ofrecimiento_alternativas_pasajero",
       "nexus_type": "circumstantial_omission",
@@ -758,7 +758,7 @@
       "rationale_oneline": "DGAC's closing statement regrets the lost flight but references no rebooking or refund, corroborating no alternatives were offered."
     },
     {
-      "fact_id": "STG-7.seg-22",
+      "fact_id": "STG-7.seg-23",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.2.elem.ofrecimiento_compensacion",
       "nexus_type": "circumstantial_omission",
@@ -766,7 +766,7 @@
       "rationale_oneline": "DGAC's detailed procedural account contains zero mention of any compensation offer to the passenger as required by Art. 133 N°2."
     },
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.2.elem.ofrecimiento_compensacion",
       "nexus_type": "circumstantial_omission",
@@ -774,7 +774,7 @@
       "rationale_oneline": "Final DGAC statement acknowledges harm but offers no compensation, reinforcing the carrier's failure under Art. 133 N°2."
     },
     {
-      "fact_id": "STG-7.seg-22",
+      "fact_id": "STG-7.seg-23",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.deber_fiscalizador_dgac",
       "nexus_type": "dgac_deference_to_carrier_narrative",
@@ -782,7 +782,7 @@
       "rationale_oneline": "DGAC officer uncritically repeats the carrier's version without independent verification, abdicating its supervisory duty."
     },
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.deber_fiscalizador_dgac",
       "nexus_type": "direct_admission",
@@ -790,7 +790,7 @@
       "rationale_oneline": "DGAC officer admits 'this decision was not made by us,' revealing DGAC took no action to oversee or challenge the carrier's decision."
     },
     {
-      "fact_id": "STG-7.seg-44",
+      "fact_id": "STG-7.seg-45",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.falsedad_causal_denegacion",
       "nexus_type": "system_state_corroboration",
@@ -798,7 +798,7 @@
       "rationale_oneline": "CCTV review confirms 'there was no aggression,' directly disproving the factual basis the carrier invoked for the denial."
     },
     {
-      "fact_id": "STG-29.seg-43",
+      "fact_id": "STG-29.seg-44",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.falsedad_causal_denegacion",
       "nexus_type": "corroborating_admission",
@@ -806,7 +806,7 @@
       "rationale_oneline": "Passenger states both accusations were confirmed false by PDI, establishing the carrier's stated grounds were fabricated."
     },
     {
-      "fact_id": "STG-7.seg-44",
+      "fact_id": "STG-7.seg-45",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.conocimiento_dgac_de_falsedad",
       "nexus_type": "active_concealment_directive",
@@ -814,7 +814,7 @@
       "rationale_oneline": "DGAC personnel viewed the CCTV and saw no aggression, proving DGAC had direct knowledge the carrier's allegations were false."
     },
     {
-      "fact_id": "STG-7.seg-22",
+      "fact_id": "STG-7.seg-23",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.conocimiento_dgac_de_falsedad",
       "nexus_type": "circumstantial_omission",
@@ -822,7 +822,7 @@
       "rationale_oneline": "Despite being informed of the passenger's denial, DGAC deferred entirely to the carrier's narrative without investigating."
     },
     {
-      "fact_id": "STG-7.seg-22",
+      "fact_id": "STG-7.seg-23",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.perjuicio_pasajero",
       "nexus_type": "harm_crystallization",
@@ -830,7 +830,7 @@
       "rationale_oneline": "Passenger interjects 'I am already affected,' and the officer acknowledges the harm, establishing contemporaneous perjuicio."
     },
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.perjuicio_pasajero",
       "nexus_type": "harm_crystallization",

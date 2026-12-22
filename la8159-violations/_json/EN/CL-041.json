@@ -348,7 +348,7 @@
   "note": "Full JSON reconstruction from markdown – includes all key admissions, legal reasoning, candidate articles, and cross-references.",
   "full_segments": [
     {
-      "segment_id": "STG-29.seg-122",
+      "segment_id": "STG-29.seg-123",
       "role_in_argument": "cierta_categoria_ban_statement",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -357,12 +357,12 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "Verbatim text not provided in input",
-      "source_uri": "legacy://CL-041/STG-29.seg-122",
+      "source_uri": "legacy://CL-041/STG-29.seg-123",
       "source_sha256": "fd2c0b19147f9b816ae2375287c0ccd0e3c979d378b3dfeb0eb7c2a9b448f1b3",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-2.seg-16",
+      "segment_id": "LATAM-2.seg-17",
       "role_in_argument": "cierta_categoria_ban_statement",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -371,7 +371,7 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "Verbatim text not provided in input",
-      "source_uri": "legacy://CL-041/LATAM-2.seg-16",
+      "source_uri": "legacy://CL-041/LATAM-2.seg-17",
       "source_sha256": "4101e2fcc7dd43ff01413a734082df76ec148879eb005eff1074279c467cb272",
       "audio_uri": null
     }
@@ -470,7 +470,7 @@
   ],
   "nexus_matrix": [
     {
-      "fact_id": "STG-29.seg-122",
+      "fact_id": "STG-29.seg-123",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.sujeto_activo_transportador",
       "nexus_type": "direct_admission",
@@ -478,7 +478,7 @@
       "rationale_oneline": "Segment names the carrier planning to deny boarding due to overbooking."
     },
     {
-      "fact_id": "LATAM-2.seg-16",
+      "fact_id": "LATAM-2.seg-17",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.sujeto_activo_transportador",
       "nexus_type": "corroborating_admission",
@@ -486,7 +486,7 @@
       "rationale_oneline": "Corroborative statement identifying the carrier's role in overbooking."
     },
     {
-      "fact_id": "STG-29.seg-122",
+      "fact_id": "STG-29.seg-123",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.pasajero_con_billete_confirmado",
       "nexus_type": "direct_admission",
@@ -494,7 +494,7 @@
       "rationale_oneline": "Segment confirms passenger held a confirmed ticket and presented on time."
     },
     {
-      "fact_id": "LATAM-2.seg-16",
+      "fact_id": "LATAM-2.seg-17",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.pasajero_con_billete_confirmado",
       "nexus_type": "corroborating_admission",
@@ -502,7 +502,7 @@
       "rationale_oneline": "Corroborates passenger's confirmed reservation and timely check-in."
     },
     {
-      "fact_id": "STG-29.seg-122",
+      "fact_id": "STG-29.seg-123",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.modalidad_sobreventa_prevision",
       "nexus_type": "direct_admission",
@@ -510,7 +510,7 @@
       "rationale_oneline": "Direct statement that the carrier anticipated overbooking and planned boarding denial."
     },
     {
-      "fact_id": "LATAM-2.seg-16",
+      "fact_id": "LATAM-2.seg-17",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.modalidad_sobreventa_prevision",
       "nexus_type": "system_state_corroboration",
@@ -518,7 +518,7 @@
       "rationale_oneline": "Corroboration that overbooking was a known condition at the time."
     },
     {
-      "fact_id": "STG-29.seg-122",
+      "fact_id": "STG-29.seg-123",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.deber_solicitar_voluntarios",
       "nexus_type": "circumstantial_omission",
@@ -526,7 +526,7 @@
       "rationale_oneline": "Segment implies failure to request volunteers before denying boarding."
     },
     {
-      "fact_id": "LATAM-2.seg-16",
+      "fact_id": "LATAM-2.seg-17",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.deber_solicitar_voluntarios",
       "nexus_type": "circumstantial_omission",
@@ -534,7 +534,7 @@
       "rationale_oneline": "No mention of volunteer solicitation; omission supports breach."
     },
     {
-      "fact_id": "STG-29.seg-122",
+      "fact_id": "STG-29.seg-123",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.resultado_denegacion_injustificada",
       "nexus_type": "direct_admission",
@@ -542,7 +542,7 @@
       "rationale_oneline": "Segment details unjustified denial of boarding to passenger with confirmed ticket."
     },
     {
-      "fact_id": "LATAM-2.seg-16",
+      "fact_id": "LATAM-2.seg-17",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.resultado_denegacion_injustificada",
       "nexus_type": "corroborating_admission",
@@ -550,7 +550,7 @@
       "rationale_oneline": "Corroborative description of boarding denial without valid justification."
     },
     {
-      "fact_id": "STG-29.seg-122",
+      "fact_id": "STG-29.seg-123",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.tipicidad_subjetiva_infraccion",
       "nexus_type": "functional_context",
@@ -558,7 +558,7 @@
       "rationale_oneline": "Statement indicates objective breach, subjective intent not required under Art. 133."
     },
     {
-      "fact_id": "LATAM-2.seg-16",
+      "fact_id": "LATAM-2.seg-17",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.elem.tipicidad_subjetiva_infraccion",
       "nexus_type": "functional_context",

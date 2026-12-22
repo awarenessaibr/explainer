@@ -150,7 +150,7 @@
   "note": "Full JSON reconstruction from markdown – includes all key admissions, legal reasoning, candidate articles, and cross-references.",
   "full_segments": [
     {
-      "segment_id": "STG-29.seg-58",
+      "segment_id": "STG-29.seg-59",
       "role_in_argument": "presence_inquiry",
       "audio_offset_start": 364.42,
       "audio_offset_end": 370.64,
@@ -159,12 +159,12 @@
       "verbatim_sha256": "e9772e29a9a9c5ce72fe24c15a27679446b4a971d86644827edbc157bd487887",
       "translation_en": "Didn't you want to get off the flight? Or not? Were you told to get off the flight?",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-58",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-59",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-29.seg-63",
+      "segment_id": "STG-29.seg-64",
       "role_in_argument": "impersonal_document_admission",
       "audio_offset_start": 401.98,
       "audio_offset_end": 403.23,
@@ -173,7 +173,7 @@
       "verbatim_sha256": "a0ebd5d529767e206e1039b79b0f2f1d007936ec8301bfcf35cd325dc8f7d0df",
       "translation_en": "No, I don't think it's personal.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-63",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-64",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     }

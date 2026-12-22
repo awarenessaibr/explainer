@@ -30,7 +30,7 @@
   "incident_timestamp": "2024-07-05T11:00:00-04:00",
   "incident_timestamp_display": "5 de julho de 2024 — Voo LA8159 — Aeroporto SCL (ver Fatos Fixos do Incidente)",
   "allegation_summary": "It is alleged that the LA8159 incident exposed a systemic, institutionalized policy failure at LATAM Airlines whereby (1) staff operate under a 'no documentation at the airport' policy for passenger removals, (2) staff describe the passenger as 'disruptivo' (disruptive) which serves as a corporate classification that automatically forecloses all procedural remedies, (3) the Sales department (Ventas) is used as an off-book document fabrication channel, (4) templates designed for flight contingencies are repurposed for passenger removals avoiding statutory denied boarding obligations, and (5) the company maintains a 'no solution' policy for all cases classified as 'disruptive passenger.' This institutional architecture creates a de facto immunity zone where passenger rights under CACH, LPDC, and the Montreal Convention are systematically negated through procedural design rather than isolated staff error.",
-  "evidentiary_strength": "4 transcript segments spanning STG-29 (supervisor acknowledging involuntary removal) and LATAM-4 (admission that no documents have signatures, instruction to 'adjust reality'). The pipeline-assigned confidence score of 64% reflects the article-level score of 75% discounted by the 0.85 authorities factor. The 'ajustar la realidad' admission (LATAM-4.seg-84) is particularly probative as it comes from a management-level employee.",
+  "evidentiary_strength": "4 transcript segments spanning STG-29 (supervisor acknowledging involuntary removal) and LATAM-4 (admission that no documents have signatures, instruction to 'adjust reality'). The pipeline-assigned confidence score of 64% reflects the article-level score of 75% discounted by the 0.85 authorities factor. The 'ajustar la realidad' admission (LATAM-4.seg-85) is particularly probative as it comes from a management-level employee.",
   "legal_theory": "Systemic Policy Failure — Denegación de Embarque y Evasión Documental Sistemática",
   "required_elements_status": "ENRICHED",
   "legal_basis": [
@@ -85,8 +85,8 @@
         "element_name": "Sujeto obligado: transportador aéreo",
         "status": "established",
         "evidence": [
-          "STG-29.seg-58",
-          "LATAM-4.seg-21"
+          "STG-29.seg-59",
+          "LATAM-4.seg-22"
         ],
         "argument": "Los segmentos muestran a supervisores de LATAM actuando en representación institucional del transportador, confirmando su calidad de sujeto obligado bajo Art. 133. Diego y Antonela se identifican como supervisores de la aerolínea y ejercen funciones decisorias respecto del pasajero.",
         "element_id": "CL.CACH.Art.133.1.elem.sujeto_obligado",
@@ -99,7 +99,7 @@
         "element_name": "Hecho material: denegación de embarque contra la voluntad del pasajero",
         "status": "strong",
         "evidence": [
-          "STG-29.seg-58"
+          "STG-29.seg-59"
         ],
         "argument": "La pregunta retórica del supervisor Diego ('¿usted no se quería bajar del vuelo? ¿le dijeron que se bajara del vuelo?') evidencia un intento de reencuadrar como voluntaria una remoción que fue impuesta. La formulación misma presupone que hubo una bajada del vuelo, y el esfuerzo por calificarla como voluntaria sugiere que fue involuntaria.",
         "element_id": "CL.CACH.Art.133.1.elem.denegacion_de_embarque",
@@ -116,8 +116,8 @@
         "element_name": "Obligación de ofrecer opciones al pasajero (embarque alternativo o reembolso)",
         "status": "weak",
         "evidence": [
-          "STG-29.seg-58",
-          "STG-29.seg-63"
+          "STG-29.seg-59",
+          "STG-29.seg-64"
         ],
         "argument": "No existe evidencia en los segmentos de que el transportador haya ofrecido al pasajero las opciones del Art. 133 N° 1. El supervisor Diego reencuadra la situación sin mencionar alternativas de vuelo o reembolso, y su negación de responsabilidad institucional sugiere que no se activó el protocolo legal. La ausencia de ofrecimiento constituye el incumplimiento central.",
         "element_id": "CL.CACH.Art.133.1.elem.ofrecimiento_opciones_pasajero",
@@ -134,7 +134,7 @@
         "element_name": "Obligación de ofrecer compensación al pasajero afectado",
         "status": "weak",
         "evidence": [
-          "STG-29.seg-63"
+          "STG-29.seg-64"
         ],
         "argument": "No consta en los segmentos disponibles que se haya ofrecido compensación alguna. La actitud del supervisor Diego de negar responsabilidad institucional ('no creo que sea personal') sin ofrecer remedio alguno sugiere que no se cumplió con la obligación compensatoria del numeral 2.",
         "element_id": "CL.CACH.Art.133.2.elem.compensacion_obligatoria",
@@ -151,9 +151,9 @@
         "element_name": "Política institucional de evasión de obligaciones legales",
         "status": "strong",
         "evidence": [
-          "LATAM-4.seg-21",
-          "LATAM-4.seg-84",
-          "STG-29.seg-58"
+          "LATAM-4.seg-22",
+          "LATAM-4.seg-85",
+          "STG-29.seg-59"
         ],
         "argument": "Tres elementos convergen para demostrar una política institucional: (1) la admisión de que 'ninguno de nuestros documentos tiene firma' revela un diseño deliberado para evitar trazabilidad documental; (2) la instrucción de 'ir ajustando la realidad' evidencia manipulación del registro fáctico; (3) el reencuadre de la remoción como voluntaria muestra un protocolo de evasión de responsabilidad. Estos elementos configuran un patrón institucionalizado que impide al pasajero ejercer los derechos del Art. 133.",
         "element_id": "CL.CACH.Art.133.1.elem.politica_institucional_evasion",
@@ -170,8 +170,8 @@
         "element_name": "Obligación implícita de documentar la denegación y opciones ofrecidas",
         "status": "strong",
         "evidence": [
-          "LATAM-4.seg-21",
-          "LATAM-4.seg-84"
+          "LATAM-4.seg-22",
+          "LATAM-4.seg-85"
         ],
         "argument": "La supervisora Antonela admite que 'ninguno de nuestros documentos tiene firma', lo que revela una política de producción documental sin valor probatorio. Además, la instrucción de 'ajustar la realidad' demuestra que los documentos producidos no reflejan fielmente los hechos. Esto imposibilita la verificación del cumplimiento del Art. 133 y constituye en sí mismo un incumplimiento del deber de transparencia procedimental.",
         "element_id": "CL.CACH.Art.133.1.elem.documentacion_procedimiento",
@@ -188,11 +188,11 @@
         "element_name": "Perjuicio al pasajero: privación de derechos y remedios legales",
         "status": "strong",
         "evidence": [
-          "STG-29.seg-58",
-          "STG-29.seg-63",
-          "LATAM-4.seg-84"
+          "STG-29.seg-59",
+          "STG-29.seg-64",
+          "LATAM-4.seg-85"
         ],
-        "argument": "El pasajero fue removido del vuelo (seg-58), no se le ofrecieron alternativas ni compensación (seg-63 muestra negación de responsabilidad), y la manipulación del registro fáctico (seg-84) dificulta su acceso a remedios posteriores. El perjuicio es múltiple: pérdida del transporte, privación de opciones legales, y obstaculización probatoria para reclamaciones futuras.",
+        "argument": "El pasajero fue removido del vuelo (seg-59), no se le ofrecieron alternativas ni compensación (seg-64 muestra negación de responsabilidad), y la manipulación del registro fáctico (seg-85) dificulta su acceso a remedios posteriores. El perjuicio es múltiple: pérdida del transporte, privación de opciones legales, y obstaculización probatoria para reclamaciones futuras.",
         "element_id": "CL.CACH.Art.133.1.elem.perjuicio_pasajero",
         "doctrinal_basis": "El incumplimiento del Art. 133 genera un perjuicio directo al pasajero que queda privado tanto del transporte como de las opciones y compensaciones que la ley le garantiza.",
         "weaknesses": [],
@@ -406,7 +406,7 @@
   "key_admissions": [
     {
       "group": "Supervisor Acknowledges Involuntary Removal",
-      "segment_id": "STG-29.seg-58",
+      "segment_id": "STG-29.seg-59",
       "text": "¿usted no se quería bajar del vuelo? ¿o no? ¿le dijeron que se bajara del vuelo?",
       "translation": "Didn't you want to get off the flight? Or not? Did they tell you to get off the flight?",
       "central": false,
@@ -414,7 +414,7 @@
     },
     {
       "group": "Discriminatory Motive Denied — But Pattern Implied",
-      "segment_id": "STG-29.seg-63",
+      "segment_id": "STG-29.seg-64",
       "text": "no, no creo que sea personal.",
       "translation": "No, I don't think it's personal.",
       "central": false,
@@ -422,7 +422,7 @@
     },
     {
       "group": "Admission: No Signed Documents",
-      "segment_id": "LATAM-4.seg-21",
+      "segment_id": "LATAM-4.seg-22",
       "text": "ninguno de nuestros documentos tiene firma.",
       "translation": "None of our documents carry a signature.",
       "central": false,
@@ -430,7 +430,7 @@
     },
     {
       "group": "Instruction to Manipulate Records",
-      "segment_id": "LATAM-4.seg-84",
+      "segment_id": "LATAM-4.seg-85",
       "text": "cuando vea ahí, obviamente, vaya ajustando la realidad..",
       "translation": "When you see it there, obviously, go ahead and adjust reality.",
       "central": false,
@@ -750,7 +750,7 @@
   "note": "Full JSON reconstruction from markdown – includes all key admissions, legal reasoning, candidate articles, and cross-references.",
   "full_segments": [
     {
-      "segment_id": "STG-29.seg-39",
+      "segment_id": "STG-29.seg-40",
       "role_in_argument": "empty_segment_no_content",
       "audio_offset_start": 253.98,
       "audio_offset_end": 254,
@@ -759,12 +759,12 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "Segment contains no verbatim text; cannot assign substantive role.",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-39",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-40",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-29.seg-58",
+      "segment_id": "STG-29.seg-59",
       "role_in_argument": "reframing_removal_as_voluntary",
       "audio_offset_start": 364.42,
       "audio_offset_end": 370.64,
@@ -773,12 +773,12 @@
       "verbatim_sha256": "e9772e29a9a9c5ce72fe24c15a27679446b4a971d86644827edbc157bd487887",
       "translation_en": "Didn't you want to get off the flight? Or not? Did they tell you to get off the flight?",
       "transcription_notes": "Supervisor Diego's questions attempt to recharacterize the involuntary denied boarding as a voluntary decision by the passenger, illustrating the institutional strategy of evading Art. 133 obligations.",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-58",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-59",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-29.seg-63",
+      "segment_id": "STG-29.seg-64",
       "role_in_argument": "denial_of_institutional_accountability",
       "audio_offset_start": 401.98,
       "audio_offset_end": 403.23,
@@ -787,12 +787,12 @@
       "verbatim_sha256": "a0ebd5d529767e206e1039b79b0f2f1d007936ec8301bfcf35cd325dc8f7d0df",
       "translation_en": "No, I don't think it's personal.",
       "transcription_notes": "Supervisor deflects the complaint by framing the denial as impersonal/systemic rather than addressing the legal obligations triggered by the removal.",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-63",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-64",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-21",
+      "segment_id": "LATAM-4.seg-22",
       "role_in_argument": "unsigned_document_policy_admission",
       "audio_offset_start": 75.85,
       "audio_offset_end": 77.77,
@@ -801,12 +801,12 @@
       "verbatim_sha256": "6bbcbcec7a7e42d4fca8ddfb62aaeee8d55092c4c7e8897e855f781c6e843b0e",
       "translation_en": "None of our documents have a signature.",
       "transcription_notes": "Supervisor Antonela admits that LATAM's internal documents are systematically unsigned, evidencing an institutional design that avoids traceable accountability and frustrates passenger remedies under Art. 133.",
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-21",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-22",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-84",
+      "segment_id": "LATAM-4.seg-85",
       "role_in_argument": "instruction_to_adjust_factual_record",
       "audio_offset_start": 251.21,
       "audio_offset_end": 254.97,
@@ -815,12 +815,12 @@
       "verbatim_sha256": "c1c15a9d0c7fdb2cf15d72b4a75135a527a6a6dbb75f5fab0ab38db899fc4e15",
       "translation_en": "When you see it there, obviously, keep adjusting it to reality…",
       "transcription_notes": "Supervisor Antonela instructs that documentation should be 'adjusted' — suggesting an institutionalized practice of post-hoc narrative manipulation to evade legal accountability.",
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-84",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-85",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-5.seg-100",
+      "segment_id": "STG-5.seg-101",
       "role_in_argument": "empty_segment_no_content",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -829,7 +829,7 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "Segment contains no verbatim text; cannot assign substantive role.",
-      "source_uri": "legacy://CL-018/STG-5.seg-100",
+      "source_uri": "legacy://CL-018/STG-5.seg-101",
       "source_sha256": "db63b0c006798fefed25a8f68731cbf56e53181f997c6c7b21204c7015a39257",
       "audio_uri": null
     }
@@ -866,7 +866,7 @@
   ],
   "nexus_matrix": [
     {
-      "fact_id": "STG-29.seg-58",
+      "fact_id": "STG-29.seg-59",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.denegacion_de_embarque",
       "nexus_type": "reframing_removal_as_voluntary",
@@ -874,7 +874,7 @@
       "rationale_oneline": "Agent's questioning reframes involuntary denial of boarding as passenger's own choice, evidencing the forced removal."
     },
     {
-      "fact_id": "STG-29.seg-58",
+      "fact_id": "STG-29.seg-59",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.sujeto_obligado",
       "nexus_type": "speaker_identification",
@@ -882,7 +882,7 @@
       "rationale_oneline": "Agent speaking on behalf of the air carrier confirms the obligated party exercised control over boarding."
     },
     {
-      "fact_id": "STG-29.seg-58",
+      "fact_id": "STG-29.seg-59",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.ofrecimiento_opciones_pasajero",
       "nexus_type": "circumstantial_omission",
@@ -890,7 +890,7 @@
       "rationale_oneline": "Agent's framing as voluntary departure implies no alternative boarding or refund options were offered."
     },
     {
-      "fact_id": "STG-29.seg-58",
+      "fact_id": "STG-29.seg-59",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.perjuicio_pasajero",
       "nexus_type": "harm_crystallization",
@@ -898,7 +898,7 @@
       "rationale_oneline": "Reframing removal as voluntary deprives passenger of legal remedies tied to involuntary denial of boarding."
     },
     {
-      "fact_id": "STG-29.seg-63",
+      "fact_id": "STG-29.seg-64",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.politica_institucional_evasion",
       "nexus_type": "denial_of_institutional_accountability",
@@ -906,7 +906,7 @@
       "rationale_oneline": "Denial that conduct is 'personal' deflects institutional responsibility, revealing systemic evasion pattern."
     },
     {
-      "fact_id": "STG-29.seg-63",
+      "fact_id": "STG-29.seg-64",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.sujeto_obligado",
       "nexus_type": "corroborating_admission",
@@ -914,7 +914,7 @@
       "rationale_oneline": "Statement that it is not personal confirms actions stem from institutional carrier policy, not individual decision."
     },
     {
-      "fact_id": "LATAM-4.seg-21",
+      "fact_id": "LATAM-4.seg-22",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.documentacion_procedimiento",
       "nexus_type": "direct_admission",
@@ -922,7 +922,7 @@
       "rationale_oneline": "Admission that no documents carry signatures reveals systematic failure to properly document denial procedures."
     },
     {
-      "fact_id": "LATAM-4.seg-21",
+      "fact_id": "LATAM-4.seg-22",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.politica_institucional_evasion",
       "nexus_type": "system_state_corroboration",
@@ -930,7 +930,7 @@
       "rationale_oneline": "Blanket policy of unsigned documents evidences institutional design to avoid traceable legal obligations."
     },
     {
-      "fact_id": "LATAM-4.seg-21",
+      "fact_id": "LATAM-4.seg-22",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.perjuicio_pasajero",
       "nexus_type": "harm_crystallization",
@@ -938,7 +938,7 @@
       "rationale_oneline": "Unsigned documents deprive passengers of enforceable proof needed to claim compensation and remedies."
     },
     {
-      "fact_id": "LATAM-4.seg-84",
+      "fact_id": "LATAM-4.seg-85",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.politica_institucional_evasion",
       "nexus_type": "active_concealment_directive",
@@ -946,7 +946,7 @@
       "rationale_oneline": "Instruction to 'adjust reality' in records is a direct directive to conceal facts and evade legal obligations."
     },
     {
-      "fact_id": "LATAM-4.seg-84",
+      "fact_id": "LATAM-4.seg-85",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.documentacion_procedimiento",
       "nexus_type": "active_concealment_directive",
@@ -954,7 +954,7 @@
       "rationale_oneline": "Directive to alter factual records directly undermines the obligation to truthfully document denial of boarding."
     },
     {
-      "fact_id": "LATAM-4.seg-84",
+      "fact_id": "LATAM-4.seg-85",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.2.elem.compensacion_obligatoria",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -962,7 +962,7 @@
       "rationale_oneline": "Adjusting records to obscure involuntary denial prevents triggering mandatory compensation obligations."
     },
     {
-      "fact_id": "LATAM-4.seg-84",
+      "fact_id": "LATAM-4.seg-85",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.1.elem.perjuicio_pasajero",
       "nexus_type": "active_concealment_directive",
@@ -970,7 +970,7 @@
       "rationale_oneline": "Falsified records directly harm the passenger by eliminating evidentiary basis for legal claims."
     },
     {
-      "fact_id": "STG-29.seg-58",
+      "fact_id": "STG-29.seg-59",
       "norm_id": "CL.CACH.Art.133",
       "element_id": "CL.CACH.Art.133.2.elem.compensacion_obligatoria",
       "nexus_type": "circumstantial_omission",

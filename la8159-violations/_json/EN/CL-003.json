@@ -113,10 +113,10 @@
         "element_name": "Sujeto activo calificado — empleado público",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-22",
-          "STG-7.seg-75"
+          "STG-7.seg-23",
+          "STG-7.seg-76"
         ],
-        "argument": "El funcionario DGAC se identifica como representante de la Dirección General de Aeronáutica Civil y emite un 'parte' oficial (seg-75). El oficial PDI actúa en funciones policiales dentro del aeropuerto (seg-22, seg-44, seg-55). Ambos son empleados públicos conforme al Art. 260 CP.",
+        "argument": "El funcionario DGAC se identifica como representante de la Dirección General de Aeronáutica Civil y emite un 'parte' oficial (seg-76). El oficial PDI actúa en funciones policiales dentro del aeropuerto (seg-23, seg-45, seg-56). Ambos son empleados públicos conforme al Art. 260 CP.",
         "element_id": "CL.CHIPENCOD.Art.193.4.elem.sujeto_activo",
         "doctrinal_basis": "Art. 193 exige que el autor sea 'empleado público' en el sentido del Art. 260 CP. DGAC y PDI son funcionarios del Estado con competencia en el aeropuerto.",
         "weaknesses": [
@@ -131,11 +131,11 @@
         "element_name": "Abuso del oficio — actuación en ejercicio de funciones públicas",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-22",
-          "STG-7.seg-75",
-          "STG-7.seg-62"
+          "STG-7.seg-23",
+          "STG-7.seg-76",
+          "STG-7.seg-63"
         ],
-        "argument": "El funcionario DGAC ejerció su potestad fiscalizadora aeronáutica para justificar el desembarco y emitir un parte oficial (seg-75). El PDI utilizó su autoridad policial para encauzar la situación y limitar la denuncia solo contra el pasajero (seg-62). Ambos actuaron dentro de sus competencias funcionales, abusando de ellas al sostener una narrativa falsa.",
+        "argument": "El funcionario DGAC ejerció su potestad fiscalizadora aeronáutica para justificar el desembarco y emitir un parte oficial (seg-76). El PDI utilizó su autoridad policial para encauzar la situación y limitar la denuncia solo contra el pasajero (seg-63). Ambos actuaron dentro de sus competencias funcionales, abusando de ellas al sostener una narrativa falsa.",
         "element_id": "CL.CHIPENCOD.Art.193.4.elem.abuso_del_oficio",
         "doctrinal_basis": "El tipo exige que la falsedad se cometa 'abusando de su oficio', es decir, valiéndose de las facultades que el cargo confiere para producir el documento falso o la narración mendaz.",
         "weaknesses": [
@@ -150,11 +150,11 @@
         "element_name": "Modalidad típica N°4 — faltar a la verdad en la narración de hechos sustanciales",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-22",
-          "STG-7.seg-44",
-          "STG-7.seg-55"
+          "STG-7.seg-23",
+          "STG-7.seg-45",
+          "STG-7.seg-56"
         ],
-        "argument": "El DGAC narró que el pasajero 'no cumplió con los procesos' (seg-22), lo cual constituyó la base para el desembarco forzado. Sin embargo, el propio PDI confirmó tras revisar cámaras que no hubo agresión alguna (seg-44, seg-55), desmintiendo la premisa fáctica. La narración de incumplimiento fue sustancial porque determinó la remoción del pasajero y la emisión del parte oficial.",
+        "argument": "El DGAC narró que el pasajero 'no cumplió con los procesos' (seg-23), lo cual constituyó la base para el desembarco forzado. Sin embargo, el propio PDI confirmó tras revisar cámaras que no hubo agresión alguna (seg-45, seg-56), desmintiendo la premisa fáctica. La narración de incumplimiento fue sustancial porque determinó la remoción del pasajero y la emisión del parte oficial.",
         "element_id": "CL.CHIPENCOD.Art.193.4.elem.modalidad_tipica_faltar_verdad",
         "doctrinal_basis": "N°4 del Art. 193: cometer falsedad 'faltando a la verdad en la narración de hechos sustanciales'. Requiere que los hechos narrados sean objetivamente falsos y que sean sustanciales para el efecto jurídico del documento.",
         "weaknesses": [
@@ -162,7 +162,7 @@
           "No se dispone del texto literal del parte DGAC para contrastar con los hechos."
         ],
         "open_questions": [
-          "¿Qué dice textualmente el parte DGAC emitido (seg-75) respecto de los hechos narrados?",
+          "¿Qué dice textualmente el parte DGAC emitido (seg-76) respecto de los hechos narrados?",
           "¿Se consignó en el parte la supuesta agresión que luego fue desmentida?"
         ],
         "article_short": "Art. 193 N° 4 y 8 — Falsedad documental de empleado público (CP)"
@@ -171,9 +171,9 @@
         "element_name": "Objeto material — documento público con narración de hechos",
         "status": "contested",
         "evidence": [
-          "STG-7.seg-75"
+          "STG-7.seg-76"
         ],
-        "argument": "El funcionario DGAC anuncia que emitirá 'el parte de la Dirección General de Aeronáutica Civil' (seg-75), lo que constituye un documento oficial con efectos administrativos y potencialmente penales. Sin embargo, no se ha incorporado el documento mismo al expediente para verificar su contenido exacto.",
+        "argument": "El funcionario DGAC anuncia que emitirá 'el parte de la Dirección General de Aeronáutica Civil' (seg-76), lo que constituye un documento oficial con efectos administrativos y potencialmente penales. Sin embargo, no se ha incorporado el documento mismo al expediente para verificar su contenido exacto.",
         "element_id": "CL.CHIPENCOD.Art.193.4.elem.objeto_material",
         "doctrinal_basis": "El objeto material es un documento público (parte, informe, acta) en el cual se consigna la narración falsa. Debe tener aptitud probatoria y efectos jurídicos.",
         "weaknesses": [
@@ -189,11 +189,11 @@
         "element_name": "Sustancialidad de los hechos narrados falsamente",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-22",
-          "STG-6.seg-20",
-          "STG-7.seg-55"
+          "STG-7.seg-23",
+          "STG-6.seg-21",
+          "STG-7.seg-56"
         ],
-        "argument": "La narración de que el pasajero 'no cumplió los procesos' y la imputación implícita de agresión fueron los hechos determinantes para ordenar el desembarco (seg-20) y justificar la intervención policial. El PDI confirmó que no existió agresión (seg-55). Los hechos falsos fueron sustanciales porque sin ellos no habría existido causa para la remoción ni para el parte oficial.",
+        "argument": "La narración de que el pasajero 'no cumplió los procesos' y la imputación implícita de agresión fueron los hechos determinantes para ordenar el desembarco (seg-21) y justificar la intervención policial. El PDI confirmó que no existió agresión (seg-56). Los hechos falsos fueron sustanciales porque sin ellos no habría existido causa para la remoción ni para el parte oficial.",
         "element_id": "CL.CHIPENCOD.Art.193.4.elem.sustancialidad_hechos",
         "doctrinal_basis": "La doctrina (Etcheberry, Garrido Montt) exige que la falsedad recaiga sobre hechos 'sustanciales', es decir, aquellos que tienen aptitud para influir en la decisión o efecto jurídico del documento, no sobre circunstancias accidentales.",
         "weaknesses": [],
@@ -204,12 +204,12 @@
         "element_name": "Tipicidad subjetiva — dolo de falsedad",
         "status": "contested",
         "evidence": [
-          "STG-7.seg-22",
-          "STG-7.seg-44",
-          "STG-7.seg-55",
-          "STG-7.seg-62"
+          "STG-7.seg-23",
+          "STG-7.seg-45",
+          "STG-7.seg-56",
+          "STG-7.seg-63"
         ],
-        "argument": "El DGAC narró el incumplimiento sin verificación propia, pero su discurso (seg-22) revela que asumió acríticamente la versión de LATAM y la presentó como hecho cierto. El PDI, tras revisar cámaras y confirmar la inexistencia de agresión (seg-44, seg-55), no rectificó la situación ni actuó contra LATAM (seg-62), lo que sugiere conocimiento de la falsedad y aquiescencia. Sin embargo, respecto del DGAC podría alegarse error de hecho si no tuvo acceso a las cámaras antes de emitir el parte.",
+        "argument": "El DGAC narró el incumplimiento sin verificación propia, pero su discurso (seg-23) revela que asumió acríticamente la versión de LATAM y la presentó como hecho cierto. El PDI, tras revisar cámaras y confirmar la inexistencia de agresión (seg-45, seg-56), no rectificó la situación ni actuó contra LATAM (seg-63), lo que sugiere conocimiento de la falsedad y aquiescencia. Sin embargo, respecto del DGAC podría alegarse error de hecho si no tuvo acceso a las cámaras antes de emitir el parte.",
         "element_id": "CL.CHIPENCOD.Art.193.4.elem.tipicidad_subjetiva_dolo",
         "doctrinal_basis": "Se requiere dolo directo: conocimiento de la falsedad de los hechos narrados y voluntad de consignarlos en el documento oficial. No basta el error o la negligencia.",
         "weaknesses": [
@@ -226,10 +226,10 @@
         "element_name": "Modalidad típica N°8 — ocultar documento oficial en perjuicio de particular",
         "status": "contested",
         "evidence": [
-          "STG-7.seg-44",
-          "STG-7.seg-62"
+          "STG-7.seg-45",
+          "STG-7.seg-63"
         ],
-        "argument": "El PDI confirmó que las cámaras no mostraban agresión (seg-44), pero no incorporó esa evidencia al procedimiento ni la puso a disposición del pasajero para su defensa. Además, limitó la denuncia a título personal del pasajero excluyendo a LATAM (seg-62), lo que sugiere ocultamiento de elementos probatorios oficiales que beneficiarían al afectado. Sin embargo, no está claro si la grabación CCTV constituye 'documento oficial' en sentido estricto del Art. 193.",
+        "argument": "El PDI confirmó que las cámaras no mostraban agresión (seg-45), pero no incorporó esa evidencia al procedimiento ni la puso a disposición del pasajero para su defensa. Además, limitó la denuncia a título personal del pasajero excluyendo a LATAM (seg-63), lo que sugiere ocultamiento de elementos probatorios oficiales que beneficiarían al afectado. Sin embargo, no está claro si la grabación CCTV constituye 'documento oficial' en sentido estricto del Art. 193.",
         "element_id": "CL.CHIPENCOD.Art.193.8.elem.modalidad_ocultacion",
         "doctrinal_basis": "N°8 del Art. 193: 'ocultando en perjuicio del Estado o de un particular cualquier documento oficial'. Requiere acto positivo de sustracción u ocultamiento de documento que debía estar disponible.",
         "weaknesses": [
@@ -248,11 +248,11 @@
         "element_name": "Resultado — perjuicio del particular",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-75",
-          "STG-6.seg-20",
-          "STG-7.seg-62"
+          "STG-7.seg-76",
+          "STG-6.seg-21",
+          "STG-7.seg-63"
         ],
-        "argument": "El pasajero fue desembarcado forzosamente (seg-20), perdió su vuelo (seg-75), y se le negó la posibilidad de denunciar a LATAM como responsable (seg-62). El perjuicio es evidente: daño patrimonial (pérdida del pasaje), restricción de libertad ambulatoria, y afectación de su derecho a accionar judicialmente con la evidencia exculpatoria.",
+        "argument": "El pasajero fue desembarcado forzosamente (seg-21), perdió su vuelo (seg-76), y se le negó la posibilidad de denunciar a LATAM como responsable (seg-63). El perjuicio es evidente: daño patrimonial (pérdida del pasaje), restricción de libertad ambulatoria, y afectación de su derecho a accionar judicialmente con la evidencia exculpatoria.",
         "element_id": "CL.CHIPENCOD.Art.193.8.elem.perjuicio_particular",
         "doctrinal_basis": "El N°8 exige que la ocultación sea 'en perjuicio del Estado o de un particular'. El perjuicio puede ser patrimonial, procesal o de cualquier índole jurídicamente relevante.",
         "weaknesses": [],
@@ -312,7 +312,7 @@
       "framework_cache_status": "not_in_bundle",
       "verification_required": [
         "Fetch verbatim text for CL.CHIPENCOD.Art.269bis from bcn.cl/leychile",
-        "Determine whether PDI's refusal to accept a complaint against LATAM (seg-62) and channeling it only as a personal complaint constitutes obstruction"
+        "Determine whether PDI's refusal to accept a complaint against LATAM (seg-63) and channeling it only as a personal complaint constitutes obstruction"
       ],
       "preliminary_view": "PDI officer's explicit statement that a complaint could only be taken 'as your person, not as LATAM' — despite having confirmed via CCTV that no aggression occurred — may constitute obstruction of justice by limiting the scope of investigation and shielding the corporate actor.",
       "history_note": ""
@@ -464,7 +464,7 @@
   "key_admissions": [
     {
       "group": "Passenger Denies Assault",
-      "segment_id": "STG-6.seg-5",
+      "segment_id": "STG-6.seg-6",
       "text": "Yo golpeé, yo golpeé?",
       "translation": "I hit [someone]? I hit [someone]?",
       "central": false,
@@ -472,7 +472,7 @@
     },
     {
       "group": "LATAM Pretextual Removal Justification",
-      "segment_id": "STG-6.seg-20",
+      "segment_id": "STG-6.seg-21",
       "text": "Eso es lo motivo por que qual tiene que desembarcar...",
       "translation": "That is the reason why you have to disembark...",
       "central": false,
@@ -480,7 +480,7 @@
     },
     {
       "group": "DGAC Defers to LATAM Narrative",
-      "segment_id": "STG-7.seg-22",
+      "segment_id": "STG-7.seg-23",
       "text": "Lo que pasa, lo explico nuevamente para que me entiendan, las personas que están a cargo del proceso...",
       "translation": "What happened — I will explain again so you understand — the persons in charge of the process indicated that a certain procedure was not followed...",
       "central": false,
@@ -488,7 +488,7 @@
     },
     {
       "group": "PDI CCTV Review — No Assault Found",
-      "segment_id": "STG-7.seg-44",
+      "segment_id": "STG-7.seg-45",
       "text": "quando tu le diga que no hay ninguna agression como hai visto en la camara y todo eso…",
       "translation": "When you tell him that there is no assault whatsoever, as seen on the camera and all that…",
       "central": false,
@@ -496,7 +496,7 @@
     },
     {
       "group": "PDI CCTV Review — No Assault Found",
-      "segment_id": "STG-7.seg-55",
+      "segment_id": "STG-7.seg-56",
       "text": "\\*\\*Pero en si una agresion a una persona....no hay.",
       "translation": "But as such, an assault on a person… there is none.",
       "central": false,
@@ -504,7 +504,7 @@
     },
     {
       "group": "PDI Deflects LATAM Liability",
-      "segment_id": "STG-7.seg-62",
+      "segment_id": "STG-7.seg-63",
       "text": "\\*\\*\\*\\* Por ese motivo podemos tomarte una denuncia pero es como tu persona, no como LATAM..",
       "translation": "For that reason we can take a complaint from you, but it would be as your personal [complaint], not against LATAM.",
       "central": false,
@@ -512,7 +512,7 @@
     },
     {
       "group": "DGAC/PDI Absolution Statement",
-      "segment_id": "STG-7.seg-75",
+      "segment_id": "STG-7.seg-76",
       "text": "Ya [[SPK-passenger-leandro]], ja voy dar el parte de la direcion general de aeronautica, lamentamos que tenga perdido tu vuelo, que esta decicion no la decidimos nosotros.",
       "translation": "All right, [[SPK-passenger-leandro]], I am going to issue the report from DGAC; we regret that you have missed your flight; this decision was not made by us.",
       "central": false,
@@ -613,7 +613,7 @@
     },
     {
       "id": "OQ-CL003-DGAC-ID",
-      "question": "¿Consta en registros administrativos la identidad completa (nombre, grado, cargo) del funcionario DGAC que emitió el parte oficial referido en seg-75?",
+      "question": "¿Consta en registros administrativos la identidad completa (nombre, grado, cargo) del funcionario DGAC que emitió el parte oficial referido en seg-76?",
       "blocks_element": "CL.CHIPENCOD.Art.193.4.elem.sujeto_activo",
       "priority": "high",
       "obtaining_method": "Solicitud de acceso a información pública (Ley 20.285) dirigida a la DGAC, requiriendo individualización del funcionario de turno en el Aeropuerto de Santiago en la fecha y hora del incidente, así como copia del parte emitido con firma e identificación del emisor."
@@ -627,14 +627,14 @@
     },
     {
       "id": "OQ-CL003-PARTE-TEXTO",
-      "question": "¿Cuál es el contenido textual íntegro del parte emitido por la DGAC (referido en seg-75), y en particular, qué hechos específicos se narraron respecto de la conducta del pasajero?",
+      "question": "¿Cuál es el contenido textual íntegro del parte emitido por la DGAC (referido en seg-76), y en particular, qué hechos específicos se narraron respecto de la conducta del pasajero?",
       "blocks_element": "CL.CHIPENCOD.Art.193.4.elem.objeto_material",
       "priority": "critical",
       "obtaining_method": "Solicitud de acceso a información pública (Ley 20.285) a la DGAC requiriendo copia íntegra del parte emitido en la fecha del incidente; subsidiariamente, diligencia judicial de exhibición de documentos (Art. 187 CPC) o solicitud al Ministerio Público para que requiera el documento como diligencia de investigación (Art. 180 CPP)."
     },
     {
       "id": "OQ-CL003-PARTE-AGRESION",
-      "question": "¿Se consignó en el parte DGAC la supuesta agresión del pasajero que fue posteriormente desmentida por la revisión de cámaras CCTV (seg-44, seg-55)?",
+      "question": "¿Se consignó en el parte DGAC la supuesta agresión del pasajero que fue posteriormente desmentida por la revisión de cámaras CCTV (seg-45, seg-56)?",
       "blocks_element": "CL.CHIPENCOD.Art.193.4.elem.modalidad_tipica_faltar_verdad",
       "priority": "critical",
       "obtaining_method": "Análisis del texto del parte DGAC una vez obtenido (ver OQ-CL003-PARTE-TEXTO); cotejo con la declaración del PDI sobre inexistencia de agresión según cámaras."
@@ -852,7 +852,7 @@
   "note": "Full JSON reconstruction from markdown – includes all key admissions, legal reasoning, candidate articles, and cross-references.",
   "full_segments": [
     {
-      "segment_id": "STG-6.seg-5",
+      "segment_id": "STG-6.seg-6",
       "role_in_argument": "passenger_denial_of_alleged_aggression",
       "audio_offset_start": 20.7,
       "audio_offset_end": 21.7,
@@ -861,12 +861,12 @@
       "verbatim_sha256": "62092c6a2fe75694c7c409c3f4d7ac20b09c13dd29b42f19af52bfdf67c36a87",
       "translation_en": "I hit, I hit?",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_6.html#seg-5",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_6.html#seg-6",
       "source_sha256": "eb5c0de30326eac272186164fd04796e665a8152b85f857408a977774a6c140a",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-6.seg-20",
+      "segment_id": "STG-6.seg-21",
       "role_in_argument": "latam_enforced_removal_without_substantiation",
       "audio_offset_start": 86.82,
       "audio_offset_end": 92.2,
@@ -875,12 +875,12 @@
       "verbatim_sha256": "60e5a99bc6710f0e646f4dc6b9e42cacb16dcf707b306632a86c6b8ee4ae7dd1",
       "translation_en": "That is the reason why you have to disembark, because you can talk with my colleague, ask him anything you want.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_6.html#seg-20",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_6.html#seg-21",
       "source_sha256": "eb5c0de30326eac272186164fd04796e665a8152b85f857408a977774a6c140a",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-22",
+      "segment_id": "STG-7.seg-23",
       "role_in_argument": "dgac_false_narrative_of_noncompliance",
       "audio_offset_start": 193.93,
       "audio_offset_end": 246.79,
@@ -889,12 +889,12 @@
       "verbatim_sha256": "2b9ad43717f197279145956e53c4f9d940b54e8ed5bce45aa6ec88cbaa000e75",
       "translation_en": "What happens — I'll explain again so you understand — the people in charge of the process, speaking generally, the people in charge of the process indicate that a certain person did not FOLLOW the procedures. We go and explain to him that he has to FOLLOW the procedures because he cannot be on the aircraft because he did not FOLLOW a certain procedure, and unfortunately you cannot be on the aircraft because you have to FOLLOW all the procedures… LET ME FINISH, THIS IS HOW IT WORKS: and then subsequently if you do not want to deplane, the captain gives the order to deplane, and subsequently as you saw, a security person came and deplaned you, based on what you were being told — that you did not comply. Now, if you tell me that all of this is incorrect, that you DID COMPLY, that you did everything right, now that the police are on the case, they will look at the situation, corroborate the truth, and provide the appropriate resolution. If indeed you are right about everything, you will not be affected, afterwards you will be able to take… [Passenger: I am already affected.] No, but as I say, I mean something legal, and afterwards the appropriate measure will be taken, and I believe it is your right, having been affected, to the extent you are telling me.",
       "transcription_notes": "Long monologue by DGAC official constructing a procedural justification for removal; emphasis words (CORRIO/SEGUIR/CUMPLIO) appear stressed in original audio.",
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-22",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-23",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-44",
+      "segment_id": "STG-7.seg-45",
       "role_in_argument": "cctv_review_no_aggression_confirmed",
       "audio_offset_start": 403.07,
       "audio_offset_end": 406.41,
@@ -903,12 +903,12 @@
       "verbatim_sha256": "717cb02e2e593a04e477689421146e9cdc6f85f5e53a98d767684306d98d2fa6",
       "translation_en": "When you tell them that there is no aggression, as you have seen on the camera and all that…",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-44",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-45",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-55",
+      "segment_id": "STG-7.seg-56",
       "role_in_argument": "pdi_admission_no_aggression_occurred",
       "audio_offset_start": 445,
       "audio_offset_end": 450.1,
@@ -917,12 +917,12 @@
       "verbatim_sha256": "d70e1866257182fa570b2ef324155131c50e07dc6f721cc0df6e31753b5c3596",
       "translation_en": "But in itself an aggression against a person… there is none.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-55",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-56",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-62",
+      "segment_id": "STG-7.seg-63",
       "role_in_argument": "pdi_refusal_to_act_against_latam",
       "audio_offset_start": 482,
       "audio_offset_end": 489.25,
@@ -931,12 +931,12 @@
       "verbatim_sha256": "7a78dfe560e4a1c7ff0937326a78de2fe8fa0a1e8541cde81b36c9f024c62d12",
       "translation_en": "For that reason we can take a complaint from you but as your person, not as LATAM.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-62",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-63",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-75",
+      "segment_id": "STG-7.seg-76",
       "role_in_argument": "dgac_deflection_of_responsibility",
       "audio_offset_start": 565,
       "audio_offset_end": 573.69,
@@ -945,7 +945,7 @@
       "verbatim_sha256": "f5dc716aa00e245eff0dcd19d4064fe9eebec3c6319de7d2c50c05c48774b713",
       "translation_en": "Alright Leandro, I am going to issue the report from the Directorate General of Civil Aeronautics. We regret that you lost your flight; this decision was not made by us.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-75",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-76",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     }
@@ -985,7 +985,7 @@
   ],
   "nexus_matrix": [
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.sujeto_activo",
       "nexus_type": "speaker_identification",
@@ -993,7 +993,7 @@
       "rationale_oneline": "DGAC officer self-identifies as issuing official report on behalf of Directorate General of Civil Aeronautics."
     },
     {
-      "fact_id": "STG-7.seg-22",
+      "fact_id": "STG-7.seg-23",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.sujeto_activo",
       "nexus_type": "functional_context",
@@ -1001,7 +1001,7 @@
       "rationale_oneline": "DGAC inspector exercises public authority by explaining enforcement procedure and invoking captain's order."
     },
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.abuso_del_oficio",
       "nexus_type": "functional_context",
@@ -1009,7 +1009,7 @@
       "rationale_oneline": "Officer acts in official capacity issuing DGAC report — the very document in which false narration is inscribed."
     },
     {
-      "fact_id": "STG-7.seg-22",
+      "fact_id": "STG-7.seg-23",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.abuso_del_oficio",
       "nexus_type": "system_state_corroboration",
@@ -1017,7 +1017,7 @@
       "rationale_oneline": "Inspector invokes institutional process and captain's authority to justify removal, exercising public function."
     },
     {
-      "fact_id": "STG-7.seg-22",
+      "fact_id": "STG-7.seg-23",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.modalidad_tipica_faltar_verdad",
       "nexus_type": "direct_admission",
@@ -1025,7 +1025,7 @@
       "rationale_oneline": "DGAC officer narrates that passenger did not follow procedures — a claim contradicted by CCTV and PDI findings."
     },
     {
-      "fact_id": "STG-7.seg-44",
+      "fact_id": "STG-7.seg-45",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.modalidad_tipica_faltar_verdad",
       "nexus_type": "corroborating_admission",
@@ -1033,7 +1033,7 @@
       "rationale_oneline": "CCTV review confirms no aggression occurred, proving the official narrative of noncompliance is factually false."
     },
     {
-      "fact_id": "STG-7.seg-55",
+      "fact_id": "STG-7.seg-56",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.modalidad_tipica_faltar_verdad",
       "nexus_type": "corroborating_admission",
@@ -1041,7 +1041,7 @@
       "rationale_oneline": "PDI explicitly states no aggression against a person occurred, disproving the basis of the official report."
     },
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.objeto_material",
       "nexus_type": "direct_admission",
@@ -1049,7 +1049,7 @@
       "rationale_oneline": "Officer announces issuance of official DGAC report — the public document containing the false narration."
     },
     {
-      "fact_id": "STG-7.seg-22",
+      "fact_id": "STG-7.seg-23",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.sustancialidad_hechos",
       "nexus_type": "harm_crystallization",
@@ -1057,7 +1057,7 @@
       "rationale_oneline": "The false claim of procedural noncompliance is the sole justification for forced removal — a substantive fact."
     },
     {
-      "fact_id": "STG-6.seg-20",
+      "fact_id": "STG-6.seg-21",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.sustancialidad_hechos",
       "nexus_type": "harm_crystallization",
@@ -1065,7 +1065,7 @@
       "rationale_oneline": "LATAM enforces removal citing unsubstantiated motive, showing the false narrative drives real consequences."
     },
     {
-      "fact_id": "STG-7.seg-22",
+      "fact_id": "STG-7.seg-23",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.tipicidad_subjetiva_dolo",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -1073,7 +1073,7 @@
       "rationale_oneline": "Officer acknowledges passenger may be right yet proceeds to issue report with false narrative regardless."
     },
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.tipicidad_subjetiva_dolo",
       "nexus_type": "active_concealment_directive",
@@ -1081,7 +1081,7 @@
       "rationale_oneline": "Officer deflects responsibility while knowingly issuing report based on unverified airline allegations."
     },
     {
-      "fact_id": "STG-7.seg-44",
+      "fact_id": "STG-7.seg-45",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.tipicidad_subjetiva_dolo",
       "nexus_type": "system_state_corroboration",
@@ -1089,7 +1089,7 @@
       "rationale_oneline": "CCTV was reviewed showing no aggression — officer had access to truth yet report contradicts it."
     },
     {
-      "fact_id": "STG-7.seg-62",
+      "fact_id": "STG-7.seg-63",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.8.elem.modalidad_ocultacion",
       "nexus_type": "circumstantial_omission",
@@ -1097,7 +1097,7 @@
       "rationale_oneline": "PDI refuses to register complaint against LATAM, suggesting official documentation channels are blocked."
     },
     {
-      "fact_id": "STG-7.seg-75",
+      "fact_id": "STG-7.seg-76",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.8.elem.modalidad_ocultacion",
       "nexus_type": "active_concealment_directive",
@@ -1105,7 +1105,7 @@
       "rationale_oneline": "DGAC officer claims decision was not theirs, deflecting while controlling the only official document produced."
     },
     {
-      "fact_id": "STG-6.seg-5",
+      "fact_id": "STG-6.seg-6",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.8.elem.perjuicio_particular",
       "nexus_type": "harm_crystallization",
@@ -1113,7 +1113,7 @@
       "rationale_oneline": "Passenger's incredulous denial shows he is being accused of aggression he did not commit, causing harm."
     },
     {
-      "fact_id": "STG-6.seg-20",
+      "fact_id": "STG-6.seg-21",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.8.elem.perjuicio_particular",
       "nexus_type": "harm_crystallization",
@@ -1121,7 +1121,7 @@
       "rationale_oneline": "Passenger is forcibly removed from flight based on false official narrative — concrete prejudice realized."
     },
     {
-      "fact_id": "STG-7.seg-22",
+      "fact_id": "STG-7.seg-23",
       "norm_id": "CL.CHIPENCOD.T4.C3.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.8.elem.perjuicio_particular",
       "nexus_type": "harm_crystallization",

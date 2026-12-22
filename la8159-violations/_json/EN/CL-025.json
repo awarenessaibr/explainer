@@ -148,9 +148,9 @@
         "element_name": "Sujeto activo (imputante)",
         "status": "contested",
         "evidence": [
-          "LATAM-4.seg-12",
-          "STG-26.seg-1",
-          "STG-26.seg-12"
+          "LATAM-4.seg-13",
+          "STG-26.seg-2",
+          "STG-26.seg-13"
         ],
         "argument": "Los segmentos muestran actuaciones de supervisores de LATAM que imponen condiciones y niegan documentación, pero no se identifica con precisión a una persona natural que haya formulado una imputación delictiva falsa contra el pasajero. La atribución del sujeto activo depende de determinar quién específicamente realizó la imputación calumniosa y si actuó a título personal o corporativo.",
         "element_id": "CL.CPCL.C1.Art.412.elem.sujeto_activo",
@@ -169,9 +169,9 @@
         "element_name": "Sujeto pasivo (persona calumniada)",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-12",
-          "LATAM-4.seg-1",
-          "STG-22.seg-1"
+          "STG-7.seg-13",
+          "LATAM-4.seg-2",
+          "STG-22.seg-2"
         ],
         "argument": "El pasajero Leandro Disconzi es claramente identificable como la persona afectada. Él mismo declara haber sido humillado y removido del vuelo, y exige documentación sobre las razones de su exclusión, lo que sugiere que se le atribuyó alguna conducta indebida que justificara la medida.",
         "element_id": "CL.CPCL.C1.Art.412.elem.sujeto_pasivo",
@@ -184,9 +184,9 @@
         "element_name": "Imputación de un delito determinado",
         "status": "weak",
         "evidence": [
-          "STG-22.seg-1",
-          "LATAM-4.seg-1",
-          "STG-26.seg-12"
+          "STG-22.seg-2",
+          "LATAM-4.seg-2",
+          "STG-26.seg-13"
         ],
         "argument": "Los segmentos disponibles no contienen una imputación explícita de un delito determinado contra el pasajero. Lo que se observa es una negativa a documentar las razones de la remoción del vuelo y conductas de hostigamiento, pero ningún segmento recoge que un representante de LATAM haya atribuido al pasajero la comisión de un delito específico (p. ej., amenazas, agresión, porte de sustancias). Sin esta imputación concreta, el elemento nuclear de la calumnia no se satisface.",
         "element_id": "CL.CPCL.C1.Art.412.elem.imputacion_de_delito_determinado",
@@ -205,8 +205,8 @@
         "element_name": "Falsedad de la imputación (delito falso)",
         "status": "not_developed",
         "evidence": [
-          "LATAM-4.seg-1",
-          "STG-7.seg-12"
+          "LATAM-4.seg-2",
+          "STG-7.seg-13"
         ],
         "argument": "El pasajero manifiesta haber sido humillado y tratado injustamente, lo que sugiere que considera falsa cualquier imputación que se le haya hecho. Sin embargo, al no estar acreditada la existencia de una imputación delictiva determinada (elemento anterior), la falsedad de dicha imputación tampoco puede evaluarse. El pasajero no ha presentado en estos segmentos prueba directa de la falsedad de un cargo específico.",
         "element_id": "CL.CPCL.C1.Art.412.elem.falsedad_de_la_imputacion",
@@ -225,8 +225,8 @@
         "element_name": "Que el delito imputado pueda actualmente perseguirse de oficio",
         "status": "not_developed",
         "evidence": [
-          "STG-22.seg-1",
-          "STG-26.seg-12"
+          "STG-22.seg-2",
+          "STG-26.seg-13"
         ],
         "argument": "Al no estar identificado el delito específico que se habría imputado al pasajero, no es posible evaluar si dicho delito sería perseguible de oficio. El pasajero reclama documentación sobre su remoción del vuelo, pero los segmentos no revelan la naturaleza jurídica del supuesto delito imputado.",
         "element_id": "CL.CPCL.C1.Art.412.elem.perseguibilidad_de_oficio",
@@ -245,9 +245,9 @@
         "element_name": "Modalidad típica: imputar (verbo rector)",
         "status": "contested",
         "evidence": [
-          "LATAM-4.seg-12",
-          "STG-26.seg-1",
-          "LATAM-2.seg-12"
+          "LATAM-4.seg-13",
+          "STG-26.seg-2",
+          "LATAM-2.seg-13"
         ],
         "argument": "Los segmentos muestran que la aerolínea adoptó medidas punitivas contra el pasajero (remoción del vuelo, ban de un año, negativa a documentar) y que supervisores le impusieron condiciones de forma coercitiva. Esto podría implicar que existió una imputación implícita de conducta delictiva, pero los segmentos no capturan el acto de imputación propiamente tal. La deflexión al 'área legal' y la negativa a entregar documentación podrían encubrir la imputación, pero no la prueban directamente.",
         "element_id": "CL.CPCL.C1.Art.412.elem.modalidad_tipica",
@@ -266,10 +266,10 @@
         "element_name": "Tipicidad subjetiva / dolo (conocimiento de la falsedad)",
         "status": "contested",
         "evidence": [
-          "LATAM-4.seg-12",
-          "STG-26.seg-12",
-          "LATAM-2.seg-12",
-          "STG-26.seg-1"
+          "LATAM-4.seg-13",
+          "STG-26.seg-13",
+          "LATAM-2.seg-13",
+          "STG-26.seg-2"
         ],
         "argument": "La conducta evasiva de los supervisores de LATAM —negándose a entregar documentación, derivando al área legal, imponiendo condiciones unilateralmente— podría interpretarse como indicativa de conocimiento de que las razones esgrimidas para la remoción del pasajero eran infundadas. Sin embargo, el dolo de calumnia requiere prueba de que el imputante sabía que el delito atribuido era falso, lo cual no se demuestra directamente en los segmentos.",
         "element_id": "CL.CPCL.C1.Art.412.elem.tipicidad_subjetiva_dolo",
@@ -288,9 +288,9 @@
         "element_name": "Resultado / perjuicio al honor",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-12",
-          "LATAM-4.seg-1",
-          "STG-22.seg-1"
+          "STG-7.seg-13",
+          "LATAM-4.seg-2",
+          "STG-22.seg-2"
         ],
         "argument": "El pasajero declara expresamente haber sido humillado ('fui humillado'), sentirse tratado 'como un idiota' y haber perdido su vuelo. Estos segmentos acreditan un perjuicio concreto al honor, la dignidad y los intereses patrimoniales del pasajero. La afectación emocional y reputacional está documentada en múltiples segmentos convergentes.",
         "element_id": "CL.CPCL.C1.Art.412.elem.resultado_perjuicio",
@@ -310,8 +310,8 @@
         "element_name": "Sujeto activo calificado (empleado público / funcionario que extiende el instrumento)",
         "status": "weak",
         "evidence": [
-          "LATAM-2.seg-12",
-          "STG-26.seg-1"
+          "LATAM-2.seg-13",
+          "STG-26.seg-2"
         ],
         "argument": "Los segmentos muestran que los autores de las declaraciones presuntamente falsas son supervisores de LATAM Airlines, es decir, empleados de una empresa privada. No se acredita que ostenten calidad de empleado público ni que actúen en ejercicio de función pública delegada. Sin esa calidad, el tipo del Art. 193 no se configura respecto de ellos como autores directos, debiendo evaluarse si procede el Art. 194 (particular) o el Art. 197 (falsedad en instrumento privado).",
         "element_id": "CL.CHIPENCOD.Art.193.4.elem.sujeto_activo_calificado",
@@ -330,10 +330,10 @@
         "element_name": "Abuso del oficio (cometiere falsedad abusando de su oficio)",
         "status": "weak",
         "evidence": [
-          "LATAM-2.seg-12",
-          "STG-7.seg-40"
+          "LATAM-2.seg-13",
+          "STG-7.seg-41"
         ],
-        "argument": "El segmento STG-7.seg-40 muestra intervención de un oficial de la DGAC que alude a procedimientos, pero no se acredita que dicho oficial haya extendido o participado en la confección del documento cuestionado. El segmento LATAM-2.seg-12 muestra que la supervisora de LATAM deriva al área legal, lo que sugiere actuación corporativa, no funcionaria. No hay evidencia de que un empleado público haya abusado de su oficio para insertar la falsedad.",
+        "argument": "El segmento STG-7.seg-41 muestra intervención de un oficial de la DGAC que alude a procedimientos, pero no se acredita que dicho oficial haya extendido o participado en la confección del documento cuestionado. El segmento LATAM-2.seg-13 muestra que la supervisora de LATAM deriva al área legal, lo que sugiere actuación corporativa, no funcionaria. No hay evidencia de que un empleado público haya abusado de su oficio para insertar la falsedad.",
         "element_id": "CL.CHIPENCOD.Art.193.4.elem.abuso_del_oficio",
         "doctrinal_basis": "El tipo exige nexo funcional: la falsedad debe cometerse en el ejercicio de las funciones propias del cargo público, no en actividad privada del funcionario.",
         "weaknesses": [
@@ -350,12 +350,12 @@
         "element_name": "Objeto material: instrumento público",
         "status": "contested",
         "evidence": [
-          "LATAM-2.seg-1",
-          "LATAM-4.seg-40",
-          "STG-22.seg-1",
-          "LATAM-3.seg-12"
+          "LATAM-2.seg-2",
+          "LATAM-4.seg-41",
+          "STG-22.seg-2",
+          "LATAM-3.seg-13"
         ],
-        "argument": "Varios segmentos evidencian la existencia de un documento: el pasajero pide ver 'su carta' (LATAM-2.seg-1), identifica que un documento existe (LATAM-4.seg-40), espera una firma (LATAM-3.seg-12) y demanda documentación escrita (STG-22.seg-1). Sin embargo, no se establece que dicho documento constituya un instrumento público en el sentido del Art. 1699 CC. Si se trata de una comunicación interna de LATAM o una carta comercial, sería instrumento privado y el tipo aplicable sería otro (Art. 197 CP).",
+        "argument": "Varios segmentos evidencian la existencia de un documento: el pasajero pide ver 'su carta' (LATAM-2.seg-2), identifica que un documento existe (LATAM-4.seg-41), espera una firma (LATAM-3.seg-13) y demanda documentación escrita (STG-22.seg-2). Sin embargo, no se establece que dicho documento constituya un instrumento público en el sentido del Art. 1699 CC. Si se trata de una comunicación interna de LATAM o una carta comercial, sería instrumento privado y el tipo aplicable sería otro (Art. 197 CP).",
         "element_id": "CL.CHIPENCOD.Art.193.4.elem.instrumento_publico",
         "doctrinal_basis": "Art. 193 recae sobre instrumento público (Art. 1699 CC). La doctrina exige que el documento sea otorgado por funcionario competente con las solemnidades legales.",
         "weaknesses": [
@@ -372,12 +372,12 @@
         "element_name": "Modalidad típica: faltar a la verdad en la narración de hechos sustanciales",
         "status": "contested",
         "evidence": [
-          "LATAM-4.seg-12",
-          "STG-26.seg-12",
-          "LATAM-4.seg-1",
-          "STG-22.seg-1"
+          "LATAM-4.seg-13",
+          "STG-26.seg-13",
+          "LATAM-4.seg-2",
+          "STG-22.seg-2"
         ],
-        "argument": "El título de la violación alega que LATAM afirmó falsamente que no existían impedimentos tras una prohibición de un año, lo que constituiría una narración mendaz de hechos sustanciales. El segmento LATAM-4.seg-12 muestra imposición coercitiva ('la aceptas si quieres o no'), y STG-26.seg-12 muestra negativa a documentar ('no es necesario'). Estos segmentos sugieren conducta evasiva y potencialmente engañosa, pero no contienen la declaración falsa específica sobre 'ausencia de impedimentos'. La falsedad concreta debe probarse contrastando el contenido del documento con la realidad fáctica de la prohibición vigente.",
+        "argument": "El título de la violación alega que LATAM afirmó falsamente que no existían impedimentos tras una prohibición de un año, lo que constituiría una narración mendaz de hechos sustanciales. El segmento LATAM-4.seg-13 muestra imposición coercitiva ('la aceptas si quieres o no'), y STG-26.seg-13 muestra negativa a documentar ('no es necesario'). Estos segmentos sugieren conducta evasiva y potencialmente engañosa, pero no contienen la declaración falsa específica sobre 'ausencia de impedimentos'. La falsedad concreta debe probarse contrastando el contenido del documento con la realidad fáctica de la prohibición vigente.",
         "element_id": "CL.CHIPENCOD.Art.193.4.elem.modalidad_tipica_falsedad_ideologica",
         "doctrinal_basis": "El N° 4 del Art. 193 tipifica la falsedad ideológica: el documento es formalmente auténtico pero su contenido narrativo es mendaz respecto de hechos sustanciales (no accesorios).",
         "weaknesses": [
@@ -394,11 +394,11 @@
         "element_name": "Sustancialidad de los hechos narrados falsamente",
         "status": "strong",
         "evidence": [
-          "STG-22.seg-1",
-          "STG-7.seg-12",
-          "LATAM-4.seg-1"
+          "STG-22.seg-2",
+          "STG-7.seg-13",
+          "LATAM-4.seg-2"
         ],
-        "argument": "Si se acredita que el documento afirmó falsamente la inexistencia de una prohibición de embarque vigente, dicho hecho es indudablemente sustancial: determina si el pasajero puede o no volar, afecta sus derechos de transporte y tiene consecuencias patrimoniales y personales directas. Los segmentos muestran que el pasajero perdió su vuelo (STG-7.seg-12), fue humillado (LATAM-4.seg-1) y exigió documentación explicativa (STG-22.seg-1), lo que evidencia la relevancia jurídica del hecho presuntamente falseado.",
+        "argument": "Si se acredita que el documento afirmó falsamente la inexistencia de una prohibición de embarque vigente, dicho hecho es indudablemente sustancial: determina si el pasajero puede o no volar, afecta sus derechos de transporte y tiene consecuencias patrimoniales y personales directas. Los segmentos muestran que el pasajero perdió su vuelo (STG-7.seg-13), fue humillado (LATAM-4.seg-2) y exigió documentación explicativa (STG-22.seg-2), lo que evidencia la relevancia jurídica del hecho presuntamente falseado.",
         "element_id": "CL.CHIPENCOD.Art.193.4.elem.hechos_sustanciales",
         "doctrinal_basis": "La doctrina distingue entre hechos sustanciales (aquellos que determinan el sentido jurídico del acto) y accidentales. Solo la falsedad sobre hechos sustanciales configura el tipo.",
         "weaknesses": [
@@ -411,11 +411,11 @@
         "element_name": "Resultado / perjuicio (potencial o efectivo)",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-12",
-          "LATAM-4.seg-1",
-          "LATAM-3.seg-1"
+          "STG-7.seg-13",
+          "LATAM-4.seg-2",
+          "LATAM-3.seg-2"
         ],
-        "argument": "El pasajero declara haber perdido su vuelo y haber sido humillado (STG-7.seg-12), describe que lo dejan 'como un idiota' (LATAM-4.seg-1) y reconoce la complejidad del engaño (LATAM-3.seg-1). Estos segmentos acreditan perjuicio patrimonial (pérdida del vuelo) y extrapatrimonial (humillación, angustia). El perjuicio es consecuencia directa de la presunta falsedad documental que habría impedido al pasajero ejercer sus derechos.",
+        "argument": "El pasajero declara haber perdido su vuelo y haber sido humillado (STG-7.seg-13), describe que lo dejan 'como un idiota' (LATAM-4.seg-2) y reconoce la complejidad del engaño (LATAM-3.seg-2). Estos segmentos acreditan perjuicio patrimonial (pérdida del vuelo) y extrapatrimonial (humillación, angustia). El perjuicio es consecuencia directa de la presunta falsedad documental que habría impedido al pasajero ejercer sus derechos.",
         "element_id": "CL.CHIPENCOD.Art.193.4.elem.resultado_perjuicio",
         "doctrinal_basis": "Si bien el Art. 193 es un delito de peligro abstracto para la fe pública, la doctrina mayoritaria (Politoff, Matus, Ramírez) reconoce que el perjuicio efectivo agrava la antijuridicidad y es relevante para la determinación de la pena.",
         "weaknesses": [
@@ -430,12 +430,12 @@
         "element_name": "Tipicidad subjetiva: dolo directo (a sabiendas)",
         "status": "contested",
         "evidence": [
-          "LATAM-4.seg-12",
-          "STG-26.seg-12",
-          "LATAM-2.seg-12",
-          "STG-26.seg-1"
+          "LATAM-4.seg-13",
+          "STG-26.seg-13",
+          "LATAM-2.seg-13",
+          "STG-26.seg-2"
         ],
-        "argument": "La conducta de los supervisores de LATAM sugiere conocimiento de la situación real: imponen aceptación coercitiva (LATAM-4.seg-12), se niegan a entregar documentación (STG-26.seg-12), derivan sistemáticamente al área legal (LATAM-2.seg-12) y desestiman las consultas del pasajero (STG-26.seg-1). Este patrón de evasión y ocultamiento es compatible con conciencia de la falsedad. Sin embargo, el dolo directo requiere prueba de que el autor conocía la verdad y deliberadamente narró hechos falsos, lo cual no se establece de forma concluyente con los segmentos disponibles.",
+        "argument": "La conducta de los supervisores de LATAM sugiere conocimiento de la situación real: imponen aceptación coercitiva (LATAM-4.seg-13), se niegan a entregar documentación (STG-26.seg-13), derivan sistemáticamente al área legal (LATAM-2.seg-13) y desestiman las consultas del pasajero (STG-26.seg-2). Este patrón de evasión y ocultamiento es compatible con conciencia de la falsedad. Sin embargo, el dolo directo requiere prueba de que el autor conocía la verdad y deliberadamente narró hechos falsos, lo cual no se establece de forma concluyente con los segmentos disponibles.",
         "element_id": "CL.CHIPENCOD.Art.193.4.elem.tipicidad_subjetiva_dolo",
         "doctrinal_basis": "El Art. 193 requiere dolo directo: el autor debe saber que lo narrado es falso y querer insertarlo en el instrumento. No se admite dolo eventual ni culpa.",
         "weaknesses": [
@@ -454,9 +454,9 @@
         "element_name": "Sujeto obligado: proveedor de bienes o servicios",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-12",
-          "LATAM-4.seg-12",
-          "STG-26.seg-1"
+          "LATAM-2.seg-13",
+          "LATAM-4.seg-13",
+          "STG-26.seg-2"
         ],
         "argument": "LATAM Airlines actúa como proveedor habitual de servicios de transporte aéreo. Los segmentos muestran a supervisoras de LATAM interactuando directamente con el consumidor en el contexto de la prestación del servicio, lo que acredita su calidad de proveedor obligado.",
         "element_id": "CL.LPDC.Art.3.b.elem.sujeto_obligado_proveedor",
@@ -469,9 +469,9 @@
         "element_name": "Sujeto titular: consumidor final",
         "status": "established",
         "evidence": [
-          "STG-7.seg-12",
-          "STG-22.seg-1",
-          "LATAM-2.seg-1"
+          "STG-7.seg-13",
+          "STG-22.seg-2",
+          "LATAM-2.seg-2"
         ],
         "argument": "Leandro Disconzi es pasajero que adquirió un servicio de transporte aéreo para uso personal. Los segmentos lo muestran reclamando información sobre su vuelo y la denegación de embarque, actuando inequívocamente como consumidor final.",
         "element_id": "CL.LPDC.Art.3.b.elem.sujeto_titular_consumidor",
@@ -484,9 +484,9 @@
         "element_name": "Existencia de información relevante sobre condiciones del servicio",
         "status": "strong",
         "evidence": [
-          "LATAM-2.seg-1",
-          "LATAM-4.seg-40",
-          "STG-22.seg-1"
+          "LATAM-2.seg-2",
+          "LATAM-4.seg-41",
+          "STG-22.seg-2"
         ],
         "argument": "El pasajero identifica la existencia de un documento ('ah, ese tiene') y solicita reiteradamente documentación que explique la prohibición de vuelo. Esto demuestra que existía información relevante —la carta de ban y sus condiciones— que el proveedor poseía y que resultaba determinante para el ejercicio de los derechos del consumidor.",
         "element_id": "CL.LPDC.Art.3.b.elem.existencia_informacion_relevante",
@@ -503,9 +503,9 @@
         "element_name": "Falta de veracidad: información falsa o engañosa proporcionada",
         "status": "contested",
         "evidence": [
-          "LATAM-4.seg-1",
-          "LATAM-3.seg-1",
-          "STG-26.seg-12"
+          "LATAM-4.seg-2",
+          "LATAM-3.seg-2",
+          "STG-26.seg-13"
         ],
         "argument": "El pasajero describe que lo están 'dejando como un idiota' y reconoce que la situación es 'compleja', sugiriendo que recibió información contradictoria. La supervisora señala que la documentación 'no es necesario', lo que puede constituir una minimización engañosa de la existencia de impedimentos formales. Sin embargo, no existe un segmento que contenga la afirmación explícita de 'no hay impedimentos'.",
         "element_id": "CL.LPDC.Art.3.b.elem.falta_de_veracidad",
@@ -523,10 +523,10 @@
         "element_name": "Falta de oportunidad: omisión o retardo en la entrega de información",
         "status": "strong",
         "evidence": [
-          "LATAM-2.seg-12",
-          "STG-22.seg-1",
-          "LATAM-3.seg-12",
-          "STG-26.seg-12"
+          "LATAM-2.seg-13",
+          "STG-22.seg-2",
+          "LATAM-3.seg-13",
+          "STG-26.seg-13"
         ],
         "argument": "La supervisora Antonela deriva al pasajero al 'área legal' sin entregar información inmediata. El pasajero declara estar 'esperando documentación que explique por qué me sacaron del vuelo' y 'esperando a la firma'. La aerolínea responde que la documentación 'no es necesario'. Este patrón demuestra un retardo sistemático y deliberado en la entrega de información que el consumidor necesitaba antes y durante la prestación del servicio.",
         "element_id": "CL.LPDC.Art.3.b.elem.falta_de_oportunidad",
@@ -541,9 +541,9 @@
         "element_name": "Nexo causal: la desinformación afectó decisiones del consumidor",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-12",
-          "LATAM-4.seg-1",
-          "STG-12.seg-12"
+          "STG-7.seg-13",
+          "LATAM-4.seg-2",
+          "STG-12.seg-13"
         ],
         "argument": "El pasajero declara haber 'perdido mi vuelo' y haber sido 'humillado', situación que ocurrió 'ayer a la una de la tarde'. La falta de información veraz sobre la existencia del ban llevó al consumidor a presentarse en el aeropuerto esperando embarcar, generando perjuicio directo. Si hubiera recibido información veraz y oportuna sobre el impedimento, habría podido adoptar decisiones alternativas.",
         "element_id": "CL.LPDC.Art.3.b.elem.nexo_causal_decision_consumidor",
@@ -560,9 +560,9 @@
         "element_name": "Perjuicio sufrido por el consumidor",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-12",
-          "LATAM-4.seg-1",
-          "LATAM-4.seg-12"
+          "STG-7.seg-13",
+          "LATAM-4.seg-2",
+          "LATAM-4.seg-13"
         ],
         "argument": "El consumidor sufrió pérdida del vuelo, humillación pública ('me están dejando como un idiota') y se le impuso una condición coerciva ('la acceptas se quieres o no'). Estos elementos configuran perjuicio patrimonial (pérdida del pasaje) y extrapatrimonial (daño moral por humillación y gaslighting).",
         "element_id": "CL.LPDC.Art.3.b.elem.perjuicio_consumidor",
@@ -581,9 +581,9 @@
         "element_name": "Calidad de proveedor",
         "status": "strong",
         "evidence": [
-          "LATAM-2.seg-12",
-          "STG-26.seg-1",
-          "STG-26.seg-12"
+          "LATAM-2.seg-13",
+          "STG-26.seg-2",
+          "STG-26.seg-13"
         ],
         "argument": "LATAM Airlines opera como proveedor habitual de servicios de transporte aéreo de pasajeros. Los segmentos muestran interacción directa entre supervisores de LATAM y el consumidor en el contexto de la prestación del servicio, confirmando la relación de consumo.",
         "element_id": "CL.LPDC.Art.23.elem.calidad_proveedor",
@@ -596,9 +596,9 @@
         "element_name": "Calidad de consumidor",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-12",
-          "STG-22.seg-1",
-          "LATAM-2.seg-1"
+          "STG-7.seg-13",
+          "STG-22.seg-2",
+          "LATAM-2.seg-2"
         ],
         "argument": "Leandro Disconzi actúa como pasajero individual que adquirió un servicio de transporte aéreo para uso personal. Los segmentos lo muestran reclamando por la pérdida de su vuelo y solicitando documentación como consumidor afectado.",
         "element_id": "CL.LPDC.Art.23.elem.calidad_consumidor",
@@ -611,9 +611,9 @@
         "element_name": "Venta de un bien o prestación de un servicio",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-12",
-          "STG-22.seg-1",
-          "STG-12.seg-12"
+          "STG-7.seg-13",
+          "STG-22.seg-2",
+          "STG-12.seg-13"
         ],
         "argument": "El consumidor tenía un pasaje aéreo adquirido y fue removido del vuelo. Los segmentos evidencian que existía una relación contractual de prestación de servicio de transporte aéreo que fue interrumpida unilateralmente por el proveedor.",
         "element_id": "CL.LPDC.Art.23.elem.venta_bien_o_prestacion_servicio",
@@ -628,12 +628,12 @@
         "element_name": "Actuación con negligencia del proveedor",
         "status": "strong",
         "evidence": [
-          "LATAM-2.seg-12",
-          "LATAM-4.seg-12",
-          "STG-26.seg-12",
-          "STG-12.seg-40"
+          "LATAM-2.seg-13",
+          "LATAM-4.seg-13",
+          "STG-26.seg-13",
+          "STG-12.seg-41"
         ],
-        "argument": "La negligencia se manifiesta en múltiples conductas: (1) la supervisora deflecta responsabilidad al área legal sin resolver la situación (LATAM-2.seg-12); (2) se impone coercitivamente una decisión sin alternativa ('la acceptas se quieres o no'); (3) se niega documentación al consumidor calificándola de 'no necesaria'. Estas conductas evidencian falta de diligencia en los protocolos de atención y resolución de conflictos.",
+        "argument": "La negligencia se manifiesta en múltiples conductas: (1) la supervisora deflecta responsabilidad al área legal sin resolver la situación (LATAM-2.seg-13); (2) se impone coercitivamente una decisión sin alternativa ('la acceptas se quieres o no'); (3) se niega documentación al consumidor calificándola de 'no necesaria'. Estas conductas evidencian falta de diligencia en los protocolos de atención y resolución de conflictos.",
         "element_id": "CL.LPDC.Art.23.elem.negligencia",
         "doctrinal_basis": "El Art. 23 exige que el proveedor haya actuado 'con negligencia', es decir, con falta de diligencia debida en la prestación del servicio. Incluye la omisión de información veraz, la falta de protocolos adecuados y la imposición arbitraria de condiciones.",
         "weaknesses": [
@@ -648,10 +648,10 @@
         "element_name": "Fallas o deficiencias en la calidad del servicio",
         "status": "strong",
         "evidence": [
-          "STG-26.seg-12",
-          "LATAM-2.seg-12",
-          "LATAM-4.seg-12",
-          "STG-12.seg-40"
+          "STG-26.seg-13",
+          "LATAM-2.seg-13",
+          "LATAM-4.seg-13",
+          "STG-12.seg-41"
         ],
         "argument": "Las deficiencias en la calidad del servicio se acreditan por: (1) negativa a entregar documentación justificativa de la remoción del vuelo; (2) información contradictoria y circular proporcionada por supervisores; (3) imposición coercitiva de condiciones sin explicación adecuada. La calidad del servicio de transporte aéreo incluye la obligación de informar verazmente las razones de denegación de embarque.",
         "element_id": "CL.LPDC.Art.23.elem.falla_deficiencia_calidad_servicio",
@@ -668,11 +668,11 @@
         "element_name": "Menoscabo causado al consumidor",
         "status": "strong",
         "evidence": [
-          "STG-7.seg-12",
-          "LATAM-4.seg-1",
-          "LATAM-3.seg-1"
+          "STG-7.seg-13",
+          "LATAM-4.seg-2",
+          "LATAM-3.seg-2"
         ],
-        "argument": "El consumidor declara expresamente haber perdido su vuelo y haber sido humillado (STG-7.seg-12). Además manifiesta que lo están 'dejando como un idiota' (LATAM-4.seg-1), evidenciando menoscabo tanto patrimonial (pérdida del servicio contratado) como extrapatrimonial (humillación y angustia). La complejidad de la situación generada por el proveedor (LATAM-3.seg-1) agrava el perjuicio.",
+        "argument": "El consumidor declara expresamente haber perdido su vuelo y haber sido humillado (STG-7.seg-13). Además manifiesta que lo están 'dejando como un idiota' (LATAM-4.seg-2), evidenciando menoscabo tanto patrimonial (pérdida del servicio contratado) como extrapatrimonial (humillación y angustia). La complejidad de la situación generada por el proveedor (LATAM-3.seg-2) agrava el perjuicio.",
         "element_id": "CL.LPDC.Art.23.elem.menoscabo_consumidor",
         "doctrinal_basis": "Debe existir un menoscabo efectivo al consumidor, que puede ser patrimonial (pérdida del pasaje, gastos adicionales) o extrapatrimonial (humillación, angustia, daño moral). El menoscabo debe ser consecuencia directa de la falla o deficiencia.",
         "weaknesses": [
@@ -687,10 +687,10 @@
         "element_name": "Nexo causal entre negligencia y menoscabo",
         "status": "contested",
         "evidence": [
-          "STG-22.seg-1",
-          "STG-7.seg-12",
-          "LATAM-4.seg-12",
-          "STG-26.seg-12"
+          "STG-22.seg-2",
+          "STG-7.seg-13",
+          "LATAM-4.seg-13",
+          "STG-26.seg-13"
         ],
         "argument": "El consumidor fue removido del vuelo y posteriormente se le negó documentación explicativa, se le impusieron condiciones coercitivamente y se le proporcionó información circular. El menoscabo (pérdida del vuelo y humillación) es consecuencia directa de estas actuaciones negligentes del proveedor. Sin embargo, el nexo causal podría ser contestado si la remoción inicial tuvo causa legítima independiente de la negligencia posterior.",
         "element_id": "CL.LPDC.Art.23.elem.nexo_causal",
@@ -707,7 +707,7 @@
       }
     ]
   },
-  "legal_reasoning": "**Framework**: CPCL Art. 412 (calumnia — false imputation of crime), CHIPENCOD Art. 193 N°4 (falsedad ideológica), LPDC Arts. 3.b and 23 (consumer information duties and provider negligence). Brazilian CDC (Art. 6, Art. 39) provides cross-border consumer protection complement.\n\n**Factual Subsumption**: (1) LATAM imposed a lifetime ban on July 5, 2024. (2) The ban was enforced July 6, 2024 (next-day boarding denial). (3) On July 4, 2025, LATAM Customer Service (Christopher Calle) emailed stating \"no impediments were found.\" (4) The email refused to provide documentation or CCTV. (5) The passenger had already filed formal Carabineros complaints. (6) LATAM staff at the airport had previously deflected to the legal department (LATAM-2.seg-12), withheld documentation (LATAM-3.seg-12), and issued coercive ultimatums (LATAM-4.seg-12).\n\n**Nexus**: The gaslighting email is the culmination of a year-long pattern of institutional denial. LPDC 3.b (0.775) is the strongest article — the false \"no impediments\" claim is a textbook violation of the consumer's right to truthful information.\n\n**Evidentiary Strength**: 7 transcript sources, 21 segments, 53 nexus entries. Confidence 0.52 reflects 3 unresolved segments, 1 uncovered element, and 0/13 verified authorities.\n\n**Severity**: CRITICAL — (1) systematic multi-year deception, (2) strategic timing after passenger went public, (3) cross-border consumer impact, (4) documented institutional pattern of gaslighting.\n\n---",
+  "legal_reasoning": "**Framework**: CPCL Art. 412 (calumnia — false imputation of crime), CHIPENCOD Art. 193 N°4 (falsedad ideológica), LPDC Arts. 3.b and 23 (consumer information duties and provider negligence). Brazilian CDC (Art. 6, Art. 39) provides cross-border consumer protection complement.\n\n**Factual Subsumption**: (1) LATAM imposed a lifetime ban on July 5, 2024. (2) The ban was enforced July 6, 2024 (next-day boarding denial). (3) On July 4, 2025, LATAM Customer Service (Christopher Calle) emailed stating \"no impediments were found.\" (4) The email refused to provide documentation or CCTV. (5) The passenger had already filed formal Carabineros complaints. (6) LATAM staff at the airport had previously deflected to the legal department (LATAM-2.seg-13), withheld documentation (LATAM-3.seg-13), and issued coercive ultimatums (LATAM-4.seg-13).\n\n**Nexus**: The gaslighting email is the culmination of a year-long pattern of institutional denial. LPDC 3.b (0.775) is the strongest article — the false \"no impediments\" claim is a textbook violation of the consumer's right to truthful information.\n\n**Evidentiary Strength**: 7 transcript sources, 21 segments, 53 nexus entries. Confidence 0.52 reflects 3 unresolved segments, 1 uncovered element, and 0/13 verified authorities.\n\n**Severity**: CRITICAL — (1) systematic multi-year deception, (2) strategic timing after passenger went public, (3) cross-border consumer impact, (4) documented institutional pattern of gaslighting.\n\n---",
   "authorities": [],
   "open_questions": [],
   "pipeline_validation": {
@@ -717,7 +717,7 @@
         "check": "V01",
         "name": "",
         "result": "❌ fail",
-        "detail": "3 segments unresolved (LATAM-2.seg-40, LATAM-3.seg-40, STG-26.seg-40)"
+        "detail": "3 segments unresolved (LATAM-2.seg-41, LATAM-3.seg-41, STG-26.seg-41)"
       },
       {
         "check": "V02",
@@ -791,7 +791,7 @@
   "note": "Full JSON reconstruction from markdown – includes all key admissions, legal reasoning, candidate articles, and cross-references.",
   "full_segments": [
     {
-      "segment_id": "LATAM-2.seg-1",
+      "segment_id": "LATAM-2.seg-2",
       "role_in_argument": "passenger_requests_ban_documentation",
       "audio_offset_start": 11.43,
       "audio_offset_end": 13.47,
@@ -800,12 +800,12 @@
       "verbatim_sha256": "f41b518296af0ca97417972f45f299609a028e434a63a17ddec69db665b74dce",
       "translation_en": "Is that my letter? Let me see.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-1",
+      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-2",
       "source_sha256": "781f3f1267a4474986366f4f81bb3ce37ccd5d26e335b485023b5bd3e5f6d178",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-2.seg-12",
+      "segment_id": "LATAM-2.seg-13",
       "role_in_argument": "airline_deflects_to_legal_department",
       "audio_offset_start": 81.49,
       "audio_offset_end": 90.69,
@@ -814,12 +814,12 @@
       "verbatim_sha256": "a7a0119396747b10d8585f34d18596df29104fed422a897d5690201c28227eae",
       "translation_en": "You'll have to take that up later with the legal department when they contact you. We don't handle that; the legal department handles it.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-12",
+      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-13",
       "source_sha256": "781f3f1267a4474986366f4f81bb3ce37ccd5d26e335b485023b5bd3e5f6d178",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-3.seg-1",
+      "segment_id": "LATAM-3.seg-2",
       "role_in_argument": "passenger_acknowledges_complexity_of_deception",
       "audio_offset_start": 9.19,
       "audio_offset_end": 12.06,
@@ -828,12 +828,12 @@
       "verbatim_sha256": "a1151ebbe601decc3e1e6756545ee263005c539a8b212b217f3407af38474f8e",
       "translation_en": "I think this is getting quite complicated.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_3.html#seg-1",
+      "source_uri": "Transcripts/timeline_latam_STG_3.html#seg-2",
       "source_sha256": "cae14ce169dcf8d9146e74f032f3b1d9b39471509e43cf27d02951f3660a2025",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-3.seg-12",
+      "segment_id": "LATAM-3.seg-13",
       "role_in_argument": "passenger_awaiting_formal_documentation",
       "audio_offset_start": 55.78,
       "audio_offset_end": 57.12,
@@ -842,12 +842,12 @@
       "verbatim_sha256": "b48de2168bdb4029435ee9650213b8de60563b357979560bd017b5a8bce0bde3",
       "translation_en": "And I'm waiting for the signature.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_3.html#seg-12",
+      "source_uri": "Transcripts/timeline_latam_STG_3.html#seg-13",
       "source_sha256": "cae14ce169dcf8d9146e74f032f3b1d9b39471509e43cf27d02951f3660a2025",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-1",
+      "segment_id": "LATAM-4.seg-2",
       "role_in_argument": "passenger_describes_gaslighting_humiliation",
       "audio_offset_start": 23.12,
       "audio_offset_end": 27.87,
@@ -856,12 +856,12 @@
       "verbatim_sha256": "b53e5be6bd62a0b05d07e5330fa2679cfdb322005f451c2b54cdbf634398d1a6",
       "translation_en": "Because they're leaving me looking like an idiot out there.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-1",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-2",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-12",
+      "segment_id": "LATAM-4.seg-13",
       "role_in_argument": "coercive_take_it_or_leave_it_imposition",
       "audio_offset_start": 62.23,
       "audio_offset_end": 63,
@@ -870,12 +870,12 @@
       "verbatim_sha256": "ac0199adbd5032e0f9ad5d047bf604b677a051977c53c91dfd5683182f9168fe",
       "translation_en": "You accept it whether you want to or not.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-12",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-13",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-40",
+      "segment_id": "LATAM-4.seg-41",
       "role_in_argument": "passenger_identifies_document_existence",
       "audio_offset_start": 137.33,
       "audio_offset_end": 141.35,
@@ -884,12 +884,12 @@
       "verbatim_sha256": "678d0ac8479ff897dbbc3a464b1f9c5ff866457adb15bc87f4c40f389948dbc9",
       "translation_en": "Ah, that one has it.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-40",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-41",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-12.seg-1",
+      "segment_id": "STG-12.seg-2",
       "role_in_argument": "conversational_opening",
       "audio_offset_start": 11.61,
       "audio_offset_end": 12.16,
@@ -898,12 +898,12 @@
       "verbatim_sha256": "4967d44d913b4ec67fe8ed2bf70dc487eddc5f70b29cd8ee1c9bf032fa20bb72",
       "translation_en": "How are you?",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_12.html#seg-1",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_12.html#seg-2",
       "source_sha256": "ba95ff95bb5dd5642bedcef2def451183b27989b17fb601b179d3bad92ec2560",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-12.seg-12",
+      "segment_id": "STG-12.seg-13",
       "role_in_argument": "passenger_establishes_incident_timeline",
       "audio_offset_start": 35.37,
       "audio_offset_end": 37.46,
@@ -912,12 +912,12 @@
       "verbatim_sha256": "6305a206db9e2fed47ac9e17ba5e53fc06052ad658ea3eec310145a3e6af1386",
       "translation_en": "That happened yesterday at one in the afternoon.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_12.html#seg-12",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_12.html#seg-13",
       "source_sha256": "ba95ff95bb5dd5642bedcef2def451183b27989b17fb601b179d3bad92ec2560",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-12.seg-40",
+      "segment_id": "STG-12.seg-41",
       "role_in_argument": "supervisor_deflects_with_circular_explanation",
       "audio_offset_start": 160.38,
       "audio_offset_end": 163.99,
@@ -926,12 +926,12 @@
       "verbatim_sha256": "e28f527618ad5cf5d64fb9e3f80176ac03eb9d95aa44d82ce84656a46018492d",
       "translation_en": "No, I'm explaining, I'm explaining exactly this.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_12.html#seg-40",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_12.html#seg-41",
       "source_sha256": "ba95ff95bb5dd5642bedcef2def451183b27989b17fb601b179d3bad92ec2560",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-22.seg-1",
+      "segment_id": "STG-22.seg-2",
       "role_in_argument": "passenger_demands_written_justification_for_denial",
       "audio_offset_start": 0.66,
       "audio_offset_end": 5.87,
@@ -940,12 +940,12 @@
       "verbatim_sha256": "2c4d4ff297f7702f4fbd531f94eb27a16d04fb6a42b9c1d789077e148094b587",
       "translation_en": "I am waiting for documentation that explains why I was removed from the flight.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_22.html#seg-1",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_22.html#seg-2",
       "source_sha256": "fe5c1bb3133354a5503bfddd8d886781343693be1dd895927d5ef1a8369fec76",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-22.seg-12",
+      "segment_id": "STG-22.seg-13",
       "role_in_argument": "conversational_filler",
       "audio_offset_start": 44.94,
       "audio_offset_end": 45.8,
@@ -954,12 +954,12 @@
       "verbatim_sha256": "78d885f79aff546879fd5196126b9cc09d803cfe7240723201ce1130fcf0d5a6",
       "translation_en": "Go ahead, go ahead.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_22.html#seg-12",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_22.html#seg-13",
       "source_sha256": "fe5c1bb3133354a5503bfddd8d886781343693be1dd895927d5ef1a8369fec76",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-22.seg-40",
+      "segment_id": "STG-22.seg-41",
       "role_in_argument": "video_closing_statement",
       "audio_offset_start": 143.59,
       "audio_offset_end": 143.62,
@@ -968,12 +968,12 @@
       "verbatim_sha256": "04eb97d1c881218650769071502588c03acb0beafb000f501186c2ae13ca83dd",
       "translation_en": "Thanks for watching the video!",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_22.html#seg-40",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_22.html#seg-41",
       "source_sha256": "fe5c1bb3133354a5503bfddd8d886781343693be1dd895927d5ef1a8369fec76",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-26.seg-1",
+      "segment_id": "STG-26.seg-2",
       "role_in_argument": "supervisor_dismisses_passenger_inquiry",
       "audio_offset_start": 2.44,
       "audio_offset_end": 3.86,
@@ -982,12 +982,12 @@
       "verbatim_sha256": "4a266fddcfa703aab25ae6a2380e9d23763230796c5653d54e879826d2406c20",
       "translation_en": "I believe they already spoke with you, sir.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_26.html#seg-1",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_26.html#seg-2",
       "source_sha256": "7c8b044b665f6cc070d2ca1977eb39e9cc58b8e9dcba29e904de1dc5c2582a96",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-26.seg-12",
+      "segment_id": "STG-26.seg-13",
       "role_in_argument": "airline_refuses_documentation_as_unnecessary",
       "audio_offset_start": 76.46,
       "audio_offset_end": 78.77,
@@ -996,12 +996,12 @@
       "verbatim_sha256": "52f23b4497910ace04013461370d2fe81abd4aef594150f87aeb20e51a09083a",
       "translation_en": "It's not necessary. It's not necessary?",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_26.html#seg-12",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_26.html#seg-13",
       "source_sha256": "7c8b044b665f6cc070d2ca1977eb39e9cc58b8e9dcba29e904de1dc5c2582a96",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-1",
+      "segment_id": "STG-7.seg-2",
       "role_in_argument": "conversational_clarification",
       "audio_offset_start": 95.2,
       "audio_offset_end": 95.84,
@@ -1010,12 +1010,12 @@
       "verbatim_sha256": "9ddfe645de780cea07e59a43d69ee290e78309025673af740107ee7c89ee9b83",
       "translation_en": "Him?",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-1",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-2",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-12",
+      "segment_id": "STG-7.seg-13",
       "role_in_argument": "passenger_describes_emotional_harm_from_deception",
       "audio_offset_start": 136.98,
       "audio_offset_end": 142.53,
@@ -1024,12 +1024,12 @@
       "verbatim_sha256": "b46dccc4cf0984ac0fee1143e9b8c5f7e226614e59820d2e472a6f0b220bbfcc",
       "translation_en": "I'm extremely calm because I'm very angry because I lost my flight, I was humiliated.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-12",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-13",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-7.seg-40",
+      "segment_id": "STG-7.seg-41",
       "role_in_argument": "dgac_officer_presumes_passenger_knowledge_of_procedures",
       "audio_offset_start": 393.23,
       "audio_offset_end": 395.77,
@@ -1038,12 +1038,12 @@
       "verbatim_sha256": "522e6311e121960970cad020ccaf5c5b9fe04ed531da9f55a3dc732ed1450129",
       "translation_en": "In that case you should know how the procedures work.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-40",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_7.html#seg-41",
       "source_sha256": "e972cadc58604bb1a88ce3044ae52d3a314108389904a19e48bd1c69a23da180",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-2.seg-40",
+      "segment_id": "LATAM-2.seg-41",
       "role_in_argument": "empty_segment_no_probative_value",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -1052,12 +1052,12 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "Empty verbatim; no audio content captured in this segment.",
-      "source_uri": "legacy://CL-025/LATAM-2.seg-40",
+      "source_uri": "legacy://CL-025/LATAM-2.seg-41",
       "source_sha256": "047bde2be5034314634616b8a7b2c36aec5773ebdf92436f668f63ef0377e3e5",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-3.seg-40",
+      "segment_id": "LATAM-3.seg-41",
       "role_in_argument": "empty_segment_no_probative_value",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -1066,12 +1066,12 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "Empty verbatim; no audio content captured in this segment.",
-      "source_uri": "legacy://CL-025/LATAM-3.seg-40",
+      "source_uri": "legacy://CL-025/LATAM-3.seg-41",
       "source_sha256": "321443baa12e2c5f4dec0a1825e0128abee3ff89b95c421319ae7057b80d1378",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-26.seg-40",
+      "segment_id": "STG-26.seg-41",
       "role_in_argument": "empty_segment_no_probative_value",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -1080,7 +1080,7 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "Empty verbatim; no audio content captured in this segment.",
-      "source_uri": "legacy://CL-025/STG-26.seg-40",
+      "source_uri": "legacy://CL-025/STG-26.seg-41",
       "source_sha256": "fc34d1b0110c704200b42a4fe236065d6226729265b88788ce1cb5107d54dd73",
       "audio_uri": null
     }
@@ -1241,7 +1241,7 @@
         "Confirm that it declares abusive any clause granting the provider unilateral power to terminate or modify the contract without equivalent faculty for the consumer"
       ],
       "preliminary_view": "The supervisor's statement 'la acceptas se quieres o no' reflects a unilateral imposition without consumer consent. If LATAM's conditions of carriage contain a clause permitting unilateral denial of boarding without documented justification or recourse, Art. 16(a) may render such clause abusive.",
-      "history_note": "Not in established_articles. Relevant to the coercive 'take it or leave it' dynamic documented in LATAM-4.seg-12."
+      "history_note": "Not in established_articles. Relevant to the coercive 'take it or leave it' dynamic documented in LATAM-4.seg-13."
     },
     {
       "candidate_article_id": "CL.LPDC.Art.24",
@@ -1273,7 +1273,7 @@
         "Fetch verbatim text for CL.CACH.Art.133 from bcn.cl/leychile (Código Aeronáutico)",
         "Verify whether it addresses denied boarding specifically and what compensation or documentation obligations it imposes on the carrier"
       ],
-      "preliminary_view": "Directly relevant to the denied-boarding scenario. The carrier's refusal to provide written documentation explaining the denial (as demanded by the passenger in STG-22.seg-1) may violate specific duties under this article.",
+      "preliminary_view": "Directly relevant to the denied-boarding scenario. The carrier's refusal to provide written documentation explaining the denial (as demanded by the passenger in STG-22.seg-2) may violate specific duties under this article.",
       "history_note": "Not in established_articles. Must verify exact article number — Chilean Código Aeronáutico articles on denied boarding may be Art. 133 or nearby provisions."
     },
     {
@@ -1318,7 +1318,7 @@
         "Confirm that it establishes the general obligation to indemnify for damages caused by fault or negligence (delito or cuasidelito civil)"
       ],
       "preliminary_view": "The systematic gaslighting, humiliation, and deception may constitute a civil wrong (cuasidelito civil) independent of the contractual relationship. Art. 2314 provides an alternative or cumulative basis for claiming moral damages (daño moral) arising from the degrading treatment.",
-      "history_note": "Not in established_articles. Relevant to the emotional harm described in STG-7.seg-12 ('fui humillado')."
+      "history_note": "Not in established_articles. Relevant to the emotional harm described in STG-7.seg-13 ('fui humillado')."
     },
     {
       "candidate_article_id": "CL.CPR.Art.19.3",
@@ -1339,7 +1339,7 @@
         "Fetch verbatim text for CL.CPR.Art.19 numeral 4 from bcn.cl/leychile (Constitución Política de la República)",
         "Assess whether the public humiliation at the airport constitutes an infringement of the passenger's honor under this constitutional guarantee"
       ],
-      "preliminary_view": "The passenger was publicly humiliated at the airport (STG-7.seg-12: 'fui humillado'; LATAM-4.seg-1: 'me están dejando como un idiota'). This constitutional guarantee protects personal honor and could support a recurso de protección or amplify moral damages claims.",
+      "preliminary_view": "The passenger was publicly humiliated at the airport (STG-7.seg-13: 'fui humillado'; LATAM-4.seg-2: 'me están dejando como un idiota'). This constitutional guarantee protects personal honor and could support a recurso de protección or amplify moral damages claims.",
       "history_note": "Not in established_articles. Constitutional dimension of the dignity/honor harm."
     },
     {
@@ -1427,13 +1427,13 @@
         "Fetch verbatim text for CL.LPDP.Art.12 from bcn.cl/leychile (Ley 19.628)",
         "Confirm that it grants data subjects the right to access their personal data held by the responsible party and that the airline's refusal to provide documentation could constitute a violation"
       ],
-      "preliminary_view": "The passenger repeatedly demanded documentation about why he was denied boarding (STG-22.seg-1). If the ban constitutes personal data processing, LATAM's refusal to provide the documentation may violate the passenger's right of access under data protection law.",
+      "preliminary_view": "The passenger repeatedly demanded documentation about why he was denied boarding (STG-22.seg-2). If the ban constitutes personal data processing, LATAM's refusal to provide the documentation may violate the passenger's right of access under data protection law.",
       "history_note": "Not in established_articles. Complements the consumer protection claims with a data protection dimension."
     }
   ],
   "nexus_matrix": [
     {
-      "fact_id": "LATAM-4.seg-12",
+      "fact_id": "LATAM-4.seg-13",
       "norm_id": "CL.CPCL.C1.Art.412",
       "element_id": "CL.CPCL.C1.Art.412.elem.sujeto_activo",
       "nexus_type": "speaker_identification",
@@ -1441,7 +1441,7 @@
       "rationale_oneline": "Airline agent issuing the coercive ultimatum is identifiable as the person making the imputation."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.CPCL.C1.Art.412",
       "element_id": "CL.CPCL.C1.Art.412.elem.sujeto_pasivo",
       "nexus_type": "direct_admission",
@@ -1449,7 +1449,7 @@
       "rationale_oneline": "Passenger self-identifies as the person humiliated and harmed, establishing his status as the calumniated party."
     },
     {
-      "fact_id": "LATAM-4.seg-1",
+      "fact_id": "LATAM-4.seg-2",
       "norm_id": "CL.CPCL.C1.Art.412",
       "element_id": "CL.CPCL.C1.Art.412.elem.sujeto_pasivo",
       "nexus_type": "harm_crystallization",
@@ -1457,7 +1457,7 @@
       "rationale_oneline": "Passenger describes being made to look like an idiot, corroborating his victim status in the calumny."
     },
     {
-      "fact_id": "STG-22.seg-1",
+      "fact_id": "STG-22.seg-2",
       "norm_id": "CL.CPCL.C1.Art.412",
       "element_id": "CL.CPCL.C1.Art.412.elem.imputacion_de_delito_determinado",
       "nexus_type": "circumstantial_omission",
@@ -1465,7 +1465,7 @@
       "rationale_oneline": "Passenger demands documentation of why he was removed, implying a specific wrongful imputation justified the removal."
     },
     {
-      "fact_id": "STG-26.seg-12",
+      "fact_id": "STG-26.seg-13",
       "norm_id": "CL.CPCL.C1.Art.412",
       "element_id": "CL.CPCL.C1.Art.412.elem.falsedad_de_la_imputacion",
       "nexus_type": "active_concealment_directive",
@@ -1473,7 +1473,7 @@
       "rationale_oneline": "Airline declares documentation 'not necessary,' concealing the false basis of the imputation against the passenger."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.CPCL.C1.Art.412",
       "element_id": "CL.CPCL.C1.Art.412.elem.falsedad_de_la_imputacion",
       "nexus_type": "active_concealment_directive",
@@ -1481,7 +1481,7 @@
       "rationale_oneline": "Deflection to legal department prevents scrutiny of the imputation's truthfulness."
     },
     {
-      "fact_id": "STG-7.seg-40",
+      "fact_id": "STG-7.seg-41",
       "norm_id": "CL.CPCL.C1.Art.412",
       "element_id": "CL.CPCL.C1.Art.412.elem.perseguibilidad_de_oficio",
       "nexus_type": "functional_context",
@@ -1489,7 +1489,7 @@
       "rationale_oneline": "DGAC officer's reference to procedures implies an official context where imputed conduct is prosecutable de oficio."
     },
     {
-      "fact_id": "LATAM-4.seg-12",
+      "fact_id": "LATAM-4.seg-13",
       "norm_id": "CL.CPCL.C1.Art.412",
       "element_id": "CL.CPCL.C1.Art.412.elem.modalidad_tipica",
       "nexus_type": "direct_admission",
@@ -1497,7 +1497,7 @@
       "rationale_oneline": "Coercive 'accept it or not' statement constitutes the act of imputing by imposing a false characterization."
     },
     {
-      "fact_id": "STG-26.seg-1",
+      "fact_id": "STG-26.seg-2",
       "norm_id": "CL.CPCL.C1.Art.412",
       "element_id": "CL.CPCL.C1.Art.412.elem.tipicidad_subjetiva_dolo",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -1505,7 +1505,7 @@
       "rationale_oneline": "Supervisor's dismissive 'they already spoke with you' shows deliberate awareness and indifference to the false basis."
     },
     {
-      "fact_id": "LATAM-3.seg-1",
+      "fact_id": "LATAM-3.seg-2",
       "norm_id": "CL.CPCL.C1.Art.412",
       "element_id": "CL.CPCL.C1.Art.412.elem.tipicidad_subjetiva_dolo",
       "nexus_type": "system_state_corroboration",
@@ -1513,7 +1513,7 @@
       "rationale_oneline": "Passenger's recognition that 'this is getting complicated' reflects the layered deception indicating airline's knowing conduct."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.CPCL.C1.Art.412",
       "element_id": "CL.CPCL.C1.Art.412.elem.resultado_perjuicio",
       "nexus_type": "harm_crystallization",
@@ -1521,7 +1521,7 @@
       "rationale_oneline": "Passenger explicitly states he was humiliated and lost his flight, crystallizing the harm to his honor."
     },
     {
-      "fact_id": "LATAM-4.seg-1",
+      "fact_id": "LATAM-4.seg-2",
       "norm_id": "CL.CPCL.C1.Art.412",
       "element_id": "CL.CPCL.C1.Art.412.elem.resultado_perjuicio",
       "nexus_type": "harm_crystallization",
@@ -1529,7 +1529,7 @@
       "rationale_oneline": "Being left 'looking like an idiot' publicly demonstrates concrete reputational harm."
     },
     {
-      "fact_id": "STG-7.seg-40",
+      "fact_id": "STG-7.seg-41",
       "norm_id": "CL.CHIPENCOD.T4.C1.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.sujeto_activo_calificado",
       "nexus_type": "speaker_identification",
@@ -1537,7 +1537,7 @@
       "rationale_oneline": "DGAC officer speaking in official capacity satisfies the qualified public-official subject requirement."
     },
     {
-      "fact_id": "STG-26.seg-1",
+      "fact_id": "STG-26.seg-2",
       "norm_id": "CL.CHIPENCOD.T4.C1.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.sujeto_activo_calificado",
       "nexus_type": "functional_context",
@@ -1545,7 +1545,7 @@
       "rationale_oneline": "Supervisor acting in airline's official capacity may extend to public-function delegation in regulated aviation."
     },
     {
-      "fact_id": "STG-26.seg-12",
+      "fact_id": "STG-26.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C1.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.abuso_del_oficio",
       "nexus_type": "active_concealment_directive",
@@ -1553,7 +1553,7 @@
       "rationale_oneline": "Declaring documentation 'not necessary' is an abuse of official position to suppress the record."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C1.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.abuso_del_oficio",
       "nexus_type": "active_concealment_directive",
@@ -1561,7 +1561,7 @@
       "rationale_oneline": "Deflecting to legal department prevents proper documentation, constituting abuse of the recording function."
     },
     {
-      "fact_id": "LATAM-2.seg-1",
+      "fact_id": "LATAM-2.seg-2",
       "norm_id": "CL.CHIPENCOD.T4.C1.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.instrumento_publico",
       "nexus_type": "system_state_corroboration",
@@ -1569,7 +1569,7 @@
       "rationale_oneline": "Passenger asking 'is that my letter?' confirms existence of a formal document constituting the public instrument."
     },
     {
-      "fact_id": "LATAM-4.seg-40",
+      "fact_id": "LATAM-4.seg-41",
       "norm_id": "CL.CHIPENCOD.T4.C1.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.instrumento_publico",
       "nexus_type": "corroborating_admission",
@@ -1577,7 +1577,7 @@
       "rationale_oneline": "Passenger identifies that a document exists ('that one has it'), confirming the material object of the falsification."
     },
     {
-      "fact_id": "STG-22.seg-1",
+      "fact_id": "STG-22.seg-2",
       "norm_id": "CL.CHIPENCOD.T4.C1.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.modalidad_tipica_falsedad_ideologica",
       "nexus_type": "circumstantial_omission",
@@ -1585,7 +1585,7 @@
       "rationale_oneline": "Passenger demands documentation explaining removal; its absence or falsity constitutes ideological falsification."
     },
     {
-      "fact_id": "STG-12.seg-40",
+      "fact_id": "STG-12.seg-41",
       "norm_id": "CL.CHIPENCOD.T4.C1.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.modalidad_tipica_falsedad_ideologica",
       "nexus_type": "active_concealment_directive",
@@ -1593,7 +1593,7 @@
       "rationale_oneline": "Supervisor's circular non-explanation substitutes truth with evasion in the narrative of substantive facts."
     },
     {
-      "fact_id": "LATAM-3.seg-1",
+      "fact_id": "LATAM-3.seg-2",
       "norm_id": "CL.CHIPENCOD.T4.C1.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.hechos_sustanciales",
       "nexus_type": "system_state_corroboration",
@@ -1601,7 +1601,7 @@
       "rationale_oneline": "Passenger's acknowledgment of complexity signals that the falsified facts are substantive, not trivial."
     },
     {
-      "fact_id": "LATAM-3.seg-12",
+      "fact_id": "LATAM-3.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C1.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.hechos_sustanciales",
       "nexus_type": "circumstantial_omission",
@@ -1609,7 +1609,7 @@
       "rationale_oneline": "Passenger waiting for a signature on formal documentation shows the substantive nature of the facts at issue."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C1.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.resultado_perjuicio",
       "nexus_type": "harm_crystallization",
@@ -1617,7 +1617,7 @@
       "rationale_oneline": "Lost flight and humiliation constitute effective prejudice resulting from the falsified instrument."
     },
     {
-      "fact_id": "STG-26.seg-1",
+      "fact_id": "STG-26.seg-2",
       "norm_id": "CL.CHIPENCOD.T4.C1.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.tipicidad_subjetiva_dolo",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -1625,7 +1625,7 @@
       "rationale_oneline": "Supervisor's dismissive statement shows deliberate awareness and intent to maintain the false narrative."
     },
     {
-      "fact_id": "LATAM-4.seg-12",
+      "fact_id": "LATAM-4.seg-13",
       "norm_id": "CL.CHIPENCOD.T4.C1.Art.193",
       "element_id": "CL.CHIPENCOD.Art.193.4.elem.tipicidad_subjetiva_dolo",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -1633,7 +1633,7 @@
       "rationale_oneline": "Coercive 'accept it or not' reveals knowing imposition of a false version of events."
     },
     {
-      "fact_id": "LATAM-4.seg-12",
+      "fact_id": "LATAM-4.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.sujeto_obligado_proveedor",
       "nexus_type": "speaker_identification",
@@ -1641,7 +1641,7 @@
       "rationale_oneline": "Airline agent imposing conditions identifies the airline as the obligated service provider."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.sujeto_obligado_proveedor",
       "nexus_type": "speaker_identification",
@@ -1649,7 +1649,7 @@
       "rationale_oneline": "Agent referring to 'legal department' confirms the airline's institutional role as service provider."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.sujeto_titular_consumidor",
       "nexus_type": "direct_admission",
@@ -1657,7 +1657,7 @@
       "rationale_oneline": "Passenger who purchased a flight and lost it is clearly the final consumer and rights-holder."
     },
     {
-      "fact_id": "STG-22.seg-1",
+      "fact_id": "STG-22.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.existencia_informacion_relevante",
       "nexus_type": "circumstantial_omission",
@@ -1665,7 +1665,7 @@
       "rationale_oneline": "Passenger demands documentation of removal reasons, proving relevant information exists but was withheld."
     },
     {
-      "fact_id": "LATAM-2.seg-1",
+      "fact_id": "LATAM-2.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.existencia_informacion_relevante",
       "nexus_type": "system_state_corroboration",
@@ -1673,7 +1673,7 @@
       "rationale_oneline": "Passenger's inquiry about 'my letter' confirms relevant service-condition information exists in documentary form."
     },
     {
-      "fact_id": "STG-12.seg-40",
+      "fact_id": "STG-12.seg-41",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.falta_de_veracidad",
       "nexus_type": "active_concealment_directive",
@@ -1681,7 +1681,7 @@
       "rationale_oneline": "Supervisor's circular 'I'm explaining exactly this' provides no truthful content, constituting misleading information."
     },
     {
-      "fact_id": "LATAM-4.seg-12",
+      "fact_id": "LATAM-4.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.falta_de_veracidad",
       "nexus_type": "direct_admission",
@@ -1689,7 +1689,7 @@
       "rationale_oneline": "Coercive 'accept it or not' replaces truthful information with an imposed false narrative."
     },
     {
-      "fact_id": "STG-26.seg-12",
+      "fact_id": "STG-26.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.falta_de_oportunidad",
       "nexus_type": "active_concealment_directive",
@@ -1697,7 +1697,7 @@
       "rationale_oneline": "Declaring documentation 'not necessary' constitutes a refusal to deliver timely information to the consumer."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.falta_de_oportunidad",
       "nexus_type": "active_concealment_directive",
@@ -1705,7 +1705,7 @@
       "rationale_oneline": "Deferring to legal department delays information delivery beyond the point of consumer decision-making."
     },
     {
-      "fact_id": "LATAM-3.seg-12",
+      "fact_id": "LATAM-3.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.falta_de_oportunidad",
       "nexus_type": "circumstantial_omission",
@@ -1713,7 +1713,7 @@
       "rationale_oneline": "Passenger still waiting for a signature shows ongoing delay in providing required documentation."
     },
     {
-      "fact_id": "LATAM-3.seg-1",
+      "fact_id": "LATAM-3.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.nexo_causal_decision_consumidor",
       "nexus_type": "system_state_corroboration",
@@ -1721,7 +1721,7 @@
       "rationale_oneline": "Passenger's recognition of complexity shows the disinformation impaired his ability to make informed decisions."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.nexo_causal_decision_consumidor",
       "nexus_type": "harm_crystallization",
@@ -1729,7 +1729,7 @@
       "rationale_oneline": "Lost flight directly resulted from misinformation, establishing causal link to consumer's detriment."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.perjuicio_consumidor",
       "nexus_type": "harm_crystallization",
@@ -1737,7 +1737,7 @@
       "rationale_oneline": "Passenger's lost flight and humiliation constitute concrete consumer prejudice from lack of truthful information."
     },
     {
-      "fact_id": "LATAM-4.seg-1",
+      "fact_id": "LATAM-4.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.perjuicio_consumidor",
       "nexus_type": "harm_crystallization",
@@ -1745,7 +1745,7 @@
       "rationale_oneline": "Public humiliation ('looking like an idiot') is a direct consumer harm from the provider's misinformation."
     },
     {
-      "fact_id": "LATAM-4.seg-12",
+      "fact_id": "LATAM-4.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.calidad_proveedor",
       "nexus_type": "speaker_identification",
@@ -1753,7 +1753,7 @@
       "rationale_oneline": "Airline agent issuing coercive directive confirms the entity's role as service provider."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.calidad_consumidor",
       "nexus_type": "direct_admission",
@@ -1761,7 +1761,7 @@
       "rationale_oneline": "Passenger who purchased and lost a flight is unambiguously a consumer of the airline's service."
     },
     {
-      "fact_id": "STG-12.seg-12",
+      "fact_id": "STG-12.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.venta_bien_o_prestacion_servicio",
       "nexus_type": "functional_context",
@@ -1769,7 +1769,7 @@
       "rationale_oneline": "Timeline reference to the incident 'yesterday at one' establishes the service-provision context of the flight."
     },
     {
-      "fact_id": "STG-26.seg-12",
+      "fact_id": "STG-26.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.negligencia",
       "nexus_type": "active_concealment_directive",
@@ -1777,7 +1777,7 @@
       "rationale_oneline": "Refusing documentation as 'not necessary' demonstrates negligent disregard for consumer service obligations."
     },
     {
-      "fact_id": "STG-26.seg-1",
+      "fact_id": "STG-26.seg-2",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.negligencia",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -1785,7 +1785,7 @@
       "rationale_oneline": "Supervisor's dismissive 'they already spoke with you' shows negligent failure to address the consumer's needs."
     },
     {
-      "fact_id": "STG-12.seg-40",
+      "fact_id": "STG-12.seg-41",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.falla_deficiencia_calidad_servicio",
       "nexus_type": "system_state_corroboration",
@@ -1793,7 +1793,7 @@
       "rationale_oneline": "Circular non-explanation by supervisor exemplifies systemic deficiency in service quality and complaint handling."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.falla_deficiencia_calidad_servicio",
       "nexus_type": "active_concealment_directive",
@@ -1801,7 +1801,7 @@
       "rationale_oneline": "Deflection to legal department instead of resolving the issue on-site is a service quality deficiency."
     },
     {
-      "fact_id": "LATAM-4.seg-12",
+      "fact_id": "LATAM-4.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.falla_deficiencia_calidad_servicio",
       "nexus_type": "direct_admission",
@@ -1809,7 +1809,7 @@
       "rationale_oneline": "Coercive imposition without choice is a fundamental deficiency in service quality standards."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.menoscabo_consumidor",
       "nexus_type": "harm_crystallization",
@@ -1817,7 +1817,7 @@
       "rationale_oneline": "Lost flight and humiliation constitute direct menoscabo suffered by the consumer."
     },
     {
-      "fact_id": "LATAM-4.seg-1",
+      "fact_id": "LATAM-4.seg-2",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.menoscabo_consumidor",
       "nexus_type": "harm_crystallization",
@@ -1825,7 +1825,7 @@
       "rationale_oneline": "Being publicly left 'looking like an idiot' constitutes dignitary and emotional menoscabo."
     },
     {
-      "fact_id": "STG-7.seg-12",
+      "fact_id": "STG-7.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.nexo_causal",
       "nexus_type": "harm_crystallization",
@@ -1833,7 +1833,7 @@
       "rationale_oneline": "Passenger's anger at losing flight and being humiliated directly links airline negligence to consumer harm."
     },
     {
-      "fact_id": "LATAM-4.seg-12",
+      "fact_id": "LATAM-4.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.nexo_causal",
       "nexus_type": "direct_admission",

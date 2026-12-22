@@ -122,8 +122,8 @@
         "element_name": "Relación de consumo",
         "status": "contested",
         "evidence": [
-          "LATAM-2.seg-1",
-          "LATAM-2.seg-12"
+          "LATAM-2.seg-2",
+          "LATAM-2.seg-13"
         ],
         "argument": "El pasajero pregunta por 'mi carta', lo que sugiere una interacción previa con LATAM, pero los segmentos no identifican el servicio contratado ni acreditan que se trate de un consumidor final bajo la LPDC.",
         "element_id": "CL.LPDC.Art.3.b.elem.relacion_consumo",
@@ -142,8 +142,8 @@
         "element_name": "Obligación de información del proveedor",
         "status": "strong",
         "evidence": [
-          "LATAM-2.seg-1",
-          "LATAM-2.seg-12"
+          "LATAM-2.seg-2",
+          "LATAM-2.seg-13"
         ],
         "argument": "La presencia de empleados de LATAM (Supervisora Antonela) en los segmentos, interactuando con un pasajero, indica que LATAM es un proveedor de servicios aéreos y, por tanto, sujeto a la obligación de información del artículo 3 b).",
         "element_id": "CL.LPDC.Art.3.b.elem.obligacion_informar",
@@ -158,7 +158,7 @@
         "element_name": "Solicitud de información por el consumidor",
         "status": "established",
         "evidence": [
-          "LATAM-2.seg-1"
+          "LATAM-2.seg-2"
         ],
         "argument": "El pasajero pregunta explícitamente '¿hay mi carta? Déjame ver.', lo que constituye una solicitud directa de información sobre el estado de su reclamo o comunicación.",
         "element_id": "CL.LPDC.Art.3.b.elem.solicitud_informacion",
@@ -173,7 +173,7 @@
         "element_name": "Incumplimiento del deber de informar",
         "status": "strong",
         "evidence": [
-          "LATAM-2.seg-12"
+          "LATAM-2.seg-13"
         ],
         "argument": "La supervisora desvía al área legal sin proporcionar la información requerida, manifestando que 'eso lo tiene que ver después con el área legal', lo que evidencia una falta de respuesta inmediata u oportuna.",
         "element_id": "CL.LPDC.Art.3.b.elem.incumplimiento_informacion",
@@ -193,7 +193,7 @@
         "element_name": "Sujeto activo: proveedor",
         "status": "contested",
         "evidence": [
-          "LATAM-2.seg-12"
+          "LATAM-2.seg-13"
         ],
         "argument": "El segmento muestra a una supervisora de LATAM interactuando con un pasajero, lo que sugiere que LATAM es un proveedor de servicios de transporte aéreo. Sin embargo, no se acredita formalmente la calidad de proveedor bajo la definición legal, requiriendo verificación.",
         "element_id": "CL.LPDC.Art.23.elem.sujeto_activo_proveedor",
@@ -210,7 +210,7 @@
         "element_name": "Venta de bien o prestación de servicio",
         "status": "contested",
         "evidence": [
-          "LATAM-2.seg-1"
+          "LATAM-2.seg-2"
         ],
         "argument": "El pasajero pregunta por una carta, lo que implica la existencia de una relación contractual previa de transporte. Sin embargo, no se detalla el contrato ni la naturaleza del servicio, lo que deja abierta la verificación.",
         "element_id": "CL.LPDC.Art.23.elem.contexto_contratacion",
@@ -266,7 +266,7 @@
         "element_name": "Negligencia del proveedor",
         "status": "weak",
         "evidence": [
-          "LATAM-2.seg-12"
+          "LATAM-2.seg-13"
         ],
         "argument": "La supervisora remite al pasajero al área legal sin abordar su consulta, lo que podría considerarse una falta de diligencia en la atención al cliente. Sin embargo, no es evidencia suficiente de negligencia en los términos exigidos por la ley.",
         "element_id": "CL.LPDC.Art.23.elem.negligencia",
@@ -413,7 +413,7 @@
   "note": "Full JSON reconstruction from markdown – includes all key admissions, legal reasoning, candidate articles, and cross-references.",
   "full_segments": [
     {
-      "segment_id": "LATAM-2.seg-1",
+      "segment_id": "LATAM-2.seg-2",
       "role_in_argument": "compliance_letter_status_inquiry",
       "audio_offset_start": 11.43,
       "audio_offset_end": 13.47,
@@ -422,12 +422,12 @@
       "verbatim_sha256": "f41b518296af0ca97417972f45f299609a028e434a63a17ddec69db665b74dce",
       "translation_en": "Is my letter here? Let me see.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-1",
+      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-2",
       "source_sha256": "781f3f1267a4474986366f4f81bb3ce37ccd5d26e335b485023b5bd3e5f6d178",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-2.seg-12",
+      "segment_id": "LATAM-2.seg-13",
       "role_in_argument": "compliance_inquiry_deflection_to_legal",
       "audio_offset_start": 81.49,
       "audio_offset_end": 90.69,
@@ -436,12 +436,12 @@
       "verbatim_sha256": "a7a0119396747b10d8585f34d18596df29104fed422a897d5690201c28227eae",
       "translation_en": "You'll have to discuss that later with the legal department when they contact you. We don't handle that; the legal department does.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-12",
+      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-13",
       "source_sha256": "781f3f1267a4474986366f4f81bb3ce37ccd5d26e335b485023b5bd3e5f6d178",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-2.seg-40",
+      "segment_id": "LATAM-2.seg-41",
       "role_in_argument": "no_transcript",
       "audio_offset_start": 0,
       "audio_offset_end": 0,
@@ -450,7 +450,7 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": "Segment is empty; no transcription available.",
-      "source_uri": "legacy://CL-031/LATAM-2.seg-40",
+      "source_uri": "legacy://CL-031/LATAM-2.seg-41",
       "source_sha256": "047bde2be5034314634616b8a7b2c36aec5773ebdf92436f668f63ef0377e3e5",
       "audio_uri": null
     }
@@ -584,7 +584,7 @@
   ],
   "nexus_matrix": [
     {
-      "fact_id": "LATAM-2.seg-1",
+      "fact_id": "LATAM-2.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.relacion_consumo",
       "nexus_type": "functional_context",
@@ -592,7 +592,7 @@
       "rationale_oneline": "Consumer asks about his own letter, indicating an ongoing consumer relationship."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.relacion_consumo",
       "nexus_type": "speaker_identification",
@@ -600,7 +600,7 @@
       "rationale_oneline": "Speaker references \"the legal department,\" identifying as a representative of the provider company."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.obligacion_informar",
       "nexus_type": "functional_context",
@@ -608,7 +608,7 @@
       "rationale_oneline": "Deflection to legal implies the provider has an internal process for handling information, thus an obligation."
     },
     {
-      "fact_id": "LATAM-2.seg-1",
+      "fact_id": "LATAM-2.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.obligacion_informar",
       "nexus_type": "circumstantial_omission",
@@ -616,7 +616,7 @@
       "rationale_oneline": "Consumer’s need to inquire signals the provider may be overdue in fulfilling its information duty."
     },
     {
-      "fact_id": "LATAM-2.seg-1",
+      "fact_id": "LATAM-2.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.solicitud_informacion",
       "nexus_type": "direct_admission",
@@ -624,7 +624,7 @@
       "rationale_oneline": "Consumer directly asks \"Is my letter here?\" — an explicit request for information."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.solicitud_informacion",
       "nexus_type": "corroborating_admission",
@@ -632,7 +632,7 @@
       "rationale_oneline": "Provider’s reference to the request’s handling by legal confirms a solicitation was made."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.incumplimiento_informacion",
       "nexus_type": "direct_admission",
@@ -640,7 +640,7 @@
       "rationale_oneline": "Provider admits it does not see the matter, failing to provide the information requested."
     },
     {
-      "fact_id": "LATAM-2.seg-1",
+      "fact_id": "LATAM-2.seg-2",
       "norm_id": "CL.LPDC.Art.3.b",
       "element_id": "CL.LPDC.Art.3.b.elem.incumplimiento_informacion",
       "nexus_type": "circumstantial_omission",
@@ -648,7 +648,7 @@
       "rationale_oneline": "Consumer's persistent question suggests the provider has not yet satisfied the information request."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.sujeto_activo_proveedor",
       "nexus_type": "speaker_identification",
@@ -656,7 +656,7 @@
       "rationale_oneline": "Employee references internal legal department, identifying self as provider representative."
     },
     {
-      "fact_id": "LATAM-2.seg-1",
+      "fact_id": "LATAM-2.seg-2",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.sujeto_activo_proveedor",
       "nexus_type": "functional_context",
@@ -664,7 +664,7 @@
       "rationale_oneline": "Conversation between consumer and company staff implies a provider-consumer context."
     },
     {
-      "fact_id": "LATAM-2.seg-1",
+      "fact_id": "LATAM-2.seg-2",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.contexto_contratacion",
       "nexus_type": "functional_context",
@@ -672,7 +672,7 @@
       "rationale_oneline": "Inquiry about \"my letter\" implies a prior transaction or service relationship."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.contexto_contratacion",
       "nexus_type": "functional_context",
@@ -680,7 +680,7 @@
       "rationale_oneline": "Legal department involvement suggests a formal business context of sale or service."
     },
     {
-      "fact_id": "LATAM-2.seg-1",
+      "fact_id": "LATAM-2.seg-2",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.defectos_calidad",
       "nexus_type": "circumstantial_omission",
@@ -688,7 +688,7 @@
       "rationale_oneline": "Consumer’s concerning letter likely relates to service or product deficiencies."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.defectos_calidad",
       "nexus_type": "circumstantial_omission",
@@ -696,7 +696,7 @@
       "rationale_oneline": "Legal escalation hints at a substantive issue like quality defects."
     },
     {
-      "fact_id": "LATAM-2.seg-1",
+      "fact_id": "LATAM-2.seg-2",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.menoscabo_consumidor",
       "nexus_type": "circumstantial_omission",
@@ -704,7 +704,7 @@
       "rationale_oneline": "Consumer’s pressing need for the letter implies possible disadvantage or harm."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.menoscabo_consumidor",
       "nexus_type": "circumstantial_omission",
@@ -712,7 +712,7 @@
       "rationale_oneline": "Deflection to legal suggests the matter could negatively affect the consumer."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.causalidad",
       "nexus_type": "circumstantial_omission",
@@ -720,7 +720,7 @@
       "rationale_oneline": "Provider’s failure to address the request directly links to consumer's lack of resolution."
     },
     {
-      "fact_id": "LATAM-2.seg-12",
+      "fact_id": "LATAM-2.seg-13",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.negligencia",
       "nexus_type": "direct_admission",
@@ -728,7 +728,7 @@
       "rationale_oneline": "Provider explicitly states it does not handle the consumer’s inquiry, demonstrating neglect."
     },
     {
-      "fact_id": "LATAM-2.seg-1",
+      "fact_id": "LATAM-2.seg-2",
       "norm_id": "CL.LPDC.Art.23",
       "element_id": "CL.LPDC.Art.23.elem.negligencia",
       "nexus_type": "circumstantial_omission",

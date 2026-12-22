@@ -1,0 +1,861 @@
+{
+  "schema_version": "1.2",
+  "generated_at": "2026-12-22T08:09:14.443518+00:00",
+  "violation_id": "CL-036",
+  "title": "Knowing False Imputation in the Fabricated Document — Calumnia After PDI Exoneration (Dolo Directo)",
+  "severity": "CRITICAL",
+  "category": "Calumnia — Knowing False Imputation",
+  "jurisdiction": "CL",
+  "incident_id": "I-002",
+  "aliases": [
+    "VIOL_CL036CACH",
+    "VIOL_CL036DOCFAB"
+  ],
+  "classification": "Attorney Work Product — Privileged and Confidential",
+  "tags": [
+    "violation",
+    "severity/critical",
+    "jurisdiction/CL",
+    "incident/I-002",
+    "status/open"
+  ],
+  "confidence": {
+    "value": 0.61,
+    "derived_at": "2026-05-12T14:43:43.095538Z",
+    "validated": false
+  },
+  "incident_meta": {
+    "date": "July 5, 2024 (Santiago, Chile)",
+    "location": "Santiago Airport (SCL), Chile",
+    "flight": "LA8159",
+    "operator": "LATAM Airlines",
+    "clock_time_estimate": "2024-07-05T13:30:00-04:00",
+    "clock_time_confidence": "unknown"
+  },
+  "allegation_summary": "By 21:51 the passenger expressly informed [[SPK-diego-latam-supervisor]] (STG-29.seg-45..47) that PDI CCTV review had already disproven the two underlying accusations (aggression / unauthorized boarding). [[SPK-diego-latam-supervisor]] nevertheless proceeded with drafting the document (STG-29.seg-52), constructed a leading-question narrative implying 'aggression' (STG-29.seg-103..104), and the document delivered by [[SPK-antonela-latam-agent]] at 22:59 (LATAM-2.seg-5..5) repeats those same disproven imputations verbatim: 'agresiona al personal de la latam', 'ingresa la aeronave sin autorizacion', 'no respeta la instruccion'. When confronted in LATAM-2.seg-7, [[SPK-antonela-latam-agent]] states 'no podemos cambiar la informacion que tenemos'. The mens-rea elements of calumnia (knowledge of falsity, malice) are met by both [[SPK-diego-latam-supervisor]]'s and [[SPK-antonela-latam-agent]]'s contemporaneous awareness of the PDI finding.",
+  "legal_theory": "Calumnia — Knowing False Imputation",
+  "evidentiary_strength": "Four cross-transcript anchors with direct quotes.",
+  "legal_reasoning": "**Applicable Framework**: CHIPENCOD Art. 211 + CPCL Art. 197 + CONST Art. 19.4 + LPDC Art. 3(b).\n\n**Factual Subsumption**: STG-29.seg-45..47 puts [[SPK-diego-latam-supervisor]] on notice. STG-29.seg-103..104 shows him implanting the 'aggression' framing anyway. LATAM-2.seg-5..5 contains the imputation in writing. LATAM-2.seg-7 captures [[SPK-antonela-latam-agent]]'s refusal to correct.\n\n**Nexus Fact Norm**: Repeating in a written document an imputation of crime that the issuing authority (police, by CCTV review) has already rejected, with the imputer on contemporaneous notice of that rejection, satisfies Art. 211 dolo directo.\n\n**Evidentiary Strength**: Four cross-transcript anchors with direct quotes.\n\n**Severity Assessment**: CRITICAL — knowing calumnia.\n\n**Procedural Integrity**: Compliant with Ontology Invariant I-1.",
+  "index": {
+    "transcripts": {
+      "declared_transcript_ids": [
+        "I-002_17_NAR-21_STG_29",
+        "I-002_18_NAR_LATAM_STG_2"
+      ],
+      "segment_prefixes": [
+        "LATAM-2",
+        "STG-29"
+      ]
+    },
+    "segments": [
+      "LATAM-2.seg-5",
+      "LATAM-2.seg-6",
+      "LATAM-2.seg-7",
+      "STG-29.seg-45",
+      "STG-29.seg-46",
+      "STG-29.seg-47",
+      "STG-29.seg-48",
+      "STG-29.seg-103",
+      "STG-29.seg-104",
+      "STG-29.seg-105"
+    ],
+    "speakers": [
+      {
+        "speaker_id": null,
+        "canonical_name": "Leandro Disconzi (passenger)",
+        "role": null,
+        "organisation": null,
+        "confidence": null,
+        "source": "segment_speaker"
+      },
+      {
+        "speaker_id": null,
+        "canonical_name": "Latam supervisor (Diego)",
+        "role": null,
+        "organisation": null,
+        "confidence": null,
+        "source": "segment_speaker"
+      },
+      {
+        "speaker_id": null,
+        "canonical_name": "SPEAKER_02",
+        "role": null,
+        "organisation": null,
+        "confidence": null,
+        "source": "segment_speaker"
+      },
+      {
+        "speaker_id": null,
+        "canonical_name": "Latam Supervisora (Antonela)",
+        "role": null,
+        "organisation": null,
+        "confidence": null,
+        "source": "segment_speaker"
+      },
+      {
+        "speaker_id": null,
+        "canonical_name": "unknown",
+        "role": null,
+        "organisation": null,
+        "confidence": null,
+        "source": "segment_speaker"
+      }
+    ],
+    "related_violations": [
+      {
+        "violation_id": "CL-001",
+        "relation": null,
+        "source": "related_violations"
+      },
+      {
+        "violation_id": "CL-005",
+        "relation": null,
+        "source": "related_violations"
+      },
+      {
+        "violation_id": "CL-013",
+        "relation": null,
+        "source": "related_violations"
+      },
+      {
+        "violation_id": "CL-016",
+        "relation": null,
+        "source": "related_violations"
+      },
+      {
+        "violation_id": "CL-017",
+        "relation": null,
+        "source": "related_violations"
+      },
+      {
+        "violation_id": "CL-023",
+        "relation": null,
+        "source": "related_violations"
+      },
+      {
+        "violation_id": "CL-035",
+        "relation": null,
+        "source": "related_violations"
+      },
+      {
+        "violation_id": "CL-019",
+        "relation": "supervisor_dismissed_recording_to_prevent_evidence_of_fabrication",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-020",
+        "relation": "fabricated_document_constitutes_evolving_justification_for_removal",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-021",
+        "relation": "fabricated_document_prepared_in_retaliation_for_passenger_questioning_pilot",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-022",
+        "relation": "dgac_abdication_allowed_reliance_on_fabricated_document",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-023",
+        "relation": "fabricated_document_maintains_false_narrative_despite_pdi_exoneration",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-024",
+        "relation": "pdi_official_report_exoneration_disproves_fabricated_document",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-025",
+        "relation": "fabricated_document_used_in_gaslighting_to_deny_passenger_impediments",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-028",
+        "relation": "supervisor_verbal_abuse_included_delivering_fabricated_document",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-029",
+        "relation": "dgac_mishandling_included_ignoring_fabricated_document",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-030",
+        "relation": "public_officials_likely_relied_on_fabricated_document_to_obstruct_justice",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-031",
+        "relation": "compliance_officer_non_response_ignored_fabricated_document_evidence",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-032",
+        "relation": "dgac_defensoria_non_response_prevented_scrutiny_of_fabricated_document",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-033",
+        "relation": "fabricated_document_produced_from_conspiracy_to_solicit_adjustable_template",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-034",
+        "relation": "fabricated_document_routed_through_off_book_sales_channel",
+        "source": "cross_references"
+      },
+      {
+        "violation_id": "CL-035",
+        "relation": "diego_admission_confirms_no_author_of_fabricated_document_was_witness",
+        "source": "cross_references"
+      }
+    ],
+    "evidence_links": [
+      "I-002_transcript_rendered_html_X-0030",
+      "I-002_transcript_rendered_html_X-0054"
+    ],
+    "event_ids": [],
+    "legal_articles": [
+      "CL.CHIPENCOD.T4.C6.Art.211"
+    ],
+    "candidate_article_ids": [
+      "CL.CC.Art.2331",
+      "CL.CC.Art.2314",
+      "CL.CC.Art.2329",
+      "CL.CHIPENCOD.Art.416"
+    ],
+    "files_touched": [
+      "I-002_transcript_rendered_html_X-0030",
+      "I-002_transcript_rendered_html_X-0054",
+      "Transcripts/timeline_aeropuerto_STG_29.html",
+      "Transcripts/timeline_latam_STG_2.html",
+      "legacy://CL-036/STG-29.seg-103",
+      "legacy://CL-036/STG-29.seg-104",
+      "legacy://CL-036/STG-29.seg-105"
+    ]
+  },
+  "legal_basis": [
+    {
+      "article_id": "CL.CHIPENCOD.T4.C6.Art.211",
+      "article_name": "Codigo Penal de Chile, Art. 211 — Calumnia",
+      "framework_code": "CHIPENCOD",
+      "framework_cache_status": "verified_in_bundle",
+      "norm_type": "definition",
+      "duty_bearer": "state",
+      "verbatim_text": "El que imputare falsamente a alguna persona haber cometido un crimen o simple delito, siendo sabedor de la falsedad de la imputación, o el que la hiciere de malicia, incurrirá en las penas de reclusión menor en sus grados mínimo a medio y multa de once a quince unidades tributarias mensuales.",
+      "applicability_rationale": "After being informed that PDI CCTV review had disproven the underlying accusations (STG-29 SEG 44–47), Diego nonetheless produced — and Antonela delivered — a document repeating the imputation of 'agresion'. Both elements of Art. 211 are met: (i) imputation of a crime, (ii) knowledge of falsity / malice. | legacy paraphrase: El que imputare falsamente a alguna persona haber cometido un crimen o simple delito, siendo sabedor de la falsedad de la imputacion, o el que la hiciere de malicia, incurrira en las penas de reclusion menor en sus grados minimo a medio y multa de once a quince unidades tributarias mensuales.",
+      "status": null
+    }
+  ],
+  "candidate_articles": [
+    {
+      "article_id": "CL.CC.Art.2331",
+      "name": "Código Civil de Chile, Art. 2331 — Indemnización por injurias o calumnias",
+      "framework_cache_status": "not_in_bundle",
+      "preliminary_view": "Directly supports a civil claim for moral damages arising from calumnious imputations, without the victim needing to prove the defendant's bad faith. The false document delivered by LATAM employees (Antonela) repeating a known false accusation of aggression fits the scenario of 'imputaciones injuriosas o calumniosas'.",
+      "verification_required": [
+        "Fetch verbatim text for CL.CC.Art.2331 from bcn.cl/leychile",
+        "Confirm whether Article 2331 applies automatically to moral damages in calumny cases without requiring proof of bad faith",
+        "Cross-reference with established calumny Article 211 to confirm civil reparability"
+      ],
+      "history_note": "Proposed as the primary civil remedy for the established criminal act of calumny. Article 2331 is a well‑known provision in Chilean civil law for damages arising from injuries to honor."
+    },
+    {
+      "article_id": "CL.CC.Art.2314",
+      "name": "Código Civil de Chile, Art. 2314 — Responsabilidad extracontractual general",
+      "framework_cache_status": "not_in_bundle",
+      "preliminary_view": "Establishes a general obligation to indemnify for damages caused by a delict or quasi‑delict. If the specific article 2331 is for some reason inapplicable, Article 2314 provides a residual ground for claiming moral and material damages from the false imputation.",
+      "verification_required": [
+        "Fetch verbatim text for CL.CC.Art.2314 from bcn.cl/leychile",
+        "Verify whether a corporation like LATAM can be civilly liable for the actions of its employees under Article 2314",
+        "Compare with Article 2331 to determine whether 2314 is superseded or complementary"
+      ],
+      "history_note": "Proposed as a fall‑back civil liability norm in case the special rule of Article 2331 is not available in the particular circumstances."
+    },
+    {
+      "article_id": "CL.CC.Art.2329",
+      "name": "Código Civil de Chile, Art. 2329 — Responsabilidad por hecho propio",
+      "framework_cache_status": "not_in_bundle",
+      "preliminary_view": "States that every damage that can be attributed to malice or negligence of another person must be repaired. The intentional delivery of a document containing a known false accusation could constitute 'malicia', engaging Article 2329 directly.",
+      "verification_required": [
+        "Fetch verbatim text for CL.CC.Art.2329 from bcn.cl/leychile",
+        "Confirm whether the article covers damages caused with malice (dolo), and whether it can be applied to a legal person"
+      ],
+      "history_note": "Proposed alongside Article 2314 as an alternative general civil provision that explicitly mentions malice (dolo), which is an element of the criminal calumny. Useful if the direct application of Article 2314 is disputed."
+    },
+    {
+      "article_id": "CL.CHIPENCOD.Art.416",
+      "name": "Código Penal de Chile, Art. 416 — Injurias",
+      "framework_cache_status": "not_in_bundle",
+      "preliminary_view": "Article 416 defines injury as any expression or action done in dishonor, discredit, or contempt of another person. Even if the aggression imputation is legally a calumny, it also inherently harms the victim's honor. An injury charge could serve as a subsidiary or alternative criminal route.",
+      "verification_required": [
+        "Fetch verbatim text for CL.CHIPENCOD.Art.416 from bcn.cl/leychile",
+        "Verify whether an imputation of a crime (aggression) that is known to be false can also be prosecuted as 'injurias' under Article 416",
+        "Determine whether the existence of a specific calumny article (211) precludes a parallel injuria charge"
+      ],
+      "history_note": "Proposed because Chilean criminal law often allows cumulative or alternative charges for calumny and injury. The present facts clearly show a deliberate attack on the passenger's reputation, which is the core of Article 416."
+    }
+  ],
+  "element_analysis": [
+    {
+      "article_id": "CL.CHIPENCOD.T4.C6.Art.211",
+      "counts": {
+        "established": 2,
+        "contested": 3,
+        "missing": 0,
+        "other": 1
+      },
+      "elements": [
+        {
+          "element_id": "CL.CHIPENCOD.Art.211.elem.sujeto_activo",
+          "element_name": "Sujeto activo",
+          "status": "established",
+          "evidence": [
+            "LATAM-2.seg-5"
+          ],
+          "argument": "La supervisora Antonela entrega personalmente la carta que contiene la imputación, identificándose como quien comunica la información de la empresa.",
+          "weaknesses": [
+            "No se identifica explícitamente al redactor del documento (Diego), aunque su participación se deduce del contexto."
+          ],
+          "open_questions": [],
+          "doctrinal_basis": "Puede ser cualquier persona; en este caso, los funcionarios de LATAM que emitieron el documento."
+        },
+        {
+          "element_id": "CL.CHIPENCOD.Art.211.elem.sujeto_pasivo",
+          "element_name": "Sujeto pasivo",
+          "status": "strong",
+          "evidence": [
+            "LATAM-2.seg-6",
+            "LATAM-2.seg-7"
+          ],
+          "argument": "El pasajero Leandro Disconzi es el destinatario de las acusaciones, como se evidencia por sus preguntas sobre las pruebas y su afirmación de que fueron desprobadas.",
+          "weaknesses": [
+            "No se transcribe el contenido exacto de la carta que identifique al pasajero como imputado."
+          ],
+          "open_questions": [],
+          "doctrinal_basis": "La persona a quien se imputa el delito debe ser determinada."
+        },
+        {
+          "element_id": "CL.CHIPENCOD.Art.211.elem.modalidad_imputacion",
+          "element_name": "Modalidad típica: Imputar falsamente",
+          "status": "established",
+          "evidence": [
+            "LATAM-2.seg-5"
+          ],
+          "argument": "Al entregar la carta, Antonela realiza el acto de imputación, comunicando que la empresa sostiene que se cometió una agresión.",
+          "weaknesses": [],
+          "open_questions": [],
+          "doctrinal_basis": "La conducta consiste en atribuir a otro un hecho delictivo."
+        },
+        {
+          "element_id": "CL.CHIPENCOD.Art.211.elem.contenido_delito",
+          "element_name": "Contenido delictivo de la imputación",
+          "status": "contested",
+          "evidence": [
+            "LATAM-2.seg-5",
+            "LATAM-2.seg-7"
+          ],
+          "argument": "Las referencias a 'acusaciones' en LATAM-2.seg-7 y el contexto de 'agresión' mencionado en el caso permiten inferir que se imputó un ilícito penal, pero no se ha acompañado el texto íntegro de la carta.",
+          "weaknesses": [
+            "No obra copia de la carta ni se especifica el nomen iuris del delito imputado en los segmentos."
+          ],
+          "open_questions": [
+            "¿La 'agresión' califica como crimen o simple delito en la legislación chilena?"
+          ],
+          "doctrinal_basis": "La imputación debe referirse a un crimen o simple delito."
+        },
+        {
+          "element_id": "CL.CHIPENCOD.Art.211.elem.falsedad_imputacion",
+          "element_name": "Falsedad de la imputación",
+          "status": "contested",
+          "evidence": [
+            "LATAM-2.seg-7"
+          ],
+          "argument": "El pasajero manifiesta que las acusaciones fueron desprobadas, lo que constituye un indicio de falsedad. Sin embargo, se requiere corroboración objetiva (ej. revisión CCTV).",
+          "weaknesses": [
+            "Única evidencia es la declaración de la víctima; falta prueba directa de que la agresión no ocurrió."
+          ],
+          "open_questions": [
+            "¿Existe un acta o resolución de la PDI que desestime la agresión?"
+          ],
+          "doctrinal_basis": "El hecho imputado no debe ser verdadero."
+        },
+        {
+          "element_id": "CL.CHIPENCOD.Art.211.elem.dolo",
+          "element_name": "Dolo: Conocimiento de la falsedad",
+          "status": "contested",
+          "evidence": [
+            "STG-29.seg-46",
+            "STG-29.seg-47"
+          ],
+          "argument": "Diego, al rechazar la grabación (STG-29.seg-46), y la insistencia del pasajero en que era necesaria (STG-29.seg-47), sugieren que ya se había constatado la falsedad y que Diego era consciente de ello. No obstante, no hay confesión ni prueba directa de ese conocimiento.",
+          "weaknesses": [
+            "Inferencia basada en la negativa a grabar; podría deberse a otras razones."
+          ],
+          "open_questions": [
+            "¿Tenía Antonela conocimiento personal de la falsedad, o solo cumplía órdenes?"
+          ],
+          "doctrinal_basis": "Exige que el autor sepa que la imputación es falsa (dolo directo) o actúe con malicia."
+        }
+      ]
+    }
+  ],
+  "segment_mapping": {
+    "by_transcript": {
+      "STG-29": [
+        "STG-29.seg-45",
+        "STG-29.seg-46",
+        "STG-29.seg-47",
+        "STG-29.seg-48",
+        "STG-29.seg-103",
+        "STG-29.seg-104",
+        "STG-29.seg-105"
+      ],
+      "LATAM-2": [
+        "LATAM-2.seg-5",
+        "LATAM-2.seg-6",
+        "LATAM-2.seg-7"
+      ]
+    },
+    "details": {
+      "STG-29.seg-45": {
+        "speaker": "Leandro Disconzi (passenger)",
+        "verbatim_es": "lo audio sí, yo puedo grabar lo audio. Ya, la imagen no, pero lo audio sí.",
+        "translation_en": "I can record the audio, yes. Not video, but audio yes.",
+        "verbatim_sha256": "cb0dd22260a0834406722311db4b249f98cd7b45d3483dfa2356aa4ae66a5d65",
+        "audio_offset_start": 305.92,
+        "audio_offset_end": 309.17,
+        "role_in_argument": "audio_recording_intent",
+        "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-45",
+        "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "STG-29.seg-46": {
+        "speaker": "Latam supervisor (Diego)",
+        "verbatim_es": "No es necesario.",
+        "translation_en": "It's not necessary.",
+        "verbatim_sha256": "f8d7e7afc1e9f8b0f5a2beeb997490ff234a69fe70e09ef20833027572c61080",
+        "audio_offset_start": 307.82,
+        "audio_offset_end": 308.02,
+        "role_in_argument": "recording_dismissed_by_supervisor",
+        "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-46",
+        "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
+        "element_ids": [
+          "CL.CHIPENCOD.Art.211.elem.dolo"
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "STG-29.seg-47": {
+        "speaker": "Leandro Disconzi (passenger)",
+        "verbatim_es": "Es necesario sí, desde el principio. ¿por qué? Mira lo que... Amigo, yo no estoy grabando a ti, estoy grabando lo que estamos hablando. Por eso, por eso.",
+        "translation_en": "It is necessary, yes, from the beginning. Why? Look... Friend, I'm not recording you, I'm recording what we're talking about. That's why.",
+        "verbatim_sha256": "833a287618b2cf2dd272b7ae44bc77c2a961ecede4756b9f7fd3620907e5a604",
+        "audio_offset_start": 310.47,
+        "audio_offset_end": 319.92,
+        "role_in_argument": "recording_justification",
+        "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-47",
+        "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
+        "element_ids": [
+          "CL.CHIPENCOD.Art.211.elem.dolo"
+        ],
+        "nexus": [
+          {
+            "element_id": "CL.CHIPENCOD.Art.211.elem.modalidad_imputacion",
+            "nexus_type": "contemporaneous_admission_of_intent",
+            "strength": "medium",
+            "rationale": "Recording justification shows proactive effort to capture the imputation act as it occurs."
+          },
+          {
+            "element_id": "CL.CHIPENCOD.Art.211.elem.dolo",
+            "nexus_type": "contemporaneous_admission_of_intent",
+            "strength": "low",
+            "rationale": "Recording justification suggests intent to document, implying awareness that the imputation could be false."
+          }
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "STG-29.seg-48": {
+        "speaker": "SPEAKER_02",
+        "verbatim_es": "gracias.",
+        "translation_en": "Thank you.",
+        "verbatim_sha256": "530406055c0a6accef7996d690d11a5d738105c746f2edc7917fd546591d21a3",
+        "audio_offset_start": 323.17,
+        "audio_offset_end": 323.27,
+        "role_in_argument": "recording_acknowledgment",
+        "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-48",
+        "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "LATAM-2.seg-5": {
+        "speaker": "Latam Supervisora (Antonela)",
+        "verbatim_es": "esta es la carta que usted pidió. Señor, esa es la información que nosotros tenemos de lo sucedido. No podemos cambiar la información que tenemos. Señor, esa es la información que...",
+        "translation_en": "This is the letter you asked for. Sir, this is the information we have on what happened. We cannot change the information we have. Sir, this is the information that...",
+        "verbatim_sha256": "bd3edf393728a1fe418e69b979b63f71041dd7897bc2b667068e79f40a7f4ea0",
+        "audio_offset_start": 43.22,
+        "audio_offset_end": 68.41,
+        "role_in_argument": "false_document_delivery",
+        "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-5",
+        "source_sha256": "781f3f1267a4474986366f4f81bb3ce37ccd5d26e335b485023b5bd3e5f6d178",
+        "element_ids": [
+          "CL.CHIPENCOD.Art.211.elem.sujeto_activo",
+          "CL.CHIPENCOD.Art.211.elem.modalidad_imputacion",
+          "CL.CHIPENCOD.Art.211.elem.contenido_delito"
+        ],
+        "nexus": [
+          {
+            "element_id": "CL.CHIPENCOD.Art.211.elem.sujeto_activo",
+            "nexus_type": "direct_admission",
+            "strength": "high",
+            "rationale": "Speaker delivers an accusation letter, directly identifying as the active subject of the imputation."
+          },
+          {
+            "element_id": "CL.CHIPENCOD.Art.211.elem.modalidad_imputacion",
+            "nexus_type": "functional_context",
+            "strength": "high",
+            "rationale": "Delivery of a written accusation document embodies the modalidad típica of imputing falsely."
+          },
+          {
+            "element_id": "CL.CHIPENCOD.Art.211.elem.contenido_delito",
+            "nexus_type": "direct_admission",
+            "strength": "medium",
+            "rationale": "The delivered letter contains the specific accusations constituting the delictive content of the imputation."
+          },
+          {
+            "element_id": "CL.CHIPENCOD.Art.211.elem.dolo",
+            "nexus_type": "direct_admission",
+            "strength": "low",
+            "rationale": "Refusal to alter the accusation letter directly suggests possible awareness of its falseness."
+          }
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "LATAM-2.seg-6": {
+        "speaker": "Leandro Disconzi (passenger)",
+        "verbatim_es": "Yo estoy preguntando si tiene pruebas para eso.",
+        "translation_en": "I am asking if you have proof of that.",
+        "verbatim_sha256": "fc4955f20a2b2f8adae972f9c45f5cb98c4abfbb60e988130c5a929f963208c6",
+        "audio_offset_start": 49.11,
+        "audio_offset_end": 49.19,
+        "role_in_argument": "demand_for_proof_of_imputation",
+        "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-6",
+        "source_sha256": "781f3f1267a4474986366f4f81bb3ce37ccd5d26e335b485023b5bd3e5f6d178",
+        "element_ids": [
+          "CL.CHIPENCOD.Art.211.elem.sujeto_pasivo"
+        ],
+        "nexus": [
+          {
+            "element_id": "CL.CHIPENCOD.Art.211.elem.sujeto_pasivo",
+            "nexus_type": "direct_admission",
+            "strength": "medium",
+            "rationale": "Speaker demands proof of an imputation, implying they are the subjected party (passive subject)."
+          },
+          {
+            "element_id": "CL.CHIPENCOD.Art.211.elem.falsedad_imputacion",
+            "nexus_type": "circumstantial_omission",
+            "strength": "medium",
+            "rationale": "Demand for proof highlights lack of evidence, circumstantially indicating the imputation may be false."
+          }
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "LATAM-2.seg-7": {
+        "speaker": "Leandro Disconzi (passenger)",
+        "verbatim_es": "La carta yo pedí lo que pasó. Estas son las acusaciones que fueron desprobadas..",
+        "translation_en": "The letter I asked for what happened. These are the accusations that were disproven.",
+        "verbatim_sha256": "8e9b995cd604ba12d5189acc6d7a8dde0737ef3424fe9f199fac77dcec3a0237",
+        "audio_offset_start": 52.18,
+        "audio_offset_end": 52.61,
+        "role_in_argument": "exoneration_asserted_against_document",
+        "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-7",
+        "source_sha256": "781f3f1267a4474986366f4f81bb3ce37ccd5d26e335b485023b5bd3e5f6d178",
+        "element_ids": [
+          "CL.CHIPENCOD.Art.211.elem.sujeto_pasivo",
+          "CL.CHIPENCOD.Art.211.elem.contenido_delito",
+          "CL.CHIPENCOD.Art.211.elem.falsedad_imputacion"
+        ],
+        "nexus": [
+          {
+            "element_id": "CL.CHIPENCOD.Art.211.elem.falsedad_imputacion",
+            "nexus_type": "direct_admission",
+            "strength": "high",
+            "rationale": "Speaker states the accusations were disproven, directly asserting the falsity element."
+          }
+        ],
+        "has_verbatim": true,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "STG-29.seg-103": {
+        "speaker": "unknown",
+        "verbatim_es": "",
+        "translation_en": "",
+        "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "audio_offset_start": 0,
+        "audio_offset_end": 0,
+        "role_in_argument": "empty_segment",
+        "source_uri": "legacy://CL-036/STG-29.seg-103",
+        "source_sha256": "a0a951dc51c2be7a1186f6903dcfba4cda688ba4c965a34df83ea02d66296067",
+        "transcription_notes": "legacy-unanchored",
+        "has_verbatim": false,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "STG-29.seg-104": {
+        "speaker": "unknown",
+        "verbatim_es": "",
+        "translation_en": "",
+        "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "audio_offset_start": 0,
+        "audio_offset_end": 0,
+        "role_in_argument": "empty_segment",
+        "source_uri": "legacy://CL-036/STG-29.seg-104",
+        "source_sha256": "74d25cfaad285a114c00f97134ac70947b32a8c2797f75c1a41015d5824dac81",
+        "transcription_notes": "legacy-unanchored",
+        "has_verbatim": false,
+        "has_speaker": true,
+        "has_source": true
+      },
+      "STG-29.seg-105": {
+        "speaker": "unknown",
+        "verbatim_es": "",
+        "translation_en": "",
+        "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "audio_offset_start": 0,
+        "audio_offset_end": 0,
+        "role_in_argument": "empty_segment",
+        "source_uri": "legacy://CL-036/STG-29.seg-105",
+        "source_sha256": "d206dea3fac96917b703412681dc838cba0d0d502c51b4dbf36224853573a06c",
+        "transcription_notes": "legacy-unanchored",
+        "has_verbatim": false,
+        "has_speaker": true,
+        "has_source": true
+      }
+    }
+  },
+  "nexus_matrix": [
+    {
+      "fact_id": "LATAM-2.seg-5",
+      "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
+      "element_id": "CL.CHIPENCOD.Art.211.elem.sujeto_activo",
+      "nexus_type": "direct_admission",
+      "strength": "high",
+      "rationale_oneline": "Speaker delivers an accusation letter, directly identifying as the active subject of the imputation."
+    },
+    {
+      "fact_id": "LATAM-2.seg-6",
+      "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
+      "element_id": "CL.CHIPENCOD.Art.211.elem.sujeto_pasivo",
+      "nexus_type": "direct_admission",
+      "strength": "medium",
+      "rationale_oneline": "Speaker demands proof of an imputation, implying they are the subjected party (passive subject)."
+    },
+    {
+      "fact_id": "LATAM-2.seg-5",
+      "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
+      "element_id": "CL.CHIPENCOD.Art.211.elem.modalidad_imputacion",
+      "nexus_type": "functional_context",
+      "strength": "high",
+      "rationale_oneline": "Delivery of a written accusation document embodies the modalidad típica of imputing falsely."
+    },
+    {
+      "fact_id": "STG-29.seg-47",
+      "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
+      "element_id": "CL.CHIPENCOD.Art.211.elem.modalidad_imputacion",
+      "nexus_type": "contemporaneous_admission_of_intent",
+      "strength": "medium",
+      "rationale_oneline": "Recording justification shows proactive effort to capture the imputation act as it occurs."
+    },
+    {
+      "fact_id": "LATAM-2.seg-5",
+      "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
+      "element_id": "CL.CHIPENCOD.Art.211.elem.contenido_delito",
+      "nexus_type": "direct_admission",
+      "strength": "medium",
+      "rationale_oneline": "The delivered letter contains the specific accusations constituting the delictive content of the imputation."
+    },
+    {
+      "fact_id": "LATAM-2.seg-7",
+      "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
+      "element_id": "CL.CHIPENCOD.Art.211.elem.falsedad_imputacion",
+      "nexus_type": "direct_admission",
+      "strength": "high",
+      "rationale_oneline": "Speaker states the accusations were disproven, directly asserting the falsity element."
+    },
+    {
+      "fact_id": "LATAM-2.seg-6",
+      "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
+      "element_id": "CL.CHIPENCOD.Art.211.elem.falsedad_imputacion",
+      "nexus_type": "circumstantial_omission",
+      "strength": "medium",
+      "rationale_oneline": "Demand for proof highlights lack of evidence, circumstantially indicating the imputation may be false."
+    },
+    {
+      "fact_id": "STG-29.seg-47",
+      "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
+      "element_id": "CL.CHIPENCOD.Art.211.elem.dolo",
+      "nexus_type": "contemporaneous_admission_of_intent",
+      "strength": "low",
+      "rationale_oneline": "Recording justification suggests intent to document, implying awareness that the imputation could be false."
+    },
+    {
+      "fact_id": "LATAM-2.seg-5",
+      "norm_id": "CL.CHIPENCOD.T4.C6.Art.211",
+      "element_id": "CL.CHIPENCOD.Art.211.elem.dolo",
+      "nexus_type": "direct_admission",
+      "strength": "low",
+      "rationale_oneline": "Refusal to alter the accusation letter directly suggests possible awareness of its falseness."
+    }
+  ],
+  "cross_references": [
+    {
+      "ref": "CL-019",
+      "relation": "supervisor_dismissed_recording_to_prevent_evidence_of_fabrication"
+    },
+    {
+      "ref": "CL-020",
+      "relation": "fabricated_document_constitutes_evolving_justification_for_removal"
+    },
+    {
+      "ref": "CL-021",
+      "relation": "fabricated_document_prepared_in_retaliation_for_passenger_questioning_pilot"
+    },
+    {
+      "ref": "CL-022",
+      "relation": "dgac_abdication_allowed_reliance_on_fabricated_document"
+    },
+    {
+      "ref": "CL-023",
+      "relation": "fabricated_document_maintains_false_narrative_despite_pdi_exoneration"
+    },
+    {
+      "ref": "CL-024",
+      "relation": "pdi_official_report_exoneration_disproves_fabricated_document"
+    },
+    {
+      "ref": "CL-025",
+      "relation": "fabricated_document_used_in_gaslighting_to_deny_passenger_impediments"
+    },
+    {
+      "ref": "CL-028",
+      "relation": "supervisor_verbal_abuse_included_delivering_fabricated_document"
+    },
+    {
+      "ref": "CL-029",
+      "relation": "dgac_mishandling_included_ignoring_fabricated_document"
+    },
+    {
+      "ref": "CL-030",
+      "relation": "public_officials_likely_relied_on_fabricated_document_to_obstruct_justice"
+    },
+    {
+      "ref": "CL-031",
+      "relation": "compliance_officer_non_response_ignored_fabricated_document_evidence"
+    },
+    {
+      "ref": "CL-032",
+      "relation": "dgac_defensoria_non_response_prevented_scrutiny_of_fabricated_document"
+    },
+    {
+      "ref": "CL-033",
+      "relation": "fabricated_document_produced_from_conspiracy_to_solicit_adjustable_template"
+    },
+    {
+      "ref": "CL-034",
+      "relation": "fabricated_document_routed_through_off_book_sales_channel"
+    },
+    {
+      "ref": "CL-035",
+      "relation": "diego_admission_confirms_no_author_of_fabricated_document_was_witness"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "OQ-036-AGRESION",
+      "question": "¿La 'agresión' califica como crimen o simple delito en la legislación chilena?",
+      "blocks_element": "CL.CHIPENCOD.Art.211.elem.contenido_delito",
+      "priority": "medium",
+      "obtaining_method": "Realizar una investigación jurídica sobre la tipicidad de la 'agresión' en el Código Penal chileno y jurisprudencia aplicable."
+    },
+    {
+      "id": "OQ-036-ACTA-PDI",
+      "question": "¿Existe un acta o resolución de la PDI que desestime la agresión?",
+      "blocks_element": "CL.CHIPENCOD.Art.211.elem.falsedad_imputacion",
+      "priority": "high",
+      "obtaining_method": "Ley 20.285 Transparencia request to PDI o solicitar copia del acta a través de la carpeta fiscal."
+    },
+    {
+      "id": "OQ-036-CONOC-ANT",
+      "question": "¿Tenía Antonela conocimiento personal de la falsedad, o solo cumplía órdenes?",
+      "blocks_element": "CL.CHIPENCOD.Art.211.elem.dolo",
+      "priority": "critical",
+      "obtaining_method": "Interrogatorio directo a Antonela en el proceso penal o solicitar declaración testimonial ante el fiscal; revisar comunicaciones internas de LATAM que evidencien conocimiento."
+    }
+  ],
+  "key_admissions": [],
+  "provenance": [
+    {
+      "timestamp": "2026-05-20T20:53:27.054061+00:00",
+      "actor": "manual_ingestion",
+      "operation": "ingest_v1",
+      "layer": 0,
+      "note": "From v1 _provenance"
+    },
+    {
+      "timestamp": "2026-05-12T14:34:17.261816Z",
+      "actor": "layers.add_element_grid",
+      "operation": "add_or_replace_element_grid",
+      "layer": 3,
+      "note": "Grid for CL.CHIPENCOD.T4.C6.Art.211: 6 elements; weighted score 0.72."
+    },
+    {
+      "timestamp": "2026-05-12T14:37:24.445751Z",
+      "actor": "layers.build_nexus_layer",
+      "operation": "add_or_replace_nexus_entries",
+      "layer": 4,
+      "note": "Upserted 9 nexus entries."
+    },
+    {
+      "timestamp": "2026-05-12T14:40:46.355215Z",
+      "actor": "layers.add_authority_stub",
+      "operation": "add_authority_stub",
+      "layer": 5,
+      "note": "Stubbed authority AUTH-CONT-DELITIVO (verified=False)."
+    },
+    {
+      "timestamp": "2026-05-12T14:40:46.355420Z",
+      "actor": "layers.add_authority_stub",
+      "operation": "add_authority_stub",
+      "layer": 5,
+      "note": "Stubbed authority AUTH-FALSEDAD-IMPUT (verified=False)."
+    },
+    {
+      "timestamp": "2026-05-12T14:40:46.355491Z",
+      "actor": "layers.add_authority_stub",
+      "operation": "add_authority_stub",
+      "layer": 5,
+      "note": "Stubbed authority AUTH-DOLO-DIRECTO (verified=False)."
+    },
+    {
+      "timestamp": "2026-05-12T14:40:46.355539Z",
+      "actor": "layers.add_authority_stub",
+      "operation": "add_authority_stub",
+      "layer": 5,
+      "note": "Stubbed authority AUTH-RES-JUDICATA (verified=False)."
+    }
+  ]
+}

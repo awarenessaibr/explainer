@@ -173,7 +173,7 @@
   "note": "Full JSON reconstruction from markdown – includes all key admissions, legal reasoning, candidate articles, and cross-references.",
   "full_segments": [
     {
-      "segment_id": "LATAM-2.seg-4",
+      "segment_id": "LATAM-2.seg-5",
       "role_in_argument": "defective_notice_tendered",
       "audio_offset_start": 43.22,
       "audio_offset_end": 68.41,
@@ -182,12 +182,12 @@
       "verbatim_sha256": "bd3edf393728a1fe418e69b979b63f71041dd7897bc2b667068e79f40a7f4ea0",
       "translation_en": "This is the letter you requested. Sir, this is the information we have about what happened. We cannot change the information we have. Sir, this is the information that...",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-4",
+      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-5",
       "source_sha256": "781f3f1267a4474986366f4f81bb3ce37ccd5d26e335b485023b5bd3e5f6d178",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-2.seg-5",
+      "segment_id": "LATAM-2.seg-6",
       "role_in_argument": "passenger_proof_challenge",
       "audio_offset_start": 49.11,
       "audio_offset_end": 49.19,
@@ -196,12 +196,12 @@
       "verbatim_sha256": "fc4955f20a2b2f8adae972f9c45f5cb98c4abfbb60e988130c5a929f963208c6",
       "translation_en": "I am asking if you have proof of that.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-5",
+      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-6",
       "source_sha256": "781f3f1267a4474986366f4f81bb3ce37ccd5d26e335b485023b5bd3e5f6d178",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-2.seg-6",
+      "segment_id": "LATAM-2.seg-7",
       "role_in_argument": "passenger_rebuttal_of_allegations",
       "audio_offset_start": 52.18,
       "audio_offset_end": 52.61,
@@ -210,12 +210,12 @@
       "verbatim_sha256": "8e9b995cd604ba12d5189acc6d7a8dde0737ef3424fe9f199fac77dcec3a0237",
       "translation_en": "The letter I requested was about what happened. These accusations were disproved.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-6",
+      "source_uri": "Transcripts/timeline_latam_STG_2.html#seg-7",
       "source_sha256": "781f3f1267a4474986366f4f81bb3ce37ccd5d26e335b485023b5bd3e5f6d178",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-51",
+      "segment_id": "LATAM-4.seg-52",
       "role_in_argument": "passenger_question_on_form_choice",
       "audio_offset_start": 159.99,
       "audio_offset_end": 161.64,
@@ -224,12 +224,12 @@
       "verbatim_sha256": "04234873b7a28f1172488746cdbd278b4931c40480107a889d49cd806cfa2537",
       "translation_en": "Why don't you fill out that one then?",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-51",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-52",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-52",
+      "segment_id": "LATAM-4.seg-53",
       "role_in_argument": "supervisor_admits_wrong_form",
       "audio_offset_start": 161.64,
       "audio_offset_end": 165.24,
@@ -238,12 +238,12 @@
       "verbatim_sha256": "dee490600aeff7d646bc3142121b9b9aa60668f99f83c5ad0b4ca0b5f8cec6ce",
       "translation_en": "Because this does not state what happened to you; this is only for flight cancellations.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-52",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-53",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     },
     {
-      "segment_id": "LATAM-4.seg-53",
+      "segment_id": "LATAM-4.seg-54",
       "role_in_argument": "supervisor_admits_form_limited_scope",
       "audio_offset_start": 166.34,
       "audio_offset_end": 168.17,
@@ -252,7 +252,7 @@
       "verbatim_sha256": "037eb5d2338c4d834ce72a9167fd5ccbb284f692735dc955ef074f964ede4ca3",
       "translation_en": "or when we were delayed.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-53",
+      "source_uri": "Transcripts/timeline_latam_STG_4.html#seg-54",
       "source_sha256": "54fae59f4a84d401834a65768561ff423447f599d8fef5244b594dbf27895907",
       "audio_uri": null
     }

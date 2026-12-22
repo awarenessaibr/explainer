@@ -92,9 +92,9 @@
         "element_name": "Sujeto activo",
         "status": "contested",
         "evidence": [
-          "STG-29.seg-66"
+          "STG-29.seg-67"
         ],
-        "argument": "El Sr. Diego, supervisor de Latam, aparece en la grabación (seg-66) pero no está directamente probado que él haya proferido la amenaza.",
+        "argument": "El Sr. Diego, supervisor de Latam, aparece en la grabación (seg-67) pero no está directamente probado que él haya proferido la amenaza.",
         "element_id": "CL.CPCL.Art.494.16.elem.sujeto_activo",
         "doctrinal_basis": "El que ... impidiere",
         "weaknesses": [
@@ -124,10 +124,10 @@
         "element_name": "Violencia moral (amenaza)",
         "status": "contested",
         "evidence": [
-          "STG-29.seg-66",
-          "STG-29.seg-70"
+          "STG-29.seg-67",
+          "STG-29.seg-71"
         ],
-        "argument": "El supervisor hace referencia a una agresión previa que sabe falsa (seg-66, 70), lo que sugiere un contexto de coacción moral, pero no hay registro de la amenaza explícita de retener el comprobante.",
+        "argument": "El supervisor hace referencia a una agresión previa que sabe falsa (seg-67, 70), lo que sugiere un contexto de coacción moral, pero no hay registro de la amenaza explícita de retener el comprobante.",
         "element_id": "CL.CPCL.Art.494.16.elem.violencia_moral",
         "doctrinal_basis": "con violencia",
         "weaknesses": [
@@ -142,7 +142,7 @@
         "element_name": "Impedimento de acto lícito",
         "status": "contested",
         "evidence": [
-          "STG-29.seg-66"
+          "STG-29.seg-67"
         ],
         "argument": "El pasajero podría haber sido impedido de ejercer su derecho a reclamar, pero los segmentos solo muestran la discusión sobre un incidente anterior, no el acto de impedir.",
         "element_id": "CL.CPCL.Art.494.16.elem.impedimento",
@@ -174,7 +174,7 @@
         "element_name": "Sujeto pasivo",
         "status": "established",
         "evidence": [
-          "STG-29.seg-68"
+          "STG-29.seg-69"
         ],
         "argument": "El pasajero Leandro Disconzi habla en los segmentos, identificándose como la otra parte.",
         "element_id": "CL.CPCL.Art.494.16.elem.sujeto_pasivo",
@@ -187,9 +187,9 @@
         "element_name": "Dolo (intención)",
         "status": "contested",
         "evidence": [
-          "STG-29.seg-70"
+          "STG-29.seg-71"
         ],
-        "argument": "El supervisor afirma saber que la acusación previa era falsa (seg-70), lo que podría evidenciar una intención de utilizar ese antecedente para coaccionar al pasajero, pero no es concluyente.",
+        "argument": "El supervisor afirma saber que la acusación previa era falsa (seg-71), lo que podría evidenciar una intención de utilizar ese antecedente para coaccionar al pasajero, pero no es concluyente.",
         "element_id": "CL.CPCL.Art.494.16.elem.dolo",
         "doctrinal_basis": "",
         "weaknesses": [
@@ -343,7 +343,7 @@
   "note": "Full JSON reconstruction from markdown – includes all key admissions, legal reasoning, candidate articles, and cross-references.",
   "full_segments": [
     {
-      "segment_id": "STG-29.seg-66",
+      "segment_id": "STG-29.seg-67",
       "role_in_argument": "supervisor_raises_prior_incident",
       "audio_offset_start": 417.78,
       "audio_offset_end": 418.09,
@@ -352,12 +352,12 @@
       "verbatim_sha256": "2911db64454b732f534d13e896b706bfc78fe4d9d71a0fb883f2ccaf73f8c5c7",
       "translation_en": "Of course, because as you just said, there had been an aggression between you and a...",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-66",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-67",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-29.seg-67",
+      "segment_id": "STG-29.seg-68",
       "role_in_argument": "empty",
       "audio_offset_start": 421.83,
       "audio_offset_end": 421.86,
@@ -366,12 +366,12 @@
       "verbatim_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "translation_en": "",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-67",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-68",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-29.seg-68",
+      "segment_id": "STG-29.seg-69",
       "role_in_argument": "passenger_denies_aggression",
       "audio_offset_start": 421.86,
       "audio_offset_end": 426.95,
@@ -380,12 +380,12 @@
       "verbatim_sha256": "190d5dae5568a8877afefced16e25f2c45fa49bfe301a7077ec06c69c777355f",
       "translation_en": "There was no aggression, there was an accusation that was proven false.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-68",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-69",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-29.seg-69",
+      "segment_id": "STG-29.seg-70",
       "role_in_argument": "supervisor_acknowledges_denial",
       "audio_offset_start": 430.99,
       "audio_offset_end": 431.03,
@@ -394,12 +394,12 @@
       "verbatim_sha256": "740a8588620a6ef7c5ca03648ef73a7952071166fe61c6d71c3b8382079ffc29",
       "translation_en": "Of course!",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-69",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-70",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     },
     {
-      "segment_id": "STG-29.seg-70",
+      "segment_id": "STG-29.seg-71",
       "role_in_argument": "supervisor_confirms_knowledge_of_fabrication",
       "audio_offset_start": 431.13,
       "audio_offset_end": 451.15,
@@ -408,7 +408,7 @@
       "verbatim_sha256": "56e426852b6d17b918e461a03f9e1e4d2fc1e8cc806ccbb51bdabbe7ef8e2230",
       "translation_en": "That's what I know.",
       "transcription_notes": null,
-      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-70",
+      "source_uri": "Transcripts/timeline_aeropuerto_STG_29.html#seg-71",
       "source_sha256": "02af37830e37e1b77fc4cf59481520f10fc29797d8e8dedb6d23fb98edba273e",
       "audio_uri": null
     }
@@ -465,7 +465,7 @@
   ],
   "nexus_matrix": [
     {
-      "fact_id": "STG-29.seg-66",
+      "fact_id": "STG-29.seg-67",
       "norm_id": "CL.CPCL.L3.T4.Art.494.16",
       "element_id": "CL.CPCL.Art.494.16.elem.sujeto_activo",
       "nexus_type": "speaker_identification",
@@ -473,7 +473,7 @@
       "rationale_oneline": "Supervisor's reference identifies passenger as involved in prior aggression, implying active subject role."
     },
     {
-      "fact_id": "STG-29.seg-68",
+      "fact_id": "STG-29.seg-69",
       "norm_id": "CL.CPCL.L3.T4.Art.494.16",
       "element_id": "CL.CPCL.Art.494.16.elem.sujeto_activo",
       "nexus_type": "circumstantial_omission",
@@ -481,7 +481,7 @@
       "rationale_oneline": "Passenger's denial of aggression indirectly acknowledges personal involvement, indicating active subject."
     },
     {
-      "fact_id": "STG-29.seg-68",
+      "fact_id": "STG-29.seg-69",
       "norm_id": "CL.CPCL.L3.T4.Art.494.16",
       "element_id": "CL.CPCL.Art.494.16.elem.ausencia_autorizacion",
       "nexus_type": "contemporaneous_admission_of_intent",
@@ -489,7 +489,7 @@
       "rationale_oneline": "Admission of false accusation indicates the claim lacked legitimate authorization."
     },
     {
-      "fact_id": "STG-29.seg-70",
+      "fact_id": "STG-29.seg-71",
       "norm_id": "CL.CPCL.L3.T4.Art.494.16",
       "element_id": "CL.CPCL.Art.494.16.elem.ausencia_autorizacion",
       "nexus_type": "corroborating_admission",
@@ -497,7 +497,7 @@
       "rationale_oneline": "Supervisor confirms knowledge of fabricated accusation, supporting lack of authorization."
     },
     {
-      "fact_id": "STG-29.seg-66",
+      "fact_id": "STG-29.seg-67",
       "norm_id": "CL.CPCL.L3.T4.Art.494.16",
       "element_id": "CL.CPCL.Art.494.16.elem.violencia_moral",
       "nexus_type": "system_state_corroboration",
@@ -505,7 +505,7 @@
       "rationale_oneline": "Mention of 'aggression' implies a history of violent or threatening behavior, indicating moral violence."
     },
     {
-      "fact_id": "STG-29.seg-68",
+      "fact_id": "STG-29.seg-69",
       "norm_id": "CL.CPCL.L3.T4.Art.494.16",
       "element_id": "CL.CPCL.Art.494.16.elem.violencia_moral",
       "nexus_type": "circumstantial_omission",
@@ -513,7 +513,7 @@
       "rationale_oneline": "Denial of aggression suggests the existence of a conflict that may involve threats."
     },
     {
-      "fact_id": "STG-29.seg-68",
+      "fact_id": "STG-29.seg-69",
       "norm_id": "CL.CPCL.L3.T4.Art.494.16",
       "element_id": "CL.CPCL.Art.494.16.elem.impedimento",
       "nexus_type": "functional_context",
@@ -521,7 +521,7 @@
       "rationale_oneline": "False accusation may have been intended to impede a lawful act or process."
     },
     {
-      "fact_id": "STG-29.seg-68",
+      "fact_id": "STG-29.seg-69",
       "norm_id": "CL.CPCL.L3.T4.Art.494.16",
       "element_id": "CL.CPCL.Art.494.16.elem.acto_licito",
       "nexus_type": "circumstantial_omission",
@@ -529,7 +529,7 @@
       "rationale_oneline": "False accusation implies the lawful act of truthful reporting was subverted."
     },
     {
-      "fact_id": "STG-29.seg-66",
+      "fact_id": "STG-29.seg-67",
       "norm_id": "CL.CPCL.L3.T4.Art.494.16",
       "element_id": "CL.CPCL.Art.494.16.elem.sujeto_pasivo",
       "nexus_type": "speaker_identification",
@@ -537,7 +537,7 @@
       "rationale_oneline": "Supervisor references another person in the aggression, identifying potential passive subject."
     },
     {
-      "fact_id": "STG-29.seg-68",
+      "fact_id": "STG-29.seg-69",
       "norm_id": "CL.CPCL.L3.T4.Art.494.16",
       "element_id": "CL.CPCL.Art.494.16.elem.dolo",
       "nexus_type": "direct_admission",
@@ -545,7 +545,7 @@
       "rationale_oneline": "Passenger admits the accusation was proven false, directly evidencing intentional deceit."
     },
     {
-      "fact_id": "STG-29.seg-70",
+      "fact_id": "STG-29.seg-71",
       "norm_id": "CL.CPCL.L3.T4.Art.494.16",
       "element_id": "CL.CPCL.Art.494.16.elem.dolo",
       "nexus_type": "corroborating_admission",
@@ -553,7 +553,7 @@
       "rationale_oneline": "Supervisor confirms knowledge of the fabrication, corroborating intentional deceit."
     },
     {
-      "fact_id": "STG-29.seg-70",
+      "fact_id": "STG-29.seg-71",
       "norm_id": "CL.CPCL.L3.T4.Art.494.16",
       "element_id": "CL.CPCL.Art.494.16.elem.resultado",
       "nexus_type": "system_state_corroboration",
