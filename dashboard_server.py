@@ -58,6 +58,8 @@ A = ap.parse_args()
 ROOT = os.path.realpath(A.dir)
 WHAT_DIR = os.path.join(ROOT, "what")
 CHARACTER_DIR = os.path.join(ROOT, "character")
+TAOH_DIR = os.path.join(ROOT, "TAOH")
+
 CONFIG_PATH = os.path.realpath(A.config) if A.config else os.path.join(ROOT, "dashboard_config.json")
 
 IMG_EXT = (".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg")
@@ -66,6 +68,8 @@ SERVABLE_EXT = IMG_EXT + AUDIO_EXT
 for _ext, _type in ((".mp3", "audio/mpeg"), (".wav", "audio/wav"), (".ogg", "audio/ogg"),
                     (".m4a", "audio/mp4"), (".webp", "image/webp"), (".svg", "image/svg+xml")):
     mimetypes.add_type(_type, _ext)
+
+mimetypes.add_type("text/markdown; charset=utf-8", ".md")
 
 DEFAULT_ASPECT = 348 / 546  # what the explainer pages' CSS assumes for #av
 
@@ -1013,6 +1017,11 @@ class NotesStore:
             raise ConfigError("Note text cannot be empty")
         if len(clean_text) > 5000:
             raise ConfigError("Note text is too long")
+        if scope == "beat" and beat_index is not None:
+            try:
+                beat_index = int(beat_index)
+            except (TypeError, ValueError):
+                raise ConfigError("Invalid beatIndex")
         note = {
             "id": uuid.uuid4().hex[:12],
             "page": page_key,
@@ -1147,6 +1156,14 @@ def js_safe_name(name: str) -> str:
 VIOLATIONS_DIR = os.path.join(ROOT, "la8159-violations")
 
 
+def resolve_dossier(name: str) -> str | None:
+    if not name.lower().endswith(".md") or "/" in name or "\\" in name:
+        return None
+    base = os.path.realpath(TAOH_DIR)
+    full = os.path.realpath(os.path.join(base, name))
+    return full if within(base, full) and os.path.isfile(full) else None
+
+
 def resolve_violations_index() -> str | None:
     full = os.path.realpath(os.path.join(VIOLATIONS_DIR, "index.json"))
     if within(os.path.realpath(VIOLATIONS_DIR), full) and os.path.isfile(full):
@@ -1276,6 +1293,11 @@ TRANSCRIPT_MAP = {
     "what/z-LA8159/04-The_Jetbridge_Standoff.html": "what/z-LA8159-events-scene-segments/The_STG_6_ The jet bridge standoff.html",
     "what/z-LA8159/04-The_Jetbridge_Standoff-v2.html": "what/z-LA8159-events-scene-segments/The_STG_6_ The jet bridge standoff.html",
     "what/z-LA8159-explainer/The_Latam_4_Explainer.html": "what/z-LA8159-events-scene-segments/The_Latam_4_ The contingency certificate.html",
+    "what/z-LA8159/The_STG_2__-The_Boarding_Gate_2.html": "what/z-LA8159-events-scene-segments/The_STG_2_Four_minutes_at_the_boarding_gate.html",
+    "what/z-LA8159/The_STG_29-The_Generic_Letter.html": "what/z-LA8159-events-scene-segments/The_STG_29-The-generic-letter.html",
+    "what/z-LA8159/The_STG_29-The_Generic_Letter-TAOH.html": "what/z-LA8159-events-scene-segments/The_STG_29-The-generic-letter.html",
+    "what/z-LA8159/The_STG_22_ -The_DGAC_Office.html": "what/z-LA8159-events-scene-segments/The_STG_22 The DGAC office.html",
+        "what/z-LA8159/The_STG_22_ -The_DGAC_Office-TAOH.html": "what/z-LA8159-events-scene-segments/The_STG_22 The DGAC office.html",
 }
 TRANSCRIPT_SOURCE_MAP = {
     "what/z-LA8159/01-A_Story_Told_in_Fifty-Nine_Seconds.html": ("stg-1", "STG-1"),
@@ -1284,6 +1306,11 @@ TRANSCRIPT_SOURCE_MAP = {
     "what/z-LA8159/04-The_Jetbridge_Standoff.html": ("stg-6", "STG-6"),
     "what/z-LA8159/04-The_Jetbridge_Standoff-v2.html": ("stg-6", "STG-6"),
     "what/z-LA8159-explainer/The_Latam_4_Explainer.html": ("latam-4", "LATAM-4"),
+    "what/z-LA8159/The_STG_2__-The_Boarding_Gate_2.html": ("stg-2", "STG-2"),
+    "what/z-LA8159/The_STG_29-The_Generic_Letter.html": ("stg-29", "STG-29"),
+    "what/z-LA8159/The_STG_29-The_Generic_Letter-TAOH.html": ("stg-29", "STG-29"),
+    "what/z-LA8159/The_STG_22_ -The_DGAC_Office.html": ("stg-22", "STG-22"),
+    "what/z-LA8159/The_STG_22_ -The_DGAC_Office-TAOH.html": ("stg-22", "STG-22"),
 }
 TRANSCRIPT_AUDIO_MAP = {
     "what/z-LA8159/The_STG_1_ -A_Story_Told_in_Fifty-Nine_Seconds.html": "what/z-LA8159-events-scene-segments/audio/The_STG_1",
@@ -2070,7 +2097,8 @@ class Handler(BaseHTTPRequestHandler):
             self.wfile.write(body)
 
     def _error(self, code, message):
-        self._send(code, {"error": message})
+        extra = {"Connection": "close"} if self.command == "POST" else None
+        self._send(code, {"error": message}, extra=extra)
 
     def _file(self, path):
         try:
@@ -2273,6 +2301,11 @@ class Handler(BaseHTTPRequestHandler):
                 if not apath:
                     return self._error(404, "Actor aliases not found")
                 return self._file(apath)
+            if path.startswith("/TAOH/"):
+                dpath = resolve_dossier(path[len("/TAOH/"):])
+                if not dpath:
+                    return self._error(404, "Dossier not found")
+                return self._file(dpath)
             if path == "/api/health":
                 return self._send(200, {"ok": True, "root": ROOT})
             if path.startswith("/api/rig/"):
@@ -2317,6 +2350,8 @@ class Handler(BaseHTTPRequestHandler):
         try:
             n = int(self.headers.get("Content-Length") or 0)
         except ValueError:
+            return self._error(400, "Bad length")
+        if n < 0:
             return self._error(400, "Bad length")
         if n > 65536:
             return self._error(413, "Too large")

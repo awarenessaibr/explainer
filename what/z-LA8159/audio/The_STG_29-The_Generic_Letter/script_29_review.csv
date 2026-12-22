@@ -1,0 +1,13 @@
+﻿original_rows,new_files,status,note
+4-12,beats/04-12,OK,All 24 quote labels on the page match the start times and passenger/staff flags of the segment data embedded in the page. The Spanish wording was not checked against the transcript or audio.
+1,"beats/01, qa/what",UNVERIFIED,The 9:51 p.m. start time is stated on the page; nothing I have confirms it.
+3,beats/03-cast,UNVERIFIED,"“Just started his shift”: the only related quote shown is “Es que acabo de llegar” (seg 67, 5:00), which says he has just arrived."
+5,beats/05-the-route,UNVERIFIED,Draft and printer steps rest on segments 26 and 30; check the full lines in the transcript.
+9,"beats/09-why-me, qa/race",UNVERIFIED,"“Diego answers no, then says he does not know”: segments 65-66 are not quoted on the page."
+11,"beats/11-the-accuser, qa/accuser",UNVERIFIED,Joaquín Barraza confirming on audio is not in any quote shown. Seg 105 (“yo vi que tú no pasó”) reads like the passenger repeating someone else’s words.
+"12,22","beats/12-barred, qa/refund",OK,"The three quotes support the account: restricted category, refund, another airline, written explanation."
+13,beats/13-findings,OK,"Count matches the list: 5 High, 2 Medium."
+"14,18","beats/14, qa/codes",OK,14 codes listed and counted. The code index files were not supplied.
+23,qa/findings,FIX,The page reads the allegations aloud as fact. Now attributed to the case file.
+23,qa/findings,FIX,Finding S29-5 quotes “porque son inmigrantes”; segment 64 as quoted has “porque soy inmigrante”. Quote removed from the audio. Correct it on the page too.
+23,qa/findings,FIX,Finding S29-7 says LATAM offers only rebooking on another airline; segment 108 as quoted is a suggestion to take a refund and travel with another company.

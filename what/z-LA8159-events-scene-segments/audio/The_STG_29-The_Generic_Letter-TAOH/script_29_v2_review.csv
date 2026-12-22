@@ -1,0 +1,5 @@
+﻿original_rows,new_files,status,note
+21,beats/21,FIX,The page has no narration for this beat. New line written from its chain panel.
+9,beats/09-put-yourself-in-my-place,FIX,"The narration gave “I don’t know” (4:58) to the supervisor, but the panel marks that line’s speaker label as garbled."
+1-22,"beats/01-22, qa/*",OK,Narration read against the time-stamped lines and panels on the page. Spanish wording and translations were not checked against the transcript or audio.
+20,none,OK,"This version already flags the S29-5 quote (“soy”, not “son”) and the S29-7 rebooking claim that needed fixing in the first version."

@@ -1,0 +1,22 @@
+﻿file,text,characters
+beats/01-start.mp3,"This is STG 28, the sixth recording in the chain. Hours after the removal, the passenger asks an airline supervisor once more for the reason in writing. On the tape, the supervisor says security is going to come and talk to him.",228
+beats/02-how-to-read.mp3,"Quotes, times and speaker labels come from the transcript: 25 segments, two of them silence markers. The transcript has large gaps, so one line can carry too much weight. Where a line is unclear, this story says so.",215
+beats/03-cast.mp3,"Three voices are on the tape: the passenger, a supervisor who is never named, and another passenger with one line. Security is mentioned but never heard. The supervisor’s name and company are not on the tape.",208
+beats/04-timeline.mp3,"The text starts at 7 seconds, stops at about 55, resumes at 82 and ends at 112.6. The audio runs to 137.6 seconds, so about 43 percent of it has no text. The recording stamp and the segment clock are about 2 hours 10 minutes apart.",231
+beats/05-the-request.mp3,"At 16.8 seconds the passenger says he needs the printout. The supervisor’s reply is captured only as “nada. Mira”, across a 21-second stamp. The passenger asks why nothing will be handed over. At 38.75 seconds the supervisor says security is going to come and talk to him.",272
+beats/06-security-again.mp3,"The passenger says he wants something in writing. The supervisor says “yo no tengo aquí”, I don’t have here, and the sentence stops. At 53 seconds the passenger names the disembarkation letter. The transcribed lines hold no statement that the letter does not exist.",265
+beats/07-youll-know-why.mp3,"After a gap with no text, the passenger asks whether anyone will explain. The supervisor says he already spoke with him. Asked if he knows why it was done, he says “tu sabrás el por qué”. That can mean you will know why, or you know why. The text cannot tell which.",265
+beats/08-this-town.mp3,"At 104 seconds the passenger says it is hard here, and that they threw him off the flight at one in the afternoon. Another voice asks why. He says he does not know. The word “pueblo” should be checked against the audio, and so should the time.",243
+beats/09-the-file.mp3,"The file’s title says the supervisor creates the letter. Nothing in the transcribed text shows a letter being written or handed over. The file cites no violations, has no clusters, and its one finding is a placeholder.",218
+beats/10-the-findings.mp3,What the tape supports: the passenger asks for something in writing three times. Security is offered at 38.75 seconds. The supervisor’s “yo no tengo aquí” is unfinished and is not a denial. The other lines are readings or gaps.,227
+beats/11-check.mp3,"Before citing this tape, listen to all 2 minutes 18 seconds, especially 19 to 40 seconds and the last 25. Establish who the supervisor is. Ask LATAM to preserve its internal email and incident record. And fix the clock: 19:30 or 21:39.",235
+qa/what.mp3,"STG 28 is a recording of the passenger and an airline supervisor, hours after the removal. The passenger asks for the reason in writing, and is told security is going to come and talk to him.",191
+qa/who.mp3,"The passenger, Leandro Disconzi; a supervisor who is never named; and another passenger who asks “por que?” once. No security or DGAC voice is on this tape.",156
+qa/letter.mp3,The passenger asks for the disembarkation letter. The supervisor says “yo no tengo aquí” and the sentence stops. No letter is made or handed over in the transcribed text.,170
+qa/reason.mp3,"No ground for the removal is given in the transcribed lines. The closest is “tu sabrás el por qué”, which can mean you will know why, or you know why.",150
+qa/gaps.mp3,"There is no text from 0 to 7 seconds, from about 55 to 82 seconds, or after 112.6 seconds. The supervisor’s reply between 19 and 40 seconds is also mostly not captured.",168
+qa/clock.mp3,"The recording is stamped 21:39:55, while the segments are timed from 19:30:07. That is about 2 hours 10 minutes apart. The original file’s metadata could settle it.",164
+qa/violations.mp3,"The file cites no violation codes for this recording, and it has no forensic clusters.",86
+qa/verify.mp3,"Listen to the full audio, establish who the supervisor is, ask LATAM to preserve the email and incident record, and settle whether the time was 19:30 or 21:39.",159
+system/ask-prompt.mp3,"Do you have a question? Pick one below, or type your own.",57
+system/not-found.mp3,I don’t have that on this page. Try one of these.,49

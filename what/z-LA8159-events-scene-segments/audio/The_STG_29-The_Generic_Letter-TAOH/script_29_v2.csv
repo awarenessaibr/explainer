@@ -1,0 +1,29 @@
+﻿file,text,characters
+beats/01-start.mp3,"Ten and a half minutes, 115 transcribed segments, and a request for a written reason, answered with a letter that will be “generic”. Press play, or tap any line to hear that moment. Every line has an English translation. Everything comes from the transcript of 5 July 2024, from 9:51 p.m., at Santiago’s Arturo Merino Benítez airport.",334
+beats/02-can-i-be-here.mp3,The passenger asks whether he may be present while they discuss his case. The supervisor greets him.,100
+beats/03-you-have-a-format-for-letters.mp3,"The supervisor asks whether an existing letter format can be adapted. Staff voices talk about Antonella calling, about agent Barraza, and about setting an example. The supervisor says she will say what has to be written and that it goes to Sales.",246
+beats/04-the-draft-sales-the-printer.mp3,"A stretch of fragments among staff, including a remark asking whether someone is high. The supervisor asks again about a “contingency letter”, then sets out the route: write what Anto says, send it to Sales as a draft, print it here.",233
+beats/05-a-letter-in-30-or-40-minutes.mp3,"The passenger sums up: a document explaining why they took him off the flight. The supervisor confirms, and gives a time.",121
+beats/06-since-eleven.mp3,"The passenger says he has been there since 11, that two accusations were checked by the PDI and did not happen, that he was put off by force and blocked. The supervisor asks where he was going. Brasília.",203
+beats/07-in-generic-form.mp3,"The letter is going to be written, but generically. The supervisor says he has just come on shift and that nobody was at the event.",131
+beats/08-don-t-write-what-didn-t-happen.mp3,"The passenger asks him to go to the PDI and not to write an account of things that did not happen. The supervisor says it is not even his place to hand over a letter, and asks him to calm down.",193
+beats/09-put-yourself-in-my-place.mp3,"The passenger gives his account, then asks whether this was personal, about his appearance, his race, or his being an immigrant. The answer on the tape is no, and then: I don’t know.",182
+beats/10-are-you-recording.mp3,"The supervisor objects to the recording. The passenger says he records the audio, not the image, and that it is necessary.",122
+beats/11-the-reason.mp3,"A document stating the reason is promised. The supervisor says the passenger did not comply with instructions on board and speaks of an aggression. The passenger says there was none, and asks for proof.",202
+beats/12-this-is-going-to-be-a-big-process.mp3,"The passenger describes the story changing from aggression to the boarding gate. The supervisor says he cannot help with the letter, then asks for time to write it. The passenger says he will request the cameras, and reports what he says Joaquín Barraza told him.",263
+beats/13-a-certain-category.mp3,"The supervisor says the passenger cannot travel with the airline, and suggests a refund and another carrier. The passenger asks for the refund and, again, for a written explanation. The last line asks for a little more time.",224
+beats/14-what-the-supervisor-said-0-14-to-10-19.mp3,"Lines labelled as the supervisor, in time order, with dossier tags and evidence classification.",95
+beats/15-the-hypocrisy-gap-matrix-for-this-recording.mp3,"From Dossier 05. Each row compares a declared value with observable behaviour, the response to contradiction, and the assessment. The assessment is “gap open” when the recording shows a material contradiction that is not resolved on the tape.",242
+beats/16-the-five-point-reality-test.mp3,"From Dossier 01. Five questions applied to the recording, with evidence classification.",87
+beats/17-the-narrative-protection-cycle-mapped-onto-the-tape.mp3,"From Dossier 01, revised for this case. Seven stages, each with the segment reference where it is visible.",106
+beats/18-evidence-classification-summary.mp3,"From Domain V. What the recording establishes, what it supports, what remains unverified, and what remains open.",112
+beats/19-who-spoke-and-for-how-long.mp3,"Segment time by speaker group, from the file’s timestamps. Overlaps count twice, and some spans are much longer than their words, so treat these as approximate.",160
+beats/20-what-the-transcript-supports-and-what-it-does-not.mp3,The transcript file lists seven key findings (S29-1 to S29-7). This section checks them against its own lines.,110
+beats/21-the-chain-the-evidence-record-proposes.mp3,"The chain the evidence record proposes. This recording sits between STG 28 and LATAM STG 2, and neither is reviewed here. What is on this tape is a letter in generic form, and the remark that nobody was at the event, at 3:23 and 3:29.",234
+beats/22-about-this-recording.mp3,"Recording, transcript, participants, sequence, classification, translations and analytical layer.",97
+qa/what.mp3,"Ten and a half minutes at Santiago’s airport on 5 July 2024, from 9:51 p.m. The passenger asks for a written reason, and is told of a letter that will be generic.",162
+qa/letter.mp3,"A letter from a format, in generic form, sent to Sales as a draft and then printed. The recording ends without it being handed over or read out.",144
+qa/reason.mp3,The supervisor says the passenger did not follow instructions and that there had been an aggression with an agent. The passenger disputes this.,143
+qa/proof.mp3,"No. Fabrication, discrimination and off-book channels are not established by this recording. They need the letter itself, source audio and legal review.",152
+system/ask-prompt.mp3,"Do you have a question? Pick one below, or type your own.",57
+system/not-found.mp3,I don’t have that on this page. Try one of these.,49

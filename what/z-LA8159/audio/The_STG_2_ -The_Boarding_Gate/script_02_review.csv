@@ -1,0 +1,12 @@
+﻿original_rows,new_files,status,note
+1-13,beats/01-13,OK,The segment times quoted in the beat narration match start times and passenger/staff flags in the page’s segment data. Spanish wording was not checked against the transcript or audio.
+"4,23","beats/04, qa/coverage",OK,25.71–231.0 s of 282.7 s is about 73%; the untranscribed end is 51.7 s.
+"2,17","beats/02, qa/flags",FIX,Audio said “Observe”; the label shown on the page is “On the tape”. The page text still says Observe.
+28,qa/docs,FIX,“No answer” overstated: staff speak again from 98.83 s. Now says those replies name no document. The beat 6 graphic still says “no answer on the tape”.
+39,qa/findings,FIX,"S2-1 and S2-2 are not direct quotes of what the finding claims: the display is not on the tape, and S2-2 is about missing written proof. Beat 12 text and graphic still say “direct”."
+22,qa/pilot,FIX,Removed the claim that the announcement is in the final 51.7 s; nothing on the page shows where it falls.
+24,qa/gap,UNVERIFIED,Says the case file places a pilot announcement in the gap. I do not have the case file.
+"7,30","beats/07, qa/nodelay",UNVERIFIED,"The pilot’s 12:56 “on time” remark comes from Story 01, which was not supplied."
+"8,31","beats/08, qa/cost",UNVERIFIED,"“El señal ya está” is timed at 139.85 s (seg 33) here, but the beat 8 card shows it under 136.0 s (seg 32–33). Check which segment holds it."
+"12,39","beats/12, qa/findings",UNVERIFIED,“Six rated High”: the page does not show which finding is the other one.
+page,none,FIX,"Beat 1 card says 5 speaker labels; the narration and cast beat give three (P, ACU, STF)."

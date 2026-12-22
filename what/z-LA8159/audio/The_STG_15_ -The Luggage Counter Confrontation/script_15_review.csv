@@ -1,0 +1,9 @@
+﻿original_rows,new_files,status,note
+1-16,beats/01-16,OK,"47 quote labels checked against the page’s segment data: speakers and times agree to within 1 second (6 differ by that second, e.g. 0:04 against 0:05). Spanish wording was not checked against the transcript or audio."
+5,beats/05-shifting-story,FIX,"Narration read as if he did pass his own boarding pass. Now says, as the card does, that he reports they told him so."
+new,qa/story,FIX,Same correction as beat 5.
+11,beats/11-country-of-origin,FIX,The sentence giving her actual words was a fragment that would be unclear when spoken.
+6,"beats/06-overheard-letter, qa/overheard",UNVERIFIED,Letter mentions in STG 8 (8:02) and STG 23 (17:26) rest on files not supplied.
+8,"beats/08-phone-letter, qa/who",UNVERIFIED,“Barraza is never spoken” needs a search of the full transcript.
+14,"beats/14-findings, qa/numbering",UNVERIFIED,"Finding anchors, cluster quotes and correction numbering come from the case record, which was not supplied."
+2,"beats/02-sources, qa/unreviewed",UNVERIFIED,The narrative page’s list of 11 unreviewed segments was not supplied.

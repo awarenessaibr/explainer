@@ -1275,6 +1275,7 @@ body.th-open #th-side{transform:translateX(0)}
   initTranscriptPanel();
   initActorPanel();
   initViolationsPanel();
+  initDossierPanel(); // before the law panel, so Escape closes dossiers first
   initLawPanel();
   initThemePanel();
 
@@ -4314,6 +4315,325 @@ body.th-open #th-side{transform:translateX(0)}
       if (bt) new MutationObserver(syncBubbleLaws).observe(bt, {childList: true, characterData: true, subtree: true});
       syncBubbleLaws();
     }
+  }
+
+  function initDossierPanel() {
+    const zone = document.querySelector('#cfg-zone');
+    if (!zone || document.querySelector('#dos-side')) return;
+    // URL under which your server exposes the TAOH directory
+    const BASE = window.DOSSIER_BASE || '/TAOH/';
+    const widthKey = 'explainer-dossier-width.v1';
+    const lastKey = 'explainer-dossier-last.v1';
+
+    const DOSSIERS = [
+      ['The psychology of narrative protection', 'The_psychology_of_narrative_protection'],
+      ['The narcissistic family system', 'The_Narcissistic_Family_System__Power__Loyalty__Manipulation_and_the_Protection_of_Collective_Narratives'],
+      ['The anatomy of manipulation', 'THE_ANATOMY_OF_MANIPULATION'],
+      ['Power and ideological control', 'The_Psychology_of_Power_and_Ideological_Control'],
+      ['Hypocrisy, moral licensing and the abuse of virtue', 'The_Psychology_of_Hypocrisy__Moral_Licensing_and_the_Abuse_of_Virtue'],
+      ['Deception, denial and self-deception', 'The_Psychology_of_Deception__Denial_and_Self-Deception'],
+      ['Blame, scapegoating and projection', 'The_Psychology_of_Blame__Scapegoating_and_Projection'],
+      ['Victimhood, persecution and victim–perpetrator reversal', 'The_Psychology_of_Victimhood__Persecution_and_the_Victim_Perpetrator_Reversal'],
+      ['Control, coercion and psychological dependency', 'The_Psychology_of_Control__Coercion_and_Psychological_Dependency'],
+      ['Shame, humiliation, guilt and emotional punishment', 'The_Psychology_of_Shame__Humiliation__Guilt_and_Emotional_Punishment'],
+    ].map(([title, slug], i) => {
+      const num = String(i + 1).padStart(2, '0');
+      return {num, title, file: `Dossier_${num}___${slug}.md`};
+    });
+
+    const style = document.createElement('style');
+    style.textContent = `
+      #dos-side{position:fixed;top:0;bottom:0;right:var(--dos-right,0px);width:var(--dos-w,440px);max-width:100vw;z-index:67;display:flex;flex-direction:column;background:var(--dos-bg,Canvas);color:var(--dos-fg,CanvasText);border-left:1px solid #8886;visibility:hidden;transform:translateX(24px);opacity:0;transition:opacity .2s,transform .2s,visibility .2s}
+      body.dos-open #dos-side{visibility:visible;transform:none;opacity:1}
+      #dos-btn{width:44px;height:44px;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:99px;display:grid;place-items:center;cursor:pointer;padding:0;opacity:0;transform:scale(.92);transition:opacity .2s,transform .25s,color .2s,border-color .2s,background .2s;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+      #cfg-zone:hover #dos-btn,#dos-btn:focus-visible,body.dos-open #dos-btn{opacity:1;transform:scale(1)}
+      #dos-btn:hover{color:#1b7f5c;border-color:#1b7f5c}
+      #dos-btn svg{width:19px;height:19px;display:block}
+      body.dos-open #dos-btn{background:#1b7f5c;color:#fff;border-color:#1b7f5c}
+      #dos-resize{position:absolute;left:-3px;top:0;bottom:0;width:7px;cursor:col-resize;touch-action:none}
+      .dos-hd,.dos-tools{display:flex;gap:8px;align-items:center;padding:10px 14px}
+      .dos-hd h3{margin:0;flex:1;font-size:1rem}
+      .dos-tools{flex-wrap:wrap;border-bottom:1px solid #8884}
+      .dos-tools select,.dos-tools input{flex:1 1 160px;min-width:0;font:inherit;padding:5px;background:inherit;color:inherit;border:1px solid #8886;border-radius:4px}
+      #dos-side button{font:inherit;background:none;color:inherit;border:1px solid #8886;border-radius:4px;cursor:pointer;padding:2px 8px}
+      #dos-side #dos-body button{font-size:12px;vertical-align:middle}
+      #dos-body{flex:1;overflow:auto;padding:0 18px 40px;line-height:1.6;overflow-wrap:anywhere}
+      #dos-body section{padding:4px 0;border-bottom:1px solid #8883}
+      #dos-body section.playing{box-shadow:-3px 0 0 currentColor;padding-left:8px}
+      #dos-body :is(h2,h3,h4,h5){line-height:1.3;margin:14px 0 8px}
+      #dos-body blockquote{margin:8px 0;padding-left:12px;border-left:3px solid #8886}
+      #dos-body pre,.dos-table{overflow-x:auto}
+      #dos-body td,#dos-body th{border:1px solid #8886;padding:4px 8px;text-align:left;vertical-align:top}
+      #dos-body table{border-collapse:collapse}
+      @media (prefers-reduced-motion:reduce){#dos-side{transition:none}}`;
+    document.head.appendChild(style);
+
+    const btn = document.createElement('button');
+    btn.id = 'dos-btn';
+    btn.type = 'button';
+    btn.title = 'TAOH dossiers';
+    btn.setAttribute('aria-label', 'Toggle dossier panel');
+    btn.setAttribute('aria-expanded', 'false');
+    btn.setAttribute('aria-controls', 'dos-side');
+    btn.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h4l2 3h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>';
+    zone.appendChild(btn);
+
+    const side = document.createElement('aside');
+    side.id = 'dos-side';
+    side.setAttribute('aria-label', 'TAOH dossier');
+    side.innerHTML = `
+      <div id="dos-resize" role="separator" aria-orientation="vertical" aria-label="Resize dossier panel"></div>
+      <div class="dos-hd"><h3>Dossiers</h3><button type="button" id="dos-x" aria-label="Close dossier panel">×</button></div>
+      <div class="dos-tools">
+        <select id="dos-select" aria-label="Choose a dossier"><option value="">Choose a dossier…</option></select>
+        <select id="dos-toc" aria-label="Jump to section" disabled><option value="">Sections</option></select>
+        <input id="dos-search" type="search" placeholder="Filter sections…" aria-label="Filter sections">
+      </div>
+      <div id="dos-body"><p>Choose a dossier above.</p></div>`;
+    document.body.appendChild(side);
+
+    const $ = s => side.querySelector(s);
+    const body = $('#dos-body'), select = $('#dos-select'), toc = $('#dos-toc'), search = $('#dos-search');
+    const cache = new Map();
+    let current = null, reqId = 0, speaking = null;
+
+    DOSSIERS.forEach(d => select.add(new Option(`${d.num} · ${d.title}`, d.num)));
+
+    const store = {
+      get(k) { try { return localStorage.getItem(k); } catch { return null; } },
+      set(k, v) { try { localStorage.setItem(k, v); } catch {} },
+    };
+    const savedW = parseInt(store.get(widthKey) || '', 10);
+    if (savedW >= 300 && savedW <= window.innerWidth * 0.88) side.style.setProperty('--dos-w', savedW + 'px');
+
+    // ---- Stacking: sit to the LEFT of viewer, transcript and law panels ----
+    const others = [['vl-side', 'vl-open'], ['tr-side', 'tr-open'], ['law-side', 'law-open']];
+    const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(() => layout()) : null;
+    function layout() {
+      let off = 0;
+      others.forEach(([id, cls]) => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        ro?.observe(el);
+        if (document.body.classList.contains(cls)) off += Math.round(el.getBoundingClientRect().width);
+      });
+      if (window.innerWidth - off < 320) off = 0; // overlay instead
+      side.style.setProperty('--dos-right', off + 'px');
+    }
+    new MutationObserver(layout).observe(document.body, {attributes: true, attributeFilter: ['class']});
+    window.addEventListener('resize', layout);
+
+    function setOpen(open) {
+      if (open) {
+        document.body.classList.remove('cfg-open', 'th-open');
+        document.querySelector('#cfg-btn')?.setAttribute('aria-expanded', 'false');
+        document.querySelector('#th-btn')?.setAttribute('aria-expanded', 'false');
+        // Follow the app theme by borrowing its colours
+        const ref = getComputedStyle(document.getElementById('law-side') || document.body);
+        if (ref.backgroundColor !== 'rgba(0, 0, 0, 0)') {
+          side.style.setProperty('--dos-bg', ref.backgroundColor);
+          side.style.setProperty('--dos-fg', ref.color);
+        }
+      } else stopSpeech();
+      document.body.classList.toggle('dos-open', open);
+      btn.setAttribute('aria-expanded', String(open));
+      layout();
+    }
+
+    // ---- Listening (browser voice) ----
+    function stopSpeech() {
+      if (!speaking) return;
+      const {section, button} = speaking;
+      speaking = null;
+      window.speechSynthesis.cancel();
+      section.classList.remove('playing');
+      button.textContent = '▶';
+    }
+    function toggleSpeech(section, button) {
+      const same = speaking?.section === section;
+      stopSpeech();
+      if (same) return;
+      const me = speaking = {section, button};
+      section.classList.add('playing');
+      button.textContent = '■';
+      const text = Array.from(section.querySelectorAll('h2,h3,h4,h5,p,li,td,th'), el => el.textContent.replace('▶', '').replace('■', '')).join('. ');
+      const parts = text.match(/[\s\S]{1,200}(?=\s|$)|[\s\S]{1,200}/g) || [];
+      const next = () => {
+        if (speaking !== me) return;
+        if (!parts.length) { stopSpeech(); return; }
+        const u = new SpeechSynthesisUtterance(parts.shift());
+        u.lang = 'en-US';
+        u.onend = next;
+        u.onerror = () => { if (speaking === me) stopSpeech(); };
+        window.speechSynthesis.speak(u);
+      };
+      next();
+    }
+
+    // ---- Minimal, safe Markdown rendering (no innerHTML of file content) ----
+    function inline(el, text) {
+      text.split(/(\*\*[^*]+\*\*|\*[^*\n]+\*|`[^`]+`|\[[^\]]+\]\(https?:\/\/[^)\s]+\))/).forEach(p => {
+        if (!p) return;
+        let m, n;
+        if ((m = p.match(/^\*\*(.+)\*\*$/))) { n = document.createElement('strong'); n.textContent = m[1]; }
+        else if ((m = p.match(/^\*(.+)\*$/))) { n = document.createElement('em'); n.textContent = m[1]; }
+        else if ((m = p.match(/^`(.+)`$/))) { n = document.createElement('code'); n.textContent = m[1]; }
+        else if ((m = p.match(/^\[(.+)\]\((.+)\)$/))) {
+          n = document.createElement('a'); n.textContent = m[1]; n.href = m[2]; n.target = '_blank'; n.rel = 'noopener noreferrer';
+        } else if (window.APPEND_TEXT_WITH_LAW_LINKS) { window.APPEND_TEXT_WITH_LAW_LINKS(el, p); return; }
+        else n = document.createTextNode(p);
+        el.appendChild(n);
+      });
+    }
+    function add(parent, tag, text) {
+      const el = document.createElement(tag);
+      if (text != null) inline(el, text);
+      parent.appendChild(el);
+      return el;
+    }
+    function render(md) {
+      body.replaceChildren();
+      toc.length = 1;
+      let section = add(body, 'section'), para = [], list = null, table = null, code = null, m;
+      const flush = () => {
+        if (para.length) add(section, 'p', para.join(' '));
+        para = [];
+      };
+      md.replace(/\r/g, '').split('\n').forEach(line => {
+        if (/^\s*```/.test(line)) {
+          flush(); list = table = null;
+          code = code ? null : add(section, 'pre');
+          return;
+        }
+        if (code) { code.textContent += line + '\n'; return; }
+        const t = line.trim();
+        if (!/^\|/.test(t)) table = null;
+        if (!t) { flush(); list = null; return; }
+        if ((m = t.match(/^(#{1,6})\s+(.*)$/))) {
+          flush(); list = null;
+          section = add(body, 'section');
+          const h = add(section, 'h' + Math.min(m[1].length + 1, 5), m[2].replace(/\*\*/g, ''));
+          toc.add(new Option('\u00a0'.repeat((m[1].length - 1) * 2) + h.textContent, toc.length - 1));
+          h.dataset.toc = toc.length - 2;
+          if ('speechSynthesis' in window) {
+            const b = document.createElement('button');
+            b.type = 'button';
+            b.textContent = '▶';
+            b.setAttribute('aria-label', 'Listen to ' + h.textContent);
+            const own = section;
+            b.onclick = () => toggleSpeech(own, b);
+            h.append(' ', b);
+          }
+        } else if (/^([-*_])(\s*\1){2,}$/.test(t)) {
+          flush(); list = null;
+        } else if (/^\|.*\|$/.test(t)) {
+          flush(); list = null;
+          if (/^[|\s:-]+$/.test(t)) return;
+          const head = !table;
+          if (head) {
+            const wrap = add(section, 'div');
+            wrap.className = 'dos-table';
+            table = add(wrap, 'table');
+          }
+          const tr = add(table, 'tr');
+          t.slice(1, -1).split('|').forEach(c => add(tr, head ? 'th' : 'td', c.trim()));
+        } else if ((m = t.match(/^(?:([-*+•])|\d+[.)])\s+(.*)$/))) {
+          flush();
+          const tag = m[1] ? 'UL' : 'OL';
+          if (!list || list.tagName !== tag) {
+            list = add(section, tag);
+            if (tag === 'OL') list.start = parseInt(t, 10);
+          }
+          add(list, 'li', m[2]);
+        } else if (t.startsWith('>')) {
+          flush(); list = null;
+          add(section, 'blockquote', t.replace(/^>+\s?/, ''));
+        } else { list = null; para.push(t); }
+      });
+      flush();
+      toc.disabled = toc.length === 1;
+    }
+
+    // ---- Load + open ----
+    async function showDossier(num) {
+      const d = DOSSIERS.find(x => x.num === String(num).padStart(2, '0'));
+      if (!d) return;
+      const my = ++reqId;
+      stopSpeech();
+      select.value = d.num;
+      search.value = '';
+      toc.length = 1;
+      toc.disabled = true;
+      body.replaceChildren();
+      add(body, 'p', 'Loading dossier…');
+      try {
+        if (!cache.has(d.num)) {
+          const r = await fetch(BASE + encodeURIComponent(d.file));
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          cache.set(d.num, await r.text());
+        }
+      } catch (err) {
+        if (my !== reqId) return;
+        current = null;
+        body.replaceChildren();
+        add(body, 'p', `Could not load ${d.file} (${err.message}). Check that the server exposes ${BASE}`);
+        return;
+      }
+      if (my !== reqId) return;
+      current = d.num;
+      store.set(lastKey, d.num);
+      render(cache.get(d.num));
+      body.scrollTop = 0;
+    }
+    async function openDossier(num) {
+      setOpen(true);
+      await showDossier(num || current || store.get(lastKey) || '01');
+    }
+    window.OPEN_DOSSIER = openDossier;
+
+    btn.onclick = () => {
+      if (document.body.classList.contains('dos-open')) setOpen(false);
+      else if (current) setOpen(true);
+      else openDossier();
+    };
+    $('#dos-x').onclick = () => setOpen(false);
+    select.onchange = () => { if (select.value) showDossier(select.value); };
+    toc.onchange = () => {
+      const h = body.querySelector(`[data-toc="${toc.value}"]`);
+      if (!h) return;
+      search.value = '';
+      body.querySelectorAll('section').forEach(s => { s.hidden = false; });
+      h.scrollIntoView({block: 'start', behavior: 'smooth'});
+    };
+    search.addEventListener('input', () => {
+      const q = search.value.trim().toLowerCase();
+      body.querySelectorAll('section').forEach(s => { s.hidden = Boolean(q) && !s.textContent.toLowerCase().includes(q); });
+    });
+
+    $('#dos-resize').addEventListener('pointerdown', e => {
+      e.preventDefault();
+      const onMove = ev => {
+        const off = parseInt(side.style.getPropertyValue('--dos-right') || '0', 10) || 0;
+        const maxW = Math.max(300, Math.floor(window.innerWidth * 0.88) - off);
+        const w = Math.max(300, Math.min(maxW, Math.round(window.innerWidth - off - ev.clientX)));
+        side.style.setProperty('--dos-w', w + 'px');
+        store.set(widthKey, String(w));
+      };
+      const onUp = () => {
+        window.removeEventListener('pointermove', onMove);
+        window.removeEventListener('pointerup', onUp);
+      };
+      window.addEventListener('pointermove', onMove);
+      window.addEventListener('pointerup', onUp);
+    });
+
+    // Leftmost panel closes first: init this BEFORE initLawPanel()
+    window.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && document.body.classList.contains('dos-open')) {
+        setOpen(false);
+        e.stopImmediatePropagation();
+      }
+    }, true);
   }
 
   function initThemePanel() {

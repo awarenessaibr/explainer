@@ -1,0 +1,12 @@
+﻿original_rows,new_files,status,note
+1-11,"beats/01-11, qa/*",ADDED,"The page has no narration, Q&A or audio. All lines are new, written from the page’s text."
+1-11,beats/01-11,OK,"Segment counts match the page’s data: 12 passenger, 10 supervisor, 1 other, plus 2 silence markers. Spanish wording was not checked against the transcript or audio."
+"2,10","beats/02, beats/10",FIX,Page says “112 seconds” of text. 112.6 s is where the text ends; the two transcribed stretches add up to about 78 s.
+4,beats/04,FIX,"Page says roughly a third has no words. The gaps add up to about 60 of 137.6 s, about 43%."
+4,none,FIX,Graphic says the passenger has five words between 19 and 40 s. The sentence quoted at 29.0 s is far longer.
+8,beats/08,FIX,"Card says four clock times for the removal but lists three: 13:00, 13:33, 15:18."
+10,beats/10,FIX,"Page says each of the three requests is answered with “security will come”. The page quotes that once, at 38.75 s. No answer to the 53.0 s request is transcribed."
+7,"beats/07, qa/reason",FIX,Page says the supervisor never mentions aggression or a boarding pass. Limited to the transcribed lines because of the gaps.
+9,beats/09,FIX,"Page says STG 29 is not available. You shared an STG_29 page in this chat, where a supervisor, Diego, discusses a generic letter. Worth linking; not added to the audio."
+10,none,UNVERIFIED,“El correo… por tema de internos de LATAM” is rated in the findings but no beat quotes it with a time.
+"6,8",none,UNVERIFIED,"The DGAC statement (story 05), removal times (stories 03-04) and residence claim (story 04) rest on pages not supplied."
