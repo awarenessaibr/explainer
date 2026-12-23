@@ -23,3 +23,6 @@ landing.log
 
 # Browser automation / test artifacts
 .playwright-cli/
+
+# Audios LA8159
+audios/
