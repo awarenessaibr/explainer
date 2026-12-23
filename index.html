@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LA8159 explainers</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Inter:wght@300;400;500&display=swap">
+<style>
+body{margin:0;background:#F5EDDA;color:#3D3D3D;font:300 16px/1.6 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1.15;margin:0 0 .4em}
+nav{position:fixed;inset:0 0 auto;z-index:2;display:flex;justify-content:space-between;padding:14px 24px;background:#FBF6EAee}
+a{color:#2D4A3E}
+.hero{position:relative;min-height:88vh;display:grid;place-content:center;text-align:center;padding:80px 24px;background:#2D4A3E;color:#FBF6EA;overflow:hidden}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45}
+.hero div{position:relative;max-width:760px}h1{font-size:clamp(2.6rem,7vw,5rem)}
+.btn{display:inline-block;margin-top:16px;padding:12px 26px;background:#D4BA96;color:#2D4A3E;border-radius:40px;text-decoration:none;font-weight:500}
+section{max-width:1100px;margin:auto;padding:72px 24px}h2{font-size:2.4rem}
+ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:36px 26px}
+ol button{all:unset;cursor:pointer;display:block;width:100%}
+.cover{aspect-ratio:3/4;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;padding:22px;background:#2D4A3E;color:#FBF6EA;border-radius:3px 12px 12px 3px;border-left:8px solid #D4BA96;box-shadow:6px 10px 22px #4a37282e}
+li:nth-child(3n+2) .cover{background:#4A3728}li:nth-child(3n) .cover{background:#5C7A5A}
+.cover b{font:500 3rem 'Cormorant Garamond',serif}.cover h3{font-size:1.6rem}
+button:focus-visible .cover{outline:3px solid #C94C24;outline-offset:3px}
+dialog{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#FBF6EA}
+dialog[open]{display:flex;flex-direction:column}
+.bar{display:flex;gap:10px;align-items:center;padding:8px 14px}.bar strong{flex:1;font-weight:500}
+iframe{flex:1;border:0;width:100%}
+</style>
+<nav><strong>LA8159</strong><a href="#list">Explainers</a></nav>
+<header class="hero"><video id="v" muted autoplay loop playsinline hidden></video><div><h1 id="t"></h1><p id="i"></p><a class="btn" href="#list">Browse the explainers</a></div></header>
+<section id="list"><h2>The explainers</h2><p id="msg">Loading explainers…</p><ol id="g"></ol></section>
+<dialog id="d"><div class="bar"><strong id="dt"></strong><button id="prev">Previous</button><button id="next">Next</button><button id="x">Close</button></div><iframe id="f" title="Explainer" allow="autoplay; fullscreen"></iframe></dialog>
+<script>
+const $=id=>document.getElementById(id),el=(n,t,c)=>{const e=document.createElement(n);if(t!=null)e.textContent=t;if(c)e.className=c;return e};
+let items=[],at=0;
+function open_(n){at=n;const x=items[n];$('dt').textContent=x.title;$('f').src='/play/'+x.id+'/';$('prev').disabled=!n;$('next').disabled=n==items.length-1;if(!$('d').open)$('d').showModal()}
+$('prev').onclick=()=>open_(at-1);$('next').onclick=()=>open_(at+1);$('x').onclick=()=>$('d').close();$('d').onclose=()=>$('f').src='about:blank';
+fetch('/api/landing').then(r=>r.json()).then(s=>{items=s.items;$('t').textContent=s.title;$('i').textContent=s.intro;
+if(s.video){$('v').src=/^https?:/.test(s.video)?s.video:'/landing-media/'+encodeURIComponent(s.video);$('v').hidden=false}
+$('msg').textContent=items.length?'':'No explainers are published yet.';
+items.forEach((x,n)=>{const li=el('li'),b=el('button'),c=el('div',null,'cover');c.append(el('b',n+1),el('h3',x.title));b.append(c,el('p',x.summary));b.onclick=()=>open_(n);li.append(b);$('g').append(li)})
+}).catch(()=>$('msg').textContent='The explainers could not be loaded. Refresh the page to try again.');
+</script></html>
