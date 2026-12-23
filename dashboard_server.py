@@ -41,7 +41,7 @@ import threading
 import time
 import unicodedata
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
-from urllib.parse import parse_qs, unquote, urlparse
+from urllib.parse import parse_qs, quote, unquote, urlparse
 
 import landing
 
@@ -56,6 +56,7 @@ ap.add_argument("--port", type=int, default=8164)
 ap.add_argument("--config", default=None, help="where to save choices (default: <dir>/dashboard_config.json)")
 ap.add_argument("--verbose", action="store_true", help="log every request")
 ap.add_argument("--public", action="store_true", help="visitor mode: read-only, published explainers only")
+ap.add_argument("--export-index", nargs="?", const="index.html", default=None, help="export static index.html for deployment (e.g. Netlify) and exit")
 A = ap.parse_args()
 
 ROOT = os.path.realpath(A.dir)
@@ -2256,9 +2257,11 @@ details code{overflow-wrap:anywhere}
 <script>
 const $=(s,r=document)=>r.querySelector(s);
 function h(tag,props,...kids){const e=document.createElement(tag);for(const[k,v]of Object.entries(props||{})){if(v==null||v===false)continue;if(k==='class')e.className=v;else if(k.startsWith('on'))e.addEventListener(k.slice(2),v);else if(k==='text')e.textContent=v;else e.setAttribute(k,v===true?'':String(v))}for(const kid of kids.flat()){if(kid==null||kid===false)continue;e.append(kid.nodeType?kid:document.createTextNode(kid))}return e}
-let S=null,sel=null,query='',previewOpen=false,errTimer=0;
+let S=null,sel=null,query='',previewOpen=false,errTimer=0,staticMode=false;
 const charOf=id=>S.characters.find(c=>c.id===id);
 const pageOf=id=>S.pages.find(p=>p.id===id);
+const thumbUrl=c=>staticMode?(c.thumbUrl||''):('/thumb/'+encodeURIComponent(c.id));
+const playUrl=p=>staticMode?(p.staticPlay||encodeURI(p.path)):p.play;
 
 async function api(path,body){
   const r=await fetch(path,body===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
@@ -2266,7 +2269,7 @@ async function api(path,body){
   if(!r.ok)throw new Error(j.error||('Request failed ('+r.status+')'));
   return j}
 function flash(msg){const el=$('#saved');el.textContent=msg||'Saved';el.classList.add('on');clearTimeout(errTimer);errTimer=setTimeout(()=>el.classList.remove('on'),1800)}
-async function change(path,body){try{S=await api(path,body);flash('Saved');render(true)}catch(e){showError(e.message)}}
+async function change(path,body){if(staticMode){flash('Read-only (static)');return}try{S=await api(path,body);flash('Saved');render(true)}catch(e){showError(e.message)}}
 function showError(m){const d=$('#detail');const old=$('.errbox');if(old)old.remove();d.prepend(h('p',{class:'err errbox',role:'alert',text:m}))}
 
 function rigLabel(c){return c.rig.status==='ready'?'Animated':'Still picture'}
@@ -2276,6 +2279,7 @@ function render(keepScroll){
   $('#count').textContent=`${S.pages.length} explainers, ${S.characters.length} characters`;
   const sel0=$('#default');sel0.replaceChildren(...S.characters.map(c=>h('option',{value:c.id,text:c.name+(S.characters.some(o=>o!==c&&o.name===c.name)?' ('+c.id+')':''),selected:(S.defaultCharacter||defaultFallback())===c.id})));
   document.querySelectorAll('.banner').forEach(b=>b.remove());
+  if(staticMode)$('header').after(h('div',{class:'banner',role:'status',style:'border-color:var(--ac);color:var(--ink)',text:'Static mode — browsing deployed explainers. Editing settings requires the local dashboard server.'}));
   S.warnings.forEach(w=>$('header').after(h('div',{class:'banner',role:'status',text:w})));
   if(!sel||!pageOf(sel))sel=(location.hash.slice(1)&&pageOf(location.hash.slice(1)))?location.hash.slice(1):(S.pages[0]&&S.pages[0].id)||null;
   renderList();renderDetail(keepScroll)}
@@ -2300,7 +2304,7 @@ function renderList(){
     }
     const c=charOf(p.effective.character);
     wrap.append(h('button',{class:'row',type:'button','aria-current':String(p.id===sel),onclick:()=>{sel=p.id;previewOpen=false;history.replaceState(null,'','#'+p.id);try{localStorage.setItem('explainer.last',p.id)}catch(_){ }renderList();renderDetail()}},
-      h('span',{class:'mini'},c&&c.hasImage?h('img',{src:'/thumb/'+encodeURIComponent(c.id),alt:'',loading:'lazy',width:34,height:42}):(c?c.name[0]:'?')),
+      h('span',{class:'mini'},c&&c.hasImage?h('img',{src:thumbUrl(c),alt:'',loading:'lazy',width:34,height:42}):(c?c.name[0]:'?')),
       h('span',{},h('span',{class:'t',text:p.name}),h('br'),h('span',{class:'s',text:(c?c.name:'No character')+', '+voiceLine(p)})),
       p.issues.some(i=>i.level==='warn'||i.level==='bad')?h('span',{class:'dot',title:'Needs attention','aria-label':'Needs attention'}):null))}}
 
@@ -2310,15 +2314,15 @@ function renderDetail(keepScroll){
   const d=$('#detail');const prev=keepScroll?d.scrollTop:0;d.replaceChildren();
   const p=sel&&pageOf(sel);
   if(!p){d.append(h('div',{class:'empty',text:'Choose an explainer on the left.'}));return}
-  const eff=p.effective,c=charOf(eff.character),abs=location.origin+p.play;
+  const eff=p.effective,c=charOf(eff.character),targetUrl=playUrl(p),abs=new URL(targetUrl,location.href).href;
   const wrap=h('div',{class:'wrap'});d.append(wrap);
   wrap.append(h('div',{class:'top'},
     h('div',{class:'info'},h('h2',{text:p.name}),h('div',{class:'path',text:p.path})),
     h('div',{class:'actions'},
-      h('a',{class:'btn primary',href:p.play,target:'_blank',rel:'noopener',text:'Open page'}),
+      h('a',{class:'btn primary',href:targetUrl,target:'_blank',rel:'noopener',text:'Open page'}),
       h('button',{class:'btn',type:'button',text:previewOpen?'Hide preview':'Preview here',onclick:()=>{previewOpen=!previewOpen;renderDetail(true)}}),
       h('button',{class:'btn',type:'button',text:'Copy link',onclick:async e=>{try{await navigator.clipboard.writeText(abs);e.target.textContent='Copied'}catch(_){e.target.textContent='Press Ctrl+C: '+abs}setTimeout(()=>{e.target.textContent='Copy link'},1600)}}))));
-  if(previewOpen)wrap.append(h('div',{class:'preview'},h('iframe',{src:p.play+'?embed=1&t='+Date.now(),title:'Preview of '+p.name,allow:'autoplay',sandbox:'allow-scripts allow-same-origin allow-popups'})));
+  if(previewOpen)wrap.append(h('div',{class:'preview'},h('iframe',{src:targetUrl+(targetUrl.includes('?')?'&':'?')+'embed=1&t='+Date.now(),title:'Preview of '+p.name,allow:'autoplay',sandbox:'allow-scripts allow-same-origin allow-popups'})));
 
   // character
   const cs=h('section',{},h('h3',{text:'Character'}),h('p',{class:'hint',text:eff.characterSource==='page'?'Chosen for this explainer. Opening the page always uses this character.':'Following the default character. Pick one to give this explainer its own.'}));
@@ -2326,7 +2330,7 @@ function renderDetail(keepScroll){
   for(const ch of S.characters){const on=ch.id===eff.character;
     grid.append(h('button',{class:'cast'+(on?' sel':''),type:'button',role:'radio','aria-checked':String(on),onclick:()=>setChar(p,ch.id),title:ch.rig.status==='ready'?ch.rig.layers+' layers from '+ch.rig.source:(ch.rig.problems||[]).join('; ')},
       on&&eff.characterSource!=='page'?h('span',{class:'tag',text:'Default'}):null,
-      h('span',{class:'stage'},ch.hasImage?h('img',{src:'/thumb/'+encodeURIComponent(ch.id),alt:'',loading:'lazy',width:132,height:160}):h('span',{class:'noimg',text:ch.name[0]})),
+      h('span',{class:'stage'},ch.hasImage?h('img',{src:thumbUrl(ch),alt:'',loading:'lazy',width:132,height:160}):h('span',{class:'noimg',text:ch.name[0]})),
       h('span',{class:'cname',text:ch.name}),
       h('span',{class:'csub',text:rigLabel(ch)})))}
   if(!S.characters.length)grid.append(h('div',{class:'empty',text:'No characters found. Add a folder with assets/ inside character/.'}));
@@ -2384,9 +2388,9 @@ function renderDetail(keepScroll){
 
 $('#q').addEventListener('input',e=>{query=e.target.value;renderList()});
 $('#default').addEventListener('change',e=>change('/api/config',{defaults:{character:e.target.value}}));
-$('#rescan').addEventListener('click',async()=>{try{S=await api('/api/rescan',{});flash('Rescanned');render(true)}catch(e){showError(e.message)}});
+$('#rescan').addEventListener('click',async()=>{if(staticMode){flash('Read-only (static)');return}try{S=await api('/api/rescan',{});flash('Rescanned');render(true)}catch(e){showError(e.message)}});
 addEventListener('hashchange',()=>{const id=location.hash.slice(1);if(S&&pageOf(id)){sel=id;renderList();renderDetail()}});
-(async()=>{try{S=await api('/api/state');try{const last=localStorage.getItem('explainer.last');if(!location.hash&&last&&pageOf(last))sel=last}catch(_){ }render()}catch(e){$('#detail').append(h('p',{class:'err',text:'Cannot reach the dashboard server: '+e.message}))}})();
+(async()=>{try{S=await api('/api/state')}catch(e){if(window.__STATIC_STATE__){staticMode=true;S=window.__STATIC_STATE__}else{$('#detail').append(h('p',{class:'err',text:'Cannot reach the dashboard server: '+e.message}));return}}try{const last=localStorage.getItem('explainer.last');if(!location.hash&&last&&pageOf(last))sel=last}catch(_){ }render()})();
 </script></body></html>
 """
 
@@ -2927,7 +2931,34 @@ class Server(ThreadingHTTPServer):
     allow_reuse_address = True
 
 
+def export_static_index(output_path: str = "index.html") -> str:
+    """Write a static index.html with an embedded state snapshot for Netlify / static hosting."""
+    cat = get_catalog(force=True)
+    state = build_state()
+    for ch in state["characters"]:
+        raw = cat.char_by_id.get(ch["id"])
+        ref = raw.get("reference_path") if raw else None
+        if ref and os.path.isfile(ref):
+            ch["thumbUrl"] = quote(os.path.relpath(ref, ROOT).replace(os.sep, "/"), safe="/")
+    for p in state["pages"]:
+        p["staticPlay"] = quote(p["path"].replace(os.sep, "/"), safe="/")
+    payload = json.dumps(state, ensure_ascii=False).replace("</", "<\\/")
+    html = DASHBOARD_HTML.replace(
+        "<script>\nconst $=",
+        f"<script>window.__STATIC_STATE__={payload};</script>\n<script>\nconst $=",
+        1,
+    )
+    out = output_path if os.path.isabs(output_path) else os.path.join(ROOT, output_path)
+    with open(out, "w", encoding="utf-8") as f:
+        f.write(html)
+    return out
+
+
 def main():
+    if A.export_index:
+        out = export_static_index(A.export_index)
+        print(f"Exported static dashboard to {out}")
+        return
     cat = get_catalog(force=True)
     try:
         httpd = Server((A.host, A.port), Handler)
