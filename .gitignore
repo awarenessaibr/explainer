@@ -24,6 +24,10 @@ landing.log
 # Browser automation / test artifacts
 .playwright-cli/
 
+# Heavy media & corpus directories
+law/
+audios/
+
 # Audios LA8159 & Law
 audios/
 law/
