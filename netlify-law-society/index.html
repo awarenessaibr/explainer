@@ -574,4 +574,4 @@ sd.onclick=()=>setSound(!SND.on);paintSound();
 addEventListener('keydown',e=>{const editing=e.target instanceof Element&&e.target.closest('input,textarea,select,[contenteditable="true"]');if(editing&&e.key!=='Escape')return;if(e.key=='ArrowRight')show(cur+1);else if(e.key=='ArrowLeft')show(cur-1);else if(e.key==' '){e.preventDefault();$('#pl').click()}else if(e.key=='Escape'){if(document.body.classList.contains('cfg-open'))setCfgOpen(false);else closeAsk()}else if(e.key=='t'||e.key=='T')toggleText();else if(e.key=='m'||e.key=='M')setSound(!SND.on)});
 if(window.ResizeObserver)new ResizeObserver(()=>roam(true)).observe(pf);else addEventListener('resize',()=>roam(true));
 const h=location.hash.match(/^#b(\d+)$/);show(h?Math.min(M.length,Math.max(1,+h[1]))-1:0);
-</script><script>window.M=M;window.QA=QA;</script><script src="../narration-editor.js"></script><script src="law-society-docs.js"></script></body></html>
+</script><script>window.M=M;window.QA=QA;</script><script src="./narration-editor.js"></script><script src="./law-society-docs.js"></script></body></html>

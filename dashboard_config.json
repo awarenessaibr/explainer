@@ -4,17 +4,13 @@
     "character": null
   },
   "pages": {
+    "what/z-LA8159/The_STG_5_ -The_Removal_Order.html": {
+      "character": "leandro-law-society",
+      "updated": "2026-12-23T21:25:22+00:00"
+    },
     "what/law-society/law-society-business-analyst-how-I-read-the-role.html": {
       "character": "leandro-law-society",
-      "updated": "2026-12-23T19:52:20+00:00",
-      "panels": {
-        "law": false,
-        "dossiers": false,
-        "violations": false,
-        "transcript": false,
-        "docs": true,
-        "timing": true
-      }
+      "updated": "2026-12-23T22:07:12+00:00"
     }
   }
 }

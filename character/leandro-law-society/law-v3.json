@@ -1,0 +1,472 @@
+{
+  "version": 3,
+  "cell": [255, 393],
+  "anchor_note": "anchor = feet position inside each uniform cell; place it at the character ground point",
+  "timing_note": "Each animation sequence is ordered; distribute its poses across the clip duration. Add per-pose hold weights if the player supports them.",
+  "frames": {
+    "presenting-explaining-side": {
+      "id": 1,
+      "legacy_name": "the-role",
+      "x": 0,
+      "y": 0,
+      "w": 255,
+      "h": 393,
+      "expression": "happy",
+      "anchor": [127, 373]
+    },
+    "shrugging-open-palms": {
+      "id": 2,
+      "legacy_name": "why-it-matters",
+      "x": 255,
+      "y": 0,
+      "w": 255,
+      "h": 393,
+      "expression": "neutral",
+      "anchor": [127, 373]
+    },
+    "pointing-at-open-hand": {
+      "id": 3,
+      "legacy_name": "big-picture",
+      "x": 510,
+      "y": 0,
+      "w": 255,
+      "h": 393,
+      "expression": "neutral",
+      "anchor": [127, 373]
+    },
+    "comparing-levels": {
+      "id": 4,
+      "legacy_name": "the-act",
+      "x": 765,
+      "y": 0,
+      "w": 255,
+      "h": 393,
+      "expression": "neutral",
+      "anchor": [127, 373]
+    },
+    "thinking-pointing-to-temple": {
+      "id": 5,
+      "legacy_name": "dates",
+      "x": 1020,
+      "y": 0,
+      "w": 255,
+      "h": 393,
+      "expression": "think",
+      "anchor": [127, 373]
+    },
+    "casual-hand-in-pocket": {
+      "id": 6,
+      "legacy_name": "priorities",
+      "x": 1275,
+      "y": 0,
+      "w": 255,
+      "h": 393,
+      "expression": "think",
+      "anchor": [127, 373]
+    },
+    "surprised-emphatic-whoa": {
+      "id": 7,
+      "legacy_name": "alb",
+      "x": 0,
+      "y": 393,
+      "w": 255,
+      "h": 393,
+      "expression": "surprised",
+      "anchor": [127, 373]
+    },
+    "framing-explaining-concept": {
+      "id": 8,
+      "legacy_name": "complaints",
+      "x": 255,
+      "y": 393,
+      "w": 255,
+      "h": 393,
+      "expression": "neutral",
+      "anchor": [127, 373]
+    },
+    "skeptical-measuring-small-amount": {
+      "id": 9,
+      "legacy_name": "requirements",
+      "x": 510,
+      "y": 393,
+      "w": 255,
+      "h": 393,
+      "expression": "think",
+      "anchor": [127, 373]
+    },
+    "stop-calm-wave": {
+      "id": 10,
+      "legacy_name": "abs-llsp",
+      "x": 765,
+      "y": 393,
+      "w": 255,
+      "h": 393,
+      "expression": "sad",
+      "anchor": [127, 373]
+    },
+    "friendly-greeting-welcome": {
+      "id": 11,
+      "legacy_name": "deliverables",
+      "x": 1020,
+      "y": 393,
+      "w": 255,
+      "h": 393,
+      "expression": "happy",
+      "anchor": [127, 373]
+    },
+    "sincere-framing-at-chest": {
+      "id": 12,
+      "legacy_name": "waves",
+      "x": 1275,
+      "y": 393,
+      "w": 255,
+      "h": 393,
+      "expression": "neutral",
+      "anchor": [127, 373]
+    },
+    "excited-double-point-inward": {
+      "id": 13,
+      "legacy_name": "zoom-in-2027",
+      "x": 0,
+      "y": 786,
+      "w": 255,
+      "h": 393,
+      "expression": "surprised",
+      "anchor": [127, 373]
+    },
+    "making-key-point-idea": {
+      "id": 14,
+      "legacy_name": "the-loop",
+      "x": 255,
+      "y": 786,
+      "w": 255,
+      "h": 393,
+      "expression": "happy",
+      "anchor": [127, 373]
+    },
+    "thumbs-up-presenting": {
+      "id": 15,
+      "legacy_name": "verdict",
+      "x": 510,
+      "y": 786,
+      "w": 255,
+      "h": 393,
+      "expression": "happy",
+      "anchor": [127, 373]
+    },
+    "neutral-resting-stand": {
+      "id": 16,
+      "legacy_name": "idle",
+      "x": 765,
+      "y": 786,
+      "w": 255,
+      "h": 393,
+      "expression": "neutral",
+      "anchor": [127, 373]
+    },
+    "hand-on-heart-sincere": {
+      "id": 17,
+      "legacy_name": "talking",
+      "x": 1020,
+      "y": 786,
+      "w": 255,
+      "h": 393,
+      "expression": "neutral",
+      "anchor": [127, 373]
+    },
+    "cross-legged-seated-calm": {
+      "id": 18,
+      "legacy_name": "listening",
+      "x": 1275,
+      "y": 786,
+      "w": 255,
+      "h": 393,
+      "expression": "neutral",
+      "anchor": [127, 373]
+    },
+    "pointing-up-number-one": {
+      "id": 19,
+      "legacy_name": "point-up",
+      "x": 0,
+      "y": 1179,
+      "w": 255,
+      "h": 393,
+      "expression": "neutral",
+      "anchor": [127, 373]
+    },
+    "one-handed-presentation": {
+      "id": 20,
+      "legacy_name": "present",
+      "x": 255,
+      "y": 1179,
+      "w": 255,
+      "h": 393,
+      "expression": "neutral",
+      "anchor": [127, 373]
+    },
+    "clipboard-pen-notes": {
+      "id": 21,
+      "legacy_name": "notes",
+      "x": 510,
+      "y": 1179,
+      "w": 255,
+      "h": 393,
+      "expression": "neutral",
+      "anchor": [127, 373]
+    },
+    "clasped-hands-attentive-listener": {
+      "id": 22,
+      "legacy_name": "hands-clasped",
+      "x": 765,
+      "y": 1179,
+      "w": 255,
+      "h": 393,
+      "expression": "neutral",
+      "anchor": [127, 373]
+    },
+    "gentle-wave-soft-stop": {
+      "id": 23,
+      "legacy_name": "stop",
+      "x": 1020,
+      "y": 1179,
+      "w": 255,
+      "h": 393,
+      "expression": "sad",
+      "anchor": [127, 373]
+    },
+    "framing-connecting-this-big": {
+      "id": 24,
+      "legacy_name": "pinch",
+      "x": 1275,
+      "y": 1179,
+      "w": 255,
+      "h": 393,
+      "expression": "surprised",
+      "anchor": [127, 373]
+    }
+  },
+  "animations": {
+    "beats/01-the-role.mp3": [
+      "friendly-greeting-welcome",
+      "presenting-explaining-side",
+      "one-handed-presentation",
+      "making-key-point-idea"
+    ],
+    "beats/02-why.mp3": [
+      "hand-on-heart-sincere",
+      "pointing-up-number-one",
+      "making-key-point-idea",
+      "clipboard-pen-notes",
+      "framing-explaining-concept"
+    ],
+    "beats/03-big-picture.mp3": [
+      "framing-connecting-this-big",
+      "one-handed-presentation",
+      "comparing-levels",
+      "clipboard-pen-notes",
+      "framing-explaining-concept"
+    ],
+    "beats/04-the-act.mp3": [
+      "pointing-up-number-one",
+      "clipboard-pen-notes",
+      "comparing-levels",
+      "making-key-point-idea"
+    ],
+    "beats/05-dates.mp3": [
+      "clipboard-pen-notes",
+      "pointing-up-number-one",
+      "comparing-levels",
+      "pointing-up-number-one",
+      "thinking-pointing-to-temple",
+      "skeptical-measuring-small-amount"
+    ],
+    "beats/06-priorities.mp3": [
+      "clipboard-pen-notes",
+      "comparing-levels",
+      "one-handed-presentation",
+      "skeptical-measuring-small-amount",
+      "clasped-hands-attentive-listener"
+    ],
+    "beats/07-alb.mp3": [
+      "surprised-emphatic-whoa",
+      "comparing-levels",
+      "clipboard-pen-notes",
+      "thinking-pointing-to-temple",
+      "making-key-point-idea"
+    ],
+    "beats/08-complaints.mp3": [
+      "framing-explaining-concept",
+      "pointing-up-number-one",
+      "comparing-levels",
+      "clipboard-pen-notes",
+      "one-handed-presentation"
+    ],
+    "beats/09-requirements.mp3": [
+      "hand-on-heart-sincere",
+      "clipboard-pen-notes",
+      "making-key-point-idea",
+      "pointing-at-open-hand"
+    ],
+    "beats/10-abs-llsp.mp3": [
+      "pointing-at-open-hand",
+      "skeptical-measuring-small-amount",
+      "thinking-pointing-to-temple",
+      "stop-calm-wave"
+    ],
+    "beats/11-deliverables.mp3": [
+      "one-handed-presentation",
+      "clipboard-pen-notes",
+      "comparing-levels",
+      "framing-explaining-concept",
+      "thumbs-up-presenting"
+    ],
+    "beats/12-waves.mp3": [
+      "framing-connecting-this-big",
+      "surprised-emphatic-whoa",
+      "clipboard-pen-notes",
+      "comparing-levels",
+      "shrugging-open-palms"
+    ],
+    "beats/13-1-jul-2027.mp3": [
+      "thinking-pointing-to-temple",
+      "pointing-up-number-one",
+      "comparing-levels",
+      "skeptical-measuring-small-amount"
+    ],
+    "beats/14-the-loop.mp3": [
+      "making-key-point-idea",
+      "framing-connecting-this-big",
+      "pointing-at-open-hand",
+      "clipboard-pen-notes"
+    ],
+    "beats/15-verdict.mp3": [
+      "thumbs-up-presenting",
+      "clipboard-pen-notes",
+      "comparing-levels",
+      "friendly-greeting-welcome"
+    ],
+    "qa/role.mp3": [
+      "presenting-explaining-side",
+      "clipboard-pen-notes",
+      "pointing-up-number-one",
+      "comparing-levels",
+      "making-key-point-idea"
+    ],
+    "qa/why.mp3": [
+      "framing-explaining-concept",
+      "pointing-up-number-one",
+      "comparing-levels",
+      "hand-on-heart-sincere",
+      "clipboard-pen-notes"
+    ],
+    "qa/act.mp3": [
+      "pointing-up-number-one",
+      "clipboard-pen-notes",
+      "comparing-levels",
+      "one-handed-presentation"
+    ],
+    "qa/dates.mp3": [
+      "clipboard-pen-notes",
+      "pointing-up-number-one",
+      "comparing-levels",
+      "pointing-up-number-one",
+      "skeptical-measuring-small-amount",
+      "thinking-pointing-to-temple"
+    ],
+    "qa/first.mp3": [
+      "clipboard-pen-notes",
+      "pointing-up-number-one",
+      "comparing-levels",
+      "skeptical-measuring-small-amount",
+      "hand-on-heart-sincere",
+      "clasped-hands-attentive-listener"
+    ],
+    "qa/alb.mp3": [
+      "framing-explaining-concept",
+      "clipboard-pen-notes",
+      "pointing-at-open-hand",
+      "surprised-emphatic-whoa"
+    ],
+    "qa/complaints.mp3": [
+      "framing-explaining-concept",
+      "pointing-up-number-one",
+      "clipboard-pen-notes",
+      "comparing-levels",
+      "one-handed-presentation"
+    ],
+    "qa/abs.mp3": [
+      "framing-explaining-concept",
+      "clipboard-pen-notes",
+      "skeptical-measuring-small-amount",
+      "stop-calm-wave",
+      "thinking-pointing-to-temple"
+    ],
+    "qa/reqs.mp3": [
+      "clipboard-pen-notes",
+      "pointing-at-open-hand",
+      "making-key-point-idea",
+      "skeptical-measuring-small-amount"
+    ],
+    "qa/deliver.mp3": [
+      "clipboard-pen-notes",
+      "comparing-levels",
+      "one-handed-presentation",
+      "thumbs-up-presenting"
+    ],
+    "qa/oversight.mp3": [
+      "pointing-up-number-one",
+      "framing-connecting-this-big",
+      "one-handed-presentation",
+      "clipboard-pen-notes",
+      "comparing-levels",
+      "framing-explaining-concept"
+    ],
+    "qa/risk.mp3": [
+      "clipboard-pen-notes",
+      "skeptical-measuring-small-amount",
+      "gentle-wave-soft-stop",
+      "framing-connecting-this-big",
+      "making-key-point-idea"
+    ],
+    "qa/ask.mp3": [
+      "pointing-up-number-one",
+      "comparing-levels",
+      "skeptical-measuring-small-amount",
+      "clipboard-pen-notes",
+      "clasped-hands-attentive-listener"
+    ],
+    "qa/src.mp3": [
+      "clipboard-pen-notes",
+      "pointing-at-open-hand",
+      "comparing-levels",
+      "skeptical-measuring-small-amount",
+      "one-handed-presentation"
+    ],
+    "qa/check.mp3": [
+      "clipboard-pen-notes",
+      "comparing-levels",
+      "hand-on-heart-sincere",
+      "skeptical-measuring-small-amount",
+      "stop-calm-wave"
+    ],
+    "qa/who.mp3": [
+      "friendly-greeting-welcome",
+      "presenting-explaining-side",
+      "hand-on-heart-sincere"
+    ],
+    "system/ask-prompt.mp3": [
+      "friendly-greeting-welcome",
+      "one-handed-presentation",
+      "clasped-hands-attentive-listener"
+    ],
+    "system/not-found.mp3": [
+      "shrugging-open-palms",
+      "friendly-greeting-welcome",
+      "one-handed-presentation",
+      "thumbs-up-presenting"
+    ],
+    "system/thinking.mp3": [
+      "thinking-pointing-to-temple"
+    ]
+  }
+}
