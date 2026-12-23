@@ -1,0 +1,25 @@
+# OS & editor files
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# Runtime PIDs, logs, backups, and temp files
+.dashboard.pid
+.landing.pid
+dashboard.log
+landing.log
+.log/
+*.bak
+*.tmp
+
+# Browser automation / test artifacts
+.playwright-cli/
