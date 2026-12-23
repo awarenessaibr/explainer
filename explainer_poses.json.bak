@@ -3,7 +3,26 @@
   "pages": {
     "what/z-LA8159-explainer/The_Latam_4_Explainer.html": {
       "leandro": {
-        "0": "pose-04-the-act.png"
+        "0": "pose-03-big-picture.png"
+      }
+    },
+    "what/law-society/law-society-business-analyst-how-I-read-the-role.html": {
+      "leandro-law-society": {
+        "0": "pose-01.png",
+        "1": "pose-02.png",
+        "2": "pose-03.png",
+        "3": "pose-04.png",
+        "4": "pose-N3.png",
+        "5": "pose-06.png",
+        "6": "pose-N1.png",
+        "7": "pose-16.png",
+        "8": "pose-09.png",
+        "9": "pose-14.png",
+        "10": "pose-11.png",
+        "11": "pose-12.png",
+        "12": "pose-N4.png",
+        "13": "pose-14.png",
+        "14": "pose-15.png"
       }
     }
   }

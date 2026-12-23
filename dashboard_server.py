@@ -43,6 +43,8 @@ import unicodedata
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, unquote, urlparse
 
+import landing
+
 # --------------------------------------------------------------------------- #
 # Settings
 # --------------------------------------------------------------------------- #
@@ -53,6 +55,7 @@ ap.add_argument("--host", default="127.0.0.1")
 ap.add_argument("--port", type=int, default=8164)
 ap.add_argument("--config", default=None, help="where to save choices (default: <dir>/dashboard_config.json)")
 ap.add_argument("--verbose", action="store_true", help="log every request")
+ap.add_argument("--public", action="store_true", help="visitor mode: read-only, published explainers only")
 A = ap.parse_args()
 
 ROOT = os.path.realpath(A.dir)
@@ -419,16 +422,235 @@ def add_pose_rig_entries(char, rig):
     return result
 
 
+def _synthesize_states_from_pack(cdir: str, poses_dir: str, on_disk: dict):
+    """Synthesize a states.json-compatible dict from manifest.json and/or a frames JSON (e.g. law-society.json)."""
+    manifest_path = os.path.join(cdir, "manifest.json")
+    manifest = load_json(manifest_path) if os.path.isfile(manifest_path) else None
+    if not isinstance(manifest, list):
+        manifest = None
+
+    frame_doc = None
+    frame_file = None
+    for fn in sorted(os.listdir(cdir)):
+        if not fn.lower().endswith(".json") or fn in ("manifest.json", "rig.json", "proposals.json"):
+            continue
+        if fn.startswith("composition") or fn.endswith("-agent.json"):
+            continue
+        cand = load_json(os.path.join(cdir, fn))
+        if isinstance(cand, dict) and isinstance(cand.get("frames"), dict) and cand["frames"]:
+            # Prefer configs that also include an explicit "animations" sequence map (e.g. law-society-v2.json)
+            if frame_doc is None or (isinstance(cand.get("animations"), dict) and not isinstance(frame_doc.get("animations"), dict)):
+                frame_doc = cand
+                frame_file = fn
+
+    if not manifest and not frame_doc:
+        return None, None
+
+    manifest_by_id = {}
+    manifest_by_name = {}
+    if manifest:
+        for item in manifest:
+            if not isinstance(item, dict):
+                continue
+            raw_file = os.path.basename(str(item.get("file") or ""))
+            actual = on_disk.get(raw_file.lower()) if raw_file else None
+            if not actual:
+                continue
+            if item.get("id") is not None:
+                manifest_by_id[str(item["id"])] = actual
+            if item.get("name"):
+                manifest_by_name[str(item["name"]).lower()] = actual
+
+    entries = []
+    if frame_doc:
+        for slug, fdata in sorted(frame_doc["frames"].items(), key=lambda kv: (kv[1].get("id", 9999) if isinstance(kv[1], dict) else 9999)):
+            if not isinstance(fdata, dict):
+                continue
+            fid = fdata.get("id")
+            legacy = str(fdata.get("legacy_name") or "").lower()
+            actual = (
+                (manifest_by_id.get(str(fid)) if fid is not None else None)
+                or manifest_by_name.get(slug.lower())
+                or (manifest_by_name.get(legacy) if legacy else None)
+            )
+            if not actual:
+                candidates = [f"{slug}.png"]
+                if isinstance(fid, int):
+                    candidates = [f"pose-{fid:02d}.png", f"pose-{fid}.png", *candidates]
+                actual = next((on_disk.get(c.lower()) for c in candidates if on_disk.get(c.lower())), None)
+            if not actual:
+                continue
+            entries.append({
+                "id": fid,
+                "name": str(slug),
+                "legacy_name": legacy,
+                "file": actual,
+                "expression": str(fdata.get("expression") or "neutral"),
+            })
+    elif manifest:
+        for item in manifest:
+            if not isinstance(item, dict):
+                continue
+            raw_file = os.path.basename(str(item.get("file") or ""))
+            actual = on_disk.get(raw_file.lower()) if raw_file else None
+            if not actual:
+                continue
+            entries.append({
+                "id": item.get("id"),
+                "name": str(item.get("name") or os.path.splitext(actual)[0]),
+                "legacy_name": "",
+                "file": actual,
+                "expression": str(item.get("expression") or "neutral"),
+            })
+
+    if not entries:
+        return None, None
+
+    utility_names = {"idle", "talking", "listening", "point-up", "present", "notes", "hands-clasped", "stop", "pinch",
+                     "neutral-resting-stand", "hand-on-heart-sincere", "cross-legged-seated-calm",
+                     "pointing-up-number-one", "one-handed-presentation", "clipboard-pen-notes",
+                     "clasped-hands-attentive-listener", "gentle-wave-soft-stop", "framing-connecting-this-big"}
+    by_name = {e["name"].lower(): e for e in entries}
+    for e in entries:
+        if e.get("legacy_name"):
+            by_name.setdefault(e["legacy_name"], e)
+
+    poses = []
+    beats = {}
+    expressions = {}
+    qa_poses = {}
+    qa_sequences = {}
+    system_poses = {}
+    system_sequences = {}
+    beat_idx = 0
+
+    for e in entries:
+        nm_lower = e["name"].lower()
+        leg_lower = (e.get("legacy_name") or "").lower()
+        is_util = nm_lower in utility_names or leg_lower in utility_names or e["file"].lower().startswith("pose-n")
+        group = "classic" if is_util else "story"
+        p_item = {
+            "file": e["file"],
+            "name": e["name"],
+            "expression": e["expression"],
+            "group": group,
+        }
+        if e.get("id") is not None:
+            p_item["id"] = str(e["id"])
+        poses.append(p_item)
+        expressions.setdefault(e["expression"], []).append(e["file"])
+        if not is_util:
+            beats[e["name"]] = {
+                "index": beat_idx,
+                "slug": e["name"],
+                "primary": e["file"],
+                "primaryId": str(e.get("id") or (beat_idx + 1)),
+                "primaryCue": "",
+                "swap": None,
+                "swapId": "",
+                "swapCue": "",
+            }
+            beat_idx += 1
+
+    anims = frame_doc.get("animations") if isinstance(frame_doc, dict) else None
+    if isinstance(anims, dict) and anims:
+        seq_beats = {}
+        for akey, seq_names in anims.items():
+            if not isinstance(seq_names, list):
+                continue
+            seq_files = [by_name[str(sn).lower()]["file"] for sn in seq_names if str(sn).lower() in by_name]
+            if not seq_files:
+                continue
+            clean_key = re.sub(r"\.(mp3|wav)$", "", str(akey), flags=re.I)
+            if clean_key.startswith("beats/"):
+                bpart = clean_key[len("beats/"):]
+                m = re.match(r"^(\d+)-(.+)$", bpart)
+                b_idx = int(m.group(1)) - 1 if m else len(seq_beats)
+                b_slug = m.group(2) if m else bpart
+                seq_beats[bpart] = {
+                    "index": b_idx,
+                    "slug": b_slug,
+                    "primary": seq_files[0],
+                    "primaryId": str(b_idx + 1),
+                    "primaryCue": "",
+                    "sequence": seq_files,
+                    "swap": seq_files[1] if len(seq_files) > 1 else None,
+                    "swapId": "",
+                    "swapCue": "",
+                }
+            elif clean_key.startswith("qa/"):
+                qid = clean_key[len("qa/"):]
+                qa_poses[qid] = seq_files[0]
+                qa_sequences[qid] = seq_files
+            elif clean_key.startswith("system/"):
+                sid = clean_key[len("system/"):]
+                system_poses[sid] = seq_files[0]
+                system_sequences[sid] = seq_files
+        if seq_beats:
+            beats = seq_beats
+
+    idle = [by_name["idle"]["file"]] if "idle" in by_name else [poses[0]["file"]]
+    talk = [by_name["talking"]["file"], idle[0]] if "talking" in by_name else list(idle)
+    idle_alt = [by_name["listening"]["file"]] if "listening" in by_name else []
+
+    aspect = None
+    if frame_doc and isinstance(frame_doc.get("cell"), list) and len(frame_doc["cell"]) == 2:
+        cw, ch = frame_doc["cell"]
+        if isinstance(cw, (int, float)) and isinstance(ch, (int, float)) and ch > 0:
+            aspect = cw / ch
+    if not aspect:
+        first_png = os.path.join(poses_dir, idle[0])
+        sz = png_size(first_png)
+        aspect = (sz[0] / sz[1]) if sz and sz[1] else None
+
+    clean = {
+        "version": int((frame_doc or {}).get("version") or 1),
+        "mode": "poses",
+        "aspect": aspect,
+        "defaultAnimation": "story" if beats else "auto",
+        "idle": idle,
+        "idleAlt": idle_alt,
+        "talk": talk,
+        "talkMs": 260,
+        "transition": None,
+        "poses": poses,
+        "expressions": expressions,
+        "beats": beats,
+        "qaPoses": qa_poses,
+        "qaSequences": qa_sequences,
+        "systemPoses": system_poses,
+        "systemSequences": system_sequences,
+    }
+    used = {p["file"] for p in poses}
+    src_label = frame_file or "manifest.json"
+    info = {
+        "status": "ready",
+        "mode": "poses",
+        "source": src_label,
+        "layers": len(used),
+        "parts": {"poses": len(used)},
+        "missing_files": [],
+        "problems": [],
+    }
+    if aspect:
+        info["aspect"] = aspect
+    return clean, info
+
+
 def load_states(char: dict):
-    """Load character/<id>/states.json for pose/state-sprite characters. Returns (states, info) or (None, reason)."""
+    """Load character/<id>/states.json (or manifest/frames pack) for pose/state-sprite characters. Returns (states, info) or (None, reason)."""
     cdir = char["path"]
     spath = os.path.join(cdir, "states.json")
+    poses_dir = char.get("poses_path")
     if not os.path.isfile(spath):
+        if poses_dir and os.path.isdir(poses_dir):
+            on_disk = {n.lower(): n for n in os.listdir(poses_dir) if n.lower().endswith(".png")}
+            if on_disk:
+                return _synthesize_states_from_pack(cdir, poses_dir, on_disk)
         return None, None
     data = load_json(spath)
     if not isinstance(data, dict):
         return None, "states.json is not a valid JSON object"
-    poses_dir = char.get("poses_path")
     if not poses_dir or not os.path.isdir(poses_dir):
         return None, "states.json found, but poses/ folder is missing"
     on_disk = {n.lower(): n for n in os.listdir(poses_dir) if n.lower().endswith(".png")}
@@ -843,10 +1065,22 @@ class ConfigError(ValueError):
     pass
 
 
-class ConfigStore:
-    """dashboard_config.json: {version, defaults:{character}, pages:{<path>:{character,audio,renameText,updated}}}"""
+PANEL_KEYS = ("timing", "transcript", "violations", "dossiers", "law", "theme", "docs")
+PANEL_LABELS = {
+    "timing": "Narration timing",
+    "transcript": "Transcript",
+    "violations": "Violations",
+    "dossiers": "Dossiers",
+    "law": "Law & articles",
+    "theme": "Theme",
+    "docs": "Documents tab",
+}
 
-    PAGE_KEYS = {"character", "audio", "renameText"}
+
+class ConfigStore:
+    """dashboard_config.json: {version, defaults:{character}, pages:{<path>:{character,audio,renameText,panels,updated}}}"""
+
+    PAGE_KEYS = {"character", "audio", "renameText", "panels"}
 
     def __init__(self, path: str):
         self.path = path
@@ -928,8 +1162,22 @@ class ConfigStore:
             if not isinstance(patch["renameText"], bool):
                 raise ConfigError("renameText must be true or false")
             clean["renameText"] = patch["renameText"]
+        if "panels" in patch:
+            if not isinstance(patch["panels"], dict):
+                raise ConfigError("panels must be an object")
+            bad_panels = set(patch["panels"]) - set(PANEL_KEYS)
+            if bad_panels:
+                raise ConfigError("Unknown panel: " + ", ".join(sorted(bad_panels)))
+            for pk, pv in patch["panels"].items():
+                if not isinstance(pv, bool):
+                    raise ConfigError(f"Panel {pk} must be true or false")
+            clean["panels"] = patch["panels"]
         with self.lock:
             entry = self.data["pages"].setdefault(page_path, {})
+            if "panels" in clean:
+                merged_panels = dict(entry.get("panels") or {})
+                merged_panels.update(clean.pop("panels"))
+                entry["panels"] = merged_panels
             entry.update(clean)
             for k in [k for k, v in entry.items() if v is None]:
                 del entry[k]
@@ -1121,6 +1369,29 @@ class PosePrefsStore:
             self._save()
             return copy.deepcopy(self.data["pages"].get(page_key, {}).get(character_id, {}))
 
+    def set_poses(self, page_key: str, character_id: str, poses_map: dict):
+        if not page_key or not character_id:
+            raise ConfigError("Missing page or character identifier")
+        with self.lock:
+            pentry = self.data["pages"].setdefault(page_key, {})
+            centry = {}
+            for k, v in (poses_map or {}).items():
+                try:
+                    idx_key = str(int(k))
+                except (TypeError, ValueError):
+                    continue
+                clean_pose = str(v or "").strip()
+                if clean_pose:
+                    centry[idx_key] = clean_pose
+            if centry:
+                pentry[character_id] = centry
+            else:
+                pentry.pop(character_id, None)
+            if not pentry:
+                self.data["pages"].pop(page_key, None)
+            self._save()
+            return copy.deepcopy(self.data["pages"].get(page_key, {}).get(character_id, {}))
+
 
 POSE_PREFS = PosePrefsStore(POSES_PATH)
 
@@ -1142,8 +1413,10 @@ def effective(page: dict, cfg: dict, cat: Catalog) -> dict:
     else:  # "auto", or a folder that has since been removed
         mode = "auto"
         folder = page["audio_auto"]
+    stored_panels = stored.get("panels") if isinstance(stored.get("panels"), dict) else {}
+    panels = {k: bool(stored_panels.get(k, True)) for k in PANEL_KEYS}
     return {"character": chosen, "characterSource": source if chosen else None, "audioMode": mode,
-            "audio": folder, "renameText": stored.get("renameText", True)}
+            "audio": folder, "renameText": stored.get("renameText", True), "panels": panels}
 
 
 # --------------------------------------------------------------------------- #
@@ -1723,6 +1996,43 @@ def resolve_transcript_section_audio(page_path: str, filename: str) -> str | Non
     return None
 
 
+def list_animation_configs(cat) -> list[dict]:
+    """Discover importable animation config JSON files across character folders."""
+    out = []
+    skip_exact = {"rig.json", "proposals.json"}
+    for ch in cat.characters:
+        cdir = ch["path"]
+        if not os.path.isdir(cdir):
+            continue
+        for fn in sorted(os.listdir(cdir)):
+            if not fn.lower().endswith(".json"):
+                continue
+            if fn in skip_exact or fn.startswith("composition") or fn.endswith("-agent.json"):
+                continue
+            data = load_json(os.path.join(cdir, fn))
+            is_anim = (
+                (isinstance(data, dict) and (
+                    isinstance(data.get("frames"), dict)
+                    or isinstance(data.get("beats"), dict)
+                    or isinstance(data.get("poses"), list)
+                    or isinstance(data.get("configs"), dict)
+                    or data.get("mode") == "poses"
+                ))
+                or (isinstance(data, list) and data and isinstance(data[0], dict) and ("file" in data[0] or "name" in data[0]))
+            )
+            if not is_anim:
+                continue
+            stem = os.path.splitext(fn)[0]
+            out.append({
+                "id": f"{ch['id']}/{fn}",
+                "character": ch["id"],
+                "file": fn,
+                "name": f"{stem} ({ch['id']})",
+                "url": f"/api/animation-configs/{ch['id']}/{fn}",
+            })
+    return out
+
+
 def render_page(page: dict, char: dict | None, eff: dict, embed: bool = False) -> str:
     src = read_text(page["full_path"])
     info = page["info"]
@@ -1753,10 +2063,13 @@ def render_page(page: dict, char: dict | None, eff: dict, embed: bool = False) -
                 style = f"<style>#av{{aspect-ratio:{char['aspect']:.5f}}}</style>"
     if eff["renameText"] and char["name"] != "Beards":
         src = re.sub(r"\bBeards\b", lambda m: js_safe_name(char["name"]), src)
-    meta = {"page": page["path"], "character": char["id"], "audio": eff["audio"], "rig": char["rig_info"]["status"]}
+    meta = {"page": page["path"], "character": char["id"], "audio": eff["audio"], "rig": char["rig_info"]["status"], "panels": eff["panels"]}
     if char.get("states") and not char.get("rig"):
         meta["mode"] = "poses"
         meta["states"] = char["states"]
+    anim_configs = list_animation_configs(get_catalog())
+    if anim_configs:
+        meta["animationConfigs"] = anim_configs
     if resolve_transcript_path(page["path"]):
         meta["transcript"] = f"/play/{page['id']}/transcript.html"
         source_id, source_label = resolve_transcript_source(page["path"])
@@ -2044,6 +2357,19 @@ function renderDetail(keepScroll){
   if(eff.renameText&&c&&c.name!=='Beards'&&eff.audio)ts.append(h('p',{class:'hint',text:`Recorded clips still say \u201cBeards\u201d, so turn this off if the voice and the text should match.`}));
   wrap.append(ts);
 
+  // side panel icons
+  const ps=h('section',{},h('h3',{text:'Side panel icons'}),h('p',{class:'hint',text:'Choose which side panel icons are shown on this explainer page.'}));
+  const panelMeta=[['timing','Narration timing'],['transcript','Transcript'],['violations','Violations'],['dossiers','Dossiers'],['law','Law & articles'],['theme','Theme'],['docs','Documents tab']];
+  const pGrid=h('div',{style:'display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:6px 14px;margin-top:8px'});
+  for(const[pk,plabel]of panelMeta){
+    const pid='pn-'+pk;
+    const on=!eff.panels||eff.panels[pk]!==false;
+    const pcb=h('input',{type:'checkbox',id:pid,checked:on,onchange:e=>change('/api/config',{page:p.path,set:{panels:{[pk]:e.target.checked}}})});
+    pGrid.append(h('div',{class:'check',style:'margin-top:0'},pcb,h('label',{for:pid,text:plabel})));
+  }
+  ps.append(pGrid);
+  wrap.append(ps);
+
   // checks
   const cks=h('section',{},h('h3',{text:'Checks'}));const ul=h('ul',{class:'issues'});
   const g={ok:'\u2713',info:'i',warn:'!',bad:'\u00d7'};
@@ -2154,7 +2480,7 @@ class Handler(BaseHTTPRequestHandler):
 
     # ---- request guard: stops other websites from driving a local server
     def _host_ok(self):
-        if A.host not in LOOPBACK:
+        if A.public or A.host not in LOOPBACK:
             return True
         host = (self.headers.get("Host") or "").strip()
         name = host.rsplit(":", 1)[0] if not host.startswith("[") else host.split("]")[0] + "]"
@@ -2185,6 +2511,8 @@ class Handler(BaseHTTPRequestHandler):
             if "\x00" in path:
                 return self._error(400, "Bad path")
             query = dict(p.split("=", 1) if "=" in p else (p, "") for p in u.query.split("&") if p)
+            if landing.route(self, path, A.public, ROOT, get_catalog):
+                return
             if self.command == "POST":
                 return self._post(path)
             if self.command not in ("GET", "HEAD"):
@@ -2206,6 +2534,21 @@ class Handler(BaseHTTPRequestHandler):
                 page = next((p for p in cat.pages if p["path"] == pid or p["id"] == pid), None) if pid else None
                 page_key = page["path"] if page else pid
                 return self._send(200, {"poses": POSE_PREFS.get_poses(page_key, cid)})
+            if path == "/api/animation-configs":
+                return self._send(200, {"configs": list_animation_configs(get_catalog())})
+            if path.startswith("/api/animation-configs/"):
+                rel = path[len("/api/animation-configs/"):].strip("/")
+                parts = rel.split("/", 1)
+                if len(parts) != 2 or not parts[1].lower().endswith(".json") or "/" in parts[1] or "\\" in parts[1]:
+                    return self._error(404, "Animation config not found")
+                cat = get_catalog()
+                char = cat.char_by_id.get(parts[0])
+                if not char:
+                    return self._error(404, "Unknown character")
+                full = os.path.realpath(os.path.join(char["path"], parts[1]))
+                if within(os.path.realpath(char["path"]), full) and os.path.isfile(full):
+                    return self._file(full)
+                return self._error(404, "Animation config not found")
             if path == "/api/transcripts":
                 out = {}
                 for tid, info in TRANSCRIPT_LIBRARY.items():
@@ -2412,11 +2755,14 @@ class Handler(BaseHTTPRequestHandler):
                 cid = str(body.get("character") or "").strip()
                 page = next((p for p in cat.pages if p["path"] == pid or p["id"] == pid), None) if pid else None
                 page_key = page["path"] if page else pid
-                try:
-                    beat_index = int(body.get("beatIndex"))
-                except (TypeError, ValueError):
-                    raise ConfigError("Invalid beatIndex")
-                poses = POSE_PREFS.set_pose(page_key, cid, beat_index, body.get("pose"))
+                if isinstance(body.get("poses"), dict):
+                    poses = POSE_PREFS.set_poses(page_key, cid, body.get("poses"))
+                else:
+                    try:
+                        beat_index = int(body.get("beatIndex"))
+                    except (TypeError, ValueError):
+                        raise ConfigError("Invalid beatIndex")
+                    poses = POSE_PREFS.set_pose(page_key, cid, beat_index, body.get("pose"))
                 return self._send(200, {"ok": True, "poses": poses})
             else:
                 return self._error(404, "Not found")
@@ -2562,6 +2908,17 @@ class Handler(BaseHTTPRequestHandler):
             full = os.path.realpath(os.path.join(page_dir, tail))
             if within(page_dir, full) and os.path.isfile(full):
                 return self._file(full)
+        if tail.startswith("docs/"):
+            page_dir = os.path.realpath(os.path.dirname(page["full_path"]))
+            full = os.path.realpath(os.path.join(page_dir, tail))
+            if within(page_dir, full) and os.path.isfile(full):
+                return self._file(full)
+        if tail == "favicon.ico":
+            page_dir = os.path.realpath(os.path.dirname(page["full_path"]))
+            full = os.path.realpath(os.path.join(page_dir, tail))
+            if within(page_dir, full) and os.path.isfile(full):
+                return self._file(full)
+            return self._send(204, b"")
         return self._error(404, "Not found")
 
 

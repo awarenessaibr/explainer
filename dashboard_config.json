@@ -37,8 +37,14 @@
       "updated": "2026-12-17T10:38:35+00:00"
     },
     "what/law-society/law-society-business-analyst-how-I-read-the-role.html": {
-      "character": "beards",
-      "updated": "2026-12-19T03:54:07+00:00"
+      "character": "leandro-law-society",
+      "updated": "2026-12-23T18:41:35+00:00",
+      "panels": {
+        "violations": false,
+        "dossiers": false,
+        "law": false,
+        "transcript": false
+      }
     },
     "what/law-society/law-society-business-analyst.html": {
       "character": "beards",

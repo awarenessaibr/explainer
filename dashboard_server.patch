@@ -1,0 +1,37 @@
+--- ../uploads/dashboard_server.py	2026-12-22 16:02:46.609615000 +0000
++++ dashboard_server.py	2026-12-22 16:12:53.956420993 +0000
+@@ -43,6 +43,8 @@
+ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+ from urllib.parse import parse_qs, unquote, urlparse
+ 
++import landing
++
+ # --------------------------------------------------------------------------- #
+ # Settings
+ # --------------------------------------------------------------------------- #
+@@ -53,6 +55,7 @@
+ ap.add_argument("--port", type=int, default=8164)
+ ap.add_argument("--config", default=None, help="where to save choices (default: <dir>/dashboard_config.json)")
+ ap.add_argument("--verbose", action="store_true", help="log every request")
++ap.add_argument("--public", action="store_true", help="visitor mode: read-only, published explainers only")
+ A = ap.parse_args()
+ 
+ ROOT = os.path.realpath(A.dir)
+@@ -2154,7 +2157,7 @@
+ 
+     # ---- request guard: stops other websites from driving a local server
+     def _host_ok(self):
+-        if A.host not in LOOPBACK:
++        if A.public or A.host not in LOOPBACK:
+             return True
+         host = (self.headers.get("Host") or "").strip()
+         name = host.rsplit(":", 1)[0] if not host.startswith("[") else host.split("]")[0] + "]"
+@@ -2185,6 +2188,8 @@
+             if "\x00" in path:
+                 return self._error(400, "Bad path")
+             query = dict(p.split("=", 1) if "=" in p else (p, "") for p in u.query.split("&") if p)
++            if landing.route(self, path, A.public, ROOT, get_catalog):
++                return
+             if self.command == "POST":
+                 return self._post(path)
+             if self.command not in ("GET", "HEAD"):

@@ -1,0 +1,16 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Choose explainers</title>
+<style>body{font:15px system-ui;max-width:860px;margin:auto;padding:20px}input:not([type=checkbox]){width:100%;box-sizing:border-box;padding:7px;margin:3px 0}fieldset{margin:10px 0}button{padding:6px 14px}</style>
+<h1>Choose what visitors see</h1><p><a href="/explainers" target="_blank">Preview the landing page</a></p>
+<label>Title<input id="title"></label><label>Introduction<input id="intro"></label>
+<label>Hero video (file name in landing-media/, or a URL)<input id="video"></label>
+<label><input type="checkbox" id="evidence"> Also publish transcripts, laws, violations and actors</label>
+<div id="l"></div><button id="s">Save changes</button> <span id="m" role="status"></span>
+<script>
+const $=id=>document.getElementById(id),el=(n,p={})=>Object.assign(document.createElement(n),p);let S;
+function draw(){$('l').replaceChildren(...S.items.map((x,n)=>{const f=el('fieldset'),c=el('input',{type:'checkbox',checked:x.shown,onchange:()=>x.shown=c.checked}),lab=el('label');lab.append(c,' Show ('+x.folder+')');
+const up=el('button',{textContent:'Move up',disabled:!n,onclick:()=>{S.items.splice(n-1,2,x,S.items[n-1]);draw()}});
+f.append(lab,' ',up,...['title','summary'].map(k=>{const i=el('input',{value:x[k],placeholder:k=='title'?'Title':'One-line summary',oninput:()=>x[k]=i.value});return i}));return f}))}
+fetch('/api/landing/all').then(r=>r.json()).then(s=>{S=s;for(const k of['title','intro','video'])$(k).value=s[k];$('evidence').checked=s.evidence;draw()});
+$('s').onclick=async()=>{const b={items:S.items.filter(x=>x.shown),evidence:$('evidence').checked};for(const k of['title','intro','video'])b[k]=$(k).value;
+const r=await fetch('/api/landing/save',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});$('m').textContent=r.ok?'Changes saved':'Not saved: '+(await r.json()).error};
+</script>

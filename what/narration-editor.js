@@ -1002,11 +1002,21 @@ body.th-open #th-side{transform:translateX(0)}
     document.body.prepend(zone,backdrop,side);
   }
 
+  function isPanelEnabled(key) {
+    const panels = window.EXPLAINER_CONFIG && window.EXPLAINER_CONFIG.panels;
+    return !panels || panels[key] !== false;
+  }
+
   function ensureSidebar() {
     addStyles();
     let side = document.querySelector('#cfg-side');
     if (!side) createSidebar();
     side = document.querySelector('#cfg-side');
+    const cfgBtn = document.querySelector('#cfg-btn');
+    if (cfgBtn && !isPanelEnabled('timing')) {
+      cfgBtn.hidden = true;
+      cfgBtn.style.display = 'none';
+    }
     let foot = side.querySelector('.cfg-foot');
     if (!foot) {
       foot = document.createElement('div');
@@ -1272,6 +1282,7 @@ body.th-open #th-side{transform:translateX(0)}
   wireManagedTiming();
   initNotesFeature();
   initPoseSpriteMode();
+  initCharAnimManager();
   initTranscriptPanel();
   initActorPanel();
   initViolationsPanel();
@@ -1707,9 +1718,11 @@ body.th-open #th-side{transform:translateX(0)}
     const poseBase = 'poses/';
     const beatCues = (states.beats && typeof states.beats === 'object') ? states.beats : {};
     const qaPoses = (states.qaPoses && typeof states.qaPoses === 'object') ? states.qaPoses : {};
+    const qaSequences = (states.qaSequences && typeof states.qaSequences === 'object') ? states.qaSequences : {};
     const systemPoses = (states.systemPoses && typeof states.systemPoses === 'object') ? states.systemPoses : {};
+    const systemSequences = (states.systemSequences && typeof states.systemSequences === 'object') ? states.systemSequences : {};
     const transitionFile = states.transition || '';
-    const hasStoryCues = Object.keys(beatCues).length > 0;
+    let hasStoryCues = Object.keys(beatCues).length > 0;
     const allFiles = new Set([
       ...(states.idle || []),
       ...(states.idleAlt || []),
@@ -1717,9 +1730,11 @@ body.th-open #th-side{transform:translateX(0)}
       transitionFile,
       ...((states.poses || []).map(p => p.file)),
       ...Object.values(states.expressions || {}).flat(),
-      ...Object.values(beatCues).flatMap(b => [b && b.primary, b && b.swap]),
+      ...Object.values(beatCues).flatMap(b => [b && b.primary, b && b.swap, ...((b && Array.isArray(b.sequence)) ? b.sequence : [])]),
       ...Object.values(qaPoses),
-      ...Object.values(systemPoses)
+      ...Object.values(qaSequences).flat(),
+      ...Object.values(systemPoses),
+      ...Object.values(systemSequences).flat()
     ].filter(Boolean));
     if (!allFiles.size) return;
 
@@ -1741,11 +1756,13 @@ body.th-open #th-side{transform:translateX(0)}
     let altUntil = 0;
     let nextAltAt = performance.now() + 4500;
     let poseOverrides = Object.create(null);
+    let defaultPoseFile = '';
     let poseSelectEl = null;
     let poseStatusEl = null;
     const poseList = Array.isArray(states.poses) ? states.poses : [];
     const hasServer = Boolean(cfg.page && cfg.character);
     const localPoseKey = `explainer-poses.v1:${pagePath}:${cfg.character || 'default'}`;
+    const localPoseConfigsKey = `explainer-pose-configs.v1:${pagePath}:${cfg.character || 'default'}`;
 
     function loadLocalPoses() {
       try {
@@ -1777,6 +1794,7 @@ body.th-open #th-side{transform:translateX(0)}
       }
       lastBeatIdx = -1;
       syncPoseDropdown(getBeatIdx());
+      window.dispatchEvent(new CustomEvent('explainer:poses-updated', { detail: { poses: poseOverrides } }));
     }
 
     async function persistPoseOverride(idx, file) {
@@ -1825,6 +1843,7 @@ body.th-open #th-side{transform:translateX(0)}
       lbl.textContent = 'Pose';
       const sel = document.createElement('select');
       sel.id = 'pose-beat-sel';
+      sel.name = 'pose-beat-sel';
       sel.setAttribute('aria-label', 'Choose character pose for this beat');
       const autoOpt = document.createElement('option');
       autoOpt.value = '';
@@ -1886,16 +1905,41 @@ body.th-open #th-side{transform:translateX(0)}
       return byIdx || null;
     }
 
+    function narrationProgress() {
+      const ty = document.querySelector('#ty')?.textContent || '';
+      const gh = document.querySelector('#gh')?.textContent || '';
+      const total = ty.length + gh.length;
+      if (total > 0) return Math.min(0.999, Math.max(0, ty.length / total));
+      return 0;
+    }
+
+    function pickFromSequence(seq) {
+      if (!Array.isArray(seq) || !seq.length) return '';
+      const valid = seq.filter(f => f && allFiles.has(f));
+      if (!valid.length) return '';
+      const idx = Math.min(valid.length - 1, Math.floor(narrationProgress() * valid.length));
+      return valid[idx];
+    }
+
     function contextualPoseForBubble() {
       const ty = document.querySelector('#ty')?.textContent || '';
       const gh = document.querySelector('#gh')?.textContent || '';
       const full = (ty + gh).trim();
       if (!full) return null;
-      if (systemPoses['ask-prompt'] && full.includes('Do you have a question?')) return systemPoses['ask-prompt'];
-      if (systemPoses['not-found'] && full.includes('Try one of these')) return systemPoses['not-found'];
-      if (QA.length && Object.keys(qaPoses).length) {
+      if (full.includes('Do you have a question?')) {
+        return pickFromSequence(systemSequences['ask-prompt']) || systemPoses['ask-prompt'] || null;
+      }
+      if (full.includes('Try one of these')) {
+        return pickFromSequence(systemSequences['not-found']) || systemPoses['not-found'] || null;
+      }
+      if (full.includes('Let me think')) {
+        return pickFromSequence(systemSequences['thinking']) || systemPoses['thinking'] || null;
+      }
+      if (QA.length && (Object.keys(qaPoses).length || Object.keys(qaSequences).length)) {
         const matched = QA.find(q => q && q.a && q.a.trim() === full);
-        if (matched && qaPoses[matched.id]) return qaPoses[matched.id];
+        if (matched) {
+          return pickFromSequence(qaSequences[matched.id]) || qaPoses[matched.id] || null;
+        }
       }
       return null;
     }
@@ -1903,6 +1947,7 @@ body.th-open #th-side{transform:translateX(0)}
     function pickBeatPose(idx) {
       const override = poseOverrides[String(idx)];
       if (override && allFiles.has(override)) return override;
+      if (defaultPoseFile && allFiles.has(defaultPoseFile)) return defaultPoseFile;
       const cue = beatCueFor(idx);
       if (cue && cue.primary && allFiles.has(cue.primary)) return cue.primary;
       const item = M[idx];
@@ -1936,11 +1981,76 @@ body.th-open #th-side{transform:translateX(0)}
       lastFile = file;
     }
 
+    const semanticBuckets = (() => {
+      const findByNames = names => names.map(n => poseList.find(p => String(p.name || '').toLowerCase() === n)?.file).filter(f => f && allFiles.has(f));
+      const exprFiles = expr => (states.expressions && Array.isArray(states.expressions[expr]) ? states.expressions[expr] : []).filter(f => allFiles.has(f));
+      const uniq = arr => Array.from(new Set(arr.filter(Boolean)));
+      return {
+        point: uniq([...findByNames(['point-up', 'dates', 'priorities', 'waves']), ...talkFrames]),
+        present: uniq([...findByNames(['present', 'talking', 'big-picture', 'deliverables', 'the-role']), ...talkFrames]),
+        notes: uniq([...findByNames(['notes', 'requirements', 'the-act', 'the-loop']), ...talkFrames]),
+        think: uniq([...findByNames(['listening', 'pinch']), ...exprFiles('think')]),
+        alert: uniq([...findByNames(['alb', 'zoom-in-2027', 'pinch']), ...exprFiles('surprised')]),
+        caution: uniq([...findByNames(['stop', 'abs-llsp', 'complaints']), ...exprFiles('sad'), ...exprFiles('angry')]),
+        happy: uniq([...findByNames(['hands-clasped', 'verdict', 'the-role', 'present']), ...exprFiles('happy')])
+      };
+    })();
+
+    const NARRATION_CUES = [
+      { bucket: 'caution', re: /\b(stop|defer|deferred|wait|pause|hold|stall|delay|risk|suspend|withdraw|sanction|complaint|complaints)\b/i },
+      { bucket: 'think', re: /(\?|\b(ask|question|questions|confirm|unclear|which|how much|wonder|check|verify)\b)/i },
+      { bucket: 'notes', re: /\b(act|rule|rules|section|sections|requirement|requirements|trace|traceable|process|map|maps|document|documents|report|specification|log|logs|record|records|ssi|slcc|foi)\b/i },
+      { bucket: 'point', re: /\b(2025|2026|2027|2030|first|stage|staged|phase|phases|wave|waves|day one|seven|three|1,200|date|dates|timeline)\b/i },
+      { bucket: 'happy', re: /\b(hello|welcome|protect|protection|stronger|faster|ready|conclude|clear|aim|aims|trust|quality|happy)\b/i },
+      { bucket: 'present', re: /\b(role|overview|whole|tour|produce|outputs|programme|society|regulator|business)\b/i }
+    ];
+
+    let dynamicTalkFile = '';
+    let dynamicTalkUntil = 0;
+    let dynamicStep = 0;
+
+    function pickNarrationPose(now, idx, cue, basePose) {
+      const spoken = String(tyElText() || '');
+      const recent = spoken.slice(-75);
+      if (now < dynamicTalkUntil && dynamicTalkFile && allFiles.has(dynamicTalkFile)) {
+        return dynamicTalkFile;
+      }
+      let pool = [];
+      for (const rule of NARRATION_CUES) {
+        if (rule.re.test(recent) && semanticBuckets[rule.bucket]?.length) {
+          pool = semanticBuckets[rule.bucket];
+          break;
+        }
+      }
+      if (!pool.length) {
+        pool = [basePose, ...talkFrames, ...semanticBuckets.present, ...semanticBuckets.point].filter(f => f && allFiles.has(f));
+      }
+      const uniquePool = Array.from(new Set(pool));
+      if (!uniquePool.length) return basePose || idleFrames[0];
+      // Alternate between primary beat pose and dynamic gesture/talk poses so each beat has multiple poses.
+      const cycle = basePose && !uniquePool.includes(basePose) ? [basePose, ...uniquePool] : uniquePool;
+      let chosen = cycle[dynamicStep % cycle.length];
+      if (chosen === dynamicTalkFile && cycle.length > 1) {
+        chosen = cycle[(dynamicStep + 1) % cycle.length];
+      }
+      dynamicStep += 1;
+      dynamicTalkFile = chosen;
+      dynamicTalkUntil = now + 1150;
+      return chosen;
+    }
+
+    function tyElText() {
+      return document.querySelector('#ty')?.textContent || '';
+    }
+
     function tickPose(now) {
       const idx = getBeatIdx();
       if (idx !== lastBeatIdx) {
         lastBeatIdx = idx;
         beatPoseFile = pickBeatPose(idx);
+        dynamicTalkFile = '';
+        dynamicTalkUntil = 0;
+        dynamicStep = 0;
         syncPoseDropdown(idx);
       }
       const override = poseOverrides[String(idx)];
@@ -1960,17 +2070,18 @@ body.th-open #th-side{transform:translateX(0)}
           applyFrame(ctxPose, false);
         } else {
           const cue = beatCueFor(idx);
-          if (cue) {
+          const basePose = (cue && cue.primary) || beatPoseFile || idleFrames[0];
+          if (cue && cue.swapCue && cue.swap && allFiles.has(cue.swap)) {
             const spoken = String(ty ? ty.textContent : '').toLowerCase();
-            const swapPhrase = String(cue.swapCue || '').toLowerCase();
-            const useSwap = Boolean(swapPhrase && cue.swap && allFiles.has(cue.swap) && spoken.includes(swapPhrase));
-            applyFrame(useSwap ? cue.swap : (cue.primary || beatPoseFile || idleFrames[0]), false);
-          } else if (isTalking && talkFrames.length) {
-            if (now - lastTalkSwitch >= talkMs) {
-              talkIdx = (talkIdx + 1) % talkFrames.length;
-              lastTalkSwitch = now;
+            if (spoken.includes(String(cue.swapCue).toLowerCase())) {
+              applyFrame(cue.swap, false);
+              requestAnimationFrame(tickPose);
+              return;
             }
-            applyFrame(talkFrames[talkIdx], false);
+          }
+          if (isTalking) {
+            const seqPose = cue && Array.isArray(cue.sequence) && cue.sequence.length ? pickFromSequence(cue.sequence) : '';
+            applyFrame(seqPose || pickNarrationPose(now, idx, cue, basePose), false);
           } else if (idleAltFrames.length && now >= nextAltAt) {
             altUntil = now + 900;
             nextAltAt = now + 5000 + Math.random() * 4000;
@@ -1978,7 +2089,7 @@ body.th-open #th-side{transform:translateX(0)}
           } else if (now < altUntil) {
             // Hold idle-alt frame briefly
           } else {
-            applyFrame(beatPoseFile || idleFrames[0], false);
+            applyFrame(basePose, false);
           }
         }
       }
@@ -1988,9 +2099,642 @@ body.th-open #th-side{transform:translateX(0)}
     setupBubblePoseDropdown();
     fetchPoseOverrides();
     requestAnimationFrame(tickPose);
+
+    window.POSE_SPRITE_CONTROL = {
+      states,
+      allFiles,
+      localPoseConfigsKey,
+      getBeatIdx,
+      getBeatSequence: idx => {
+        const cue = beatCueFor(idx);
+        return cue && Array.isArray(cue.sequence) ? [...cue.sequence] : [];
+      },
+      getOverrides: () => ({ ...poseOverrides }),
+      getDefaultPose: () => defaultPoseFile,
+      setDefaultPose: file => {
+        defaultPoseFile = (file && allFiles.has(file)) ? file : '';
+        lastBeatIdx = -1;
+        beatPoseFile = pickBeatPose(getBeatIdx());
+      },
+      setBeatPose: (idx, file) => persistPoseOverride(idx, file),
+      setAnimationSequences: async ({ beats: newBeats, qa: newQa, system: newSystem }) => {
+        if (newBeats && typeof newBeats === 'object') {
+          for (const [bKey, bVal] of Object.entries(newBeats)) {
+            beatCues[bKey] = bVal;
+          }
+          hasStoryCues = Object.keys(beatCues).length > 0;
+        }
+        if (newQa && typeof newQa === 'object') {
+          for (const [qKey, seq] of Object.entries(newQa)) {
+            if (Array.isArray(seq) && seq.length) {
+              qaSequences[qKey] = seq;
+              qaPoses[qKey] = seq[0];
+            }
+          }
+        }
+        if (newSystem && typeof newSystem === 'object') {
+          for (const [sKey, seq] of Object.entries(newSystem)) {
+            if (Array.isArray(seq) && seq.length) {
+              systemSequences[sKey] = seq;
+              systemPoses[sKey] = seq[0];
+            }
+          }
+        }
+        poseOverrides = Object.create(null);
+        lastBeatIdx = -1;
+        beatPoseFile = pickBeatPose(getBeatIdx());
+        syncPoseDropdown(getBeatIdx());
+        if (hasServer) {
+          try {
+            await fetch('/api/poses', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ page: cfg.page, character: cfg.character, poses: {} })
+            });
+          } catch {}
+        } else {
+          saveLocalPoses({});
+        }
+        window.dispatchEvent(new CustomEvent('explainer:poses-updated', { detail: { poses: poseOverrides } }));
+      },
+      setAllBeatPoses: async (newMap) => {
+        const clean = Object.create(null);
+        for (const [k, v] of Object.entries(newMap || {})) {
+          if (v && allFiles.has(v)) clean[String(k)] = v;
+        }
+        poseOverrides = clean;
+        lastBeatIdx = -1;
+        beatPoseFile = pickBeatPose(getBeatIdx());
+        syncPoseDropdown(getBeatIdx());
+        if (hasServer) {
+          try {
+            const res = await fetch('/api/poses', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ page: cfg.page, character: cfg.character, poses: clean })
+            });
+            if (res.ok) {
+              const data = await res.json();
+              if (data && data.poses && typeof data.poses === 'object') poseOverrides = data.poses;
+            }
+          } catch (err) {
+            saveLocalPoses(poseOverrides);
+            console.error('Could not save imported poses:', err);
+          }
+        } else {
+          saveLocalPoses(poseOverrides);
+        }
+        window.dispatchEvent(new CustomEvent('explainer:poses-updated', { detail: { poses: poseOverrides } }));
+        return { ...poseOverrides };
+      }
+    };
+  }
+
+  function initCharAnimManager() {
+    const group = document.querySelector('#cfg-char-tracks');
+    const configBox = group && group.querySelector('.cfg-char-config');
+    const configSelect = document.querySelector('#cfg-char-config-select');
+    const configNameInput = document.querySelector('#cfg-char-config-name');
+    const saveBtn = document.querySelector('#cfg-char-config-save');
+    const loadBtn = document.querySelector('#cfg-char-config-load');
+    const deleteBtn = document.querySelector('#cfg-char-config-delete');
+    const defaultSel = document.querySelector('#cfg-char-default');
+    const defaultVal = document.querySelector('#cfg-char-default-val');
+    const beatList = document.querySelector('#cfg-char-beat-list');
+    const statusEl = document.querySelector('#cfg-save-status');
+    if (!group || !configBox || !configSelect) return;
+
+    const cfg = window.EXPLAINER_CONFIG || {};
+    const poseCtrl = window.POSE_SPRITE_CONTROL || null;
+    const isPoseMode = Boolean(cfg.mode === 'poses' && poseCtrl);
+    let serverConfigs = Array.isArray(cfg.animationConfigs) ? cfg.animationConfigs : [];
+
+    const setStatus = msg => { if (statusEl) statusEl.textContent = msg; };
+    const normSlug = s => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+    if (!document.querySelector('#cfg-char-config-import')) {
+      const row = document.createElement('div');
+      row.className = 'cfg-char-actions';
+      row.style.marginTop = '6px';
+      const importBtn = document.createElement('button');
+      importBtn.id = 'cfg-char-config-import';
+      importBtn.type = 'button';
+      importBtn.textContent = 'Import JSON…';
+      const exportBtn = document.createElement('button');
+      exportBtn.id = 'cfg-char-config-export';
+      exportBtn.type = 'button';
+      exportBtn.textContent = 'Export JSON';
+      const fileInput = document.createElement('input');
+      fileInput.id = 'cfg-char-config-file';
+      fileInput.type = 'file';
+      fileInput.accept = '.json,application/json';
+      fileInput.hidden = true;
+      row.append(importBtn, exportBtn, fileInput);
+      configBox.append(row);
+
+      importBtn.addEventListener('click', () => fileInput.click());
+      fileInput.addEventListener('change', async () => {
+        const file = fileInput.files && fileInput.files[0];
+        fileInput.value = '';
+        if (!file) return;
+        try {
+          const text = await file.text();
+          const data = JSON.parse(text);
+          await importAnimConfigData(data, file.name);
+        } catch (err) {
+          setStatus(`Import failed: ${err && err.message ? err.message : 'Invalid JSON'}`);
+        }
+      });
+
+      exportBtn.addEventListener('click', () => {
+        let payload;
+        let fname = 'animation-config.json';
+        if (isPoseMode) {
+          payload = {
+            version: 1,
+            mode: 'poses',
+            character: cfg.character || '',
+            defaultPose: poseCtrl.getDefaultPose() || 'auto',
+            beats: poseCtrl.getOverrides()
+          };
+          fname = `${cfg.character || 'character'}-animations.json`;
+        } else if (typeof charConfigSnapshot === 'function') {
+          payload = charConfigSnapshot();
+        } else {
+          payload = { beats: {} };
+        }
+        const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = fname;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        setStatus(`Exported ${fname}`);
+      });
+    }
+
+    function appendServerConfigOptions() {
+      if (!serverConfigs.length) return;
+      const existingGroup = configSelect.querySelector('optgroup[data-server-configs]');
+      if (existingGroup) existingGroup.remove();
+      const sorted = [...serverConfigs].sort((a, b) => {
+        const aCur = a.character === cfg.character ? 0 : 1;
+        const bCur = b.character === cfg.character ? 0 : 1;
+        return aCur - bCur || a.name.localeCompare(b.name);
+      });
+      const og = document.createElement('optgroup');
+      og.label = 'Available animation configs';
+      og.dataset.serverConfigs = '1';
+      sorted.forEach(item => {
+        const opt = document.createElement('option');
+        opt.value = `__server__:${item.url}`;
+        opt.textContent = item.name;
+        og.append(opt);
+      });
+      configSelect.append(og);
+    }
+
+    function loadPoseConfigsStore() {
+      if (!poseCtrl) return {};
+      try {
+        const raw = JSON.parse(localStorage.getItem(poseCtrl.localPoseConfigsKey) || '{}');
+        return raw && typeof raw === 'object' ? raw : {};
+      } catch {
+        return {};
+      }
+    }
+
+    function savePoseConfigsStore(obj) {
+      if (!poseCtrl) return false;
+      try {
+        localStorage.setItem(poseCtrl.localPoseConfigsKey, JSON.stringify(obj));
+        return true;
+      } catch {
+        return false;
+      }
+    }
+
+    function refreshAllConfigSelects(selectedValue) {
+      if (isPoseMode) {
+        const configs = loadPoseConfigsStore();
+        configSelect.replaceChildren();
+        const ph = document.createElement('option');
+        ph.value = '';
+        ph.textContent = 'Select a saved configuration';
+        configSelect.append(ph);
+        Object.keys(configs).sort().forEach(name => {
+          const o = document.createElement('option');
+          o.value = name;
+          o.textContent = name;
+          configSelect.append(o);
+        });
+      } else if (typeof refreshCharConfigSelect === 'function') {
+        refreshCharConfigSelect();
+      }
+      appendServerConfigOptions();
+      if (selectedValue) configSelect.value = selectedValue;
+    }
+
+    function buildPoseModeBeatUI() {
+      if (!isPoseMode || !beatList || !defaultSel) return;
+      const poses = Array.isArray(poseCtrl.states.poses) ? poseCtrl.states.poses : [];
+      const overrides = poseCtrl.getOverrides();
+      const populatePoseOptions = (sel, autoLabel, currentVal) => {
+        sel.replaceChildren();
+        const autoOpt = document.createElement('option');
+        autoOpt.value = '';
+        autoOpt.textContent = autoLabel;
+        sel.append(autoOpt);
+        poses.forEach(p => {
+          const o = document.createElement('option');
+          o.value = p.file;
+          const pretty = String(p.name || p.file).replace(/[-_]+/g, ' ');
+          o.textContent = p.expression ? `${pretty} (${p.expression})` : pretty;
+          sel.append(o);
+        });
+        sel.value = currentVal || '';
+      };
+
+      populatePoseOptions(defaultSel, 'Auto (cues / expression)', poseCtrl.getDefaultPose());
+      if (defaultVal) {
+        const opt = defaultSel.selectedOptions[0];
+        defaultVal.textContent = opt ? opt.textContent : 'Auto';
+      }
+      defaultSel.onchange = () => {
+        poseCtrl.setDefaultPose(defaultSel.value);
+        if (defaultVal) {
+          const opt = defaultSel.selectedOptions[0];
+          defaultVal.textContent = opt ? opt.textContent : 'Auto';
+        }
+        setStatus('Updated default character pose');
+      };
+
+      beatList.replaceChildren();
+      (window.M || []).forEach((m, i) => {
+        const row = document.createElement('div');
+        row.className = 'cfg-char-row';
+        const id = `cfg-char-beat-${i + 1}`;
+        const label = document.createElement('label');
+        label.htmlFor = id;
+        label.textContent = `${String(i + 1).padStart(2, '0')} · ${m[0]}`;
+        const sel = document.createElement('select');
+        sel.id = id;
+        sel.name = `character-animation-beat-${i + 1}`;
+        sel.className = 'cfg-char-sel';
+        const seq = typeof poseCtrl.getBeatSequence === 'function' ? poseCtrl.getBeatSequence(i) : [];
+        const autoLabel = seq.length > 1 ? `Sequence (${seq.length} poses)` : 'Auto (cues / expression)';
+        populatePoseOptions(sel, autoLabel, overrides[String(i)] || '');
+        sel.onchange = () => {
+          poseCtrl.setBeatPose(i, sel.value);
+          setStatus(`Updated beat ${i + 1} pose`);
+        };
+        row.append(label, sel);
+        beatList.append(row);
+      });
+    }
+
+    function extractEntriesFromConfig(data) {
+      const entries = [];
+      if (data && typeof data === 'object' && !Array.isArray(data)) {
+        if (data.frames && typeof data.frames === 'object') {
+          Object.entries(data.frames)
+            .sort((a, b) => ((a[1] && a[1].id) || 9999) - ((b[1] && b[1].id) || 9999))
+            .forEach(([slug, f]) => {
+              if (!f || typeof f !== 'object') return;
+              entries.push({ slug, id: f.id, file: f.file || '', expression: f.expression || 'neutral' });
+            });
+        } else if (Array.isArray(data.poses)) {
+          data.poses.forEach((p, idx) => {
+            if (!p || typeof p !== 'object') return;
+            entries.push({ slug: p.name || p.id || String(idx + 1), id: p.id || (idx + 1), file: p.file || '', expression: p.expression || 'neutral' });
+          });
+        }
+      } else if (Array.isArray(data)) {
+        data.forEach((p, idx) => {
+          if (!p || typeof p !== 'object') return;
+          entries.push({ slug: p.name || p.id || String(idx + 1), id: p.id || (idx + 1), file: p.file || '', expression: p.expression || 'neutral' });
+        });
+      }
+      return entries;
+    }
+
+    function matchBeatEntry(beatIdx, entries) {
+      const beatsArr = window.M || [];
+      const title = beatsArr[beatIdx] ? beatsArr[beatIdx][0] : '';
+      const beatSlug = normSlug(title);
+      const storySlug = typeof beatKey === 'function' ? normSlug(beatKey(beatIdx).replace(/^beats\/\d+-/, '')) : beatSlug;
+      return (
+        entries.find(e => {
+          const s = normSlug(e.slug);
+          return s && (s === beatSlug || s === storySlug);
+        }) ||
+        entries.find(e => {
+          const s = normSlug(e.slug);
+          return s && beatSlug.length >= 3 && (s.startsWith(beatSlug) || beatSlug.startsWith(s));
+        }) ||
+        entries.find(e => Number(e.id) === beatIdx + 1) ||
+        entries[beatIdx] ||
+        null
+      );
+    }
+
+    function resolvePoseFile(entry) {
+      if (!entry || !poseCtrl) return '';
+      const poses = Array.isArray(poseCtrl.states.poses) ? poseCtrl.states.poses : [];
+      const allFiles = poseCtrl.allFiles;
+      if (entry.file) {
+        const base = String(entry.file).split('/').pop();
+        if (allFiles.has(base)) return base;
+      }
+      const slugNorm = normSlug(entry.slug);
+      const byName = poses.find(p => normSlug(p.name) === slugNorm);
+      if (byName && allFiles.has(byName.file)) return byName.file;
+      if (entry.id != null) {
+        const byId = poses.find(p => String(p.id) === String(entry.id));
+        if (byId && allFiles.has(byId.file)) return byId.file;
+        const num = Number(entry.id);
+        if (Number.isInteger(num) && num >= 1) {
+          const padded = `pose-${String(num).padStart(2, '0')}.png`;
+          if (allFiles.has(padded)) return padded;
+        }
+      }
+      return '';
+    }
+
+    function mapExprToRigAnim(expr) {
+      if (typeof CHAR_ANIMS === 'undefined') return 'idle';
+      const e = String(expr || '').toLowerCase();
+      const has = id => CHAR_ANIMS.some(a => a.id === id);
+      if (e === 'happy' && has('happy')) return 'happy';
+      if (e === 'think' && has('pose-4-thinking')) return 'pose-4-thinking';
+      if (e === 'surprised' && has('surprised')) return 'surprised';
+      if (e === 'sad' && has('sad')) return 'sad';
+      if (e === 'angry' && has('angry')) return 'angry';
+      if (has('pose-1-neutral')) return 'pose-1-neutral';
+      return 'idle';
+    }
+
+    async function importAnimConfigData(data, rawName) {
+      if (!data || (typeof data !== 'object' && !Array.isArray(data))) {
+        throw new Error('Expected a JSON object or array');
+      }
+      const baseName = (configNameInput && configNameInput.value.trim()) ||
+        String(rawName || 'imported-config').replace(/\.json$/i, '').trim() ||
+        'imported-config';
+      const beatsArr = window.M || [];
+      const entries = extractEntriesFromConfig(data);
+
+      if (isPoseMode) {
+        if (data.animations && typeof data.animations === 'object') {
+          const slugToFile = Object.create(null);
+          entries.forEach(e => {
+            const f = resolvePoseFile(e);
+            if (f) {
+              slugToFile[normSlug(e.slug)] = f;
+              if (e.legacy_name) slugToFile[normSlug(e.legacy_name)] = f;
+            }
+          });
+          (poseCtrl.states.poses || []).forEach(p => {
+            if (p.name && poseCtrl.allFiles.has(p.file)) slugToFile[normSlug(p.name)] = p.file;
+          });
+          const seqBeats = {};
+          const seqQa = {};
+          const seqSys = {};
+          let beatCount = 0;
+          let qaCount = 0;
+          for (const [akey, arr] of Object.entries(data.animations)) {
+            if (!Array.isArray(arr)) continue;
+            const files = arr.map(s => slugToFile[normSlug(s)]).filter(f => f && poseCtrl.allFiles.has(f));
+            if (!files.length) continue;
+            const cleanKey = String(akey).replace(/\.(mp3|wav)$/i, '');
+            if (cleanKey.startsWith('beats/')) {
+              const bpart = cleanKey.slice('beats/'.length);
+              const m = bpart.match(/^(\d+)-(.+)$/);
+              const bIdx = m ? (parseInt(m[1], 10) - 1) : beatCount;
+              const bSlug = m ? m[2] : bpart;
+              seqBeats[bpart] = { index: bIdx, slug: bSlug, primary: files[0], sequence: files };
+              beatCount += 1;
+            } else if (cleanKey.startsWith('qa/')) {
+              seqQa[cleanKey.slice('qa/'.length)] = files;
+              qaCount += 1;
+            } else if (cleanKey.startsWith('system/')) {
+              seqSys[cleanKey.slice('system/'.length)] = files;
+            }
+          }
+          if (beatCount > 0 && typeof poseCtrl.setAnimationSequences === 'function') {
+            await poseCtrl.setAnimationSequences({ beats: seqBeats, qa: seqQa, system: seqSys });
+            const configs = loadPoseConfigsStore();
+            configs[baseName] = { defaultPose: '', sequences: { beats: seqBeats, qa: seqQa, system: seqSys }, beats: {} };
+            savePoseConfigsStore(configs);
+            refreshAllConfigSelects(baseName);
+            buildPoseModeBeatUI();
+            if (configNameInput) configNameInput.value = '';
+            setStatus(`Imported ${baseName}: ${beatCount} beat sequences, ${qaCount} Q&A sequences`);
+            return;
+          }
+        }
+        const poseMap = {};
+        let mapped = 0;
+        if (data.beats && typeof data.beats === 'object' && !Array.isArray(data.beats)) {
+          beatsArr.forEach((_, i) => {
+            const direct = data.beats[String(i)];
+            if (typeof direct === 'string' && poseCtrl.allFiles.has(direct)) {
+              poseMap[String(i)] = direct;
+              mapped += 1;
+              return;
+            }
+            const slug = normSlug(beatsArr[i][0]);
+            const cue = data.beats[slug] || Object.values(data.beats).find(b => b && b.index === i);
+            if (cue && cue.primary && poseCtrl.allFiles.has(cue.primary)) {
+              poseMap[String(i)] = cue.primary;
+              mapped += 1;
+            }
+          });
+        }
+        if (!mapped && entries.length) {
+          beatsArr.forEach((_, i) => {
+            const matched = matchBeatEntry(i, entries);
+            const file = resolvePoseFile(matched);
+            if (file) {
+              poseMap[String(i)] = file;
+              mapped += 1;
+            }
+          });
+        }
+        if (!mapped) throw new Error('No matching poses found for this character');
+        await poseCtrl.setAllBeatPoses(poseMap);
+        const configs = loadPoseConfigsStore();
+        configs[baseName] = { defaultPose: data.defaultPose && data.defaultPose !== 'auto' ? data.defaultPose : '', beats: poseMap };
+        savePoseConfigsStore(configs);
+        refreshAllConfigSelects(baseName);
+        buildPoseModeBeatUI();
+        if (configNameInput) configNameInput.value = '';
+        setStatus(`Imported configuration: ${baseName} (${mapped} beats)`);
+        return;
+      }
+
+      if (typeof CHAR_PREFS === 'undefined' || typeof applyCharConfig !== 'function') {
+        throw new Error('Character animation preferences are not available on this page');
+      }
+
+      if (data.configs && typeof data.configs === 'object') {
+        let first = '';
+        for (const [k, v] of Object.entries(data.configs)) {
+          if (v && typeof v === 'object') {
+            CHAR_PREFS.configs[k] = v;
+            if (!first) first = k;
+          }
+        }
+        if (first && typeof saveCharConfigs === 'function') {
+          saveCharConfigs();
+          refreshAllConfigSelects(first);
+          applyCharConfig(CHAR_PREFS.configs[first]);
+          setStatus(`Imported configurations (loaded ${first})`);
+          return;
+        }
+      }
+
+      let configObj = null;
+      if (data.beats && typeof data.beats === 'object' && !data.frames && !Array.isArray(data.poses)) {
+        const hasRigKeys = Object.values(data.beats).some(v => typeof v === 'string' && CHAR_ANIMS.some(a => a.id === v));
+        if (hasRigKeys) {
+          configObj = {
+            size: Number.isFinite(+data.size) ? +data.size : CHAR_PREFS.size,
+            default: (data.default && CHAR_ANIMS.some(a => a.id === data.default)) ? data.default : CHAR_PREFS.default,
+            beats: { ...data.beats },
+            randomByBeat: (data.randomByBeat && typeof data.randomByBeat === 'object') ? { ...data.randomByBeat } : {}
+          };
+        }
+      }
+
+      if (!configObj && entries.length) {
+        const mappedBeats = {};
+        let count = 0;
+        beatsArr.forEach((_, i) => {
+          const matched = matchBeatEntry(i, entries);
+          if (matched && typeof beatKey === 'function') {
+            mappedBeats[beatKey(i)] = mapExprToRigAnim(matched.expression);
+            count += 1;
+          }
+        });
+        if (!count) throw new Error('Could not map any beats from this config');
+        configObj = {
+          size: CHAR_PREFS.size,
+          default: 'idle',
+          beats: mappedBeats,
+          randomByBeat: {}
+        };
+      }
+
+      if (!configObj) throw new Error('Unsupported animation config format');
+      CHAR_PREFS.configs[baseName] = configObj;
+      if (typeof saveCharConfigs === 'function') saveCharConfigs();
+      refreshAllConfigSelects(baseName);
+      applyCharConfig(configObj);
+      appendServerConfigOptions();
+      configSelect.value = baseName;
+      if (configNameInput) configNameInput.value = '';
+      setStatus(`Imported configuration: ${baseName}`);
+    }
+
+    if (isPoseMode) {
+      if (saveBtn) {
+        saveBtn.onclick = () => {
+          const name = configNameInput ? configNameInput.value.trim() : '';
+          if (!name) { setStatus('Enter a configuration name'); return; }
+          const configs = loadPoseConfigsStore();
+          configs[name] = { defaultPose: poseCtrl.getDefaultPose(), beats: poseCtrl.getOverrides() };
+          if (savePoseConfigsStore(configs)) {
+            refreshAllConfigSelects(name);
+            if (configNameInput) configNameInput.value = '';
+            setStatus(`Saved configuration: ${name}`);
+          }
+        };
+      }
+      if (deleteBtn) {
+        deleteBtn.onclick = () => {
+          const name = configSelect.value;
+          const configs = loadPoseConfigsStore();
+          if (!name || !configs[name]) { setStatus('Select a saved configuration'); return; }
+          delete configs[name];
+          if (savePoseConfigsStore(configs)) {
+            refreshAllConfigSelects('');
+            setStatus(`Deleted configuration: ${name}`);
+          }
+        };
+      }
+      window.addEventListener('explainer:poses-updated', () => buildPoseModeBeatUI());
+      buildPoseModeBeatUI();
+    } else if (saveBtn && typeof saveNamedCharConfig === 'function') {
+      const origSave = saveBtn.onclick;
+      saveBtn.onclick = () => {
+        if (origSave) origSave();
+        appendServerConfigOptions();
+      };
+      if (deleteBtn) {
+        const origDel = deleteBtn.onclick;
+        deleteBtn.onclick = () => {
+          if (origDel) origDel();
+          appendServerConfigOptions();
+        };
+      }
+    }
+
+    if (loadBtn) {
+      const origLoad = loadBtn.onclick;
+      loadBtn.onclick = async () => {
+        const val = configSelect.value;
+        if (val && val.startsWith('__server__:')) {
+          const url = val.slice('__server__:'.length);
+          const item = serverConfigs.find(c => c.url === url);
+          try {
+            setStatus('Loading animation config…');
+            const res = await fetch(url);
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            const data = await res.json();
+            await importAnimConfigData(data, item ? item.file : 'imported-config.json');
+          } catch (err) {
+            setStatus(`Could not load config: ${err && err.message ? err.message : 'Error'}`);
+          }
+          return;
+        }
+        if (isPoseMode) {
+          const configs = loadPoseConfigsStore();
+          if (!val || !configs[val]) { setStatus('Select a saved configuration'); return; }
+          const entry = configs[val];
+          poseCtrl.setDefaultPose(entry.defaultPose || '');
+          if (entry.sequences && typeof poseCtrl.setAnimationSequences === 'function') {
+            await poseCtrl.setAnimationSequences(entry.sequences);
+          } else {
+            await poseCtrl.setAllBeatPoses(entry.beats || {});
+          }
+          buildPoseModeBeatUI();
+          setStatus(`Loaded configuration: ${val}`);
+          return;
+        }
+        if (origLoad) origLoad();
+      };
+    }
+
+    refreshAllConfigSelects('');
+    if (!serverConfigs.length && cfg.page) {
+      fetch('/api/animation-configs')
+        .then(r => r.ok ? r.json() : null)
+        .then(d => {
+          if (d && Array.isArray(d.configs) && d.configs.length) {
+            serverConfigs = d.configs;
+            appendServerConfigOptions();
+          }
+        })
+        .catch(() => {});
+    }
   }
 
   function initTranscriptPanel() {
+    if (!isPanelEnabled('transcript')) return;
     const cfg = window.EXPLAINER_CONFIG;
     const transcriptUrl = cfg && cfg.transcript;
     if (!transcriptUrl) return;
@@ -3044,6 +3788,7 @@ body.th-open #th-side{transform:translateX(0)}
   }
 
   function initViolationsPanel() {
+    if (!isPanelEnabled('violations')) return;
     const cfg = window.EXPLAINER_CONFIG;
     const violationsUrl = cfg && cfg.violations;
     if (!violationsUrl) return;
@@ -3667,6 +4412,7 @@ body.th-open #th-side{transform:translateX(0)}
   }
 
   function initLawPanel() {
+    if (!isPanelEnabled('law')) return;
     const zone = document.querySelector('#cfg-zone');
     if (!zone) return;
     const API = '/api/laws';
@@ -4318,6 +5064,7 @@ body.th-open #th-side{transform:translateX(0)}
   }
 
   function initDossierPanel() {
+    if (!isPanelEnabled('dossiers')) return;
     const zone = document.querySelector('#cfg-zone');
     if (!zone || document.querySelector('#dos-side')) return;
     // URL under which your server exposes the TAOH directory
@@ -4637,6 +5384,7 @@ body.th-open #th-side{transform:translateX(0)}
   }
 
   function initThemePanel() {
+    if (!isPanelEnabled('theme')) return;
     const THEME_KEY = 'explainer-global-theme.v1';
     const THEMES = [
       {
