@@ -1,0 +1,410 @@
+[
+    {
+        "id": 1,
+        "name": "presenting-explaining-side",
+        "story_name": "the-role",
+        "pose_label": "Presenting / Explaining to the Side",
+        "file": "poses/pose-01.png",
+        "expression": "happy",
+        "source": "sheet-1:r1c1",
+        "w": 176,
+        "h": 352,
+        "feet_x": 49,
+        "edge_touch": 0.0,
+        "anchor": [
+            127,
+            373
+        ]
+    },
+    {
+        "id": 2,
+        "name": "shrugging-open-palms",
+        "story_name": "why-it-matters",
+        "pose_label": "Shrugging / Open Palms",
+        "file": "poses/pose-02.png",
+        "expression": "neutral",
+        "source": "sheet-1:r3c1",
+        "w": 199,
+        "h": 351,
+        "feet_x": 99,
+        "edge_touch": 0.0,
+        "anchor": [
+            127,
+            373
+        ]
+    },
+    {
+        "id": 3,
+        "name": "pointing-at-open-hand",
+        "story_name": "big-picture",
+        "pose_label": "Pointing at Open Hand / Making a Point",
+        "file": "poses/pose-03.png",
+        "expression": "neutral",
+        "source": "sheet-1:r2c2",
+        "w": 135,
+        "h": 350,
+        "feet_x": 42,
+        "edge_touch": 0.0,
+        "anchor": [
+            127,
+            373
+        ]
+    },
+    {
+        "id": 4,
+        "name": "comparing-levels",
+        "story_name": "the-act",
+        "pose_label": "Comparing Levels / Calm Explanation",
+        "file": "poses/pose-04.png",
+        "expression": "neutral",
+        "source": "sheet-1:r2c1",
+        "w": 131,
+        "h": 352,
+        "feet_x": 70,
+        "edge_touch": 0.0,
+        "anchor": [
+            127,
+            373
+        ]
+    },
+    {
+        "id": 5,
+        "name": "thinking-pointing-to-temple",
+        "story_name": "dates",
+        "pose_label": "Thinking / Pointing to Temple",
+        "file": "poses/pose-05.png",
+        "expression": "think",
+        "source": "sheet-1:r1c2",
+        "w": 123,
+        "h": 351,
+        "feet_x": 73,
+        "edge_touch": 0.0,
+        "anchor": [
+            127,
+            373
+        ]
+    },
+    {
+        "id": 6,
+        "name": "casual-hand-in-pocket",
+        "story_name": "priorities",
+        "pose_label": "Casual Gesture / Hand in Pocket",
+        "file": "poses/pose-06.png",
+        "expression": "think",
+        "source": "sheet-1:r3c2",
+        "w": 166,
+        "h": 351,
+        "feet_x": 73,
+        "edge_touch": 0.0,
+        "anchor": [
+            127,
+            373
+        ]
+    },
+    {
+        "id": 7,
+        "name": "surprised-emphatic-whoa",
+        "story_name": "alb",
+        "pose_label": "Surprised / Emphatic Whoa",
+        "file": "poses/pose-07.png",
+        "expression": "surprised",
+        "source": "sheet-2:r1c1",
+        "w": 203,
+        "h": 353,
+        "feet_x": 89,
+        "edge_touch": 0.0,
+        "anchor": [
+            127,
+            373
+        ]
+    },
+    {
+        "id": 8,
+        "name": "framing-explaining-concept",
+        "story_name": "complaints",
+        "pose_label": "Framing / Explaining a Concept",
+        "file": "poses/pose-08.png",
+        "expression": "neutral",
+        "source": "sheet-2:r1c2",
+        "w": 119,
+        "h": 351,
+        "feet_x": 62,
+        "edge_touch": 0.0,
+        "anchor": [
+            127,
+            373
+        ]
+    },
+    {
+        "id": 9,
+        "name": "skeptical-measuring-small-amount",
+        "story_name": "requirements",
+        "pose_label": "Skeptical / Measuring a Small Amount",
+        "file": "poses/pose-09.png",
+        "expression": "think",
+        "source": "sheet-2:r2c1",
+        "w": 161,
+        "h": 351,
+        "feet_x": 88,
+        "edge_touch": 0.0,
+        "anchor": [
+            127,
+            373
+        ]
+    },
+    {
+        "id": 10,
+        "name": "stop-calm-wave",
+        "story_name": "abs-llsp",
+        "pose_label": "Stop / Calm Wave",
+        "file": "poses/pose-10.png",
+        "expression": "sad",
+        "source": "sheet-2:r2c2",
+        "w": 138,
+        "h": 349,
+        "feet_x": 78,
+        "edge_touch": 0.0,
+        "anchor": [
+            127,
+            373
+        ]
+    },
+    {
+        "id": 11,
+        "name": "friendly-greeting-welcome",
+        "story_name": "deliverables",
+        "pose_label": "Friendly Greeting / Welcome",
+        "file": "poses/pose-11.png",
+        "expression": "happy",
+        "source": "sheet-2:r3c1",
+        "w": 183,
+        "h": 352,
+        "feet_x": 78,
+        "edge_touch": 0.0,
+        "anchor": [
+            127,
+            373
+        ]
+    },
+    {
+        "id": 12,
+        "name": "sincere-framing-at-chest",
+        "story_name": "waves",
+        "pose_label": "Sincere Explanation / Framing at Chest",
+        "file": "poses/pose-12.png",
+        "expression": "neutral",
+        "source": "sheet-2:r3c2",
+        "w": 127,
+        "h": 351,
+        "feet_x": 68,
+        "edge_touch": 0.0,
+        "anchor": [
+            127,
+            373
+        ]
+    },
+    {
+        "id": 13,
+        "name": "excited-double-point-inward",
+        "story_name": "zoom-in-2027",
+        "pose_label": "Excited / Double Point Inward",
+        "file": "poses/pose-13.png",
+        "expression": "surprised",
+        "source": "sheet-3:r1c1",
+        "w": 144,
+        "h": 341,
+        "feet_x": 70,
+        "edge_touch": 0.0,
+        "anchor": [
+            127,
+            373
+        ]
+    },
+    {
+        "id": 14,
+        "name": "making-key-point-idea",
+        "story_name": "the-loop",
+        "pose_label": "Making a Key Point / Idea",
+        "file": "poses/pose-14.png",
+        "expression": "happy",
+        "source": "sheet-3:r1c2",
+        "w": 154,
+        "h": 352,
+        "feet_x": 104,
+        "edge_touch": 0.0,
+        "anchor": [
+            127,
+            373
+        ]
+    },
+    {
+        "id": 15,
+        "name": "thumbs-up-presenting",
+        "story_name": "verdict",
+        "pose_label": "Thumbs Up & Presenting",
+        "file": "poses/pose-15.png",
+        "expression": "happy",
+        "source": "sheet-3:r2c1",
+        "w": 163,
+        "h": 353,
+        "feet_x": 73,
+        "edge_touch": 0.0,
+        "anchor": [
+            127,
+            373
+        ]
+    },
+    {
+        "id": 16,
+        "name": "neutral-resting-stand",
+        "story_name": "idle",
+        "pose_label": "Neutral / Resting Stand",
+        "file": "poses/pose-16.png",
+        "expression": "neutral",
+        "source": "sheet-3:r2c2",
+        "w": 121,
+        "h": 352,
+        "feet_x": 60,
+        "edge_touch": 0.0,
+        "anchor": [
+            127,
+            373
+        ]
+    },
+    {
+        "id": 17,
+        "name": "hand-on-heart-sincere",
+        "story_name": "talking",
+        "pose_label": "Hand on Heart / Sincere",
+        "file": "poses/pose-17.png",
+        "expression": "neutral",
+        "source": "sheet-3:r3c1",
+        "w": 121,
+        "h": 352,
+        "feet_x": 55,
+        "edge_touch": 0.0,
+        "anchor": [
+            127,
+            373
+        ]
+    },
+    {
+        "id": 18,
+        "name": "cross-legged-seated-calm",
+        "story_name": "listening",
+        "pose_label": "Cross-Legged / Seated Calm",
+        "file": "poses/pose-18.png",
+        "expression": "neutral",
+        "source": "sheet-3:r3c2",
+        "w": 215,
+        "h": 283,
+        "feet_x": 120,
+        "edge_touch": 0.0,
+        "anchor": [
+            127,
+            373
+        ]
+    },
+    {
+        "id": 19,
+        "name": "pointing-up-number-one",
+        "story_name": "point-up",
+        "pose_label": "Pointing Up / Number One / Making a Point",
+        "file": "poses/pose-N1.png",
+        "expression": "neutral",
+        "source": "law-story:r4c1",
+        "w": 132,
+        "h": 351,
+        "feet_x": 74,
+        "edge_touch": 0.0,
+        "anchor": [
+            127,
+            373
+        ]
+    },
+    {
+        "id": 20,
+        "name": "one-handed-presentation",
+        "story_name": "present",
+        "pose_label": "One-Handed Presentation / Offering to the Side",
+        "file": "poses/pose-N2.png",
+        "expression": "neutral",
+        "source": "law-story:r4c2",
+        "w": 191,
+        "h": 351,
+        "feet_x": 68,
+        "edge_touch": 0.0,
+        "anchor": [
+            127,
+            373
+        ]
+    },
+    {
+        "id": 21,
+        "name": "clipboard-pen-notes",
+        "story_name": "notes",
+        "pose_label": "Clipboard & Pen / Taking Notes",
+        "file": "poses/pose-N3.png",
+        "expression": "neutral",
+        "source": "law-story:r4c3",
+        "w": 122,
+        "h": 351,
+        "feet_x": 61,
+        "edge_touch": 0.0,
+        "anchor": [
+            127,
+            373
+        ]
+    },
+    {
+        "id": 22,
+        "name": "clasped-hands-attentive-listener",
+        "story_name": "hands-clasped",
+        "pose_label": "Clasped Hands / Attentive Listener",
+        "file": "poses/pose-N4.png",
+        "expression": "neutral",
+        "source": "law-story:r4c4",
+        "w": 118,
+        "h": 351,
+        "feet_x": 58,
+        "edge_touch": 0.0,
+        "anchor": [
+            127,
+            373
+        ]
+    },
+    {
+        "id": 23,
+        "name": "gentle-wave-soft-stop",
+        "story_name": "stop",
+        "pose_label": "Gentle Wave / Soft Stop",
+        "file": "poses/pose-N5.png",
+        "expression": "sad",
+        "source": "law-story:r4c5",
+        "w": 140,
+        "h": 351,
+        "feet_x": 80,
+        "edge_touch": 0.0,
+        "anchor": [
+            127,
+            373
+        ]
+    },
+    {
+        "id": 24,
+        "name": "framing-connecting-this-big",
+        "story_name": "pinch",
+        "pose_label": "Framing / Connecting / This Big Gesture",
+        "file": "poses/pose-N6.png",
+        "expression": "surprised",
+        "source": "law-story:r4c6",
+        "w": 141,
+        "h": 351,
+        "feet_x": 71,
+        "edge_touch": 0.0,
+        "anchor": [
+            127,
+            373
+        ]
+    }
+]

@@ -1,0 +1,47 @@
+# Netlify configuration for the Law Society BA explainer
+# This configuration sets up the directory for Netlify hosting
+
+[build]
+  publish = "."
+  function = "netlify-function"
+
+[[redirects]]
+  # Redirect root to index.html for SPA routing
+  from = "/*"
+  to = "/index.html"
+  status = 200
+  force = true
+
+[[headers]]
+  # Set cache control for HTML files
+  for = "*.html"
+  headers = [
+    "Cache-Control: public, max-age=0, must-revalidate",
+  ]
+
+[[headers]]
+  # Set cache control for CSS and JS
+  for = "*.css"
+  headers = [
+    "Cache-Control: public, max-age=31536000, immutable",
+  ]
+
+[[headers]]
+  for = "*.js"
+  headers = [
+    "Cache-Control: public, max-age=31536000, immutable",
+  ]
+
+[[headers]]
+  for = "*.png"
+  headers = [
+    "Cache-Control: public, max-age=31536000, immutable",
+  ]
+
+[[headers]]
+  for = "*.mp3"
+  headers = [
+    "Cache-Control: public, max-age=31536000, immutable",
+  ]
+
+]

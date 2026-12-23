@@ -1,0 +1,791 @@
+{
+  "schema": "layer-studio/asset-pack/v1",
+  "name": "Beards",
+  "canvas": {
+    "width": 348,
+    "height": 546
+  },
+  "source": "reference.png",
+  "assets": [
+    {
+      "file": "face-base.png",
+      "part": "face",
+      "group": "face",
+      "variant": "base",
+      "name": "Face base",
+      "box": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 100.0,
+        "h": 100.0
+      },
+      "z": 1,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "eye-white-left.png",
+      "part": "eyes",
+      "group": "eye-left",
+      "variant": "open",
+      "name": "Eye white L",
+      "box": {
+        "x": 26.44,
+        "y": 26.56,
+        "w": 22.99,
+        "h": 15.2
+      },
+      "z": 21,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "eye-white-right.png",
+      "part": "eyes",
+      "group": "eye-right",
+      "variant": "open",
+      "name": "Eye white R",
+      "box": {
+        "x": 48.28,
+        "y": 26.74,
+        "w": 22.7,
+        "h": 15.38
+      },
+      "z": 23,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "pupil-left.png",
+      "part": "pupils",
+      "group": "pupil-left",
+      "variant": "center",
+      "name": "Pupil L",
+      "box": {
+        "x": 30.46,
+        "y": 32.97,
+        "w": 4.31,
+        "h": 2.75
+      },
+      "z": 22,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "pupil-right.png",
+      "part": "pupils",
+      "group": "pupil-right",
+      "variant": "center",
+      "name": "Pupil R",
+      "box": {
+        "x": 51.44,
+        "y": 33.15,
+        "w": 4.31,
+        "h": 2.75
+      },
+      "z": 24,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "eye-highlight-left.png",
+      "part": "highlights",
+      "group": "highlight-left",
+      "variant": "lit",
+      "name": "Eye light L",
+      "box": {
+        "x": 30.46,
+        "y": 32.97,
+        "w": 4.31,
+        "h": 2.75
+      },
+      "z": 25,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "eye-highlight-right.png",
+      "part": "highlights",
+      "group": "highlight-right",
+      "variant": "lit",
+      "name": "Eye light R",
+      "box": {
+        "x": 51.44,
+        "y": 33.15,
+        "w": 4.31,
+        "h": 2.75
+      },
+      "z": 26,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "eyelid-half-left.png",
+      "part": "eyelids",
+      "group": "eyelid-left",
+      "variant": "half",
+      "name": "Eyelid half L",
+      "box": {
+        "x": 26.44,
+        "y": 26.56,
+        "w": 22.99,
+        "h": 15.2
+      },
+      "z": 28,
+      "visible": true,
+      "opacity": 0.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "eyelid-closed-left.png",
+      "part": "eyelids",
+      "group": "eyelid-left",
+      "variant": "closed",
+      "name": "Eyelid closed L",
+      "box": {
+        "x": 26.44,
+        "y": 26.56,
+        "w": 22.99,
+        "h": 15.2
+      },
+      "z": 28,
+      "visible": true,
+      "opacity": 0.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "eyelid-half-right.png",
+      "part": "eyelids",
+      "group": "eyelid-right",
+      "variant": "half",
+      "name": "Eyelid half R",
+      "box": {
+        "x": 48.28,
+        "y": 26.74,
+        "w": 22.7,
+        "h": 15.38
+      },
+      "z": 28,
+      "visible": true,
+      "opacity": 0.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "eyelid-closed-right.png",
+      "part": "eyelids",
+      "group": "eyelid-right",
+      "variant": "closed",
+      "name": "Eyelid closed R",
+      "box": {
+        "x": 48.28,
+        "y": 26.74,
+        "w": 22.7,
+        "h": 15.38
+      },
+      "z": 28,
+      "visible": true,
+      "opacity": 0.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "mustache-upper.png",
+      "part": "mustache",
+      "group": "mustache",
+      "variant": "upper",
+      "name": "Mustache",
+      "box": {
+        "x": 29.02,
+        "y": 44.32,
+        "w": 38.79,
+        "h": 12.27
+      },
+      "z": 20,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "beard.png",
+      "part": "beard",
+      "group": "beard",
+      "variant": "main",
+      "name": "Gray beard",
+      "box": {
+        "x": 16.67,
+        "y": 35.16,
+        "w": 65.8,
+        "h": 60.99
+      },
+      "z": 8,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "hair-front.png",
+      "part": "head",
+      "group": "hair-front",
+      "variant": "front",
+      "name": "Hair front",
+      "box": {
+        "x": 8.62,
+        "y": 0.18,
+        "w": 86.21,
+        "h": 62.45
+      },
+      "z": 14,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "hair-back.png",
+      "part": "head",
+      "group": "hair-back",
+      "variant": "back",
+      "name": "Hair back",
+      "box": {
+        "x": 7.76,
+        "y": 0.37,
+        "w": 87.36,
+        "h": 95.6
+      },
+      "z": 16,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "shirt.png",
+      "part": "body",
+      "group": "shirt",
+      "variant": "main",
+      "name": "Black shirt",
+      "box": {
+        "x": 1.44,
+        "y": 55.13,
+        "w": 97.7,
+        "h": 37.55
+      },
+      "z": 6,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "hand-left.png",
+      "part": "hands",
+      "group": "hand-left",
+      "variant": "open",
+      "name": "Hand L",
+      "box": {
+        "x": 0.29,
+        "y": 76.56,
+        "w": 18.39,
+        "h": 10.99
+      },
+      "z": 10,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "hand-right.png",
+      "part": "hands",
+      "group": "hand-right",
+      "variant": "open",
+      "name": "Hand R",
+      "box": {
+        "x": 81.03,
+        "y": 77.11,
+        "w": 18.97,
+        "h": 11.17
+      },
+      "z": 12,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "ear-left.png",
+      "part": "ears",
+      "group": "ear-left",
+      "variant": "base",
+      "name": "Ear L",
+      "box": {
+        "x": 9.2,
+        "y": 27.47,
+        "w": 14.37,
+        "h": 18.32
+      },
+      "z": 17,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "ear-right.png",
+      "part": "ears",
+      "group": "ear-right",
+      "variant": "base",
+      "name": "Ear R",
+      "box": {
+        "x": 77.59,
+        "y": 27.47,
+        "w": 17.24,
+        "h": 20.15
+      },
+      "z": 17,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "brow-left-neutral.png",
+      "part": "brows",
+      "group": "brow-left",
+      "variant": "neutral",
+      "name": "Brow left neutral",
+      "box": {
+        "x": 25.57,
+        "y": 22.53,
+        "w": 21.26,
+        "h": 5.86
+      },
+      "z": 30,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "brow-left-raised.png",
+      "part": "brows",
+      "group": "brow-left",
+      "variant": "raised",
+      "name": "Brow left raised",
+      "box": {
+        "x": 25.57,
+        "y": 22.53,
+        "w": 21.26,
+        "h": 5.86
+      },
+      "z": 31,
+      "visible": true,
+      "opacity": 0.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "brow-left-furrowed.png",
+      "part": "brows",
+      "group": "brow-left",
+      "variant": "furrowed",
+      "name": "Brow left furrowed",
+      "box": {
+        "x": 25.57,
+        "y": 22.53,
+        "w": 21.26,
+        "h": 5.86
+      },
+      "z": 32,
+      "visible": true,
+      "opacity": 0.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "brow-left-sad.png",
+      "part": "brows",
+      "group": "brow-left",
+      "variant": "sad",
+      "name": "Brow left sad",
+      "box": {
+        "x": 25.57,
+        "y": 22.53,
+        "w": 21.26,
+        "h": 5.86
+      },
+      "z": 33,
+      "visible": true,
+      "opacity": 0.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "brow-right-neutral.png",
+      "part": "brows",
+      "group": "brow-right",
+      "variant": "neutral",
+      "name": "Brow right neutral",
+      "box": {
+        "x": 50.86,
+        "y": 22.89,
+        "w": 21.26,
+        "h": 5.86
+      },
+      "z": 30,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "brow-right-raised.png",
+      "part": "brows",
+      "group": "brow-right",
+      "variant": "raised",
+      "name": "Brow right raised",
+      "box": {
+        "x": 50.86,
+        "y": 22.89,
+        "w": 21.26,
+        "h": 5.86
+      },
+      "z": 31,
+      "visible": true,
+      "opacity": 0.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "brow-right-furrowed.png",
+      "part": "brows",
+      "group": "brow-right",
+      "variant": "furrowed",
+      "name": "Brow right furrowed",
+      "box": {
+        "x": 50.86,
+        "y": 22.89,
+        "w": 21.26,
+        "h": 5.86
+      },
+      "z": 32,
+      "visible": true,
+      "opacity": 0.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "brow-right-sad.png",
+      "part": "brows",
+      "group": "brow-right",
+      "variant": "sad",
+      "name": "Brow right sad",
+      "box": {
+        "x": 50.86,
+        "y": 22.89,
+        "w": 21.26,
+        "h": 5.86
+      },
+      "z": 33,
+      "visible": true,
+      "opacity": 0.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "mouth-rest.png",
+      "part": "mouth",
+      "group": "mouth",
+      "variant": "rest",
+      "name": "Mouth rest",
+      "box": {
+        "x": 36.78,
+        "y": 47.25,
+        "w": 24.71,
+        "h": 8.42
+      },
+      "z": 19.0,
+      "visible": true,
+      "opacity": 1.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "mouth-a.png",
+      "part": "mouth",
+      "group": "mouth",
+      "variant": "a",
+      "name": "Mouth a",
+      "box": {
+        "x": 36.78,
+        "y": 47.25,
+        "w": 24.71,
+        "h": 8.42
+      },
+      "z": 19.01,
+      "visible": true,
+      "opacity": 0.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "mouth-e.png",
+      "part": "mouth",
+      "group": "mouth",
+      "variant": "e",
+      "name": "Mouth e",
+      "box": {
+        "x": 36.78,
+        "y": 47.25,
+        "w": 24.71,
+        "h": 8.42
+      },
+      "z": 19.02,
+      "visible": true,
+      "opacity": 0.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "mouth-i.png",
+      "part": "mouth",
+      "group": "mouth",
+      "variant": "i",
+      "name": "Mouth i",
+      "box": {
+        "x": 36.78,
+        "y": 47.25,
+        "w": 24.71,
+        "h": 8.42
+      },
+      "z": 19.03,
+      "visible": true,
+      "opacity": 0.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "mouth-o.png",
+      "part": "mouth",
+      "group": "mouth",
+      "variant": "o",
+      "name": "Mouth o",
+      "box": {
+        "x": 36.78,
+        "y": 47.25,
+        "w": 24.71,
+        "h": 8.42
+      },
+      "z": 19.04,
+      "visible": true,
+      "opacity": 0.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "mouth-u.png",
+      "part": "mouth",
+      "group": "mouth",
+      "variant": "u",
+      "name": "Mouth u",
+      "box": {
+        "x": 36.78,
+        "y": 47.25,
+        "w": 24.71,
+        "h": 8.42
+      },
+      "z": 19.05,
+      "visible": true,
+      "opacity": 0.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "mouth-mbp.png",
+      "part": "mouth",
+      "group": "mouth",
+      "variant": "mbp",
+      "name": "Mouth mbp",
+      "box": {
+        "x": 36.78,
+        "y": 47.25,
+        "w": 24.71,
+        "h": 8.42
+      },
+      "z": 19.06,
+      "visible": true,
+      "opacity": 0.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "mouth-fv.png",
+      "part": "mouth",
+      "group": "mouth",
+      "variant": "fv",
+      "name": "Mouth fv",
+      "box": {
+        "x": 36.78,
+        "y": 47.25,
+        "w": 24.71,
+        "h": 8.42
+      },
+      "z": 19.07,
+      "visible": true,
+      "opacity": 0.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "mouth-l.png",
+      "part": "mouth",
+      "group": "mouth",
+      "variant": "l",
+      "name": "Mouth l",
+      "box": {
+        "x": 36.78,
+        "y": 47.25,
+        "w": 24.71,
+        "h": 8.42
+      },
+      "z": 19.08,
+      "visible": true,
+      "opacity": 0.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "mouth-wq.png",
+      "part": "mouth",
+      "group": "mouth",
+      "variant": "wq",
+      "name": "Mouth wq",
+      "box": {
+        "x": 36.78,
+        "y": 47.25,
+        "w": 24.71,
+        "h": 8.42
+      },
+      "z": 19.09,
+      "visible": true,
+      "opacity": 0.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "mouth-smile.png",
+      "part": "mouth",
+      "group": "mouth",
+      "variant": "smile",
+      "name": "Mouth smile",
+      "box": {
+        "x": 36.78,
+        "y": 47.25,
+        "w": 24.71,
+        "h": 8.42
+      },
+      "z": 19.1,
+      "visible": true,
+      "opacity": 0.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "mouth-frown.png",
+      "part": "mouth",
+      "group": "mouth",
+      "variant": "frown",
+      "name": "Mouth frown",
+      "box": {
+        "x": 36.78,
+        "y": 47.25,
+        "w": 24.71,
+        "h": 8.42
+      },
+      "z": 19.11,
+      "visible": true,
+      "opacity": 0.0,
+      "rig": true,
+      "role": "character-part"
+    },
+    {
+      "file": "mouth-open.png",
+      "part": "mouth",
+      "group": "mouth",
+      "variant": "open",
+      "name": "Mouth open",
+      "box": {
+        "x": 36.78,
+        "y": 47.25,
+        "w": 24.71,
+        "h": 8.42
+      },
+      "z": 19.12,
+      "visible": true,
+      "opacity": 0.0,
+      "rig": true,
+      "role": "character-part"
+    }
+  ],
+  "groups": {
+    "eyelid-left": [
+      "half",
+      "closed"
+    ],
+    "eyelid-right": [
+      "half",
+      "closed"
+    ],
+    "brow-left": [
+      "neutral",
+      "raised",
+      "furrowed",
+      "sad"
+    ],
+    "brow-right": [
+      "neutral",
+      "raised",
+      "furrowed",
+      "sad"
+    ],
+    "mouth": [
+      "rest",
+      "a",
+      "e",
+      "i",
+      "o",
+      "u",
+      "mbp",
+      "fv",
+      "l",
+      "wq",
+      "smile",
+      "frown",
+      "open"
+    ]
+  },
+  "notes": [
+    "Every PNG is authored on the 348x546 scene canvas.",
+    "Variant layers share one box and switch through opacity keyframes.",
+    "Replace a file, keep the name, rerun tools/apply-beards-rig.js."
+  ]
+}
