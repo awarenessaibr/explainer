@@ -4,163 +4,17 @@
     "character": null
   },
   "pages": {
-    "what/atlas/atlas-explainer-start-to-finish.html": {
-      "character": "leandro",
-      "updated": "2026-12-20T06:27:07+00:00"
-    },
-    "what/fife/FIFE_Tay_Cities_Olivia-start-to-finish.html": {
-      "character": "beards",
-      "updated": "2026-12-17T18:16:59+00:00"
-    },
-    "what/fife/Scottish_Growth_Labs_Olivia.html": {
-      "character": "beards",
-      "updated": "2026-12-15T12:29:42+00:00"
-    },
-    "what/olivia/Listening explainer, start to finish.html": {
-      "character": "beards",
-      "updated": "2026-12-15T12:51:37+00:00"
-    },
-    "what/olivia/Shaders explainer, start to finish.html": {
-      "character": "beards",
-      "updated": "2026-12-15T12:52:13+00:00"
-    },
-    "what/atlas/awareness-ai-walkthrough.html": {
-      "character": "beards",
-      "updated": "2026-12-17T10:36:28+00:00"
-    },
-    "what/atlas/Awareness-AI_ from data bridges to workflow discovery.html": {
-      "character": "beards",
-      "updated": "2026-12-17T02:16:41+00:00"
-    },
-    "what/atlas/awareness-themes.html": {
-      "character": "beards",
-      "updated": "2026-12-17T10:38:35+00:00"
-    },
     "what/law-society/law-society-business-analyst-how-I-read-the-role.html": {
       "character": "leandro-law-society",
-      "updated": "2026-12-23T18:29:24+00:00",
+      "updated": "2026-12-23T19:52:17+00:00",
       "panels": {
-        "violations": false,
-        "dossiers": false,
         "law": false,
-        "transcript": false
+        "dossiers": false,
+        "violations": false,
+        "transcript": false,
+        "docs": true,
+        "timing": true
       }
-    },
-    "what/law-society/law-society-business-analyst.html": {
-      "character": "beards",
-      "updated": "2026-12-17T19:14:17+00:00"
-    },
-    "what/z-LA8159-explainer/The_LA8159_Incident_Explainer-pt.html": {
-      "character": "accuser",
-      "updated": "2026-12-19T06:53:20+00:00"
-    },
-    "what/z-LA8159-explainer/The_LA8159_Incident_Explainer.html": {
-      "updated": "2026-12-19T04:44:18+00:00",
-      "character": "beards"
-    },
-    "what/z-LA8159-explainer/The_LA8159_Incident_Explainer-it.html": {
-      "character": "boric",
-      "updated": "2026-12-19T04:49:42+00:00"
-    },
-    "what/z-LA8159-explainer-narratives/CL-001_ Forced disembarkation and false accusation, explained.html": {
-      "character": "leandro",
-      "updated": "2026-12-20T03:43:44+00:00"
-    },
-    "what/z-LA8159-explainer/The_LA8159_Incident_Explainer-es.html": {
-      "character": "beards",
-      "updated": "2026-12-19T04:30:40+00:00"
-    },
-    "what/z-LA8159-explainer-narratives/NAR-21_pt.html": {
-      "character": "beards",
-      "updated": "2026-12-19T05:04:25+00:00"
-    },
-    "what/z-LA8159-explainer/The_Dartnell_2_Explainer.html": {
-      "character": "beards",
-      "updated": "2026-12-19T05:56:11+00:00"
-    },
-    "what/z-LA8159-explainer/The_Latam_4_Explainer.html": {
-      "character": "leandro",
-      "updated": "2026-12-20T02:43:51+00:00"
-    },
-    "what/z-LA8159-explainer/The_STG_7_Explainer.html": {
-      "character": "leandro",
-      "updated": "2026-12-19T18:46:52+00:00"
-    },
-    "what/olivia/Docs explainer, start to finish.html": {
-      "character": "leandro",
-      "updated": "2026-12-20T08:02:35+00:00"
-    },
-    "what/z-LA8159/The_STG_1_ -A_Story_Told_in_Fifty-Nine_Seconds.html": {
-      "character": "leandro",
-      "updated": "2026-12-20T22:11:19+00:00"
-    },
-    "what/z-LA8159/The_STG_2_ -The_Boarding_Gate.html": {
-      "character": "leandro",
-      "updated": "2026-12-20T18:03:14+00:00"
-    },
-    "what/z-LA8159/The_STG_5_ -The_Removal_Order.html": {
-      "character": "leandro",
-      "updated": "2026-12-20T14:51:13+00:00"
-    },
-    "what/z-LA8159/The_STG_6_ -The_Jetbridge_Standoff.html": {
-      "character": "boric",
-      "updated": "2026-12-20T14:29:38+00:00"
-    },
-    "what/z-LA8159/The_STG_7_ -The Post-Removal Investigation.html": {
-      "character": "leandro",
-      "updated": "2026-12-20T21:27:46+00:00"
-    },
-    "what/z-LA8159/The_STG_23_ -DGAC Don Nicolas.html": {
-      "character": "accuser",
-      "updated": "2026-12-20T14:28:27+00:00"
-    },
-    "what/z-LA8159/The_STG_6_ -The_Jetbridge_Standoff-v2.html": {
-      "character": "leandro",
-      "updated": "2026-12-20T12:08:37+00:00"
-    },
-    "what/z-LA8159/The_STG_8_ -The Identity Control.html": {
-      "character": "leandro",
-      "updated": "2026-12-20T16:19:05+00:00"
-    },
-    "what/z-LA8159/The_STG_T2_ – Labelled Disruptive at the Counter.html": {
-      "character": "leandro",
-      "updated": "2026-12-20T21:33:53+00:00"
-    },
-    "what/z-LA8159/The_STG_13_ -The_Post-PDI_Corridor.html": {
-      "character": "beards",
-      "updated": "2026-12-20T17:09:10+00:00"
-    },
-    "what/z-LA8159/The_STG_20_ -Barraza_Counter.html": {
-      "character": "accuser",
-      "updated": "2026-12-20T16:20:18+00:00"
-    },
-    "what/z-LA8159/The_STG_16_ -The_Counter_Confrontation.html": {
-      "character": "beards",
-      "updated": "2026-12-20T17:11:36+00:00"
-    },
-    "what/z-LA8159-events-scene-segments/The_STG_T2_ The_Terminal_Confrontation_article_local.html": {
-      "character": "leandro",
-      "updated": "2026-12-20T19:55:49+00:00"
-    },
-    "what/z-LA8159/The_STG_2__-The_Boarding_Gate_2.html": {
-      "character": "leandro",
-      "updated": "2026-12-22T08:45:10+00:00"
-    },
-    "what/z-LA8159/The_STG_29-The_Generic_Letter.html": {
-      "character": "leandro",
-      "updated": "2026-12-22T09:40:06+00:00"
-    },
-    "what/z-LA8159/The_STG_29-The_Generic_Letter-TAOH-v2.html": {
-      "character": "leandro",
-      "updated": "2026-12-22T11:08:22+00:00"
-    },
-    "what/z-LA8159/The_STG_29-The_Generic_Letter-TAOH.html": {
-      "character": "leandro",
-      "updated": "2026-12-22T12:34:48+00:00"
-    },
-    "what/z-LA8159/The_STG_22_ -The_DGAC_Office.html": {
-      "character": "leandro",
-      "updated": "2026-12-22T13:07:56+00:00"
     }
   }
 }
