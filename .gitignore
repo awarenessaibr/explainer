@@ -27,3 +27,10 @@ landing.log
 # Audios LA8159 & Law
 audios/
 law/
+__pycache__/
+what/z-LA8159/
+what/z-LA8159-events-reconstruction/
+what/z-LA8159-explainer/
+what/z-LA8159-explainer-narratives/
+what/olivia/
+what/fife/
