@@ -423,6 +423,12 @@ def add_pose_rig_entries(char, rig):
     return result
 
 
+def _config_rank(doc: dict):
+    """Configs with animations beat those without; then the higher "version" wins."""
+    version = doc.get("version")
+    return (isinstance(doc.get("animations"), dict), version if isinstance(version, (int, float)) else 0)
+
+
 def _synthesize_states_from_pack(cdir: str, poses_dir: str, on_disk: dict):
     """Synthesize a states.json-compatible dict from manifest.json and/or a frames JSON (e.g. law-society.json)."""
     manifest_path = os.path.join(cdir, "manifest.json")
@@ -440,7 +446,7 @@ def _synthesize_states_from_pack(cdir: str, poses_dir: str, on_disk: dict):
         cand = load_json(os.path.join(cdir, fn))
         if isinstance(cand, dict) and isinstance(cand.get("frames"), dict) and cand["frames"]:
             # Prefer configs that also include an explicit "animations" sequence map (e.g. law-society-v2.json)
-            if frame_doc is None or (isinstance(cand.get("animations"), dict) and not isinstance(frame_doc.get("animations"), dict)):
+            if frame_doc is None or _config_rank(cand) > _config_rank(frame_doc):
                 frame_doc = cand
                 frame_file = fn
 
@@ -473,6 +479,7 @@ def _synthesize_states_from_pack(cdir: str, poses_dir: str, on_disk: dict):
                 (manifest_by_id.get(str(fid)) if fid is not None else None)
                 or manifest_by_name.get(slug.lower())
                 or (manifest_by_name.get(legacy) if legacy else None)
+                or on_disk.get(os.path.basename(str(fdata.get("source_file") or "")).lower())
             )
             if not actual:
                 candidates = [f"{slug}.png"]
@@ -593,6 +600,8 @@ def _synthesize_states_from_pack(cdir: str, poses_dir: str, on_disk: dict):
     idle = [by_name["idle"]["file"]] if "idle" in by_name else [poses[0]["file"]]
     talk = [by_name["talking"]["file"], idle[0]] if "talking" in by_name else list(idle)
     idle_alt = [by_name["listening"]["file"]] if "listening" in by_name else []
+    if _config_rank(frame_doc or {})[1] >= 4:
+        idle_alt = []
 
     aspect = None
     if frame_doc and isinstance(frame_doc.get("cell"), list) and len(frame_doc["cell"]) == 2:
@@ -934,6 +943,10 @@ def disk_signature():
             paths += [os.path.join(cdir, sub), os.path.join(cdir, sub, "manifest.json")]
         paths += [os.path.join(cdir, n) for n in ("manifest.json", "composition.json", "layout.json", "rig.json",
                                                   "reference.png", "reference_states.png")]
+        try:
+            paths += [os.path.join(cdir, n) for n in sorted(os.listdir(cdir)) if n.lower().endswith(".json")]
+        except OSError:
+            pass
     return _stat_sig(paths)
 
 

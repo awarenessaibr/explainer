@@ -1,0 +1,17 @@
+﻿file,text,characters
+beats/01-buongiorno.mp3,"Buongiorno! Oggi vediamo che cos’è l’Albo Pretorio e come usarlo a Enna.",72
+beats/02-in-breve.mp3,"Tre cose: gli atti sono online, restano per un tempo limitato e si possono controllare.",87
+beats/03-che-cos.mp3,"La bacheca di carta è stata sostituita dal sito del Comune.",59
+beats/04-cosa-c.mp3,"Guardate anche le determinazioni: spesso dicono chi riceve i soldi.",67
+beats/05-tempi.mp3,"Segnate la data: i termini per contestare un atto corrono.",58
+beats/06-privacy.mp3,"Spieghiamo gli atti senza esporre le persone.",45
+beats/07-a-enna.mp3,"Il Consiglio ha discusso il bilancio. La notizia viene dalla stampa: controlliamo la delibera.",94
+beats/08-un-esempio.mp3,"Attenzione: questo esempio è di Aidone, non di Enna.",52
+beats/09-da-seguire.mp3,"Ci sono ancora domande aperte. Le risposte vanno cercate negli atti.",68
+beats/10-fonti.mp3,"Non fidatevi solo di me: aprite le fonti e controllate.",55
+qa/albo.mp3,"È lo spazio sul sito dell’ente dove gli atti si pubblicano con valore legale.",77
+qa/tempo.mp3,"Di regola 15 giorni consecutivi, salvo norme specifiche.",56
+qa/accesso.mp3,"Puoi chiedere al Comune. Per i documenti soggetti a pubblicazione obbligatoria esiste l’accesso civico.",103
+system/ask-prompt.mp3,"Hai un dubbio? Scegli una domanda o scrivi la tua.",50
+system/not-found.mp3,"Non ho ancora una risposta pronta. Prova una di queste domande.",63
+system/thinking.mp3,"Ci penso…",9

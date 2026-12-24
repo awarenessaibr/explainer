@@ -1,0 +1,21 @@
+﻿file,text,characters
+beats/01-bom-dia.mp3,"Bom dia! Vamos ver o que saiu no Diário Oficial de Gurupi, edição mil seiscentos e trinta e um, de vinte e dois de dezembro de 2026. São sessenta e nove páginas.",161
+beats/02-em-resumo.mp3,"Os três destaques: novos salários para a prefeita, o vice e os vereadores; mudanças grandes na Fundação Unirg; e diretores e coordenadores de escolas deixam as funções no fim do ano.",182
+beats/03-expediente.mp3,"Atenção: neste dia vinte e três, as repartições funcionam das oito ao meio-dia. Os dias vinte e quatro e trinta e um são ponto facultativo. A UPA, o SAMU e outros serviços essenciais continuam.",193
+beats/04-sal-rios.mp3,"A prefeita passa a receber vinte e quatro mil, quinhentos e quatro reais e vinte e sete centavos, e o vice, doze mil, quatrocentos e setenta e sete reais e noventa e dois centavos, a partir de janeiro. Para os vereadores de 2029, são treze mil, quatrocentos e nove reais e oitenta e cinco centavos, e um pouco mais para a Mesa Diretora.",336
+beats/05-unirg.mp3,"Uma lei muda a carreira na Fundação Unirg. Cria onze vagas para concurso e cinco cargos de livre nomeação, altera auxílios e adicionais e autoriza bolsas e apoio a estudantes. O texto publicado não traz o custo total.",217
+beats/06-escolas.mp3,Vinte e sete diretores e vinte e oito coordenadores de escolas municipais deixam essas funções a partir de trinta e um de dezembro. O decreto chama os atingidos de servidores públicos e não diz quem vai assumir.,211
+beats/07-contratos.mp3,"O Diário publicou um contrato de cem mil reais, sem licitação, para um show de Iggor Cunha, marcado para o dia dezenove, com recursos de emenda de uma deputada estadual. A Unirg também prorrogou o contrato de internato médico com a Santa Casa de Limeira, com reajuste de quatro vírgula vinte e dois por cento.",309
+beats/08-loteamento.mp3,"A prefeitura aprovou o loteamento Recanto do Bosque, com trezentos e trinta lotes. A empresa precisa fazer água, esgoto, energia e asfalto, e deixa cento e quinze lotes como garantia.",183
+beats/09-escola-2027.mp3,"Para quem tem criança na escola municipal: as aulas de 2027 vão de vinte e cinco de janeiro a dezessete de dezembro, com duzentos dias letivos e férias em julho.",161
+beats/10-rotina.mp3,"Há ainda atos de rotina: férias, licenças, um contrato temporário, fiscais de contratos e um registro de preços de gases medicinais para o SAMU, sem valor publicado.",165
+beats/11-perguntas.mp3,"Ficam perguntas: como votou cada vereador? Quanto a nova lei da Unirg vai custar, inclusive com efeitos que voltam a 2008 e 2021? Quem vai dirigir as escolas? E o contrato do show já estava no portal nacional no dia da apresentação?",232
+beats/12-fontes.mp3,"É isso por hoje. Confira no Diário Oficial, pergunte pela Lei de Acesso à Informação e, se achar um erro, me avise. Até a próxima!",130
+qa/salarios.mp3,Não. A Lei 2.888 vale a partir de 2029. Já a da prefeita e do vice vale a partir de janeiro de 2027.,100
+qa/unirg.mp3,O texto publicado não traz o custo total. Essa é uma pergunta para fazer à Fundação.,84
+qa/escolas.mp3,Os decretos os exoneram da função de diretor ou coordenador. Não falam em saída do serviço público.,99
+qa/folga.mp3,"24 e 31 de dezembro. Em 23/12, das 8h às 12h; em 4 de janeiro, das 8h às 14h.",77
+qa/camara.mp3,"O Diário publica as leis, mas não mostra o voto de cada um. É preciso olhar o portal da Câmara.",95
+system/ask-prompt.mp3,Ficou com alguma dúvida? Escolha uma pergunta abaixo ou escreva a sua.,70
+system/not-found.mp3,Ainda não tenho uma resposta preparada para isso. Tente uma destas perguntas.,77
+system/thinking.mp3,Deixe-me pensar…,16

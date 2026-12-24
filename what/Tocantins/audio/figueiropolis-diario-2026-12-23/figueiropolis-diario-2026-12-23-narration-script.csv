@@ -1,0 +1,21 @@
+﻿file,text,characters
+beats/01-bom-dia.mp3,"Bom dia! Vamos ver o Diário Oficial de Figueirópolis, edição setecentos e vinte e três, de vinte e três de dezembro de 2026.",124
+beats/02-em-resumo.mp3,"Em resumo: sete contratos foram prorrogados por mais um ano, somando cerca de trezentos e vinte e dois mil reais.",113
+beats/03-prazos.mp3,"Os novos prazos cobrem todo o ano de 2027. A lei permite prorrogar serviços e fornecimentos contínuos, com condições.",117
+beats/04-o-total.mp3,"Por área: cento e cinquenta e seis mil na prefeitura, cento e trinta e um mil na saúde e trinta e quatro mil na educação, aproximadamente.",138
+beats/05-sa-de.mp3,"Na saúde, seguem a manutenção dos aparelhos e a coleta do lixo hospitalar e dos postos.",87
+beats/06-comunica-o.mp3,"Uma mesma empresa tem dois contratos de comunicação, um com a prefeitura e outro com a saúde. Vale saber o que cada um entrega.",127
+beats/07-ilumina-o.mp3,"Para a iluminação pública, o contrato de eletricista foi prorrogado pela segunda vez, por sessenta mil reais.",109
+beats/08-papel-e-gr-fica.mp3,Também seguem o papel para a educação e o material gráfico da prefeitura.,73
+beats/09-assinaturas.mp3,"Todos foram assinados antes do começo de 2027, entre os dias dezoito e vinte e três.",84
+beats/10-o-que-falta.mp3,"O Diário publica resumos. Para saber por que prorrogar, é preciso pedir os processos completos.",95
+beats/11-perguntas.mp3,"Ficam perguntas sobre preços, edital, fiscalização e a divisão do trabalho de comunicação.",90
+beats/12-fontes.mp3,"É isso por hoje. Confira no Diário Oficial, pergunte pela Lei de Acesso à Informação e, se achar um erro, me avise.",115
+qa/total.mp3,"R$ 322.372,50, somando os sete valores publicados. Não é o valor já pago.",73
+qa/meta.mp3,"Os extratos mostram contratantes diferentes, Prefeitura e Fundo de Saúde. A divisão de tarefas precisa ser confirmada.",118
+qa/licitacao.mp3,Seis citam dispensa de licitação e o do papel cita pregão.,58
+qa/prazo.mp3,De 1º de janeiro a 31 de dezembro de 2027.,42
+qa/irregular.mp3,Os extratos não permitem concluir isso. Eles levantam perguntas que os processos completos podem responder.,107
+system/ask-prompt.mp3,Ficou com alguma dúvida? Escolha uma pergunta abaixo ou escreva a sua.,70
+system/not-found.mp3,Ainda não tenho uma resposta preparada para isso. Tente uma destas perguntas.,77
+system/thinking.mp3,Deixe-me pensar…,16

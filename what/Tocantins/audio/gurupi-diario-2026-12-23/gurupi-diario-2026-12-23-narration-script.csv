@@ -1,0 +1,21 @@
+﻿file,text,characters
+beats/01-bom-dia.mp3,"Bom dia! Vamos ver o que saiu no Diário Oficial de Gurupi, edição 1632, de 23 de dezembro de 2026. São catorze atos em sete páginas.",132
+beats/02-em-resumo.mp3,"Os destaques: mais dinheiro na obra de uma praça, uma consultoria contratada sem licitação, vinte empresas habilitadas pelo plano dos servidores e seis planos sociais aprovados.",177
+beats/03-obra.mp3,"A revitalização da praça do Setor Sol Nascente ganhou um aditivo. Entra mais serviço, sai outro, e o contrato passa para setecentos e sessenta e um mil, novecentos e quarenta e quatro reais e vinte e dois centavos. São dezoito vírgula três por cento a mais.",257
+beats/04-prazos.mp3,"O aditivo foi assinado em treze de novembro, mas saiu no Diário só hoje. O novo prazo da obra acabou em catorze de dezembro. O texto não diz se ela foi concluída.",162
+beats/05-consultoria.mp3,"A Educação contratou sem licitação uma consultoria por vinte e oito mil, trezentos e noventa e nove reais, para planejar as compras de 2027. A lei permite isso em valores baixos.",178
+beats/06-sa-de.mp3,O instituto de assistência dos servidores habilitou vinte empresas de saúde. Isso ainda não é pagamento. Quem quiser recorrer tem três dias úteis a partir de hoje.,163
+beats/07-refis.mp3,"Para o mutirão de negociação de dívidas, a Finanças indicou quem confere as notas de hospedagem e de material de rede. Os valores não foram publicados.",151
+beats/08-social.mp3,"O Conselho de Assistência Social aprovou seis planos para o ano que vem: três CRAS, o acolhimento de crianças, a Casa do Idoso e o Bolsa Família. O Diário não traz metas nem valores.",182
+beats/09-pessoal.mp3,Há também dois atos de rotina sobre férias: um no trânsito e outro no instituto dos servidores.,95
+beats/10-aus-ncias.mp3,"Também importa o que não apareceu: nesta edição não há decretos, nomeações, diárias nem votações da Câmara.",107
+beats/11-perguntas.mp3,Ficam perguntas: a praça ficou pronta? Quanto custam os itens do REFIS? Quanto cada plano social vai gastar? Perguntar não é acusar.,132
+beats/12-fontes.mp3,"É isso por hoje. Confira no Diário Oficial, pergunte pela Lei de Acesso à Informação e, se achar um erro, me avise. Até a próxima!",130
+qa/obra.mp3,"O líquido é de R$ 117.845,22, ou 18,30%. O contrato passa a R$ 761.944,22.",74
+qa/dispensa.mp3,"O termo cita o art. 75, II, da Lei 14.133, que permite contratação direta em valores baixos. O valor é R$ 28.399,00.",116
+qa/cred.mp3,Ainda não há valor publicado. Elas foram habilitadas e há prazo de recurso de 3 dias úteis.,91
+qa/social.mp3,"Esta edição não informa. Os planos foram aprovados, mas não foram publicados aqui.",82
+qa/faltam.mp3,Nada sobre votações aparece nesta edição. É preciso olhar o portal da Câmara.,77
+system/ask-prompt.mp3,Ficou com alguma dúvida? Escolha uma pergunta abaixo ou escreva a sua.,70
+system/not-found.mp3,Ainda não tenho uma resposta preparada para isso. Tente uma destas perguntas.,77
+system/thinking.mp3,Deixe-me pensar…,16

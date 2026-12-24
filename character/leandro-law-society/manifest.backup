@@ -1,0 +1,1124 @@
+[
+  {
+    "id": 1,
+    "name": "presenting-explaining-side",
+    "story_name": "the-role",
+    "pose_label": "Presenting / Explaining to the Side",
+    "file": "poses/pose-01-the-role.png",
+    "expression": "happy",
+    "source": "sheet-1:r1c1",
+    "w": 176,
+    "h": 352,
+    "feet_x": 49,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 2,
+    "name": "shrugging-open-palms",
+    "story_name": "why-it-matters",
+    "pose_label": "Shrugging / Open Palms",
+    "file": "poses/pose-02-why-it-matters.png",
+    "expression": "neutral",
+    "source": "sheet-1:r3c1",
+    "w": 199,
+    "h": 351,
+    "feet_x": 99,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 3,
+    "name": "pointing-at-open-hand",
+    "story_name": "big-picture",
+    "pose_label": "Pointing at Open Hand / Making a Point",
+    "file": "poses/pose-03-big-picture.png",
+    "expression": "neutral",
+    "source": "sheet-1:r2c2",
+    "w": 135,
+    "h": 350,
+    "feet_x": 42,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 4,
+    "name": "comparing-levels",
+    "story_name": "the-act",
+    "pose_label": "Comparing Levels / Calm Explanation",
+    "file": "poses/pose-04-the-act.png",
+    "expression": "neutral",
+    "source": "sheet-1:r2c1",
+    "w": 131,
+    "h": 352,
+    "feet_x": 70,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 5,
+    "name": "thinking-pointing-to-temple",
+    "story_name": "dates",
+    "pose_label": "Thinking / Pointing to Temple",
+    "file": "poses/pose-05-dates.png",
+    "expression": "think",
+    "source": "sheet-1:r1c2",
+    "w": 123,
+    "h": 351,
+    "feet_x": 73,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 6,
+    "name": "casual-hand-in-pocket",
+    "story_name": "priorities",
+    "pose_label": "Casual Gesture / Hand in Pocket",
+    "file": "poses/pose-06-priorities.png",
+    "expression": "think",
+    "source": "sheet-1:r3c2",
+    "w": 166,
+    "h": 351,
+    "feet_x": 73,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 7,
+    "name": "surprised-emphatic-whoa",
+    "story_name": "alb",
+    "pose_label": "Surprised / Emphatic Whoa",
+    "file": "poses/pose-07-alb.png",
+    "expression": "surprised",
+    "source": "sheet-2:r1c1",
+    "w": 203,
+    "h": 353,
+    "feet_x": 89,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 8,
+    "name": "framing-explaining-concept",
+    "story_name": "complaints",
+    "pose_label": "Framing / Explaining a Concept",
+    "file": "poses/pose-08-complaints.png",
+    "expression": "neutral",
+    "source": "sheet-2:r1c2",
+    "w": 119,
+    "h": 351,
+    "feet_x": 62,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 9,
+    "name": "skeptical-measuring-small-amount",
+    "story_name": "requirements",
+    "pose_label": "Skeptical / Measuring a Small Amount",
+    "file": "poses/pose-09-requirements.png",
+    "expression": "think",
+    "source": "sheet-2:r2c1",
+    "w": 161,
+    "h": 351,
+    "feet_x": 88,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 10,
+    "name": "stop-calm-wave",
+    "story_name": "abs-llsp",
+    "pose_label": "Stop / Calm Wave",
+    "file": "poses/pose-10-abs-llsp.png",
+    "expression": "sad",
+    "source": "sheet-2:r2c2",
+    "w": 138,
+    "h": 349,
+    "feet_x": 78,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 11,
+    "name": "friendly-greeting-welcome",
+    "story_name": "deliverables",
+    "pose_label": "Friendly Greeting / Welcome",
+    "file": "poses/pose-11-deliverables.png",
+    "expression": "happy",
+    "source": "sheet-2:r3c1",
+    "w": 183,
+    "h": 352,
+    "feet_x": 78,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 12,
+    "name": "sincere-framing-at-chest",
+    "story_name": "waves",
+    "pose_label": "Sincere Explanation / Framing at Chest",
+    "file": "poses/pose-12-waves.png",
+    "expression": "neutral",
+    "source": "sheet-2:r3c2",
+    "w": 127,
+    "h": 351,
+    "feet_x": 68,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 13,
+    "name": "excited-double-point-inward",
+    "story_name": "zoom-in-2027",
+    "pose_label": "Excited / Double Point Inward",
+    "file": "poses/pose-13-zoom-in-2027.png",
+    "expression": "surprised",
+    "source": "sheet-3:r1c1",
+    "w": 144,
+    "h": 341,
+    "feet_x": 70,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 14,
+    "name": "making-key-point-idea",
+    "story_name": "the-loop",
+    "pose_label": "Making a Key Point / Idea",
+    "file": "poses/pose-14-the-loop.png",
+    "expression": "happy",
+    "source": "sheet-3:r1c2",
+    "w": 154,
+    "h": 352,
+    "feet_x": 104,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 15,
+    "name": "thumbs-up-presenting",
+    "story_name": "verdict",
+    "pose_label": "Thumbs Up & Presenting",
+    "file": "poses/pose-15-verdict.png",
+    "expression": "happy",
+    "source": "sheet-3:r2c1",
+    "w": 163,
+    "h": 353,
+    "feet_x": 73,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 16,
+    "name": "neutral-resting-stand",
+    "story_name": "idle",
+    "pose_label": "Neutral / Resting Stand",
+    "file": "poses/pose-16-idle.png",
+    "expression": "neutral",
+    "source": "sheet-3:r2c2",
+    "w": 121,
+    "h": 352,
+    "feet_x": 60,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 17,
+    "name": "hand-on-heart-sincere",
+    "story_name": "talking",
+    "pose_label": "Hand on Heart / Sincere",
+    "file": "poses/pose-17-talking.png",
+    "expression": "neutral",
+    "source": "sheet-3:r3c1",
+    "w": 121,
+    "h": 352,
+    "feet_x": 55,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 18,
+    "name": "cross-legged-seated-calm",
+    "story_name": "listening",
+    "pose_label": "Cross-Legged / Seated Calm",
+    "file": "poses/pose-18-listening.png",
+    "expression": "neutral",
+    "source": "sheet-3:r3c2",
+    "w": 215,
+    "h": 283,
+    "feet_x": 120,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 19,
+    "name": "pointing-up-number-one",
+    "story_name": "point-up",
+    "pose_label": "Pointing Up / Number One / Making a Point",
+    "file": "poses/pose-N1.png",
+    "expression": "neutral",
+    "source": "law-story:r4c1",
+    "w": 132,
+    "h": 351,
+    "feet_x": 74,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 20,
+    "name": "one-handed-presentation",
+    "story_name": "present",
+    "pose_label": "One-Handed Presentation / Offering to the Side",
+    "file": "poses/pose-N2.png",
+    "expression": "neutral",
+    "source": "law-story:r4c2",
+    "w": 191,
+    "h": 351,
+    "feet_x": 68,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 21,
+    "name": "clipboard-pen-notes",
+    "story_name": "notes",
+    "pose_label": "Clipboard & Pen / Taking Notes",
+    "file": "poses/pose-N3.png",
+    "expression": "neutral",
+    "source": "law-story:r4c3",
+    "w": 122,
+    "h": 351,
+    "feet_x": 61,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 22,
+    "name": "clasped-hands-attentive-listener",
+    "story_name": "hands-clasped",
+    "pose_label": "Clasped Hands / Attentive Listener",
+    "file": "poses/pose-N4.png",
+    "expression": "neutral",
+    "source": "law-story:r4c4",
+    "w": 118,
+    "h": 351,
+    "feet_x": 58,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 23,
+    "name": "gentle-wave-soft-stop",
+    "story_name": "stop",
+    "pose_label": "Gentle Wave / Soft Stop",
+    "file": "poses/pose-N5.png",
+    "expression": "sad",
+    "source": "law-story:r4c5",
+    "w": 140,
+    "h": 351,
+    "feet_x": 80,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 24,
+    "name": "framing-connecting-this-big",
+    "story_name": "pinch",
+    "pose_label": "Framing / Connecting / This Big Gesture",
+    "file": "poses/pose-N6.png",
+    "expression": "surprised",
+    "source": "law-story:r4c6",
+    "w": 141,
+    "h": 351,
+    "feet_x": 71,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 25,
+    "name": "sweep-map",
+    "story_name": "sweep-map",
+    "pose_label": "Sweep Map",
+    "file": "poses/A5_sweep-map.png",
+    "expression": "neutral",
+    "source": "poses",
+    "w": 112,
+    "h": 351,
+    "feet_x": 48,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 26,
+    "name": "blank-signature",
+    "story_name": "blank-signature",
+    "pose_label": "Blank Signature",
+    "file": "poses/A6_blank-signature.png",
+    "expression": "neutral",
+    "source": "poses",
+    "w": 135,
+    "h": 351,
+    "feet_x": 56,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 27,
+    "name": "weighing",
+    "story_name": "weighing",
+    "pose_label": "Weighing",
+    "file": "poses/B3_weighing.png",
+    "expression": "think",
+    "source": "poses",
+    "w": 111,
+    "h": 351,
+    "feet_x": 56,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 28,
+    "name": "chain-links",
+    "story_name": "chain-links",
+    "pose_label": "Chain Links",
+    "file": "poses/C5_chain-links.png",
+    "expression": "neutral",
+    "source": "poses",
+    "w": 119,
+    "h": 351,
+    "feet_x": 60,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 29,
+    "name": "pull-together",
+    "story_name": "pull-together",
+    "pose_label": "Pull Together",
+    "file": "poses/D1_pull-together.png",
+    "expression": "happy",
+    "source": "poses",
+    "w": 115,
+    "h": 351,
+    "feet_x": 57,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 30,
+    "name": "ask-below",
+    "story_name": "ask-below",
+    "pose_label": "Ask Below",
+    "file": "poses/D4_ask-below.png",
+    "expression": "happy",
+    "source": "poses",
+    "w": 114,
+    "h": 351,
+    "feet_x": 54,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 31,
+    "name": "holding-calendar",
+    "story_name": "holding-calendar",
+    "pose_label": "Holding Calendar",
+    "file": "poses/pose-31-holding-calendar.png",
+    "expression": "neutral",
+    "source": "v4-evidence:r1c1",
+    "w": 152,
+    "h": 351,
+    "feet_x": 55,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 32,
+    "name": "magnifier-inspect",
+    "story_name": "magnifier-inspect",
+    "pose_label": "Magnifier Inspect",
+    "file": "poses/pose-32-magnifier-inspect.png",
+    "expression": "think",
+    "source": "v4-evidence:r1c2",
+    "w": 136,
+    "h": 340,
+    "feet_x": 54,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 33,
+    "name": "folders-stack",
+    "story_name": "folders-stack",
+    "pose_label": "Folders Stack",
+    "file": "poses/pose-33-folders-stack.png",
+    "expression": "happy",
+    "source": "v4-evidence:r1c3",
+    "w": 127,
+    "h": 353,
+    "feet_x": 65,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 34,
+    "name": "checklist-tick",
+    "story_name": "checklist-tick",
+    "pose_label": "Checklist Tick",
+    "file": "poses/pose-34-checklist-tick.png",
+    "expression": "happy",
+    "source": "v4-evidence:r2c1",
+    "w": 151,
+    "h": 351,
+    "feet_x": 54,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 35,
+    "name": "laptop-systems",
+    "story_name": "laptop-systems",
+    "pose_label": "Laptop Systems",
+    "file": "poses/pose-35-laptop-systems.png",
+    "expression": "neutral",
+    "source": "v4-evidence:r2c2",
+    "w": 149,
+    "h": 349,
+    "feet_x": 59,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 36,
+    "name": "open-register",
+    "story_name": "open-register",
+    "pose_label": "Open Register",
+    "file": "poses/pose-36-open-register.png",
+    "expression": "neutral",
+    "source": "v4-evidence:r2c3",
+    "w": 120,
+    "h": 351,
+    "feet_x": 60,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 37,
+    "name": "shield-protect",
+    "story_name": "shield-protect",
+    "pose_label": "Shield Protect",
+    "file": "poses/pose-37-shield-protect.png",
+    "expression": "neutral",
+    "source": "v4-concepts:r1c1",
+    "w": 145,
+    "h": 351,
+    "feet_x": 59,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 38,
+    "name": "firm-building",
+    "story_name": "firm-building",
+    "pose_label": "Firm Building",
+    "file": "poses/pose-38-firm-building.png",
+    "expression": "neutral",
+    "source": "v4-concepts:r1c2",
+    "w": 149,
+    "h": 351,
+    "feet_x": 52,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 39,
+    "name": "complaint-envelope",
+    "story_name": "complaint-envelope",
+    "pose_label": "Complaint Envelope",
+    "file": "poses/pose-39-complaint-envelope.png",
+    "expression": "neutral",
+    "source": "v4-concepts:r1c3",
+    "w": 119,
+    "h": 350,
+    "feet_x": 62,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 40,
+    "name": "oversight-level",
+    "story_name": "oversight-level",
+    "pose_label": "Oversight Level",
+    "file": "poses/pose-40-oversight-level.png",
+    "expression": "think",
+    "source": "v4-concepts:r2c1",
+    "w": 119,
+    "h": 349,
+    "feet_x": 63,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 41,
+    "name": "overlapping-waves",
+    "story_name": "overlapping-waves",
+    "pose_label": "Overlapping Waves",
+    "file": "poses/pose-41-overlapping-waves.png",
+    "expression": "surprised",
+    "source": "v4-concepts:r2c2",
+    "w": 141,
+    "h": 351,
+    "feet_x": 57,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 42,
+    "name": "hourglass-deferred",
+    "story_name": "hourglass-deferred",
+    "pose_label": "Hourglass Deferred",
+    "file": "poses/pose-42-hourglass-deferred.png",
+    "expression": "think",
+    "source": "v4-concepts:r2c3",
+    "w": 136,
+    "h": 351,
+    "feet_x": 76,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 43,
+    "name": "suit--welcome-wave",
+    "story_name": "suit--welcome-wave",
+    "pose_label": "Suit: Welcome Wave",
+    "file": "poses/pose-43-suit--welcome-wave.png",
+    "expression": "happy",
+    "source": "v4-suit:r1c1",
+    "w": 131,
+    "h": 351,
+    "feet_x": 72,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 44,
+    "name": "suit--present-side",
+    "story_name": "suit--present-side",
+    "pose_label": "Suit: Present Side",
+    "file": "poses/pose-44-suit--present-side.png",
+    "expression": "happy",
+    "source": "v4-suit:r1c2",
+    "w": 163,
+    "h": 352,
+    "feet_x": 97,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 45,
+    "name": "suit--index-up",
+    "story_name": "suit--index-up",
+    "pose_label": "Suit: Index Up",
+    "file": "poses/pose-45-suit--index-up.png",
+    "expression": "neutral",
+    "source": "v4-suit:r1c3",
+    "w": 124,
+    "h": 351,
+    "feet_x": 66,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 46,
+    "name": "suit--hand-on-heart",
+    "story_name": "suit--hand-on-heart",
+    "pose_label": "Suit: Hand On Heart",
+    "file": "poses/pose-46-suit--hand-on-heart.png",
+    "expression": "neutral",
+    "source": "v4-suit:r2c1",
+    "w": 116,
+    "h": 350,
+    "feet_x": 58,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 47,
+    "name": "suit--case-file",
+    "story_name": "suit--case-file",
+    "pose_label": "Suit: Case File",
+    "file": "poses/pose-47-suit--case-file.png",
+    "expression": "neutral",
+    "source": "v4-suit:r2c2",
+    "w": 149,
+    "h": 351,
+    "feet_x": 68,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 48,
+    "name": "suit--thumbs-up",
+    "story_name": "suit--thumbs-up",
+    "pose_label": "Suit: Thumbs Up",
+    "file": "poses/pose-48-suit--thumbs-up.png",
+    "expression": "happy",
+    "source": "v4-suit:r2c3",
+    "w": 132,
+    "h": 350,
+    "feet_x": 73,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 49,
+    "name": "judge--standing",
+    "story_name": "judge--standing",
+    "pose_label": "Judge: Standing",
+    "file": "poses/pose-49-judge--standing.png",
+    "expression": "neutral",
+    "source": "v4-judge:r1c1",
+    "w": 118,
+    "h": 351,
+    "feet_x": 58,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 50,
+    "name": "judge--explaining",
+    "story_name": "judge--explaining",
+    "pose_label": "Judge: Explaining",
+    "file": "poses/pose-50-judge--explaining.png",
+    "expression": "neutral",
+    "source": "v4-judge:r1c2",
+    "w": 131,
+    "h": 351,
+    "feet_x": 65,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 51,
+    "name": "judge--index-up",
+    "story_name": "judge--index-up",
+    "pose_label": "Judge: Index Up",
+    "file": "poses/pose-51-judge--index-up.png",
+    "expression": "neutral",
+    "source": "v4-judge:r1c3",
+    "w": 141,
+    "h": 351,
+    "feet_x": 72,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 52,
+    "name": "judge--reading-report",
+    "story_name": "judge--reading-report",
+    "pose_label": "Judge: Reading Report",
+    "file": "poses/pose-52-judge--reading-report.png",
+    "expression": "think",
+    "source": "v4-judge:r2c1",
+    "w": 145,
+    "h": 348,
+    "feet_x": 66,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 53,
+    "name": "judge--oversight",
+    "story_name": "judge--oversight",
+    "pose_label": "Judge: Oversight",
+    "file": "poses/pose-53-judge--oversight.png",
+    "expression": "neutral",
+    "source": "v4-judge:r2c2",
+    "w": 136,
+    "h": 351,
+    "feet_x": 66,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 54,
+    "name": "judge--open-invite",
+    "story_name": "judge--open-invite",
+    "pose_label": "Judge: Open Invite",
+    "file": "poses/pose-54-judge--open-invite.png",
+    "expression": "happy",
+    "source": "v4-judge:r2c3",
+    "w": 181,
+    "h": 351,
+    "feet_x": 90,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 55,
+    "name": "tee--welcome-wave",
+    "story_name": "tee--welcome-wave",
+    "pose_label": "Tee: Welcome Wave",
+    "file": "poses/pose-55-tee--welcome-wave.png",
+    "expression": "happy",
+    "source": "v4-tee:r1c1",
+    "w": 140,
+    "h": 350,
+    "feet_x": 83,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 56,
+    "name": "tee--point-side",
+    "story_name": "tee--point-side",
+    "pose_label": "Tee: Point Side",
+    "file": "poses/pose-56-tee--point-side.png",
+    "expression": "happy",
+    "source": "v4-tee:r1c2",
+    "w": 107,
+    "h": 352,
+    "feet_x": 46,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 57,
+    "name": "tee--shrug",
+    "story_name": "tee--shrug",
+    "pose_label": "Tee: Shrug",
+    "file": "poses/pose-57-tee--shrug.png",
+    "expression": "neutral",
+    "source": "v4-tee:r1c3",
+    "w": 190,
+    "h": 350,
+    "feet_x": 95,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 58,
+    "name": "tee--thinking",
+    "story_name": "tee--thinking",
+    "pose_label": "Tee: Thinking",
+    "file": "poses/pose-58-tee--thinking.png",
+    "expression": "think",
+    "source": "v4-tee:r2c1",
+    "w": 114,
+    "h": 352,
+    "feet_x": 67,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 59,
+    "name": "tee--idle",
+    "story_name": "tee--idle",
+    "pose_label": "Tee: Idle",
+    "file": "poses/pose-59-tee--idle.png",
+    "expression": "neutral",
+    "source": "v4-tee:r2c2",
+    "w": 112,
+    "h": 351,
+    "feet_x": 55,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 60,
+    "name": "tee--thumbs-up",
+    "story_name": "tee--thumbs-up",
+    "pose_label": "Tee: Thumbs Up",
+    "file": "poses/pose-60-tee--thumbs-up.png",
+    "expression": "happy",
+    "source": "v4-tee:r2c3",
+    "w": 127,
+    "h": 351,
+    "feet_x": 70,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 61,
+    "name": "tee-lawscot--welcome-wave",
+    "story_name": "tee-lawscot--welcome-wave",
+    "pose_label": "Tee Lawscot: Welcome Wave",
+    "file": "poses/pose-61-tee-lawscot--welcome-wave.png",
+    "expression": "happy",
+    "source": "v4-tee-lawscot:r1c1",
+    "w": 139,
+    "h": 351,
+    "feet_x": 81,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 62,
+    "name": "tee-lawscot--point-side",
+    "story_name": "tee-lawscot--point-side",
+    "pose_label": "Tee Lawscot: Point Side",
+    "file": "poses/pose-62-tee-lawscot--point-side.png",
+    "expression": "happy",
+    "source": "v4-tee-lawscot:r1c2",
+    "w": 151,
+    "h": 352,
+    "feet_x": 85,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 63,
+    "name": "tee-lawscot--shrug",
+    "story_name": "tee-lawscot--shrug",
+    "pose_label": "Tee Lawscot: Shrug",
+    "file": "poses/pose-63-tee-lawscot--shrug.png",
+    "expression": "neutral",
+    "source": "v4-tee-lawscot:r1c3",
+    "w": 182,
+    "h": 351,
+    "feet_x": 90,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 64,
+    "name": "tee-lawscot--thinking",
+    "story_name": "tee-lawscot--thinking",
+    "pose_label": "Tee Lawscot: Thinking",
+    "file": "poses/pose-64-tee-lawscot--thinking.png",
+    "expression": "think",
+    "source": "v4-tee-lawscot:r2c1",
+    "w": 106,
+    "h": 350,
+    "feet_x": 52,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 65,
+    "name": "tee-lawscot--idle",
+    "story_name": "tee-lawscot--idle",
+    "pose_label": "Tee Lawscot: Idle",
+    "file": "poses/pose-65-tee-lawscot--idle.png",
+    "expression": "neutral",
+    "source": "v4-tee-lawscot:r2c2",
+    "w": 114,
+    "h": 351,
+    "feet_x": 56,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  },
+  {
+    "id": 66,
+    "name": "tee-lawscot--thumbs-up",
+    "story_name": "tee-lawscot--thumbs-up",
+    "pose_label": "Tee Lawscot: Thumbs Up",
+    "file": "poses/pose-66-tee-lawscot--thumbs-up.png",
+    "expression": "happy",
+    "source": "v4-tee-lawscot:r2c3",
+    "w": 126,
+    "h": 351,
+    "feet_x": 68,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+﻿file,text,characters
+beats/01-a-pergunta.mp3,A voz dos pais aparece na escolha dos diretores? Vamos ver o que os documentos mostram e o que ainda falta.,107
+beats/02-em-resumo.mp3,"Em resumo: não sabemos quanto pesa cada grupo, nem quantos deixaram de votar.",77
+beats/03-quem-vota.mp3,"Como a urna é única, a apuração não separa os grupos. Mas as listas de assinaturas podem mostrar quantos de cada grupo compareceram.",132
+beats/04-percentuais.mp3,A resposta direta é: esses percentuais não foram publicados. Peça as listas de votantes e as atas de cada escola.,113
+beats/05-c-lculo.mp3,"Este é só um teto, supondo que o quadro de 2024 era parecido com o atual. Não diz quantos pais votaram.",103
+beats/06-por-escola.mp3,"Os totais variam bastante. Sem o número de eleitores aptos, não dá para calcular a participação.",96
+beats/07-participa-o.mp3,Não localizei nenhuma análise sobre baixa participação. A Câmara pode perguntar à Secretaria se ela existe.,107
+beats/08-empresas.mp3,Não confirmei contratação de empresa a cada dois anos. A de dois mil e vinte e seis está documentada.,101
+beats/09-as-provas.mp3,"Em dois mil e vinte e quatro, a soma das tabelas não bate com o total de cem pontos. Vale pedir explicação.",107
+beats/10-custo.mp3,"O preço foi o menor entre quatro propostas. Para julgar se valeu a pena, faltam os resultados.",94
+beats/11-perguntas.mp3,"Estas são as perguntas para levar à Câmara. Peça sempre números por escola e por grupo, sem identificar pessoas.",112
+beats/12-fontes.mp3,Confira as fontes e peça os dados que faltam. Assim a conversa sobre participação fica baseada em números.,106
+qa/pais.mp3,Esse número não foi publicado nos documentos analisados. Peça a lista de aptos e de votantes por segmento.,106
+qa/equipe.mp3,"Não dá para saber o percentual real. Pelo cálculo hipotético, a equipe daria no máximo cerca de 42% dos votos dos eleitos em 2024.",130
+qa/alunos.mp3,Só votam os maiores de 10 anos. O percentual não foi publicado.,63
+qa/prova.mp3,"Em 2026: títulos, prova de conhecimentos, plano de gestão e entrevista. Os pesos estão no Edital 04/2026, que não consultei na íntegra.",135
+qa/custo.mp3,"Ainda não dá para concluir. Sabemos o preço, R$ 37.700, mas não vi relatório de entregas nem de resultados.",107
+system/ask-prompt.mp3,Ficou com alguma dúvida? Escolha uma pergunta abaixo ou escreva a sua.,70
+system/not-found.mp3,Ainda não tenho uma resposta preparada para isso. Tente uma destas perguntas.,77
+system/thinking.mp3,Deixe-me pensar…,16

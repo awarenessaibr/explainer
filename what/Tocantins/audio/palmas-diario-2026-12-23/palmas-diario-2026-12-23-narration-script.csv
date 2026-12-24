@@ -1,0 +1,20 @@
+﻿file,text,characters
+beats/01-bom-dia.mp3,"Bom dia! Vamos ver o Diário Oficial de Palmas, edição quatro mil e cem.",71
+beats/02-em-resumo.mp3,"Em resumo: orçamento, pessoal da saúde, contas antigas das escolas e taxas.",75
+beats/03-or-amento.mp3,A prefeitura pode ajustar limites do orçamento em até quarenta e seis milhões de reais.,87
+beats/04-sa-de.mp3,"Cinquenta e cinco médicos ganham o adicional, e onze enfermeiros deixam a função nas equipes.",93
+beats/05-zeladoria.mp3,"Na zeladoria urbana, cinco pessoas são contratadas e cinco contratos terminam.",78
+beats/06-d-vidas.mp3,"As escolas reconheceram contas antigas, a maioria de alimentos, e uma reforma.",78
+beats/07-compras.mp3,"A saúde assinou cinco contratos de materiais, para o SAMU e a enfermagem.",73
+beats/08-congresso.mp3,Cinco inscrições em um congresso custaram trinta mil reais. Vale perguntar por que o ato veio depois do uso.,108
+beats/09-taxas.mp3,Atenção: as taxas vencem em vinte e nove de janeiro.,52
+beats/10-outros-atos.mp3,Há ainda um comitê contra o assédio e outros atos de rotina.,60
+beats/11-perguntas.mp3,"Ficam perguntas sobre o orçamento, as contas das escolas e as equipes de saúde.",79
+beats/12-fontes.mp3,"Confira no Diário Oficial e, se achar um erro, me avise.",56
+qa/orcamento.mp3,"O texto trata de um limite para ampliar ou reduzir. Não anuncia, por si, um gasto novo.",87
+qa/escolas.mp3,"Os 17 extratos somam R$ 247.390,15.",35
+qa/saude.mp3,A portaria dispensa da função com adicional. Não fala em demissão do cargo.,75
+qa/taxas.mp3,Em 29 de janeiro de 2027.,25
+system/ask-prompt.mp3,Ficou com alguma dúvida? Escolha uma pergunta abaixo ou escreva a sua.,70
+system/not-found.mp3,Ainda não tenho uma resposta preparada para isso. Tente uma destas perguntas.,77
+system/thinking.mp3,Deixe-me pensar…,16

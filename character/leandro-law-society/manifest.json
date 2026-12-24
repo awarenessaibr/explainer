@@ -1120,5 +1120,365 @@
       127,
       373
     ]
+  },
+  {
+    "id": 67,
+    "name": "kilt-saltire--guard-up",
+    "story_name": "kilt-saltire--guard-up",
+    "pose_label": "Kilt Saltire: Guard Up",
+    "file": "poses/pose-67-kilt-saltire--guard-up.png",
+    "expression": "surprised",
+    "source": "v4-kilt-saltire:r1c1",
+    "w": 177,
+    "h": 344,
+    "feet_x": 97,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ],
+    "frame": {
+      "id": 67,
+      "x": 0,
+      "y": 4323,
+      "w": 255,
+      "h": 393,
+      "expression": "surprised",
+      "source": "v4-kilt-saltire:r1c1",
+      "anchor": [
+        127,
+        373
+      ]
+    }
+  },
+  {
+    "id": 68,
+    "name": "kilt-saltire--low-brace",
+    "story_name": "kilt-saltire--low-brace",
+    "pose_label": "Kilt Saltire: Low Brace",
+    "file": "poses/pose-68-kilt-saltire--low-brace.png",
+    "expression": "surprised",
+    "source": "v4-kilt-saltire:r1c2",
+    "w": 186,
+    "h": 314,
+    "feet_x": 82,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ],
+    "frame": {
+      "id": 68,
+      "x": 255,
+      "y": 4323,
+      "w": 255,
+      "h": 393,
+      "expression": "surprised",
+      "source": "v4-kilt-saltire:r1c2",
+      "anchor": [
+        127,
+        373
+      ]
+    }
+  },
+  {
+    "id": 69,
+    "name": "kilt-saltire--halt",
+    "story_name": "kilt-saltire--halt",
+    "pose_label": "Kilt Saltire: Halt",
+    "file": "poses/pose-69-kilt-saltire--halt.png",
+    "expression": "neutral",
+    "source": "v4-kilt-saltire:r1c3",
+    "w": 179,
+    "h": 351,
+    "feet_x": 92,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ],
+    "frame": {
+      "id": 69,
+      "x": 510,
+      "y": 4323,
+      "w": 255,
+      "h": 393,
+      "expression": "neutral",
+      "source": "v4-kilt-saltire:r1c3",
+      "anchor": [
+        127,
+        373
+      ]
+    }
+  },
+  {
+    "id": 70,
+    "name": "kilt-saltire--shield-cover",
+    "story_name": "kilt-saltire--shield-cover",
+    "pose_label": "Kilt Saltire: Shield Cover",
+    "file": "poses/pose-70-kilt-saltire--shield-cover.png",
+    "expression": "think",
+    "source": "v4-kilt-saltire:r2c1",
+    "w": 200,
+    "h": 335,
+    "feet_x": 93,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ],
+    "frame": {
+      "id": 70,
+      "x": 765,
+      "y": 4323,
+      "w": 255,
+      "h": 393,
+      "expression": "think",
+      "source": "v4-kilt-saltire:r2c1",
+      "anchor": [
+        127,
+        373
+      ]
+    }
+  },
+  {
+    "id": 71,
+    "name": "kilt-saltire--advance",
+    "story_name": "kilt-saltire--advance",
+    "pose_label": "Kilt Saltire: Advance",
+    "file": "poses/pose-71-kilt-saltire--advance.png",
+    "expression": "think",
+    "source": "v4-kilt-saltire:r2c2",
+    "w": 190,
+    "h": 344,
+    "feet_x": 83,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ],
+    "frame": {
+      "id": 71,
+      "x": 1020,
+      "y": 4323,
+      "w": 255,
+      "h": 393,
+      "expression": "think",
+      "source": "v4-kilt-saltire:r2c2",
+      "anchor": [
+        127,
+        373
+      ]
+    }
+  },
+  {
+    "id": 72,
+    "name": "kilt-saltire--rest",
+    "story_name": "kilt-saltire--rest",
+    "pose_label": "Kilt Saltire: Rest",
+    "file": "poses/pose-72-kilt-saltire--rest.png",
+    "expression": "neutral",
+    "source": "v4-kilt-saltire:r2c3",
+    "w": 164,
+    "h": 351,
+    "feet_x": 60,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ],
+    "frame": {
+      "id": 72,
+      "x": 1275,
+      "y": 4323,
+      "w": 255,
+      "h": 393,
+      "expression": "neutral",
+      "source": "v4-kilt-saltire:r2c3",
+      "anchor": [
+        127,
+        373
+      ]
+    }
+  },
+  {
+    "id": 73,
+    "name": "kilt-targe--guard-up",
+    "story_name": "kilt-targe--guard-up",
+    "pose_label": "Kilt Targe: Guard Up",
+    "file": "poses/pose-73-kilt-targe--guard-up.png",
+    "expression": "surprised",
+    "source": "v4-kilt-targe:r1c1",
+    "w": 180,
+    "h": 340,
+    "feet_x": 95,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ],
+    "frame": {
+      "id": 73,
+      "x": 0,
+      "y": 4716,
+      "w": 255,
+      "h": 393,
+      "expression": "surprised",
+      "source": "v4-kilt-targe:r1c1",
+      "anchor": [
+        127,
+        373
+      ]
+    }
+  },
+  {
+    "id": 74,
+    "name": "kilt-targe--low-brace",
+    "story_name": "kilt-targe--low-brace",
+    "pose_label": "Kilt Targe: Low Brace",
+    "file": "poses/pose-74-kilt-targe--low-brace.png",
+    "expression": "surprised",
+    "source": "v4-kilt-targe:r1c2",
+    "w": 190,
+    "h": 319,
+    "feet_x": 88,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ],
+    "frame": {
+      "id": 74,
+      "x": 255,
+      "y": 4716,
+      "w": 255,
+      "h": 393,
+      "expression": "surprised",
+      "source": "v4-kilt-targe:r1c2",
+      "anchor": [
+        127,
+        373
+      ]
+    }
+  },
+  {
+    "id": 75,
+    "name": "kilt-targe--halt",
+    "story_name": "kilt-targe--halt",
+    "pose_label": "Kilt Targe: Halt",
+    "file": "poses/pose-75-kilt-targe--halt.png",
+    "expression": "neutral",
+    "source": "v4-kilt-targe:r1c3",
+    "w": 186,
+    "h": 349,
+    "feet_x": 93,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ],
+    "frame": {
+      "id": 75,
+      "x": 510,
+      "y": 4716,
+      "w": 255,
+      "h": 393,
+      "expression": "neutral",
+      "source": "v4-kilt-targe:r1c3",
+      "anchor": [
+        127,
+        373
+      ]
+    }
+  },
+  {
+    "id": 76,
+    "name": "kilt-targe--shield-cover",
+    "story_name": "kilt-targe--shield-cover",
+    "pose_label": "Kilt Targe: Shield Cover",
+    "file": "poses/pose-76-kilt-targe--shield-cover.png",
+    "expression": "think",
+    "source": "v4-kilt-targe:r2c1",
+    "w": 198,
+    "h": 330,
+    "feet_x": 93,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ],
+    "frame": {
+      "id": 76,
+      "x": 765,
+      "y": 4716,
+      "w": 255,
+      "h": 393,
+      "expression": "think",
+      "source": "v4-kilt-targe:r2c1",
+      "anchor": [
+        127,
+        373
+      ]
+    }
+  },
+  {
+    "id": 77,
+    "name": "kilt-targe--advance",
+    "story_name": "kilt-targe--advance",
+    "pose_label": "Kilt Targe: Advance",
+    "file": "poses/pose-77-kilt-targe--advance.png",
+    "expression": "think",
+    "source": "v4-kilt-targe:r2c2",
+    "w": 184,
+    "h": 342,
+    "feet_x": 79,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ],
+    "frame": {
+      "id": 77,
+      "x": 1020,
+      "y": 4716,
+      "w": 255,
+      "h": 393,
+      "expression": "think",
+      "source": "v4-kilt-targe:r2c2",
+      "anchor": [
+        127,
+        373
+      ]
+    }
+  },
+  {
+    "id": 78,
+    "name": "kilt-targe--rest",
+    "story_name": "kilt-targe--rest",
+    "pose_label": "Kilt Targe: Rest",
+    "file": "poses/pose-78-kilt-targe--rest.png",
+    "expression": "neutral",
+    "source": "v4-kilt-targe:r2c3",
+    "w": 159,
+    "h": 351,
+    "feet_x": 60,
+    "edge_touch": 0.0,
+    "anchor": [
+      127,
+      373
+    ],
+    "frame": {
+      "id": 78,
+      "x": 1275,
+      "y": 4716,
+      "w": 255,
+      "h": 393,
+      "expression": "neutral",
+      "source": "v4-kilt-targe:r2c3",
+      "anchor": [
+        127,
+        373
+      ]
+    }
   }
 ]

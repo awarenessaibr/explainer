@@ -1,0 +1,20 @@
+﻿file,text,characters
+beats/01-bom-dia.mp3,"Bom dia! Vamos ver o Diário Oficial de Cariri do Tocantins, edição duzentos e dois.",83
+beats/02-em-resumo.mp3,"Em resumo: muitas saídas de cargos, compras para a escola e equipamentos para a saúde.",86
+beats/03-exonera-es.mp3,Vinte e três pessoas deixam seus cargos no dia trinta e um de dezembro.,71
+beats/04-reas.mp3,"As saídas alcançam assessores, obras, cultura, esporte, saúde, controle e educação.",83
+beats/05-cargos-chave.mp3,Entre os cargos está o de controlador geral do município. Vale saber quem assume.,81
+beats/06-transporte.mp3,A licitação do transporte escolar abre no dia treze de janeiro.,63
+beats/07-merenda.mp3,A licitação da merenda abre no dia onze de janeiro.,51
+beats/08-contrato.mp3,"A prefeitura contratou equipamentos de saúde por trinta e sete mil, quinhentos e cinquenta reais.",97
+beats/09-equipamentos.mp3,São um respirador portátil e bombas que controlam soro e medicamentos.,70
+beats/10-datas.mp3,Anote: merenda no dia onze e transporte no dia treze de janeiro.,64
+beats/11-perguntas.mp3,Ficam perguntas sobre a transição e sobre o começo das aulas.,61
+beats/12-fontes.mp3,"Confira no Diário Oficial e, se achar um erro, me avise.",56
+qa/saidas.mp3,"São 23 exonerações, com efeito em 31 de dezembro de 2026.",57
+qa/motivo.mp3,Os decretos não informam o motivo nem quem substitui.,53
+qa/escola.mp3,Merenda em 11 e transporte em 13 de janeiro de 2027.,52
+qa/saude.mp3,"Ventilador portátil, circuito e bombas de infusão, por R$ 37.550,00.",68
+system/ask-prompt.mp3,Ficou com alguma dúvida? Escolha uma pergunta abaixo ou escreva a sua.,70
+system/not-found.mp3,Ainda não tenho uma resposta preparada para isso. Tente uma destas perguntas.,77
+system/thinking.mp3,Deixe-me pensar…,16

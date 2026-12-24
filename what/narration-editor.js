@@ -116,6 +116,25 @@ body.vl-open.tr-open #tr-side{right:var(--vl-w,min(540px,55vw));max-width:calc(1
 #tr-bub-refs .tr-lbl{font:700 10.5px system-ui;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);margin-right:2px}
 #tr-bub-refs button{border:1px solid var(--c,var(--fg));background:transparent;color:var(--fg);border-radius:99px;padding:2px 8px;font:600 11px ui-monospace,Menlo,monospace;cursor:pointer}
 #tr-bub-refs button:hover{background:var(--c,var(--fg));color:#fff}
+#cfg-side{width:var(--cfg-w,min(320px,90vw))!important;max-width:90vw}
+#cfg-resize{position:fixed;top:0;bottom:0;right:calc(var(--cfg-w,min(320px,90vw)) - 5px);width:10px;z-index:71;cursor:col-resize;touch-action:none;display:none}
+body.cfg-open #cfg-resize{display:block}
+#cfg-resize:hover,#cfg-resize:focus-visible,body.cfg-resizing #cfg-resize{background:color-mix(in srgb,var(--c,#888) 45%,transparent);outline:none}
+body.cfg-resizing{user-select:none;cursor:col-resize}
+.cfg-clip>.cfg-track-body{grid-template-columns:minmax(0,1fr)}
+.cfg-pose-cue{font:italic 12px/1.35 system-ui;color:var(--fg);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body.cc-on #pf>#sv{height:calc(100% - var(--cc-h,48px))}
+body.cc-on:not(.cc-peek) #gd #bub:not(.ask){opacity:0;visibility:hidden;pointer-events:none}
+#cc-line{position:absolute;left:50%;bottom:8px;transform:translateX(-50%);z-index:21;max-width:min(80%,920px);white-space:nowrap;overflow:hidden;padding:6px 18px;border:1px solid var(--line,#000);border-radius:999px;background:var(--card,#fff);color:var(--fg,#000);font:600 18px/1.5 system-ui;pointer-events:none;display:none}
+#cc-line.show{display:block}
+#cc-line span{border-radius:4px;padding:1px 2px;margin:0 -2px}
+#cc-line span.now{background:var(--c,#000);color:#fff}
+.cfg-pose-slot{display:flex;align-items:center;gap:8px}
+.cfg-pose-slot img{width:34px;height:52px;object-fit:contain;flex:none}
+.cfg-pose-slot img:not([src]){visibility:hidden}
+.cfg-pose-slot select{flex:1;min-width:0;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:7px;padding:5px;font:12px system-ui}
+#cfg-char-tracks{flex:none}
+#cfg-char-tracks .cfg-track-list,#cfg-char-tracks .cfg-char-beat-list{max-height:none;overflow:visible}
 #pose-bub-row{margin-top:8px;padding-top:8px;border-top:1px solid var(--line);display:flex;align-items:center;gap:7px}
 #pose-bub-row label{font:700 10.5px system-ui;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);white-space:nowrap}
 #pose-beat-sel{flex:1;min-width:0;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;padding:4px 7px;font:12px system-ui;cursor:pointer}
@@ -1283,6 +1302,9 @@ body.th-open #th-side{transform:translateX(0)}
   initNotesFeature();
   initPoseSpriteMode();
   initCharAnimManager();
+  initCfgResize();
+  initCaptions();
+  initBubble();
   initTranscriptPanel();
   initActorPanel();
   initViolationsPanel();
@@ -1764,6 +1786,29 @@ body.th-open #th-side{transform:translateX(0)}
     const localPoseKey = `explainer-poses.v1:${pagePath}:${cfg.character || 'default'}`;
     const localPoseConfigsKey = `explainer-pose-configs.v1:${pagePath}:${cfg.character || 'default'}`;
 
+    const slotKey = `explainer-pose-slots.v1:${pagePath}:${cfg.character || 'default'}`;
+    let slots = {};
+    try { slots = JSON.parse(localStorage.getItem(slotKey) || '{}') || {}; } catch {}
+    let previewFile = '';
+    let previewUntil = 0;
+    const saveSlots = () => { try { localStorage.setItem(slotKey, JSON.stringify(slots)); return true; } catch { return false; } };
+
+    function baseSequence(clip) {
+      const [kind, ...rest] = clip.split('/');
+      const id = rest.join('/');
+      if (kind === 'qa') return qaSequences[id] || (qaPoses[id] ? [qaPoses[id]] : []);
+      if (kind === 'system') return systemSequences[id] || (systemPoses[id] ? [systemPoses[id]] : []);
+      const idx = Number(id);
+      const cue = beatCueFor(idx);
+      if (!cue) return [];
+      return Array.isArray(cue.sequence) && cue.sequence.length ? cue.sequence : [cue.primary].filter(Boolean);
+    }
+
+    function sequenceFor(clip) {
+      const picks = slots[clip] || {};
+      return baseSequence(clip).map((file, i) => (picks[i] && allFiles.has(picks[i]) ? picks[i] : file));
+    }
+
     function loadLocalPoses() {
       try {
         const raw = JSON.parse(localStorage.getItem(localPoseKey) || '{}');
@@ -1832,59 +1877,6 @@ body.th-open #th-side{transform:translateX(0)}
       if (poseStatusEl) poseStatusEl.textContent = '';
     }
 
-    function setupBubblePoseDropdown() {
-      const bq = document.querySelector('#bq');
-      const qm = document.querySelector('#qm');
-      if (!bq || !qm || !poseList.length || document.querySelector('#pose-bub-row')) return;
-      const row = document.createElement('div');
-      row.id = 'pose-bub-row';
-      const lbl = document.createElement('label');
-      lbl.htmlFor = 'pose-beat-sel';
-      lbl.textContent = 'Pose';
-      const sel = document.createElement('select');
-      sel.id = 'pose-beat-sel';
-      sel.name = 'pose-beat-sel';
-      sel.setAttribute('aria-label', 'Choose character pose for this beat');
-      const autoOpt = document.createElement('option');
-      autoOpt.value = '';
-      autoOpt.textContent = hasStoryCues ? 'Full story animation (auto cues)' : 'Auto (beat expression)';
-      sel.appendChild(autoOpt);
-      const storyPoses = poseList.filter(p => p.group === 'story');
-      const classicPoses = poseList.filter(p => p.group === 'classic');
-      const otherPoses = poseList.filter(p => !p.group);
-      const appendOpt = (parent, p) => {
-        const opt = document.createElement('option');
-        opt.value = p.file;
-        const pretty = String(p.name || p.file).replace(/[-_]+/g, ' ');
-        opt.textContent = p.expression ? `${pretty} (${p.expression})` : pretty;
-        parent.appendChild(opt);
-      };
-      if (storyPoses.length) {
-        const g1 = document.createElement('optgroup');
-        g1.label = 'Story poses (A–G)';
-        storyPoses.forEach(p => appendOpt(g1, p));
-        sel.appendChild(g1);
-      }
-      if (classicPoses.length) {
-        const g2 = document.createElement('optgroup');
-        g2.label = 'Classic poses (LS)';
-        classicPoses.forEach(p => appendOpt(g2, p));
-        sel.appendChild(g2);
-      }
-      otherPoses.forEach(p => appendOpt(sel, p));
-      const st = document.createElement('span');
-      st.id = 'pose-save-status';
-      st.setAttribute('role', 'status');
-      row.append(lbl, sel, st);
-      bq.insertBefore(row, document.querySelector('#tr-bub-refs') || document.querySelector('#note-panel') || qm);
-      sel.addEventListener('keydown', e => e.stopPropagation());
-      sel.addEventListener('change', () => {
-        persistPoseOverride(getBeatIdx(), sel.value);
-      });
-      poseSelectEl = sel;
-      poseStatusEl = st;
-    }
-
     function getBeatIdx() {
       if (typeof window.NARRATION_EDITOR_CURRENT_INDEX === 'function') {
         const idx = window.NARRATION_EDITOR_CURRENT_INDEX();
@@ -1927,18 +1919,18 @@ body.th-open #th-side{transform:translateX(0)}
       const full = (ty + gh).trim();
       if (!full) return null;
       if (full.includes('Do you have a question?')) {
-        return pickFromSequence(systemSequences['ask-prompt']) || systemPoses['ask-prompt'] || null;
+        return pickFromSequence(sequenceFor('system/ask-prompt')) || systemPoses['ask-prompt'] || null;
       }
       if (full.includes('Try one of these')) {
-        return pickFromSequence(systemSequences['not-found']) || systemPoses['not-found'] || null;
+        return pickFromSequence(sequenceFor('system/not-found')) || systemPoses['not-found'] || null;
       }
       if (full.includes('Let me think')) {
-        return pickFromSequence(systemSequences['thinking']) || systemPoses['thinking'] || null;
+        return pickFromSequence(sequenceFor('system/thinking')) || systemPoses['thinking'] || null;
       }
       if (QA.length && (Object.keys(qaPoses).length || Object.keys(qaSequences).length)) {
         const matched = QA.find(q => q && q.a && q.a.trim() === full);
         if (matched) {
-          return pickFromSequence(qaSequences[matched.id]) || qaPoses[matched.id] || null;
+          return pickFromSequence(sequenceFor(`qa/${matched.id}`)) || qaPoses[matched.id] || null;
         }
       }
       return null;
@@ -1949,7 +1941,8 @@ body.th-open #th-side{transform:translateX(0)}
       if (override && allFiles.has(override)) return override;
       if (defaultPoseFile && allFiles.has(defaultPoseFile)) return defaultPoseFile;
       const cue = beatCueFor(idx);
-      if (cue && cue.primary && allFiles.has(cue.primary)) return cue.primary;
+      const first = sequenceFor(`beats/${idx}`)[0] || (cue && cue.primary);
+      if (first && allFiles.has(first)) return first;
       const item = M[idx];
       const expr = item && item.length > 8 ? String(item[8] || '').toLowerCase() : '';
       const exprPool = expr && states.expressions && Array.isArray(states.expressions[expr]) ? states.expressions[expr] : null;
@@ -2059,7 +2052,9 @@ body.th-open #th-side{transform:translateX(0)}
       const gh = document.querySelector('#gh');
       const isWalking = Boolean(gd && gd.classList.contains('walk'));
       const isTalking = Boolean(gd && gd.classList.contains('talk') && gh && gh.textContent && gh.textContent.length > 0);
-      if (override && allFiles.has(override)) {
+      if (previewFile && now < previewUntil) {
+        applyFrame(previewFile, false);
+      } else if (override && allFiles.has(override)) {
         applyFrame(override, false);
       } else if (isWalking && transitionFile && allFiles.has(transitionFile)) {
         const flip = Boolean(gd && gd.classList.contains('side-l'));
@@ -2070,7 +2065,7 @@ body.th-open #th-side{transform:translateX(0)}
           applyFrame(ctxPose, false);
         } else {
           const cue = beatCueFor(idx);
-          const basePose = (cue && cue.primary) || beatPoseFile || idleFrames[0];
+          const basePose = sequenceFor(`beats/${idx}`)[0] || beatPoseFile || idleFrames[0];
           if (cue && cue.swapCue && cue.swap && allFiles.has(cue.swap)) {
             const spoken = String(ty ? ty.textContent : '').toLowerCase();
             if (spoken.includes(String(cue.swapCue).toLowerCase())) {
@@ -2080,7 +2075,7 @@ body.th-open #th-side{transform:translateX(0)}
             }
           }
           if (isTalking) {
-            const seqPose = cue && Array.isArray(cue.sequence) && cue.sequence.length ? pickFromSequence(cue.sequence) : '';
+            const seqPose = pickFromSequence(sequenceFor(`beats/${idx}`));
             applyFrame(seqPose || pickNarrationPose(now, idx, cue, basePose), false);
           } else if (idleAltFrames.length && now >= nextAltAt) {
             altUntil = now + 900;
@@ -2096,7 +2091,6 @@ body.th-open #th-side{transform:translateX(0)}
       requestAnimationFrame(tickPose);
     }
 
-    setupBubblePoseDropdown();
     fetchPoseOverrides();
     requestAnimationFrame(tickPose);
 
@@ -2111,6 +2105,28 @@ body.th-open #th-side{transform:translateX(0)}
       },
       getOverrides: () => ({ ...poseOverrides }),
       getDefaultPose: () => defaultPoseFile,
+      getSlots: () => JSON.parse(JSON.stringify(slots)),
+      getBaseSequence: clip => [...baseSequence(clip)],
+      getSequence: clip => [...sequenceFor(clip)],
+      preview: file => {
+        if (!allFiles.has(file)) return;
+        previewFile = file;
+        previewUntil = performance.now() + 2500;
+      },
+      setSlot: (clip, i, file) => {
+        const picks = { ...(slots[clip] || {}) };
+        if (file && file !== baseSequence(clip)[i]) picks[i] = file;
+        else delete picks[i];
+        if (Object.keys(picks).length) slots[clip] = picks;
+        else delete slots[clip];
+        lastBeatIdx = -1;
+        return saveSlots();
+      },
+      setAllSlots: next => {
+        slots = next && typeof next === 'object' ? JSON.parse(JSON.stringify(next)) : {};
+        lastBeatIdx = -1;
+        saveSlots();
+      },
       setDefaultPose: file => {
         defaultPoseFile = (file && allFiles.has(file)) ? file : '';
         lastBeatIdx = -1;
@@ -2141,6 +2157,8 @@ body.th-open #th-side{transform:translateX(0)}
           }
         }
         poseOverrides = Object.create(null);
+        slots = {};
+        saveSlots();
         lastBeatIdx = -1;
         beatPoseFile = pickBeatPose(getBeatIdx());
         syncPoseDropdown(getBeatIdx());
@@ -2188,6 +2206,370 @@ body.th-open #th-side{transform:translateX(0)}
         return { ...poseOverrides };
       }
     };
+  }
+
+  function initCaptions() {
+    const stage = document.querySelector('#pf');
+    const textBtn = document.querySelector('#tg');
+    const gd = document.querySelector('#gd');
+    const bub = document.querySelector('#bub');
+    const ty = document.querySelector('#ty');
+    const gh = document.querySelector('#gh');
+    if (!stage || !textBtn || !gd || !bub || !ty || !gh || document.querySelector('#cc')) return;
+
+    const key = 'atlas.captions';
+    let on = false;
+    try { on = localStorage.getItem(key) === '1'; } catch {}
+
+    const btn = document.createElement('button');
+    btn.id = 'cc';
+    btn.type = 'button';
+    btn.title = 'One-line captions instead of the speech bubble (C)';
+    textBtn.after(btn);
+
+    const line = document.createElement('div');
+    line.id = 'cc-line';
+    line.setAttribute('aria-hidden', 'true'); // the bubble is already announced to screen readers
+    stage.appendChild(line);
+
+    const paint = () => {
+      btn.textContent = on ? 'Captions on' : 'Captions off';
+      btn.setAttribute('aria-pressed', String(on));
+      document.body.classList.toggle('cc-on', on);
+      if (!on) document.body.classList.remove('cc-peek');
+      const check = document.querySelector('#cfg-captions [data-on]');
+      if (check) check.checked = on;
+    };
+    const toggle = () => {
+      on = !on;
+      try { localStorage.setItem(key, on ? '1' : '0'); } catch {}
+      paint();
+      window.dispatchEvent(new Event('resize'));
+    };
+    btn.onclick = toggle;
+    document.addEventListener('keydown', e => {
+      if (e.key !== 'c' && e.key !== 'C') return;
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      if (e.target instanceof Element && e.target.closest('input,textarea,select,[contenteditable="true"]')) return;
+      toggle();
+    });
+
+    // clicking the character brings the bubble back for that line
+    let downAt = null;
+    gd.addEventListener('pointerdown', e => { downAt = e.button === 0 && e.target.closest('#av') ? [e.clientX, e.clientY] : null; }, true);
+    gd.addEventListener('pointerup', e => {
+      if (on && downAt && Math.hypot(e.clientX - downAt[0], e.clientY - downAt[1]) < 5) document.body.classList.add('cc-peek');
+      downAt = null;
+    }, true);
+    document.querySelector('#pl')?.addEventListener('click', () => document.body.classList.remove('cc-peek'));
+
+    // split the narration into chunks that each fit on one line
+    const measure = document.createElement('canvas').getContext('2d');
+    let chunks = [];
+    let chunkText = '';
+    let chunkWidth = 0;
+    function layout(text, width) {
+      const style = getComputedStyle(line);
+      measure.font = `${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
+      chunks = [];
+      let words = [];
+      for (const m of text.matchAll(/\S+/g)) {
+        const next = [...words.map(w => w.text), m[0]].join(' ');
+        if (words.length && ((prefs.words && words.length >= prefs.words) || measure.measureText(next).width + words.length * 4 > width)) {
+          chunks.push(words);
+          words = [];
+        }
+        words.push({ text: m[0], start: m.index });
+        // end a line early at a full stop, so sentences do not run together
+        if (/[.!?…]$/.test(m[0]) && measure.measureText(words.map(w => w.text).join(' ')).width > width * 0.5) {
+          chunks.push(words);
+          words = [];
+        }
+      }
+      if (words.length) chunks.push(words);
+      chunkText = text;
+      chunkWidth = width;
+    }
+
+    let shownChunk = null;
+    let doneAt = 0;
+    function tick(now) {
+      requestAnimationFrame(tick);
+      if (!bub.classList.contains('on')) document.body.classList.remove('cc-peek');
+      const typed = ty.textContent.length;
+      const text = ty.textContent + gh.textContent;
+      if (gh.textContent) doneAt = 0;
+      else if (!doneAt) doneAt = now;
+      const visible = on && text && typed && gd.classList.contains('talk') && !bub.classList.contains('ask')
+        && !document.body.classList.contains('cc-peek') && (!doneAt || now - doneAt < 1800);
+      line.classList.toggle('show', Boolean(visible));
+      if (!visible) return;
+
+      const width = Math.min(stage.clientWidth * 0.8, 920) - 36;
+      if (text !== chunkText || width !== chunkWidth) { layout(text, width); shownChunk = null; }
+      let chunk = chunks[0];
+      let current = null;
+      for (const c of chunks) {
+        for (const w of c) {
+          if (w.start >= typed) break;
+          chunk = c;
+          current = w;
+        }
+      }
+      if (!chunk) return;
+      if (chunk !== shownChunk) {
+        shownChunk = chunk;
+        line.replaceChildren(...chunk.flatMap((w, i) => {
+          const span = document.createElement('span');
+          span.textContent = w.text;
+          return i ? [' ', span] : [span];
+        }));
+      }
+      const spans = line.querySelectorAll('span');
+      chunk.forEach((w, i) => spans[i].classList.toggle('now', w === current));
+    }
+
+    /* ---- caption settings, in the narration side panel ---- */
+    const styleKey = 'atlas.captions.style';
+    const FONTS = {
+      system: ['System', 'system-ui,sans-serif'],
+      sans: ['Arial', 'Arial,Helvetica,sans-serif'],
+      readable: ['Verdana', 'Verdana,Geneva,sans-serif'],
+      serif: ['Georgia (serif)', 'Georgia,"Times New Roman",serif'],
+      mono: ['Monospace', 'ui-monospace,Menlo,Consolas,monospace']
+    };
+    const DEFAULTS = { font: 'system', size: 18, color: '', highlight: '', background: '', words: 0, box: true };
+    let prefs = { ...DEFAULTS };
+    try { prefs = { ...DEFAULTS, ...JSON.parse(localStorage.getItem(styleKey)) }; } catch {}
+
+    let box = null;
+    function applyStyle() {
+      line.style.fontFamily = (FONTS[prefs.font] || FONTS.system)[1];
+      line.style.fontSize = prefs.size + 'px';
+      line.style.color = prefs.color;
+      line.style.background = prefs.box ? prefs.background : 'transparent';
+      line.style.borderColor = prefs.box ? '' : 'transparent';
+      // without the box, a soft halo keeps the words readable over the picture
+      line.style.textShadow = prefs.box ? '' : '0 0 3px var(--card,#fff), 0 0 6px var(--card,#fff)';
+      if (prefs.highlight) line.style.setProperty('--cc-hl', prefs.highlight);
+      else line.style.removeProperty('--cc-hl');
+      document.body.style.setProperty('--cc-h', Math.max(48, Math.round(prefs.size * 1.5) + 21) + 'px');
+      chunkText = ''; // split the narration again with the new settings
+      if (!box) return;
+      const sample = box.querySelector('.cc-sample');
+      for (const p of ['fontFamily', 'fontSize', 'color', 'background', 'borderColor', 'textShadow']) sample.style[p] = line.style[p];
+      box.querySelector('[data-box]').checked = prefs.box;
+      box.querySelector('[data-k="background"]').disabled = !prefs.box;
+      sample.querySelector('b').style.background = prefs.highlight || '';
+      box.querySelector('[data-out="size"]').textContent = prefs.size + ' px';
+      box.querySelector('[data-out="words"]').textContent = prefs.words ? `up to ${prefs.words} words` : 'fit the line';
+      box.querySelectorAll('[data-k]').forEach(el => {
+        const k = el.dataset.k;
+        el.value = prefs[k] || (el.type === 'color' ? el.dataset.fallback : prefs[k]);
+      });
+    }
+    function save() {
+      try { localStorage.setItem(styleKey, JSON.stringify(prefs)); } catch {}
+      applyStyle();
+      window.dispatchEvent(new Event('resize'));
+    }
+
+    const side = document.querySelector('#cfg-side');
+    if (side) {
+      box = document.createElement('details');
+      box.className = 'cfg-track-group';
+      box.id = 'cfg-captions';
+      const colour = (k, label, fallback) => `<label>${label}<input type="color" data-k="${k}" data-fallback="${fallback}"></label>`;
+      box.innerHTML = `<summary>Captions</summary><div class="cc-cfg">
+        <label class="cc-row"><input type="checkbox" data-on> Show captions</label>
+        <div class="cc-sample">This is how <b>captions</b> look</div>
+        <label class="cc-row"><input type="checkbox" data-box> Outline and background</label>
+        <label>Font<select data-k="font">${Object.entries(FONTS).map(([k, f]) => `<option value="${k}">${f[0]}</option>`).join('')}</select></label>
+        <label><span>Size: <span data-out="size"></span></span><input type="range" data-k="size" min="12" max="36" step="1"></label>
+        <div class="cc-colours">${colour('color', 'Text', '#000000')}${colour('highlight', 'Spoken word', '#1565c0')}${colour('background', 'Background', '#ffffff')}</div>
+        <label><span>Length: <span data-out="words"></span></span><input type="range" data-k="words" min="0" max="20" step="1"></label>
+        <button type="button" class="cfg-rst">Reset captions</button></div>`;
+      const css = document.createElement('style');
+      css.textContent = `#cfg-captions{flex:none}.cc-cfg{display:grid;gap:10px;padding:10px;font:600 12px system-ui}
+.cc-cfg label{display:grid;gap:5px}.cc-cfg .cc-row{display:flex;align-items:center;gap:8px}
+.cc-cfg select{border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;padding:6px 8px;font:600 12px system-ui}
+.cc-cfg input[type=range]{width:100%;accent-color:var(--c)}
+.cc-colours{display:flex;gap:12px}.cc-colours input{width:48px;height:28px;padding:0;border:1px solid var(--line);background:none;cursor:pointer}
+.cc-sample{overflow:hidden;white-space:nowrap;text-align:center;border:1px solid var(--line);border-radius:99px;padding:6px 12px;background:var(--card);color:var(--fg);line-height:1.5}
+.cc-sample b{font:inherit;background:var(--c,#000);color:#fff;border-radius:4px;padding:1px 3px}
+#cc-line span.now{background:var(--cc-hl,var(--c,#000))}`;
+      document.head.appendChild(css);
+      const before = side.querySelector('#cfg-story-tracks') || side.querySelector('.cfg-foot');
+      if (before) before.before(box); else side.appendChild(box);
+      box.addEventListener('input', e => {
+        const k = e.target.dataset.k;
+        if (!k) return;
+        prefs[k] = e.target.type === 'range' ? Number(e.target.value) : e.target.value;
+        save();
+      });
+      box.querySelector('[data-box]').onchange = e => { prefs.box = e.target.checked; save(); };
+      box.querySelector('[data-on]').onchange = e => { if (e.target.checked !== on) toggle(); };
+      box.querySelector('.cfg-rst').onclick = () => { prefs = { ...DEFAULTS }; save(); };
+      // keys used on these controls should not move the story
+      box.addEventListener('keydown', e => { if (e.key !== 'Escape') e.stopPropagation(); });
+    }
+
+    applyStyle();
+    paint();
+    requestAnimationFrame(tick);
+  }
+
+  // Speech bubble: keeps clear of the character at any size, and has its own settings.
+  function initBubble() {
+    const stage = document.querySelector('#pf'), gd = document.querySelector('#gd');
+    const av = document.querySelector('#av'), bub = document.querySelector('#bub');
+    if (!stage || !gd || !av || !bub || typeof window.placeBub !== 'function') return;
+
+    /* ---- position: worked out from the character's scaled size ---- */
+    const original = window.placeBub;
+    function place() {
+      original(); // keeps the page's own handling of the hover hint
+      const scale = parseFloat((/scale\(([\d.]+)/.exec(av.style.transform) || [])[1]) || 1;
+      let gl, gt;
+      const at = /translate\(\s*(-?[\d.]+)px,\s*(-?[\d.]+)px/.exec(gd.style.transform);
+      if (at) { gl = +at[1]; gt = +at[2]; } else return;
+      const W = stage.clientWidth, H = stage.clientHeight, gap = 16, edge = 8;
+      const w = av.offsetWidth * scale, h = av.offsetHeight * scale;
+      const cx = gl + av.offsetLeft + av.offsetWidth / 2;
+      const top = gt + av.offsetTop + av.offsetHeight - h; // the character grows up from the feet
+      const bw = bub.offsetWidth, bh = bub.offsetHeight;
+      const clamp = (v, max) => Math.max(edge, Math.min(v, max - edge));
+      gd.classList.remove('side-l', 'side-r');
+      let x, y, dx = 0, dy = 0;
+      if (top - gap - bh >= edge) { // above the head
+        x = clamp(cx - bw / 2, W - bw); y = top - gap - bh; dx = x + bw / 2 - cx;
+      } else { // beside the head
+        const roomR = W - (cx + w / 2), roomL = cx - w / 2;
+        const right = roomR >= bw + gap + edge || roomR >= roomL;
+        gd.classList.add(right ? 'side-r' : 'side-l');
+        x = clamp(right ? cx + w / 2 + gap : cx - w / 2 - gap - bw, W - bw);
+        y = clamp(top, H - bh);
+        dy = 50 - Math.max(12, top + h * 0.12 - y); // point the tail at the face
+      }
+      Object.assign(bub.style, { left: (x - gl) + 'px', top: (y - gt) + 'px', right: 'auto', bottom: 'auto', transform: 'none' });
+      bub.style.setProperty('--dx', dx + 'px');
+      bub.style.setProperty('--dy', dy + 'px');
+    }
+    window.placeBub = place;
+    new MutationObserver(place).observe(av, { attributes: true, attributeFilter: ['style'] });
+    if (window.ResizeObserver) new ResizeObserver(place).observe(bub);
+    window.addEventListener('resize', () => requestAnimationFrame(place));
+
+    /* ---- settings ---- */
+    const key = 'atlas.bubble.style';
+    const FONTS = {
+      theme: ['Theme font', ''],
+      sans: ['Arial', 'Arial,Helvetica,sans-serif'],
+      readable: ['Verdana', 'Verdana,Geneva,sans-serif'],
+      serif: ['Georgia (serif)', 'Georgia,"Times New Roman",serif'],
+      mono: ['Monospace', 'ui-monospace,Menlo,Consolas,monospace']
+    };
+    const DEFAULTS = { width: 0, font: 'theme', size: 0, color: '', background: '' };
+    let prefs = { ...DEFAULTS };
+    try { prefs = { ...DEFAULTS, ...JSON.parse(localStorage.getItem(key)) }; } catch {}
+    let box = null;
+
+    function apply() {
+      // "important" so that the choice wins over the theme's own bubble rules
+      const set = (prop, value) => value ? bub.style.setProperty(prop, value, 'important') : bub.style.removeProperty(prop);
+      set('width', prefs.width ? `min(${prefs.width}px, calc(100vw - 48px))` : '');
+      set('max-width', prefs.width ? `min(${prefs.width}px, calc(100vw - 48px))` : '');
+      set('font-family', (FONTS[prefs.font] || FONTS.theme)[1]);
+      set('font-size', prefs.size ? prefs.size + 'px' : '');
+      set('color', prefs.color);
+      set('background', prefs.background);
+      bub.classList.toggle('bub-bg', Boolean(prefs.background));
+      bub.style.setProperty('--bub-bg', prefs.background || 'transparent');
+      if (box) {
+        box.querySelector('[data-out="width"]').textContent = prefs.width ? prefs.width + ' px' : 'automatic';
+        box.querySelector('[data-out="size"]').textContent = prefs.size ? prefs.size + ' px' : 'theme default';
+        box.querySelectorAll('[data-k]').forEach(el => {
+          const k = el.dataset.k;
+          el.value = el.type === 'color' ? (prefs[k] || el.dataset.fallback)
+            : el.type === 'range' ? (prefs[k] || el.dataset.fallback) : prefs[k];
+        });
+      }
+      place();
+    }
+
+    const css = document.createElement('style');
+    css.textContent = `#cfg-side>.cfg-track-group{flex:none}
+:root body #gd #bub.bub-bg::after{background:var(--bub-bg)!important}`;
+    document.head.appendChild(css);
+
+    const side = document.querySelector('#cfg-side');
+    if (side) {
+      box = document.createElement('details');
+      box.className = 'cfg-track-group';
+      box.id = 'cfg-bubble';
+      box.innerHTML = `<summary>Speech bubble</summary><div class="cc-cfg">
+        <label><span>Width: <span data-out="width"></span></span><input type="range" data-k="width" data-fallback="380" min="200" max="640" step="10"></label>
+        <label>Font<select data-k="font">${Object.entries(FONTS).map(([k, f]) => `<option value="${k}">${f[0]}</option>`).join('')}</select></label>
+        <label><span>Font size: <span data-out="size"></span></span><input type="range" data-k="size" data-fallback="15" min="12" max="30" step="1"></label>
+        <div class="cc-colours"><label>Text<input type="color" data-k="color" data-fallback="#000000"></label><label>Background<input type="color" data-k="background" data-fallback="#ffffff"></label></div>
+        <button type="button" class="cfg-rst">Reset bubble</button></div>`;
+      const before = side.querySelector('#cfg-captions') || side.querySelector('#cfg-story-tracks') || side.querySelector('.cfg-foot');
+      if (before) before.before(box); else side.appendChild(box);
+      const save = () => { try { localStorage.setItem(key, JSON.stringify(prefs)); } catch {} apply(); };
+      box.addEventListener('input', e => {
+        const k = e.target.dataset.k;
+        if (!k) return;
+        prefs[k] = e.target.type === 'range' ? Number(e.target.value) : e.target.value;
+        save();
+      });
+      box.querySelector('.cfg-rst').onclick = () => { prefs = { ...DEFAULTS }; save(); };
+      box.addEventListener('keydown', e => { if (e.key !== 'Escape') e.stopPropagation(); });
+    }
+    apply();
+  }
+
+  function initCfgResize() {
+    const side = document.querySelector('#cfg-side');
+    if (!side || document.querySelector('#cfg-resize')) return;
+    const key = 'explainer-cfg-width.v1';
+    const handle = document.createElement('div');
+    handle.id = 'cfg-resize';
+    handle.tabIndex = 0;
+    handle.setAttribute('role', 'separator');
+    handle.setAttribute('aria-orientation', 'vertical');
+    handle.setAttribute('aria-label', 'Resize settings panel');
+    handle.title = 'Drag to resize';
+    document.body.appendChild(handle);
+
+    const apply = width => {
+      const w = Math.round(Math.max(280, Math.min(window.innerWidth * 0.9, width)));
+      document.documentElement.style.setProperty('--cfg-w', w + 'px');
+      return w;
+    };
+    const save = w => { try { localStorage.setItem(key, String(w)); } catch {} };
+    try {
+      const saved = parseInt(localStorage.getItem(key) || '', 10);
+      if (Number.isFinite(saved)) apply(saved);
+    } catch {}
+
+    handle.addEventListener('pointerdown', e => {
+      e.preventDefault();
+      handle.setPointerCapture(e.pointerId);
+      document.body.classList.add('cfg-resizing');
+    });
+    handle.addEventListener('pointermove', e => {
+      if (handle.hasPointerCapture(e.pointerId)) apply(window.innerWidth - e.clientX);
+    });
+    handle.addEventListener('lostpointercapture', () => {
+      document.body.classList.remove('cfg-resizing');
+      save(side.offsetWidth);
+    });
+    handle.addEventListener('keydown', e => {
+      if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+      e.preventDefault();
+      e.stopPropagation();
+      save(apply(side.offsetWidth + (e.key === 'ArrowLeft' ? 24 : -24)));
+    });
   }
 
   function initCharAnimManager() {
@@ -2255,7 +2637,8 @@ body.th-open #th-side{transform:translateX(0)}
             mode: 'poses',
             character: cfg.character || '',
             defaultPose: poseCtrl.getDefaultPose() || 'auto',
-            beats: poseCtrl.getOverrides()
+            beats: poseCtrl.getOverrides(),
+            animations: exportAnimations()
           };
           fname = `${cfg.character || 'character'}-animations.json`;
         } else if (typeof charConfigSnapshot === 'function') {
@@ -2372,28 +2755,156 @@ body.th-open #th-side{transform:translateX(0)}
         setStatus('Updated default character pose');
       };
 
-      beatList.replaceChildren();
-      (window.M || []).forEach((m, i) => {
-        const row = document.createElement('div');
-        row.className = 'cfg-char-row';
-        const id = `cfg-char-beat-${i + 1}`;
-        const label = document.createElement('label');
-        label.htmlFor = id;
-        label.textContent = `${String(i + 1).padStart(2, '0')} · ${m[0]}`;
-        const sel = document.createElement('select');
-        sel.id = id;
-        sel.name = `character-animation-beat-${i + 1}`;
-        sel.className = 'cfg-char-sel';
-        const seq = typeof poseCtrl.getBeatSequence === 'function' ? poseCtrl.getBeatSequence(i) : [];
-        const autoLabel = seq.length > 1 ? `Sequence (${seq.length} poses)` : 'Auto (cues / expression)';
-        populatePoseOptions(sel, autoLabel, overrides[String(i)] || '');
-        sel.onchange = () => {
-          poseCtrl.setBeatPose(i, sel.value);
-          setStatus(`Updated beat ${i + 1} pose`);
-        };
-        row.append(label, sel);
-        beatList.append(row);
+      renderClipList(poses, overrides);
+    }
+
+    const openClips = new Set();
+
+    function poseLabel(p) {
+      return String(p.name || p.file).replace(/^.*--/, '').replace(/[-_]+/g, ' ');
+    }
+
+    function fillPoseSelect(sel, poses, first, current) {
+      const opt = (value, text) => {
+        const o = document.createElement('option');
+        o.value = value;
+        o.textContent = text;
+        return o;
+      };
+      sel.append(opt('', first));
+      const groups = [['suit--', 'Suit'], ['judge--', 'Judge robes'], ['tee-lawscot--', 'Law Society T-shirt'], ['tee--', 'Plain T-shirt'], ['kilt-saltire--', 'Red kilt, saltire shield'], ['kilt-targe--', 'Blue-green kilt, carved targe'], ['', 'Everyday']];
+      const used = new Set();
+      groups.forEach(([prefix, title]) => {
+        const og = document.createElement('optgroup');
+        og.label = title;
+        poses.forEach(p => {
+          if (used.has(p.file) || !String(p.name || '').startsWith(prefix)) return;
+          used.add(p.file);
+          og.append(opt(p.file, poseLabel(p)));
+        });
+        if (og.children.length) sel.append(og);
       });
+      sel.value = current || '';
+    }
+
+    function clipText(item) {
+      if (item.beat !== undefined) {
+        const edited = window.NARRATION_EDITOR_STORY_TEXTS;
+        const m = M[item.beat];
+        return String((Array.isArray(edited) && edited[item.beat]) || m[storyTextIndex(m)] || '');
+      }
+      const [kind, id] = item.clip.split('/');
+      if (kind === 'qa') return String(((window.QA || []).find(q => q.id === id) || {}).a || '');
+      return typeof SYS !== 'undefined' ? String(SYS[item.clip] || '') : '';
+    }
+
+    // pose i of n takes over once i/n of the text has been typed (see pickFromSequence)
+    function wordsFrom(text, i, n) {
+      const at = Math.min(text.length - 1, Math.ceil(i * text.length / n));
+      return text.slice(text.lastIndexOf(' ', at) + 1);
+    }
+
+    function renderClipList(poses, overrides) {
+      const byFile = new Map(poses.map(p => [p.file, p]));
+      const picks = poseCtrl.getSlots();
+      const beats = (window.M || []).map((m, i) => ({ clip: `beats/${i}`, beat: i, title: `${String(i + 1).padStart(2, '0')} · ${m[0]}` }));
+      const qa = (window.QA || []).map(q => ({ clip: `qa/${q.id}`, title: q.q || q.id }));
+      const system = [['ask-prompt', 'Ask prompt'], ['not-found', 'Answer not found'], ['thinking', 'Thinking']]
+        .map(([id, title]) => ({ clip: `system/${id}`, title }));
+      const current = `beats/${poseCtrl.getBeatIdx()}`;
+
+      beatList.replaceChildren();
+      [['Story', beats], ['Questions', qa], ['System lines', system]].forEach(([heading, clips]) => {
+        const h = document.createElement('p');
+        h.className = 'cfg-track-hint';
+        h.textContent = heading;
+        beatList.append(h);
+        clips.forEach(item => {
+          const base = poseCtrl.getBaseSequence(item.clip);
+          if (!base.length && item.beat === undefined) return;
+          const pinned = item.beat !== undefined ? (overrides[String(item.beat)] || '') : '';
+          const changed = Object.keys(picks[item.clip] || {}).length;
+
+          const box = document.createElement('details');
+          box.className = 'cfg-track cfg-clip';
+          box.dataset.clip = item.clip;
+          box.open = openClips.has(item.clip);
+          box.addEventListener('toggle', () => { box.open ? openClips.add(item.clip) : openClips.delete(item.clip); });
+          const sum = document.createElement('summary');
+          sum.textContent = `${item.title} · ${base.length} pose${base.length === 1 ? '' : 's'}`
+            + (pinned ? ' · pinned' : changed ? ` · ${changed} changed` : '') + (item.clip === current ? ' · now' : '');
+          const body = document.createElement('div');
+          body.className = 'cfg-track-body';
+          box.append(sum, body);
+
+          const spoken = clipText(item);
+          const addRow = (text, sel, thumbFile, cue) => {
+            const label = document.createElement('label');
+            label.textContent = text;
+            const row = document.createElement('div');
+            row.className = 'cfg-pose-slot';
+            const img = document.createElement('img');
+            img.alt = '';
+            img.loading = 'lazy';
+            if (thumbFile) img.src = `poses/${thumbFile}`;
+            sel.setAttribute('aria-label', `${item.title}: ${text}`);
+            row.append(img, sel);
+            body.append(label);
+            if (cue) {
+              const line = document.createElement('div');
+              line.className = 'cfg-pose-cue';
+              line.textContent = `“${cue}”`;
+              line.title = cue;
+              body.append(line);
+            }
+            body.append(row);
+          };
+
+          base.forEach((file, i) => {
+            const chosen = (picks[item.clip] || {})[i] || '';
+            const sel = document.createElement('select');
+            sel.className = 'cfg-char-sel';
+            const def = byFile.get(file);
+            fillPoseSelect(sel, poses, `Default: ${def ? def.name.replace('--', ' ').replace(/-/g, ' ') : file}`, chosen);
+            sel.onchange = async () => {
+              const saved = poseCtrl.setSlot(item.clip, i, sel.value);
+              if (pinned) await poseCtrl.setBeatPose(item.beat, '');
+              poseCtrl.preview(sel.value || file);
+              buildPoseModeBeatUI();
+              setStatus(saved ? `Saved pose ${i + 1} of ${base.length}` : 'Changed, but this browser would not save it');
+            };
+            addRow(`Pose ${i + 1} of ${base.length}`, sel, chosen || file, spoken && wordsFrom(spoken, i, base.length));
+          });
+
+          if (item.beat !== undefined) {
+            const sel = document.createElement('select');
+            sel.className = 'cfg-char-sel';
+            fillPoseSelect(sel, poses, 'No: play the poses above', pinned);
+            sel.onchange = async () => {
+              await poseCtrl.setBeatPose(item.beat, sel.value);
+              if (sel.value) poseCtrl.preview(sel.value);
+              buildPoseModeBeatUI();
+              setStatus(`Updated section ${item.beat + 1}`);
+            };
+            addRow('Hold one pose for the whole section', sel, pinned);
+          }
+          beatList.append(box);
+        });
+      });
+    }
+
+    // the same shape as law-v4.json's "animations", so an export can be re-imported or committed
+    function exportAnimations() {
+      const byFile = new Map((poseCtrl.states.poses || []).map(p => [p.file, p.name]));
+      const out = {};
+      const add = (key, clip) => {
+        const seq = poseCtrl.getSequence(clip).map(f => byFile.get(f)).filter(Boolean);
+        if (seq.length) out[`${key}.mp3`] = seq;
+      };
+      (window.M || []).forEach((m, i) => add(storyKey(i), `beats/${i}`));
+      (window.QA || []).forEach(q => add(`qa/${q.id}`, `qa/${q.id}`));
+      ['ask-prompt', 'not-found', 'thinking'].forEach(id => add(`system/${id}`, `system/${id}`));
+      return out;
     }
 
     function extractEntriesFromConfig(data) {
@@ -2646,7 +3157,7 @@ body.th-open #th-side{transform:translateX(0)}
           const name = configNameInput ? configNameInput.value.trim() : '';
           if (!name) { setStatus('Enter a configuration name'); return; }
           const configs = loadPoseConfigsStore();
-          configs[name] = { defaultPose: poseCtrl.getDefaultPose(), beats: poseCtrl.getOverrides() };
+          configs[name] = { defaultPose: poseCtrl.getDefaultPose(), beats: poseCtrl.getOverrides(), slots: poseCtrl.getSlots() };
           if (savePoseConfigsStore(configs)) {
             refreshAllConfigSelects(name);
             if (configNameInput) configNameInput.value = '';
@@ -2711,6 +3222,7 @@ body.th-open #th-side{transform:translateX(0)}
           } else {
             await poseCtrl.setAllBeatPoses(entry.beats || {});
           }
+          if (entry.slots) poseCtrl.setAllSlots(entry.slots);
           buildPoseModeBeatUI();
           setStatus(`Loaded configuration: ${val}`);
           return;
