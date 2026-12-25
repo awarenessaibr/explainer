@@ -2218,8 +2218,11 @@ body.th-open #th-side{transform:translateX(0)}
     if (!stage || !textBtn || !gd || !bub || !ty || !gh || document.querySelector('#cc')) return;
 
     const key = 'atlas.captions';
-    let on = false;
-    try { on = localStorage.getItem(key) === '1'; } catch {}
+    // Phones start with captions on, so the speech bubble does not cover the picture.
+    // A choice the person has made is always kept.
+    const phone = matchMedia('(pointer: coarse) and (max-width: 600px), (pointer: coarse) and (max-height: 600px)').matches;
+    let on = phone;
+    try { const stored = localStorage.getItem(key); if (stored !== null) on = stored === '1'; } catch {}
 
     const btn = document.createElement('button');
     btn.id = 'cc';
@@ -2338,7 +2341,7 @@ body.th-open #th-side{transform:translateX(0)}
       serif: ['Georgia (serif)', 'Georgia,"Times New Roman",serif'],
       mono: ['Monospace', 'ui-monospace,Menlo,Consolas,monospace']
     };
-    const DEFAULTS = { font: 'system', size: 18, color: '', highlight: '', background: '', words: 0, box: true };
+    const DEFAULTS = { font: 'system', size: phone ? 14 : 18, color: '', highlight: '', background: '', words: 0, box: true };
     let prefs = { ...DEFAULTS };
     try { prefs = { ...DEFAULTS, ...JSON.parse(localStorage.getItem(styleKey)) }; } catch {}
 

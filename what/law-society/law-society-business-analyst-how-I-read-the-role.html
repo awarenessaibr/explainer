@@ -160,7 +160,43 @@ footer .rt button{padding:0 18px;font-size:13px}footer .rt button[aria-pressed=f
 .cfg-modes button{border:1px solid #000;border-radius:999px;background:#fff;color:#000;font-weight:800;text-transform:uppercase}
 .cfg-modes button.on{background:#000;color:#fff}
 </style>
-</head><body>
+<style id="mobile-landscape">
+#rot{display:none}
+@media (orientation:landscape) and (max-height:540px){
+html body{grid-template-columns:minmax(0,1fr);overflow-x:hidden}html body header,html body main,html body footer{min-width:0;max-width:100vw;box-sizing:border-box}
+html body header{flex-direction:row;align-items:center;min-height:0;gap:10px;padding:4px calc(56px + env(safe-area-inset-right,0px)) 4px calc(10px + env(safe-area-inset-left,0px))}
+html body .brand{font-size:17px}html body .brand span{display:none}
+html body #rail{padding:2px 16px 2px 0}html body #rail button{padding:5px 9px;font-size:10px}
+html body .stage{flex-direction:row;inset:0 calc(6px + env(safe-area-inset-right,0px)) 4px calc(6px + env(safe-area-inset-left,0px))}
+html body #pf{flex:1;min-width:0}
+html body #cap{flex:none;width:34%;max-height:none;height:100%;box-sizing:border-box;border-top:0;border-left:1px solid #000;padding:10px 12px;overscroll-behavior:contain}
+html body #cap.off{display:none}
+html body #tx{display:block}
+html body #tx h2{font-size:19px;margin:6px 0 4px}html body #tx p{font-size:13px;line-height:1.45;margin-bottom:8px}
+html body #tx .k{font-size:9px;padding:3px 8px}
+html body #tx ul{padding:10px;gap:7px;margin-top:8px}html body #tx li{font-size:12px;padding-left:18px}
+html body .pw{padding:9px 11px;font-size:12px}
+html body footer{padding:4px calc(8px + env(safe-area-inset-right,0px)) calc(4px + env(safe-area-inset-bottom,0px)) calc(8px + env(safe-area-inset-left,0px));gap:6px;flex-wrap:nowrap}
+html body footer button{height:34px;padding:0 12px;font-size:11px;white-space:nowrap}html body footer #pl{min-width:0}
+html body footer .rt{position:static;gap:4px}html body footer .rt button{padding:0 9px;font-size:10px}
+html body #bar{min-width:0;flex:1}html body footer{overflow-x:auto}html body footer button{flex:none;padding:0 10px}html body #ct{font-size:11px;white-space:nowrap}
+html body #cfg-zone{top:0;right:env(safe-area-inset-right,0px)}
+html body #bub{font-size:12px;max-width:min(260px,44vw)}
+html body #tip{display:none}
+html body #lsd-tab{font-size:9px;padding:8px 3px}html body #lsd-tab i{min-width:15px;line-height:15px;margin-top:4px}html body #cap{padding-right:30px}html body #lsd-tip{right:30px;font-size:11px;padding:8px 10px;width:180px}
+html body #cfg-side{overflow-y:auto}
+}
+@media (orientation:portrait) and (pointer:coarse) and (max-width:900px){
+html:not(.rot-skip) #rot{display:flex}
+}
+#rot{position:fixed;inset:0;z-index:999;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:32px;box-sizing:border-box;background:#000;color:#fff;text-align:center;font:15px/1.5 system-ui,sans-serif}
+#rot h2{margin:0;font-size:22px}#rot p{margin:0;max-width:30ch;opacity:.8}
+#rot i{width:44px;height:76px;border:3px solid #fff;border-radius:10px;animation:rot 2.4s ease-in-out infinite}
+@keyframes rot{0%,25%{transform:rotate(0)}65%,100%{transform:rotate(-90deg)}}
+#rot button{border:1px solid #fff;border-radius:999px;padding:12px 22px;font:800 13px system-ui;text-transform:uppercase;background:#fff;color:#000}
+#rot button+button{background:transparent;color:#fff}
+@media (prefers-reduced-motion:reduce){#rot i{animation:none;transform:rotate(-90deg)}}
+</style></head><body>
 <div id="cfg-zone"><button id="cfg-btn" aria-label="Narration timing settings" aria-expanded="false" aria-controls="cfg-side" title="Narration timing"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></div>
 <div id="cfg-bg"></div>
 <aside id="cfg-side" aria-label="Narration timing settings">
@@ -574,4 +610,15 @@ sd.onclick=()=>setSound(!SND.on);paintSound();
 addEventListener('keydown',e=>{const editing=e.target instanceof Element&&e.target.closest('input,textarea,select,[contenteditable="true"]');if(editing&&e.key!=='Escape')return;if(e.key=='ArrowRight')show(cur+1);else if(e.key=='ArrowLeft')show(cur-1);else if(e.key==' '){e.preventDefault();$('#pl').click()}else if(e.key=='Escape'){if(document.body.classList.contains('cfg-open'))setCfgOpen(false);else closeAsk()}else if(e.key=='t'||e.key=='T')toggleText();else if(e.key=='m'||e.key=='M')setSound(!SND.on)});
 if(window.ResizeObserver)new ResizeObserver(()=>roam(true)).observe(pf);else addEventListener('resize',()=>roam(true));
 const h=location.hash.match(/^#b(\d+)$/);show(h?Math.min(M.length,Math.max(1,+h[1]))-1:0);
-</script><script>window.M=M;window.QA=QA;</script><script src="../narration-editor.js"></script><script src="law-society-docs.js"></script></body></html>
+</script><script>window.M=M;window.QA=QA;</script><div id="rot" role="dialog" aria-modal="true" aria-labelledby="rot-t"><i aria-hidden="true"></i><h2 id="rot-t">Turn your phone sideways</h2><p>This story is designed for landscape. If it doesn’t turn, switch off your phone’s rotation lock.</p><button type="button" id="rot-full">Full screen landscape</button><button type="button" id="rot-skip">Continue in portrait</button></div>
+<script>
+(()=>{const d=document.documentElement,full=document.querySelector('#rot-full');
+try{if(sessionStorage.getItem('rot.skip'))d.classList.add('rot-skip')}catch{}
+document.querySelector('#rot-skip').onclick=()=>{d.classList.add('rot-skip');try{sessionStorage.setItem('rot.skip','1')}catch{}};
+// only offer the button where the browser can turn the screen (mostly Android)
+if(!d.requestFullscreen||!screen.orientation?.lock)full.hidden=true;
+full.onclick=async()=>{try{await d.requestFullscreen();await screen.orientation.lock('landscape')}catch{full.hidden=true}};
+// the stage changes shape on rotation: let the guide and bubble reposition
+matchMedia('(orientation:landscape)').addEventListener('change',()=>setTimeout(()=>dispatchEvent(new Event('resize')),250));})();
+</script>
+<script src="../narration-editor.js"></script><script src="law-society-docs.js"></script></body></html>

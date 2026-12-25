@@ -1,53 +1,37 @@
 #!/bin/bash
-# Start the Explainer Dashboard (private) and the landing page (public, read-only).
-#   ./start.sh                        dashboard on 8164, landing page on 8165
-#   PORT=9000 PUBLIC_PORT=9001 ./start.sh
-#   PUBLIC_HOST=0.0.0.0 ./start.sh    let other machines reach the landing page
-#   PUBLIC=0 ./start.sh               dashboard only
-#   DIR=/path/to/root ./start.sh      folder holding what/ and character/
-#   NO_OPEN=1 ./start.sh              does not open a browser tab
+# Start the Explainer Dashboard.
+#   ./start.sh            uses port 8164
+#   PORT=9000 ./start.sh  uses another port
+#   NO_OPEN=1 ./start.sh  does not open a browser tab
 
 cd "$(dirname "$0")" || exit 1
 PORT="${PORT:-8164}"
-PUBLIC_PORT="${PUBLIC_PORT:-8165}"
-PUBLIC_HOST="${PUBLIC_HOST:-127.0.0.1}"
 URL="http://127.0.0.1:${PORT}/"
+PID_FILE=".dashboard.pid"
 
-# start <name> <pid file> <log> <health url> <server arguments...>
-start() {
-  local name="$1" pid_file="$2" log="$3" check="$4"; shift 4
-  if [ -f "$pid_file" ] && kill -0 "$(cat "$pid_file")" 2>/dev/null; then
-    echo "$name is already running (PID $(cat "$pid_file"))"
-    return 0
-  fi
-  nohup python3 dashboard_server.py ${DIR:+--dir "$DIR"} "$@" > "$log" 2>&1 &
-  local pid=$!
-  echo "$pid" > "$pid_file"
-  for _ in $(seq 1 50); do
-    kill -0 "$pid" 2>/dev/null || break
-    if curl -fs "$check" >/dev/null 2>&1; then
-      echo "$name running (PID $pid). Log: $log"
-      return 0
-    fi
-    sleep 0.2
-  done
-  echo "$name did not start. Last lines of $log:"
-  tail -n 8 "$log"
-  kill "$pid" 2>/dev/null
-  rm -f "$pid_file"
-  return 1
-}
-
-start "Dashboard" .dashboard.pid dashboard.log "${URL}api/health" --port "$PORT" || exit 1
-echo "  Dashboard:        $URL"
-echo "  Choose explainers: ${URL}explainers/admin"
-
-if [ "${PUBLIC:-1}" != "0" ]; then
-  start "Landing page" .landing.pid landing.log "http://127.0.0.1:${PUBLIC_PORT}/api/landing" \
-    --public --host "$PUBLIC_HOST" --port "$PUBLIC_PORT" || exit 1
-  echo "  Landing page:     http://${PUBLIC_HOST}:${PUBLIC_PORT}/"
+if [ -f "$PID_FILE" ] && kill -0 "$(cat "$PID_FILE")" 2>/dev/null; then
+  echo "Dashboard is already running (PID $(cat "$PID_FILE")) at $URL"
+  [ -z "$NO_OPEN" ] && { open "$URL" || xdg-open "$URL"; } >/dev/null 2>&1
+  exit 0
 fi
 
-echo "Stop both with ./stop.sh"
-[ -z "$NO_OPEN" ] && { open "$URL" || xdg-open "$URL"; } >/dev/null 2>&1
-exit 0
+echo "Starting Explainer Dashboard on port ${PORT}..."
+nohup python3 dashboard_server.py --port "$PORT" > dashboard.log 2>&1 &
+echo $! > "$PID_FILE"
+
+# Wait until the server answers (up to ~5 s) instead of guessing with sleep.
+for _ in $(seq 1 25); do
+  if curl -fs "${URL}api/health" >/dev/null 2>&1; then
+    echo "Running (PID $(cat "$PID_FILE")): $URL"
+    echo "Choices are saved in dashboard_config.json. Log: dashboard.log. Stop with ./stop.sh"
+    [ -z "$NO_OPEN" ] && { open "$URL" || xdg-open "$URL"; } >/dev/null 2>&1
+    exit 0
+  fi
+  kill -0 "$(cat "$PID_FILE")" 2>/dev/null || break
+  sleep 0.2
+done
+
+echo "The dashboard did not start. Last lines of dashboard.log:"
+tail -n 8 dashboard.log
+rm -f "$PID_FILE"
+exit 1
