@@ -1,0 +1,41 @@
+﻿file,text,characters
+beats/01-o-post.mp3,"Olá, eu sou o Beards. Vou te mostrar um post no LinkedIn sobre o Aeroporto de Brasília e o que os registros dizem.",114
+beats/02-veredito.mp3,"Em resumo: os números conferem, mas ficou de fora um contexto importante.",73
+beats/03-resgate.mp3,"Para entender o acordo, comece pela previsão. O movimento ficou sessenta e um por cento abaixo dela.",100
+beats/04-solucao.mp3,"A primeira frase é verdadeira. Mas a palavra repactuação faz um grande trabalho diplomático.",92
+beats/05-10-aeroportos.mp3,"O post diz que o contrato passa a incluí-los. Na verdade, falta assinar.",72
+beats/06-o-lance.mp3,"O percentual está certo. O que o post não conta é que havia uma única proponente.",81
+beats/07-pagamento.mp3,"Isto é o mais importante. A nova taxa substitui a anterior e só começa em 2031.",79
+beats/08-r-2-1-bi.mp3,"Os valores estão confirmados. A parte regional é paga abrindo mão de outorga.",77
+beats/09-regionais.mp3,"Aqui estão os dez. Alguns podem ganhar obras sem ganhar voos.",61
+beats/10-infraero.mp3,"A Infraero não aparece no post, mas a perda dela é um dos fatos mais fortes.",76
+beats/11-condicoes.mp3,"O tribunal não apenas aprovou. Ele exigiu três correções.",57
+beats/12-em-aberto.mp3,"Ainda faltam várias etapas antes de tudo isso valer.",52
+beats/13-quem-ganha.mp3,"Não é uma história só de ganhadores ou perdedores. Veja a divisão.",66
+beats/14-duvidas.mp3,"Esses quatro pontos seguem abertos. Vale acompanhar.",52
+beats/15-placar.mp3,"Essa foi a análise. Pergunte o que quiser ou abra as fontes para conferir.",74
+qa/post.mp3,"Que a ANAC e o ministério fizeram o leilão, que a Inframerica venceu com 30,07% e que há R$ 2,1 bilhões previstos até 2037, incluindo dez aeroportos regionais.",159
+qa/who.mp3,"Bruno Carvalho Guedes Pereira, servidor da ANAC. A lotação é confirmada; o título de “Coordenador em Concessões” e o papel no projeto são autodeclarados.",152
+qa/verdict.mp3,"Contas certas, realidade retocada. Os números conferem, mas o contexto é seletivo.",82
+qa/invent.mp3,"Não. Nada no post foi inventado, e nada no registro público sugere irregularidade.",82
+qa/why.mp3,"O movimento ficou 61% abaixo da previsão de 2011, e as parcelas fixas restantes ficaram insustentáveis.",103
+qa/old.mp3,"A Inframerica ofereceu R$ 4,5 bilhões no total, em parcelas anuais por 25 anos, cerca de 673% acima do mínimo de R$ 582 milhões, mais uma variável menor.",153
+qa/tcu.mp3,"Aprovou em 1º de abril de 2026 com três condições: lance mínimo, base de receita e a falha do AmpliAR.",102
+qa/breach.mp3,"O artigo 24 da Portaria MPor 373/2025 exigia processo competitivo simplificado antes de incluir os regionais.",109
+qa/bidder.mp3,"Uma: a Inframerica. Não houve disputa em viva-voz.",50
+qa/premium.mp3,"(30,07 − 5,13) ÷ 5,13 = 486,16%.",32
+qa/grace.mp3,"Em 2031, sobre a receita bruta de 2030.",39
+qa/invest.mp3,"R$ 1.156,8 milhões em Brasília, com o píer à frente (R$ 617,3 milhões), e R$ 863,9 milhões em dez regionais.",108
+qa/tariff.mp3,"Não há aumento previsto nos tetos das tarifas aeroportuárias (TCU §64 e §104). Isso não trata do preço das passagens.",117
+qa/regional.mp3,"Barreiras, Três Lagoas, Dourados, Bonito, Alto Paraíso, São Miguel do Araguaia, Tangará da Serra, Juína, Cáceres e Ponta Grossa.",128
+qa/flights.mp3,"Não há garantia. Três Lagoas está sem voos comerciais regulares desde março de 2025.",84
+qa/infraero.mp3,"Vende os 49% por R$ 309 milhões, depois de aportar cerca de R$ 1 bilhão sem retorno.",84
+qa/cash.mp3,"A CAAP informa mais de R$ 750 milhões em caixa. Os comunicados não conciliam isso com o cálculo do preço de junho.",114
+qa/closed.mp3,"Ainda não. A conclusão é esperada para o início de abril de 2027.",65
+qa/gains.mp3,"Sobretudo a operadora, o governo no plano político e os passageiros de Brasília. As cidades regionais, se houver voos.",118
+qa/risk.mp3,"A perda da Infraero, o caixa não recebido, dez aeroportos deficitários e uma taxa pesada depois de 2031.",104
+qa/open.mp3,"Conciliação do caixa, cronogramas regionais, correção da condição 9.1.3 e sustentabilidade após 2031.",101
+qa/source.mp3,"ANAC, TCU, Ministério de Portos e Aeroportos, comunicados da CAAP e imprensa identificada. Os links estão na aba Fontes.",120
+system/ask-prompt.mp3,"Tem alguma dúvida? Escolha abaixo ou escreva a sua.",51
+system/not-found.mp3,"Ainda não tenho resposta pronta para isso. Tente uma destas. Uma versão minha com IA está nos planos!",101
+system/thinking.mp3,"Deixa eu pensar…",16

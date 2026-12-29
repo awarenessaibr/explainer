@@ -1,0 +1,84 @@
+﻿file,text,characters
+beats/01-the-post.mp3,"A happy post, a gavel, a group photo. What could possibly be missing? Quite a lot.",82
+beats/02-verdict.mp3,"Every number checks out. The context, sadly, did not make the cut.",66
+beats/03-rescue.mp3,Remember the last enormous premium? It needed rescuing. But do enjoy the new one.,81
+beats/04-solution.mp3,Consensual solution. Such a soothing phrase for: the contract was not working.,78
+beats/05-10-airports.mp3,"Ten bonus airports. Minor details: not signed, and the rules needed attention.",78
+beats/06-the-bid.mp3,A four hundred and eighty-six percent premium over absolutely no one.,69
+beats/07-fee-timing.mp3,Thirty percent! Starting in 2031. Do hold your applause until then.,67
+beats/08-r-2-1bn.mp3,Investment! Partly funded by the public not being paid. Magic.,62
+beats/09-regionals.mp3,Four scenic towns made the post. The one without flights was a bit shy.,71
+beats/10-infraero.mp3,"A billion in, three hundred and nine million out. Somehow this missed the highlights.",85
+beats/11-conditions.mp3,The court said yes. It also said: not like that.,48
+beats/12-not-closed.mp3,Popping champagne at barrier one of five. Bold.,47
+beats/13-who-gains.mp3,Everybody wins! Except for the line items on the other side of the scale.,73
+beats/14-open.mp3,Four loose ends. Surely someone will tidy them before 2031.,59
+beats/15-scorecard.mp3,"Verdict: the sums behave, the story flatters. Sources are one click away. Unlike a second bidder.",97
+qa/post.mp3,"That ANAC and the ports ministry held the auction, Inframerica won with 30.07%, and R$2.1bn is planned up to 2037, including ten regional airports.",147
+qa/who.mp3,"Bruno Carvalho Guedes Pereira, an ANAC civil servant. Records confirm his posting. The title “Coordenador em Concessões” and his role on this deal are self-described.",166
+qa/motive.mp3,Nothing public suggests wrongdoing or an improper motive. He celebrated a result. We checked what the celebration left out.,123
+qa/when.mp3,"Court approval on 1 April 2026, envelopes closed on 10 December, auction on 17 December, post on 28 December. Closing is targeted for early April 2027.",151
+qa/verdict.mp3,"Sums: fine. Storytelling: heavily airbrushed. The headline numbers match official records, but a negotiated rescue reads like a contested win.",142
+qa/invent.mp3,No. Leaving things out is so much tidier than making them up.,61
+qa/omit.mp3,"The single bidder, the wait until 2031, the court’s three conditions, Infraero’s loss, and the other six regional airports by name.",131
+qa/statements.mp3,"The auction, ten airports and R$2.1bn: true, missing context. The winning bid: true but misleading. The split: selective framing. The gateway line: true. Teamwork: that one is opinion.",184
+qa/bestpoint.mp3,"Passenger tariff ceilings are not planned to rise. It was the best argument available, and the post never used it.",114
+qa/why.mp3,The remaining fixed payments of the 2012 contract had become unsustainable. Traffic in 2024 was 61% below the government’s 2011 forecast.,137
+qa/forecast.mp3,The 2011 forecast said 38.6 million passengers for 2024. The actual figure was 15.2 million. Not a near miss.,109
+qa/causes.mp3,"Recession, COVID-19 and airline distress all hit a contract that had been priced on much higher traffic.",104
+qa/old.mp3,"Inframerica bid R$4.5bn in total, payable yearly over 25 years, about 673% above the R$582m minimum, plus a smaller variable fee.",129
+qa/fix637.mp3,"673%. An earlier Word draft said 637%, but R$4.5bn against a R$582m minimum, and 2012 coverage, support 673%.",109
+qa/alternative.mp3,"The other route was termination and a new tender. At Natal, a re-tender took nearly four years. That is why talks looked attractive.",132
+qa/talks.mp3,"Talks at the Federal Court of Accounts ran from July to November 2025, with the ports ministry, ANAC, Inframerica, the AGU and PPI around the table.",148
+qa/tcu.mp3,"The TCU approved the plan unanimously on 1 April 2026, in Acórdão 787/2026, with three conditions: the bid floor, the revenue base and the AmpliAR breach.",154
+qa/conditions.mp3,"Set bids at or above 5.9%, later cut to 5.13%. Count all gross revenue, subsidiaries included. And cure the breach of the AmpliAR competition rule.",147
+qa/floor.mp3,"The court set 5.9% and it was later cut to 5.13%. The material checked here does not explain why, so I will not guess.",118
+qa/subsidiaries.mp3,"The fee is a share of gross revenue. Counting subsidiaries closes a possible leak, where income booked elsewhere would escape the 30.07%.",137
+qa/ampliar.mp3,A federal programme for regional aviation. It is how the ten regional airports enter the Brasília contract.,107
+qa/breach.mp3,Article 24 of Portaria MPor 373/2025 required a simplified competitive process before adding regional airports. The TCU found that was skipped.,143
+qa/cured.mp3,The court required a cure. The ordinance that amends the rule was not located at the review date. Not found is not the same as not issued.,138
+qa/signed.mp3,Not yet. The contract addendum is still unsigned. Announced is not signed.,74
+qa/regional.mp3,"Barreiras, Três Lagoas, Dourados, Bonito, Alto Paraíso, São Miguel do Araguaia, Tangará da Serra, Juína, Cáceres and Ponta Grossa.",130
+qa/states.mp3,"Barreiras is in Bahia. Alto Paraíso and São Miguel are in Goiás. Tangará, Juína and Cáceres are in Mato Grosso. Dourados, Bonito and Três Lagoas are in Mato Grosso do Sul. Ponta Grossa is in Paraná.",198
+qa/lossmaking.mp3,"All ten are classed as loss-making. They come as part of the package, with the operator carrying the execution risk.",116
+qa/bidder.mp3,One. The competition was fierce between Inframerica and the minimum price.,74
+qa/knew.mp3,"It could not. Bids were sealed. So the high bid may reflect fear of rivals, but no rival actually turned up.",108
+qa/minister.mp3,"The minister was reported by Estadão as frustrated at the lack of competition. That is a press account, not an official record.",127
+qa/access.mp3,"The public record checked here does not settle it. There were press reports of data-access complaints, which remain press only.",127
+qa/premium.mp3,"Take 30.07 minus 5.13, then divide by 5.13. The result is 486.16%.",66
+qa/highpremium.mp3,"It means more for the public than the floor, on paper. But it beat a minimum, not a competitor, and nothing is paid on it until 2031.",133
+qa/grace.mp3,"2031, on 2030 revenue. Patience is a public virtue.",51
+qa/extra.mp3,"No. It replaces the old fixed instalments and the smaller variable fee. It is a swap, not a bonus.",98
+qa/howlong.mp3,"About six and a half to seven years, from 2031 until the contract ends in July 2037.",84
+qa/demandrisk.mp3,"The Treasury now shares it. A percentage of revenue rises with traffic and falls with it, unlike a fixed instalment.",116
+qa/after2031.mp3,"Unknown. For comparison, Galeão’s renegotiated rate is 20%. Whether 30.07% holds after 2031 cannot be settled from public papers.",129
+qa/again.mp3,It is a fair question with no evidence either way. A heavy fee from 2031 is the thing to watch.,95
+qa/invest.mp3,"R$1,156.8m goes to Brasília, led by the new pier at R$617.3m, and R$863.9m goes across ten regional airports.",109
+qa/total.mp3,Roughly. The itemised tables come to about R$2.02bn. Official headline figures run up to R$2.06bn and are rounded to R$2.1bn.,125
+qa/pier.mp3,"The largest item is a new international pier with seven boarding bridges, budgeted at R$617.3m and due in 36 months.",116
+qa/deadline.mp3,Most works are due within 12 to 60 months. Regional delivery schedules depend on a diagnosis that comes after closing.,118
+qa/publicmoney.mp3,"The operator does the works, but the regional share is funded by the government giving up grant money it would have collected.",126
+qa/tariff.mp3,"No increase in passenger tariff ceilings is planned, according to the TCU. That covers airport tariffs, not airline ticket prices.",130
+qa/postcards.mp3,"Bonito, Alto Paraíso, Dourados and Barreiras make a scenic list. Pretty names are not a flight timetable.",105
+qa/biggest.mp3,"Barreiras, with R$144.5m, then Três Lagoas with R$117.2m and Dourados with R$105.5m. Juína and Cáceres are at the small end.",124
+qa/flights.mp3,"Not promised. A new runway is an invitation, and airlines may decline.",70
+qa/treslagoas.mp3,"It is second in planned spending, at R$117.2m, but has had no scheduled commercial flights since March 2025, according to A Crítica.",132
+qa/dourados.mp3,R$105.5m is planned there. A public terminal costing R$48m is already under way.,80
+qa/infraero.mp3,"It sells its 49% for R$309m after about R$1bn went in with no return. A triumph, for somebody.",94
+qa/price.mp3,"The total share price is R$628.8m, set as of 30 June 2026 and adjusted by the CDI rate. Infraero’s part is R$309m.",114
+qa/cash.mp3,Corporación América Airports reports over R$750m in cash. Public releases do not show how that squares with the June price calculation.,135
+qa/owner.mp3,"After the buyout, Corporación América Airports, Inframerica’s parent, goes to 100%. Infraero leaves.",100
+qa/closed.mp3,Not yet. Target: early April 2027.,34
+qa/steps.mp3,"Habilitation, homologation of the result, the addendum signature, the Infraero buyout, then a diagnosis of the regional airports.",129
+qa/gains.mp3,"The operator, the government politically and Brasília passengers. Regional towns benefit if airlines actually fly.",114
+qa/operator.mp3,It escapes a fixed payment it could not sustain and gains full control. In return it takes on works and ten loss-making airports.,129
+qa/risk.mp3,Taxpayers absorb Infraero’s write-down and forgone cash. The operator carries ten loss-making airports and a heavy fee after 2031.,130
+qa/corruption.mp3,"Nothing in the public record checked here suggests it. The issues are missing context and open questions, which are a different thing.",134
+qa/open.mp3,"How the cash squares with the price, the regional schedules, the cure of the rule breach, and whether the fee holds up after 2031.",130
+qa/watch.mp3,"The closing in early April 2027, the amending ordinance, the regional diagnosis and schedules, and any sign of airlines.",120
+qa/source.mp3,"ANAC, the TCU, the ports ministry, company filings and labelled press reports. Open the Sources tab for links.",110
+qa/pressonly.mp3,"The minister’s remarks, the data-access complaints and local flight status. Treat them as reporting, not official record.",121
+qa/confirmed.mp3,"The auction date, the 30.07% bid, the 5.13% floor, the investment figures and the court’s conditions.",101
+system/ask-prompt.mp3,"Do you have a question? Pick one below, or type your own.",57
+system/not-found.mp3,"I don't have a prepared answer for that yet. Try one of these. A smarter, AI-powered me is on the roadmap!",106
+system/thinking.mp3,Let me think…,13

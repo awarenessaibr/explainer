@@ -1,0 +1,41 @@
+﻿file,text,characters
+beats/01-the-post.mp3,"Hello, I’m Beards. I’ll walk you through a LinkedIn post about Brasília Airport and what the records say.",105
+beats/02-verdict.mp3,"The short answer is this: the figures check out, but important context was left out.",84
+beats/03-rescue.mp3,"To understand the deal, start with the forecast. Traffic came in sixty-one percent below it.",92
+beats/04-solution.mp3,"The first statement is true. The word renegotiation is doing a lot of diplomatic work, though.",94
+beats/05-10-airports.mp3,"The post says the contract now includes them. In fact, signature is still pending.",82
+beats/06-the-bid.mp3,"The percentage is correct. What the post leaves out is that there was only one bidder.",86
+beats/07-fee-timing.mp3,"This matters most. The new fee is a replacement, and it starts in 2031.",71
+beats/08-r-2-1bn.mp3,"The investment figures are confirmed. The regional share is funded by giving up grant income.",93
+beats/09-regionals.mp3,"Here are all ten. Some may get new works without new flights.",61
+beats/10-infraero.mp3,"Infraero is absent from the post, yet its loss is one of the starkest facts.",76
+beats/11-conditions.mp3,"The court did not simply approve the deal. It required three fixes.",67
+beats/12-not-closed.mp3,"Several steps remain before any of this takes legal effect.",59
+beats/13-who-gains.mp3,"This is not a story of pure winners or losers. Here is the split.",65
+beats/14-open.mp3,"These four points are open. Watch them over the coming months.",62
+beats/15-scorecard.mp3,"That’s the whole review. Ask me anything, or open the sources to check for yourself.",84
+qa/post.mp3,"It said ANAC and the ports ministry held the auction, Inframerica won with 30.07%, and R$2.1bn is planned up to 2037, including ten regional airports.",150
+qa/who.mp3,"Bruno Carvalho Guedes Pereira, an ANAC civil servant. Records confirm his posting; the title “Coordenador em Concessões” and his role on this deal are self-described.",166
+qa/verdict.mp3,"Accurate arithmetic, airbrushed reality. The numbers check out, but the context is selective.",93
+qa/invent.mp3,"No. Nothing in the post is invented, and nothing in the public record suggests wrongdoing.",90
+qa/why.mp3,"Traffic ran 61% below the 2011 forecast, so the remaining fixed instalments were unsustainable.",94
+qa/old.mp3,"Inframerica bid R$4.5bn in total, payable yearly over 25 years, about 673% above the R$582m minimum, plus a smaller variable fee.",129
+qa/tcu.mp3,"The TCU approved on 1 April 2026 subject to three conditions: the bid floor, the revenue base and the AmpliAR breach.",117
+qa/breach.mp3,"Article 24 of Portaria MPor 373/2025 required a simplified competitive process before adding the regional airports.",115
+qa/bidder.mp3,"One: Inframerica. There was no live bidding.",43
+qa/premium.mp3,"(30.07 − 5.13) ÷ 5.13 = 486.16%.",32
+qa/grace.mp3,"In 2031, calculated on 2030 gross revenue.",42
+qa/invest.mp3,"R$1,156.8m in Brasília, led by the new pier at R$617.3m, and R$863.9m across ten regional airports.",98
+qa/tariff.mp3,"No increase in passenger tariff ceilings is planned (TCU §64 and §104). This is about tariffs, not airline ticket prices.",121
+qa/regional.mp3,"Barreiras, Três Lagoas, Dourados, Bonito, Alto Paraíso, São Miguel do Araguaia, Tangará da Serra, Juína, Cáceres and Ponta Grossa.",131
+qa/flights.mp3,"Not guaranteed. Três Lagoas has had no scheduled commercial flights since March 2025.",85
+qa/infraero.mp3,"It sells its 49% for R$309m, after putting in about R$1bn with no return.",72
+qa/cash.mp3,"CAAP reports over R$750m in cash. Public releases do not reconcile this with the June share price calculation.",110
+qa/closed.mp3,"Not yet. Closing is targeted for early April 2027.",50
+qa/gains.mp3,"Mainly the operator, the government politically and Brasília passengers. Regional towns benefit if airlines fly.",112
+qa/risk.mp3,"Infraero’s write-down, forgone cash, ten loss-making airports and a heavy fee after 2031.",89
+qa/open.mp3,"Cash reconciliation, regional schedules, the legal cure of condition 9.1.3, and sustainability after 2031.",106
+qa/source.mp3,"ANAC, TCU, the ports ministry, CAAP filings and labelled press reports. Open the Sources tab for links.",103
+system/ask-prompt.mp3,"Do you have a question? Pick one below, or type your own.",57
+system/not-found.mp3,"I don't have a prepared answer for that yet. Try one of these. A smarter, AI-powered me is on the roadmap!",106
+system/thinking.mp3,"Let me think…",13
