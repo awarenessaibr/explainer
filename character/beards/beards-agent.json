@@ -33,7 +33,13 @@
     "gaze",
     "pulse",
     "idle",
-    "none"
+    "none",
+    "concern",
+    "skeptical",
+    "determined",
+    "point",
+    "explain",
+    "shrug"
   ],
   "characterPartVocabulary": [
     "face",
@@ -146,21 +152,40 @@
         ],
         "head": [
           "beards-hair-front",
-          "beards-hair-back"
+          "beards-hair-back",
+          "beards-hat-hardhat"
         ],
         "body": [
-          "beards-shirt"
+          "beards-shirt",
+          "beards-outfit-field-jacket",
+          "beards-outfit-hivis-vest"
         ],
         "hands": [
           "beards-hand-left",
-          "beards-hand-right"
+          "beards-hand-right",
+          "beards-hand-left-point",
+          "beards-hand-right-point",
+          "beards-hand-left-explain",
+          "beards-hand-right-explain",
+          "beards-hand-right-count",
+          "beards-hand-right-chin",
+          "beards-hand-left-shrug",
+          "beards-hand-right-shrug",
+          "beards-hand-left-hold",
+          "beards-hand-right-hold"
         ],
         "ears": [
           "beards-ear-left",
           "beards-ear-right"
         ],
         "neck": [],
-        "fx": []
+        "fx": [
+          "beards-glasses-safety",
+          "beards-prop-clipboard",
+          "beards-prop-document",
+          "beards-prop-map",
+          "beards-prop-magnifier"
+        ]
       },
       "hidden": [],
       "settings": {
@@ -242,6 +267,24 @@
     "beards-brow-left-furrowed",
     "beards-brow-right-furrowed",
     "beards-brow-left-sad",
-    "beards-brow-right-sad"
+    "beards-brow-right-sad",
+    "beards-outfit-field-jacket",
+    "beards-outfit-hivis-vest",
+    "beards-hat-hardhat",
+    "beards-glasses-safety",
+    "beards-prop-clipboard",
+    "beards-prop-document",
+    "beards-prop-map",
+    "beards-prop-magnifier",
+    "beards-hand-left-point",
+    "beards-hand-right-point",
+    "beards-hand-left-explain",
+    "beards-hand-right-explain",
+    "beards-hand-right-count",
+    "beards-hand-right-chin",
+    "beards-hand-left-shrug",
+    "beards-hand-right-shrug",
+    "beards-hand-left-hold",
+    "beards-hand-right-hold"
   ]
 }

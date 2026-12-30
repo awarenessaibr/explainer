@@ -700,6 +700,35 @@ more rule.
 
 ---
 
+## 11. Los Bronces story layers
+
+These files extend the same 348×546 rig. They default to opacity 0 so the
+original black-shirt Beards is unchanged until a story beat turns them on.
+Boxes are written by `tools/build-los-bronces-assets.py` into `assets/manifest.json`.
+
+| file | part | z | notes |
+|---|---|---|---|
+| `outfit-field-jacket.png` | body | 7 | olive field / reporter jacket over the shirt |
+| `outfit-hivis-vest.png` | body | 7.2 | orange hi-vis vest with reflective bands |
+| `hat-hardhat.png` | head | 18.5 | yellow mining hard hat, sits on the hair |
+| `glasses-safety.png` | fx | 27.5 | clear safety glasses over the eyes |
+| `prop-clipboard.png` | fx | 13.2 | clipboard with blank ruled page |
+| `prop-document.png` | fx | 13.1 | single document with a red seal mark |
+| `prop-map.png` | fx | 13.1 | site map: pit, water, red route |
+| `prop-magnifier.png` | fx | 13.3 | magnifying glass for unverified claims |
+| `hand-*-point.png` | hands | 13.4–13.5 | pointing gesture |
+| `hand-*-explain.png` | hands | 13.4–13.5 | open explaining palms |
+| `hand-right-count.png` | hands | 13.5 | three fingers, counting the three stories |
+| `hand-right-chin.png` | hands | 18.8 | concerned hand to chin, in front of the beard |
+| `hand-*-shrug.png` | hands | 13.4–13.5 | shrug / unresolved matters |
+| `hand-*-hold.png` | hands | 13.4–13.5 | fists shifted to hold a prop |
+
+Style lock is unchanged: flat fills, ink `#3a2f26`, skin `#f3c89e`, no logos,
+no readable text. See [`LOS-BRONCES-STORYBOARD.md`](LOS-BRONCES-STORYBOARD.md)
+for which beat uses which layer.
+
+---
+
 ## Appendix A — visual references
 
 | Image | What it shows |
@@ -718,6 +747,9 @@ more rule.
 | `preview/beards-mouth-open.png` | the same `a` viseme at Mouth open 0.2 vs 2.0 |
 | `preview/beards-gif-export-check.gif` | a GIF exported with no keyframes: the rig auto-applied, 100 animated frames |
 | `preview/beards-animation-library.png` | the baked **Beards** project with the one-tap Animations panel |
+| `preview/los-bronces.html` | interactive Los Bronces story-pack preview |
+| `preview/beards-los-bronces-assets.png` | contact sheet of the new story layers |
+| `preview/beards-los-bronces-looks.png` | assembled looks: PPE, field jacket, gestures, props |
 | `assets/manifest.json` | machine-readable asset list |
 
 ---

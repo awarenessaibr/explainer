@@ -9,9 +9,11 @@ MP4/GIF/SVG/JSON.
 |---|---|
 | [`REVIEW.md`](REVIEW.md) | audit of the original import and everything that was fixed |
 | [`ASSET-PACK.md`](ASSET-PACK.md) | **the image-generation brief**: style bible, 41-asset manifest, full prompts, QA checklist |
-| [`assets/`](assets/) | the working asset pack (replace these files), `manifest.json`, alignment guide |
+| [`LOS-BRONCES-STORYBOARD.md`](LOS-BRONCES-STORYBOARD.md) | beat-by-beat outfit, accessory, gesture, gaze and expression for the Los Bronces explainer |
+| [`assets/`](assets/) | the working asset pack (replace these files), `manifest.json`, alignment guide, Los Bronces story layers |
 | [`preview/`](preview/) | rendered proof: talk loop, expressions, visemes, blink, studio UI |
-| [`animations.json`](animations.json) | the saved animation library (10 named performances) |
+| [`preview/los-bronces.html`](preview/los-bronces.html) | interactive preview of the Los Bronces outfits, props, gestures and gazes |
+| [`animations.json`](animations.json) | the saved animation library (original performances plus Los Bronces storytelling takes) |
 | [`../../projects/Beards/`](../../projects/Beards/) | the same 10 animations baked as selectable compositions |
 | [`composition.json`](composition.json) | the wired composition (rig v3) |
 | [`composition.pre-v3.json`](composition.pre-v3.json) | backup of the original v2 composition |
@@ -50,6 +52,25 @@ starts playback from 0:
 | Blink test | fast full blinks with a still head |
 | Talk loop — mumbling | endless viseme loop with no text |
 | Mouth A — QA | forced A viseme at Mouth open 2 |
+| Gaze — Reading / Pointing | existing page-reading and pointing gazes |
+| LB — Welcome … Sources | Los Bronces storytelling takes (outfit, props, gesture, gaze) |
+| Gesture / Gaze / Emotion | pointing, explaining, counting, chin, shrug, camera/map/away/down |
+
+## Los Bronces story pack
+
+The explainer needs Beards to dress for a mine site and a document trail. New
+layers are additive: they sit in `assets/`, are listed in `manifest.json` with
+`role: "story-layer"` and **opacity 0**, and are switched on per beat in
+[`LOS-BRONCES-STORYBOARD.md`](LOS-BRONCES-STORYBOARD.md).
+
+```bash
+python3 character/beards/tools/build-los-bronces-assets.py
+python3 character/beards/tools/wire-los-bronces-pack.py
+# then open character/beards/preview/los-bronces.html
+```
+
+Rebuild the PNGs only from that script. Do not run `tools/build-beards-assets.py`
+after adding generated or drawn art.
 
 **Save current** stores the character's current settings as a new library entry
 (`animations.json`, persisted by the backend). The same ten entries are also baked
