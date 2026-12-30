@@ -1,0 +1,4 @@
+﻿key,file,text
+system/ask-prompt,audio/system/ask-prompt.mp3,Got a question? Pick one below or type your own.
+system/not-found,audio/system/not-found.mp3,"I don't have a prepared answer for that yet. Try one of these. A smarter, AI-powered version of me is on the way!"
+system/thinking,audio/system/thinking.mp3,Let me think…

@@ -2930,6 +2930,11 @@ class Handler(BaseHTTPRequestHandler):
             full = os.path.realpath(os.path.join(page_dir, tail))
             if within(page_dir, full) and os.path.isfile(full):
                 return self._file(full)
+        if tail.lower().endswith(IMG_EXT) and "\\" not in tail:
+            page_dir = os.path.realpath(os.path.dirname(page["full_path"]))
+            full = os.path.realpath(os.path.join(page_dir, tail))
+            if within(page_dir, full) and os.path.isfile(full):
+                return self._file(full)
         if tail == "favicon.ico":
             page_dir = os.path.realpath(os.path.dirname(page["full_path"]))
             full = os.path.realpath(os.path.join(page_dir, tail))
