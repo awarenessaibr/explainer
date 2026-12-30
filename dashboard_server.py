@@ -2031,6 +2031,11 @@ def list_animation_configs(cat) -> list[dict]:
                     or isinstance(data.get("poses"), list)
                     or isinstance(data.get("configs"), dict)
                     or data.get("mode") == "poses"
+                    or (
+                        isinstance(data.get("layers"), list)
+                        and isinstance(data.get("characters"), list)
+                        and fn not in ("composition.json", "composition.pre-v3.json")
+                    )
                 ))
                 or (isinstance(data, list) and data and isinstance(data[0], dict) and ("file" in data[0] or "name" in data[0]))
             )
@@ -2683,6 +2688,8 @@ class Handler(BaseHTTPRequestHandler):
                 return self._error(404, "Audio asset not found")
             if path.startswith("/play/"):
                 return self._play(path[len("/play/"):], query)
+            if path == "/favicon.ico":
+                return self._send(204, b"")
             return self._error(404, "Not found")
         except (BrokenPipeError, ConnectionResetError):
             pass

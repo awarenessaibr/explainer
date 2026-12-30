@@ -2910,6 +2910,47 @@ body.th-open #th-side{transform:translateX(0)}
       return out;
     }
 
+    function extractLayerCompositionEntries(data) {
+      if (!data || !Array.isArray(data.layers) || !Array.isArray(data.characters)) return [];
+      const dur = Number(data.duration) || 0;
+      const segCount = Math.max(1, Number(data.meta && data.meta.segmentCount) || Math.round(dur / 1500) || 1);
+      const segMs = dur > 0 ? dur / segCount : 1500;
+      const layers = data.layers.filter(l => l && l.id && Array.isArray(l.keyframes) && l.keyframes.length);
+      const activeAt = (l, t) => {
+        let op = Number(l.opacity) || 0;
+        for (const k of l.keyframes) {
+          if (k && Number(k.time) <= t) op = Number(k.opacity) || 0;
+          else break;
+        }
+        return op > 0.5;
+      };
+      const entries = [];
+      for (let i = 0; i < segCount; i++) {
+        const t = i * segMs + segMs * 0.5;
+        const active = new Set();
+        for (const l of layers) {
+          if (activeAt(l, t)) active.add(String(l.id).replace(/^[a-z0-9]+-/, ''));
+        }
+        let expression = 'neutral';
+        if (active.has('mouth-smile')) expression = 'happy';
+        else if (active.has('mouth-open') && (active.has('brow-left-raised') || active.has('brow-right-raised'))) expression = 'surprised';
+        else if (active.has('brow-left-sad') || active.has('brow-right-sad') || active.has('mouth-frown')) expression = 'sad';
+        else if (active.has('brow-left-furrowed') || active.has('brow-right-furrowed')) {
+          expression = (active.has('prop-magnifier') || active.has('prop-clipboard') || active.has('glasses-safety')) ? 'think' : 'angry';
+        } else if (active.has('hand-right-chin') || active.has('prop-magnifier')) {
+          expression = 'think';
+        }
+        let rigAnim = '';
+        if (active.has('hand-right-point') || active.has('hand-left-point') || active.has('hand-left-explain') || active.has('hand-right-explain') || active.has('hand-right-count')) {
+          rigAnim = 'pose-3-gesture';
+        } else if (active.has('hand-right-chin') || active.has('hand-left-shrug') || active.has('hand-right-shrug')) {
+          rigAnim = 'pose-4-thinking';
+        }
+        entries.push({ slug: `segment-${i + 1}`, id: i + 1, file: '', expression, rigAnim });
+      }
+      return entries;
+    }
+
     function extractEntriesFromConfig(data) {
       const entries = [];
       if (data && typeof data === 'object' && !Array.isArray(data)) {
@@ -2925,6 +2966,8 @@ body.th-open #th-side{transform:translateX(0)}
             if (!p || typeof p !== 'object') return;
             entries.push({ slug: p.name || p.id || String(idx + 1), id: p.id || (idx + 1), file: p.file || '', expression: p.expression || 'neutral' });
           });
+        } else if (Array.isArray(data.layers) && Array.isArray(data.characters)) {
+          return extractLayerCompositionEntries(data);
         }
       } else if (Array.isArray(data)) {
         data.forEach((p, idx) => {
@@ -3130,7 +3173,12 @@ body.th-open #th-side{transform:translateX(0)}
         beatsArr.forEach((_, i) => {
           const matched = matchBeatEntry(i, entries);
           if (matched && typeof beatKey === 'function') {
-            mappedBeats[beatKey(i)] = mapExprToRigAnim(matched.expression);
+            const animId = (matched.expression && matched.expression !== 'neutral')
+              ? mapExprToRigAnim(matched.expression)
+              : (matched.rigAnim && CHAR_ANIMS.some(a => a.id === matched.rigAnim)
+                ? matched.rigAnim
+                : mapExprToRigAnim(matched.expression));
+            mappedBeats[beatKey(i)] = animId;
             count += 1;
           }
         });
