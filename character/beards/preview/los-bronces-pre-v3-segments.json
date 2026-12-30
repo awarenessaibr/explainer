@@ -1,0 +1,221 @@
+{
+  "segmentMs": 1500,
+  "segments": [
+    {
+      "id": "default",
+      "label": "Default black shirt",
+      "start": 0,
+      "end": 1500
+    },
+    {
+      "id": "outfit-field-jacket",
+      "label": "Field jacket",
+      "start": 1500,
+      "end": 3000
+    },
+    {
+      "id": "outfit-hivis-vest",
+      "label": "Hi-vis vest",
+      "start": 3000,
+      "end": 4500
+    },
+    {
+      "id": "hat-hardhat",
+      "label": "Hard hat",
+      "start": 4500,
+      "end": 6000
+    },
+    {
+      "id": "glasses-safety",
+      "label": "Safety glasses",
+      "start": 6000,
+      "end": 7500
+    },
+    {
+      "id": "prop-clipboard",
+      "label": "Clipboard",
+      "start": 7500,
+      "end": 9000
+    },
+    {
+      "id": "prop-document",
+      "label": "Document",
+      "start": 9000,
+      "end": 10500
+    },
+    {
+      "id": "prop-map",
+      "label": "Site map",
+      "start": 10500,
+      "end": 12000
+    },
+    {
+      "id": "prop-magnifier",
+      "label": "Magnifying glass",
+      "start": 12000,
+      "end": 13500
+    },
+    {
+      "id": "gesture-point",
+      "label": "Gesture point",
+      "start": 13500,
+      "end": 15000
+    },
+    {
+      "id": "gesture-point-left",
+      "label": "Gesture point left",
+      "start": 15000,
+      "end": 16500
+    },
+    {
+      "id": "gesture-explain",
+      "label": "Gesture explain",
+      "start": 16500,
+      "end": 18000
+    },
+    {
+      "id": "gesture-count",
+      "label": "Gesture count",
+      "start": 18000,
+      "end": 19500
+    },
+    {
+      "id": "gesture-chin",
+      "label": "Gesture chin",
+      "start": 19500,
+      "end": 21000
+    },
+    {
+      "id": "gesture-shrug",
+      "label": "Gesture shrug",
+      "start": 21000,
+      "end": 22500
+    },
+    {
+      "id": "gesture-hold",
+      "label": "Gesture hold",
+      "start": 22500,
+      "end": 24000
+    },
+    {
+      "id": "gaze-camera",
+      "label": "Gaze camera",
+      "start": 24000,
+      "end": 25500
+    },
+    {
+      "id": "gaze-map",
+      "label": "Gaze map",
+      "start": 25500,
+      "end": 27000
+    },
+    {
+      "id": "gaze-away",
+      "label": "Gaze away",
+      "start": 27000,
+      "end": 28500
+    },
+    {
+      "id": "gaze-down-reflect",
+      "label": "Gaze down",
+      "start": 28500,
+      "end": 30000
+    },
+    {
+      "id": "emotion-concern",
+      "label": "Emotion concern",
+      "start": 30000,
+      "end": 31500
+    },
+    {
+      "id": "emotion-skepticism",
+      "label": "Emotion skepticism",
+      "start": 31500,
+      "end": 33000
+    },
+    {
+      "id": "emotion-determination",
+      "label": "Emotion determination",
+      "start": 33000,
+      "end": 34500
+    },
+    {
+      "id": "emotion-revelation",
+      "label": "Emotion revelation",
+      "start": 34500,
+      "end": 36000
+    },
+    {
+      "id": "lb-welcome",
+      "label": "LB \u2014 Welcome",
+      "start": 36000,
+      "end": 37500
+    },
+    {
+      "id": "lb-how-to-read",
+      "label": "LB \u2014 How to read",
+      "start": 37500,
+      "end": 39000
+    },
+    {
+      "id": "lb-timeline",
+      "label": "LB \u2014 Timeline map",
+      "start": 39000,
+      "end": 40500
+    },
+    {
+      "id": "lb-donoso-concern",
+      "label": "LB \u2014 Donoso concern",
+      "start": 40500,
+      "end": 42000
+    },
+    {
+      "id": "lb-unverified",
+      "label": "LB \u2014 Unverified",
+      "start": 42000,
+      "end": 43500
+    },
+    {
+      "id": "lb-rejected",
+      "label": "LB \u2014 Rejected",
+      "start": 43500,
+      "end": 45000
+    },
+    {
+      "id": "lb-revelation",
+      "label": "LB \u2014 Revelation",
+      "start": 45000,
+      "end": 46500
+    },
+    {
+      "id": "lb-committee",
+      "label": "LB \u2014 Committee count",
+      "start": 46500,
+      "end": 48000
+    },
+    {
+      "id": "lb-spills",
+      "label": "LB \u2014 Spills concern",
+      "start": 48000,
+      "end": 49500
+    },
+    {
+      "id": "lb-determination",
+      "label": "LB \u2014 Determination",
+      "start": 49500,
+      "end": 51000
+    },
+    {
+      "id": "lb-shrug-open",
+      "label": "LB \u2014 Still open",
+      "start": 51000,
+      "end": 52500
+    },
+    {
+      "id": "lb-sources",
+      "label": "LB \u2014 Sources",
+      "start": 52500,
+      "end": 54000
+    }
+  ]
+}

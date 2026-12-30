@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Beards · Los Bronces pre-v3 composition</title>
+  <style>
+    body { margin:0; background:#14161a; color:#efe3c8; font:15px/1.4 sans-serif; }
+    main { display:flex; gap:18px; padding:18px; align-items:flex-start; }
+    #stage { position:relative; width:348px; height:546px; background:#0d0f12; overflow:hidden; }
+    #stage img { position:absolute; pointer-events:none; }
+    #status { white-space:pre-wrap; max-width:520px; }
+    button { margin-right:8px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div id="stage"></div>
+    <div>
+      <p>Loads <code>los-bronces-animations.json</code> as a pre-v3 composition: each layer is placed from its keyframes.</p>
+      <button id="play">Play</button>
+      <button id="pause">Pause</button>
+      <div id="status">loading…</div>
+    </div>
+  </main>
+  <script>
+    const stage = document.getElementById("stage");
+    const status = document.getElementById("status");
+    let comp, layers = [], segments = [], playing = true, t0 = performance.now(), pausedAt = 0;
+
+    function assetUrl(url) {
+      if (!url) return "";
+      if (url.startsWith("data:") || url.startsWith("/") || url.startsWith("http")) return url;
+      return "../" + url;
+    }
+
+    function segmentAt(time) {
+      return segments.find(s => time >= s.start && time < s.end) || segments[segments.length - 1] || null;
+    }
+
+    function sample(keyframes, time, fallback) {
+      if (!keyframes || !keyframes.length) return fallback;
+      if (time <= keyframes[0].time) return keyframes[0];
+      if (time >= keyframes[keyframes.length - 1].time) return keyframes[keyframes.length - 1];
+      for (let i = 0; i < keyframes.length - 1; i++) {
+        const a = keyframes[i], b = keyframes[i + 1];
+        if (a.time <= time && time <= b.time) {
+          const u = (time - a.time) / ((b.time - a.time) || 1);
+          return {
+            x: a.x + (b.x - a.x) * u,
+            y: a.y + (b.y - a.y) * u,
+            w: a.w + (b.w - a.w) * u,
+            h: a.h + (b.h - a.h) * u,
+            opacity: a.opacity + (b.opacity - a.opacity) * u
+          };
+        }
+      }
+      return fallback;
+    }
+
+    function paint(time) {
+      for (const item of layers) {
+        const layer = item.layer;
+        const state = sample(layer.keyframes, time, layer);
+        item.img.style.left = state.x + "%";
+        item.img.style.top = state.y + "%";
+        item.img.style.width = state.w + "%";
+        item.img.style.height = state.h + "%";
+        item.img.style.opacity = layer.visible === false ? 0 : state.opacity;
+        item.img.style.zIndex = Math.round((layer.z || 0) * 100);
+      }
+      const seg = segmentAt(time);
+      status.textContent = JSON.stringify({
+        file: new URLSearchParams(location.search).get("src") || "los-bronces-animations.json",
+        time: Math.round(time),
+        duration: comp.duration,
+        layers: comp.layers.length,
+        rigVersion: comp.characters[0].rigVersion,
+        canvas: [comp.width, comp.height],
+        look: seg ? seg.id : null,
+        label: seg ? seg.label : null
+      }, null, 2);
+    }
+
+    function tick(now) {
+      if (playing && comp) {
+        const time = (now - t0) % comp.duration;
+        paint(time);
+      }
+      requestAnimationFrame(tick);
+    }
+
+    async function boot() {
+      const params = new URLSearchParams(location.search);
+      const src = params.get("src") || "../los-bronces-animations.json";
+      comp = await fetch(src).then(r => r.json());
+      try {
+        const index = await fetch("los-bronces-pre-v3-segments.json").then(r => r.json());
+        segments = index.segments || [];
+      } catch (_) { segments = []; }
+      const ordered = [...comp.layers].sort((a, b) => a.z - b.z);
+      for (const layer of ordered) {
+        const img = document.createElement("img");
+        img.src = assetUrl(layer.url);
+        img.alt = layer.name;
+        stage.appendChild(img);
+        layers.push({layer, img});
+      }
+      if (params.get("t")) {
+        playing = false;
+        paint(Number(params.get("t")));
+      }
+      requestAnimationFrame(tick);
+    }
+
+    document.getElementById("play").onclick = () => { playing = true; t0 = performance.now() - pausedAt; };
+    document.getElementById("pause").onclick = () => { playing = false; pausedAt = (performance.now() - t0) % (comp ? comp.duration : 1); };
+    boot();
+  </script>
+</body>
+</html>
