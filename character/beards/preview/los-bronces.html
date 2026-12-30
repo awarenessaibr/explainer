@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beards — Los Bronces story pack</title>
+  <style>
+    :root { color-scheme: dark; --bg:#14161a; --panel:#1d2128; --ink:#efe3c8; --muted:#8e8e8e; --red:#e3242f; }
+    * { box-sizing: border-box; }
+    body { margin:0; font: 15px/1.45 "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
+    header { padding: 18px 22px 8px; }
+    h1 { margin:0 0 6px; font-size: 22px; }
+    p { margin:0; color:var(--muted); }
+    main { display:grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 18px; padding: 16px 22px 28px; }
+    .stage-wrap { background: #0d0f12; border: 1px solid #2b3038; border-radius: 12px; padding: 12px; }
+    #stage { position:relative; width:100%; aspect-ratio: 348 / 546; background:
+      linear-gradient(45deg,#222 25%,transparent 25%), linear-gradient(-45deg,#222 25%,transparent 25%),
+      linear-gradient(45deg,transparent 75%,#222 75%), linear-gradient(-45deg,transparent 75%,#222 75%);
+      background-size: 24px 24px; background-position: 0 0, 0 12px, 12px -12px, -12px 0; overflow:hidden; }
+    #stage img { position:absolute; pointer-events:none; }
+    .panel { background:var(--panel); border:1px solid #2b3038; border-radius:12px; padding:14px; }
+    label { display:block; margin: 10px 0 4px; color:var(--muted); font-size:12px; text-transform:uppercase; letter-spacing:.04em; }
+    select, button { width:100%; background:#12151a; color:var(--ink); border:1px solid #3a414c; border-radius:8px; padding:8px; }
+    button { cursor:pointer; margin-top:10px; }
+    .row { display:flex; flex-wrap:wrap; gap:8px; margin-top:8px; }
+    .chip { border:1px solid #3a414c; border-radius:999px; padding:6px 10px; background:#12151a; color:var(--ink); cursor:pointer; }
+    .chip.on { border-color: var(--red); color:#fff; }
+    #meta { margin-top:12px; color:var(--muted); white-space:pre-wrap; }
+    .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(120px,1fr)); gap:10px; margin-top:16px; }
+    .card { background:#12151a; border:1px solid #2b3038; border-radius:8px; padding:8px; text-align:center; }
+    .card img { max-width:100%; height:90px; object-fit:contain; }
+    .card span { display:block; margin-top:6px; font-size:11px; color:var(--muted); word-break:break-all; }
+    @media (max-width: 860px) { main { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Beards · Los Bronces story pack</h1>
+    <p>Layered preview of the new outfits, accessories, gestures and gazes. Story layers default to off so the original rig stays intact.</p>
+  </header>
+  <main>
+    <section class="stage-wrap">
+      <div id="stage"></div>
+    </section>
+    <section class="panel">
+      <label for="anim">Animation</label>
+      <select id="anim"></select>
+      <label for="beat">Story beat</label>
+      <select id="beat"></select>
+      <label>Outfit / accessories</label>
+      <div class="row" id="toggles"></div>
+      <label>Hands</label>
+      <div class="row" id="hands"></div>
+      <button id="reset">Reset to default Beards</button>
+      <div id="meta"></div>
+      <div class="grid" id="assets"></div>
+    </section>
+  </main>
+  <script>
+    const BASE = "../";
+    const stage = document.getElementById("stage");
+    const animSel = document.getElementById("anim");
+    const beatSel = document.getElementById("beat");
+    const meta = document.getElementById("meta");
+    const toggles = document.getElementById("toggles");
+    const hands = document.getElementById("hands");
+    const assetsEl = document.getElementById("assets");
+
+    const TOGGLES = [
+      ["outfit-field-jacket.png", "Field jacket"],
+      ["outfit-hivis-vest.png", "Hi-vis vest"],
+      ["hat-hardhat.png", "Hard hat"],
+      ["glasses-safety.png", "Safety glasses"],
+      ["prop-clipboard.png", "Clipboard"],
+      ["prop-document.png", "Document"],
+      ["prop-map.png", "Map"],
+      ["prop-magnifier.png", "Magnifier"]
+    ];
+    const HANDS = [
+      ["open", "Fists"],
+      ["point", "Point"],
+      ["explain", "Explain"],
+      ["count", "Count"],
+      ["chin", "Chin"],
+      ["shrug", "Shrug"],
+      ["hold", "Hold"]
+    ];
+    const BEATS = [
+      ["01 Start", {outfit:["outfit-field-jacket.png"], hands:{left:"explain", right:"explain"}, expr:"happy", gaze:[0,0]}],
+      ["02 How to read", {outfit:["outfit-field-jacket.png","prop-clipboard.png"], hands:{left:"open", right:"hold"}, expr:"think", gaze:[-0.25,0.2]}],
+      ["03 Timeline", {outfit:["outfit-field-jacket.png","prop-map.png"], hands:{left:"hold", right:"point"}, expr:"neutral", gaze:[-0.35,0.25]}],
+      ["05 Donoso", {outfit:["outfit-hivis-vest.png","hat-hardhat.png","glasses-safety.png"], hands:{left:"open", right:"open"}, expr:"sad", gaze:[-0.1,0.35]}],
+      ["07 Unverified", {outfit:["prop-magnifier.png","glasses-safety.png"], hands:{left:"hold", right:"open"}, expr:"angry", gaze:[-0.3,0.15]}],
+      ["11 Rejected", {outfit:["outfit-field-jacket.png","prop-document.png"], hands:{left:"hold", right:"open"}, expr:"sad", gaze:[0,0.05]}],
+      ["14 Committee", {outfit:["outfit-field-jacket.png","prop-clipboard.png"], hands:{left:"open", right:"count"}, expr:"surprised", gaze:[0.05,0]}],
+      ["22 Spills", {outfit:["outfit-hivis-vest.png","hat-hardhat.png"], hands:{left:"open", right:"chin"}, expr:"sad", gaze:[0.2,0.4]}],
+      ["25 Still open", {outfit:["prop-document.png"], hands:{left:"shrug", right:"shrug"}, expr:"sad", gaze:[-0.35,0.1]}],
+      ["26 Sources", {outfit:["outfit-field-jacket.png","prop-document.png"], hands:{left:"hold", right:"open"}, expr:"happy", gaze:[0,0]}]
+    ];
+
+    let manifest, animations, layers = [], state = {
+      show: new Set(),
+      hide: new Set(),
+      handLeft: "open",
+      handRight: "open",
+      expr: "neutral",
+      gaze: [0,0]
+    };
+
+    const EXB = {neutral:"neutral", happy:"raised", sad:"sad", surprised:"raised", angry:"furrowed", think:"furrowed"};
+    const EXM = {happy:"smile", sad:"frown", surprised:"open"};
+
+    function fileForHand(side, variant) {
+      if (variant === "open") return "hand-" + side + ".png";
+      if (side === "left" && (variant === "count" || variant === "chin")) return "hand-left.png";
+      return "hand-" + side + "-" + variant + ".png";
+    }
+
+    function applyVisibility() {
+      const brow = EXB[state.expr] || "neutral";
+      const mouth = EXM[state.expr] || "rest";
+      for (const layer of layers) {
+        const a = layer.asset;
+        let on = (a.opacity || 0) > 0;
+        if (a.group === "brow-left" || a.group === "brow-right") on = a.variant === brow;
+        else if (a.group === "mouth") on = a.variant === mouth;
+        else if (a.group === "eyelid-left" || a.group === "eyelid-right") on = false;
+        else if (a.group === "hand-left") on = a.file === fileForHand("left", state.handLeft);
+        else if (a.group === "hand-right") on = a.file === fileForHand("right", state.handRight);
+        else if (a.role === "story-layer") on = state.show.has(a.file);
+        if (state.hide.has(a.file)) on = false;
+        layer.img.style.opacity = on ? 1 : 0;
+        const gx = state.gaze[0], gy = state.gaze[1];
+        if (a.group.startsWith("pupil") || a.group.startsWith("highlight")) {
+          layer.img.style.transform = `translate(${gx * 10}px, ${gy * 8}px)`;
+        }
+      }
+      meta.textContent = JSON.stringify({
+        expression: state.expr,
+        gaze: state.gaze,
+        hands: {left: state.handLeft, right: state.handRight},
+        layers: [...state.show]
+      }, null, 2);
+      for (const chip of toggles.querySelectorAll(".chip")) {
+        chip.classList.toggle("on", state.show.has(chip.dataset.file));
+      }
+      for (const chip of hands.querySelectorAll(".chip")) {
+        chip.classList.toggle("on", chip.dataset.side === "pair"
+          ? state.handLeft === chip.dataset.variant && state.handRight === chip.dataset.variant
+          : (chip.dataset.side === "left" ? state.handLeft : state.handRight) === chip.dataset.variant);
+      }
+    }
+
+    function reset() {
+      state = {show:new Set(), hide:new Set(), handLeft:"open", handRight:"open", expr:"neutral", gaze:[0,0]};
+      applyVisibility();
+    }
+
+    function applyAnim(anim) {
+      reset();
+      const s = anim.settings || {};
+      state.expr = s.expression || "neutral";
+      state.gaze = [s.gazeX || 0, s.gazeY || 0];
+      state.handLeft = s.handLeft || "open";
+      state.handRight = s.handRight || (s.handGesture === "point" ? "point" : "open");
+      const outfit = s.outfit || "default";
+      if (outfit === "field-jacket") state.show.add("outfit-field-jacket.png");
+      if (outfit === "hivis-vest" || outfit === "mine-ppe") state.show.add("outfit-hivis-vest.png");
+      if (outfit === "mine-ppe") { state.show.add("hat-hardhat.png"); state.show.add("glasses-safety.png"); }
+      const map = {
+        clipboard: "prop-clipboard.png", document: "prop-document.png", map: "prop-map.png",
+        magnifier: "prop-magnifier.png", hardhat: "hat-hardhat.png", "hivis-vest": "outfit-hivis-vest.png",
+        "safety-glasses": "glasses-safety.png", "field-jacket": "outfit-field-jacket.png"
+      };
+      for (const acc of (s.accessories || [])) if (map[acc]) state.show.add(map[acc]);
+      applyVisibility();
+    }
+
+    function applyBeat(beat) {
+      reset();
+      state.expr = beat.expr;
+      state.gaze = beat.gaze;
+      state.handLeft = beat.hands.left;
+      state.handRight = beat.hands.right;
+      beat.outfit.forEach(f => state.show.add(f));
+      applyVisibility();
+    }
+
+    async function boot() {
+      manifest = await fetch(BASE + "assets/manifest.json").then(r => r.json());
+      animations = await fetch(BASE + "animations.json").then(r => r.json());
+      const assets = [...manifest.assets].sort((a,b) => a.z - b.z);
+      for (const asset of assets) {
+        const img = document.createElement("img");
+        img.src = BASE + "assets/" + asset.file;
+        img.alt = asset.name;
+        img.style.left = asset.box.x + "%";
+        img.style.top = asset.box.y + "%";
+        img.style.width = asset.box.w + "%";
+        img.style.height = asset.box.h + "%";
+        img.style.zIndex = Math.round(asset.z * 100);
+        stage.appendChild(img);
+        layers.push({asset, img});
+      }
+      for (const anim of animations.animations) {
+        const opt = document.createElement("option");
+        opt.value = anim.id; opt.textContent = anim.name;
+        animSel.appendChild(opt);
+      }
+      BEATS.forEach((b,i) => {
+        const opt = document.createElement("option");
+        opt.value = String(i); opt.textContent = b[0];
+        beatSel.appendChild(opt);
+      });
+      TOGGLES.forEach(([file, label]) => {
+        const chip = document.createElement("button");
+        chip.className = "chip"; chip.dataset.file = file; chip.textContent = label;
+        chip.onclick = () => { state.show.has(file) ? state.show.delete(file) : state.show.add(file); applyVisibility(); };
+        toggles.appendChild(chip);
+      });
+      HANDS.forEach(([variant, label]) => {
+        const chip = document.createElement("button");
+        chip.className = "chip"; chip.dataset.side = "pair"; chip.dataset.variant = variant; chip.textContent = label;
+        chip.onclick = () => {
+          if (variant === "count" || variant === "chin") { state.handRight = variant; }
+          else { state.handLeft = variant; state.handRight = variant; }
+          applyVisibility();
+        };
+        hands.appendChild(chip);
+      });
+      for (const asset of assets.filter(a => a.role === "story-layer")) {
+        const card = document.createElement("div");
+        card.className = "card";
+        card.innerHTML = `<img src="${BASE}assets/${asset.file}" alt=""><span>${asset.file}</span>`;
+        assetsEl.appendChild(card);
+      }
+      animSel.onchange = () => applyAnim(animations.animations.find(a => a.id === animSel.value));
+      beatSel.onchange = () => applyBeat(BEATS[+beatSel.value][1]);
+      document.getElementById("reset").onclick = reset;
+      const params = new URLSearchParams(location.search);
+      if (params.get("anim")) {
+        animSel.value = params.get("anim");
+        applyAnim(animations.animations.find(a => a.id === animSel.value) || animations.animations[0]);
+      } else if (params.get("beat")) {
+        beatSel.value = params.get("beat");
+        applyBeat(BEATS[+beatSel.value][1]);
+      } else {
+        reset();
+      }
+    }
+    boot();
+  </script>
+</body>
+</html>
