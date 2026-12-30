@@ -58,7 +58,19 @@
     },
     "what/los-bronces/los-bronces-explainer.html": {
       "character": "beards",
-      "updated": "2026-12-30T07:38:12+00:00"
+      "updated": "2026-12-30T08:38:40+00:00"
+    },
+    "what/los-bronces/los-bronces-explainer-es.html": {
+      "character": "beards",
+      "updated": "2026-12-30T08:44:03+00:00"
+    },
+    "what/los-bronces/los-bronces-explainer-it.html": {
+      "character": "beards",
+      "updated": "2026-12-30T08:48:05+00:00"
+    },
+    "what/los-bronces/los-bronces-explainer-pt-BR.html": {
+      "character": "beards",
+      "updated": "2026-12-30T08:49:50+00:00"
     }
   }
 }

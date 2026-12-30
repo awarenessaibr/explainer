@@ -224,6 +224,24 @@ def classify(fname: str):
     if m:
         num = m.group(1)
         return 2, "face", "face", "pose" + num, 1
+    m = re.fullmatch(r"hand-(left|right)-(\w+)", s)
+    if m:
+        side, variant = m.groups()
+        z = 18.8 if variant == "chin" else (13.4 if side == "left" else 13.5)
+        return z, "hands", "hand-" + side, variant, 0
+    story = {
+        "outfit-field-jacket": (7.0, "body", "outfit", "field-jacket"),
+        "outfit-hivis-vest": (7.2, "body", "outfit", "hivis-vest"),
+        "hat-hardhat": (18.5, "head", "hat", "hardhat"),
+        "glasses-safety": (28.5, "fx", "glasses", "safety"),
+        "prop-clipboard": (13.2, "fx", "prop", "clipboard"),
+        "prop-document": (13.1, "fx", "prop", "document"),
+        "prop-map": (13.1, "fx", "prop", "map"),
+        "prop-magnifier": (13.3, "fx", "prop", "magnifier"),
+    }
+    if s in story:
+        z, part, group, variant = story[s]
+        return z, part, group, variant, 0
     fixed = {
         "face-base": (1, "face", "face", "base"), "shirt": (6, "body", "shirt", "main"),
         "beard": (8, "beard", "beard", "main"), "hand-left": (10, "hands", "hand-left", "open"),
@@ -824,9 +842,12 @@ def resolve_rig(char: dict, embedded: dict):
         rig = data.get("rig") if isinstance(data, dict) else data
         if isinstance(rig, list) and rig and all(isinstance(r, list) and len(r) >= 10 for r in rig):
             return summarise_rig(add_pose_rig_entries(char, rig), char, "rig.json")
-    if char["id"] in embedded:
-        return summarise_rig(add_pose_rig_entries(char, embedded[char["id"]]), char, "the explainer page itself")
     rig, extra = derive_rig(char)
+    if char["id"] in embedded:
+        emb = embedded[char["id"]]
+        if rig and not extra.get("unclassified") and len(rig) > len(emb):
+            return summarise_rig(add_pose_rig_entries(char, rig), char, extra["source"], {"unclassified": extra["unclassified"]})
+        return summarise_rig(add_pose_rig_entries(char, emb), char, "the explainer page itself")
     if rig:
         return summarise_rig(add_pose_rig_entries(char, rig), char, extra["source"], {"unclassified": extra["unclassified"]})
     return None, {"status": "none", "source": None, "layers": 0, "parts": {}, "missing_files": [],

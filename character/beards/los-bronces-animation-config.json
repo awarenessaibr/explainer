@@ -1,0 +1,33 @@
+{
+  "size": 100,
+  "default": "storyboard",
+  "beats": {
+    "beats/01-start": "lb-welcome",
+    "beats/02-how-to-read": "lb-how-to-read",
+    "beats/03-timeline": "lb-timeline",
+    "beats/04-sale-2002": "prop-document",
+    "beats/05-donoso-dump": "lb-donoso-concern",
+    "beats/06-permit-2007": "prop-document",
+    "beats/07-pinera-years": "lb-unverified",
+    "beats/08-closure-2015": "outfit-mine-ppe",
+    "beats/09-two-studies-2019": "prop-clipboard",
+    "beats/10-review": "lb-how-to-read",
+    "beats/11-rejected": "lb-rejected",
+    "beats/12-appeals": "gesture-shrug",
+    "beats/13-offset": "gesture-explain",
+    "beats/14-committee": "lb-committee",
+    "beats/15-conditions": "prop-document",
+    "beats/16-challenges": "gesture-point",
+    "beats/17-donoso-returns": "lb-donoso-concern",
+    "beats/18-expansion-2025": "outfit-mine-ppe",
+    "beats/19-codelco": "lb-timeline",
+    "beats/20-kast-era": "prop-clipboard",
+    "beats/21-court-limbo": "gesture-chin",
+    "beats/22-spills": "lb-spills",
+    "beats/23-accountability": "lb-determination",
+    "beats/24-who-decided": "lb-revelation",
+    "beats/25-still-open": "lb-shrug-open",
+    "beats/26-sources": "lb-sources"
+  },
+  "randomByBeat": {}
+}

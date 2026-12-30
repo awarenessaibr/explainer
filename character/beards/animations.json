@@ -8,8 +8,8 @@
   "animations": [
     {
       "id": "talk-well-met",
-      "name": "Talk \u2014 Well met",
-      "description": "Lip-sync take \u00b7 the beards-talk.gif performance",
+      "name": "Talk — Well met",
+      "description": "Lip-sync take · the beards-talk.gif performance",
       "duration": 10000,
       "settings": {
         "expression": "neutral",
@@ -37,12 +37,13 @@
         "speechRate": 0.95,
         "speechStart": 0,
         "mouthPose": ""
-      }
+      },
+      "category": "talk"
     },
     {
       "id": "talk-entao-ta-neh",
-      "name": "Talk \u2014 Ent\u00e3o t\u00e1 n\u00e9",
-      "description": "Sad lip-sync take \u00b7 matches beards-gif-export-check.gif",
+      "name": "Talk — Então tá né",
+      "description": "Sad lip-sync take · matches beards-gif-export-check.gif",
       "duration": 10000,
       "settings": {
         "expression": "sad",
@@ -68,11 +69,12 @@
         "speechRate": 1,
         "speechStart": 0,
         "mouthPose": ""
-      }
+      },
+      "category": "talk"
     },
     {
       "id": "idle",
-      "name": "Idle \u2014 waiting",
+      "name": "Idle — waiting",
       "description": "Neutral breathing, blinks, gaze wander and saccades",
       "duration": 10000,
       "settings": {
@@ -99,7 +101,8 @@
         "speechRate": 1,
         "speechStart": 0,
         "mouthPose": ""
-      }
+      },
+      "category": "expression"
     },
     {
       "id": "happy",
@@ -130,7 +133,8 @@
         "speechRate": 1,
         "speechStart": 0,
         "mouthPose": ""
-      }
+      },
+      "category": "expression"
     },
     {
       "id": "sad",
@@ -161,7 +165,8 @@
         "speechRate": 1,
         "speechStart": 0,
         "mouthPose": ""
-      }
+      },
+      "category": "expression"
     },
     {
       "id": "surprised",
@@ -192,7 +197,8 @@
         "speechRate": 1,
         "speechStart": 0,
         "mouthPose": ""
-      }
+      },
+      "category": "expression"
     },
     {
       "id": "angry",
@@ -225,7 +231,8 @@
         "speechRate": 1,
         "speechStart": 0,
         "mouthPose": ""
-      }
+      },
+      "category": "expression"
     },
     {
       "id": "blink-test",
@@ -256,11 +263,13 @@
         "speechRate": 1,
         "speechStart": 0,
         "mouthPose": ""
-      }
+      },
+      "category": "qa",
+      "note": "QA blink timing check only"
     },
     {
       "id": "talk-loop",
-      "name": "Talk loop \u2014 mumbling",
+      "name": "Talk loop — mumbling",
       "description": "Endless viseme loop, no text needed",
       "duration": 10000,
       "settings": {
@@ -289,11 +298,12 @@
         "speechRate": 1,
         "speechStart": 0,
         "mouthPose": ""
-      }
+      },
+      "category": "talk"
     },
     {
       "id": "mouth-a-qa",
-      "name": "Mouth A \u2014 QA",
+      "name": "Mouth A — QA",
       "description": "Forced A viseme at Mouth open 2 for shape review",
       "duration": 10000,
       "settings": {
@@ -320,11 +330,13 @@
         "speechRate": 1,
         "speechStart": 0,
         "mouthPose": "a"
-      }
+      },
+      "category": "qa",
+      "note": "QA shape check only (forced A viseme at mouthOpen=2)"
     },
     {
       "id": "gaze-reading",
-      "name": "Gaze \u2014 Reading",
+      "name": "Gaze — Reading",
       "description": "Eyes track across the page as if reading, with hand pointing at each line",
       "duration": 10000,
       "settings": {
@@ -353,11 +365,13 @@
         "speechRate": 1,
         "speechStart": 0,
         "mouthPose": ""
-      }
+      },
+      "category": "gaze",
+      "note": "Original eye-tracking read gaze; overlaps with gaze-map"
     },
     {
       "id": "gaze-pointing",
-      "name": "Gaze \u2014 Pointing",
+      "name": "Gaze — Pointing",
       "description": "Eyes look at what the hand is pointing to, steady gaze with hand extended",
       "duration": 10000,
       "settings": {
@@ -386,11 +400,12 @@
         "speechRate": 1,
         "speechStart": 0,
         "mouthPose": ""
-      }
+      },
+      "category": "gaze"
     },
     {
       "id": "lb-welcome",
-      "name": "LB \u2014 Welcome",
+      "name": "LB — Welcome",
       "description": "Field jacket, open explaining hands, look at camera",
       "duration": 10000,
       "settings": {
@@ -421,11 +436,12 @@
         "accessories": [],
         "handLeft": "explain",
         "handRight": "explain"
-      }
+      },
+      "category": "los-bronces"
     },
     {
       "id": "lb-how-to-read",
-      "name": "LB \u2014 How to read",
+      "name": "LB — How to read",
       "description": "Clipboard and pointing, furrowed think brows, look at the page",
       "duration": 10000,
       "settings": {
@@ -458,11 +474,12 @@
         ],
         "handLeft": "open",
         "handRight": "hold"
-      }
+      },
+      "category": "los-bronces"
     },
     {
       "id": "lb-timeline",
-      "name": "LB \u2014 Timeline map",
+      "name": "LB — Timeline map",
       "description": "Hold the site map and point along the corridor of dates",
       "duration": 10000,
       "settings": {
@@ -495,11 +512,12 @@
         ],
         "handLeft": "hold",
         "handRight": "point"
-      }
+      },
+      "category": "los-bronces"
     },
     {
       "id": "lb-donoso-concern",
-      "name": "LB \u2014 Donoso concern",
+      "name": "LB — Donoso concern",
       "description": "Mine PPE, sad brows, look down at the dump",
       "duration": 10000,
       "settings": {
@@ -534,11 +552,12 @@
         ],
         "handLeft": "open",
         "handRight": "open"
-      }
+      },
+      "category": "los-bronces"
     },
     {
       "id": "lb-unverified",
-      "name": "LB \u2014 Unverified",
+      "name": "LB — Unverified",
       "description": "Magnifying glass and safety glasses, skeptical furrowed brows",
       "duration": 10000,
       "settings": {
@@ -572,11 +591,12 @@
         ],
         "handLeft": "hold",
         "handRight": "open"
-      }
+      },
+      "category": "los-bronces"
     },
     {
       "id": "lb-rejected",
-      "name": "LB \u2014 Rejected",
+      "name": "LB — Rejected",
       "description": "Sad frown, look at camera, document in hand",
       "duration": 10000,
       "settings": {
@@ -609,12 +629,13 @@
         ],
         "handLeft": "hold",
         "handRight": "open"
-      }
+      },
+      "category": "los-bronces"
     },
     {
       "id": "lb-revelation",
-      "name": "LB \u2014 Revelation",
-      "description": "Surprised brows and open mouth when the 2023 vote flips the 2022 no",
+      "name": "LB — Revelation",
+      "description": "Surprised brows, open mouth, and explaining hands when the 2023 vote flips the 2022 no",
       "duration": 10000,
       "settings": {
         "expression": "surprised",
@@ -635,20 +656,21 @@
         "saccade": false,
         "saccadeRate": 2.0,
         "gazeRange": 0,
-        "handGesture": "rest",
+        "handGesture": "explain",
         "speechText": "Same health impact, new answer.",
         "speechRate": 1,
         "speechStart": 0,
         "mouthPose": "",
         "outfit": "default",
         "accessories": [],
-        "handLeft": "open",
-        "handRight": "open"
-      }
+        "handLeft": "explain",
+        "handRight": "explain"
+      },
+      "category": "los-bronces"
     },
     {
       "id": "lb-committee",
-      "name": "LB \u2014 Committee count",
+      "name": "LB — Committee count",
       "description": "Count six ministers on the right hand, look at camera",
       "duration": 10000,
       "settings": {
@@ -681,11 +703,12 @@
         ],
         "handLeft": "open",
         "handRight": "count"
-      }
+      },
+      "category": "los-bronces"
     },
     {
       "id": "lb-spills",
-      "name": "LB \u2014 Spills concern",
+      "name": "LB — Spills concern",
       "description": "Hi-vis and hard hat, hand to chin, look down toward the river",
       "duration": 10000,
       "settings": {
@@ -719,11 +742,12 @@
         ],
         "handLeft": "open",
         "handRight": "chin"
-      }
+      },
+      "category": "los-bronces"
     },
     {
       "id": "lb-determination",
-      "name": "LB \u2014 Determination",
+      "name": "LB — Determination",
       "description": "Furrowed brows, point at camera, field jacket",
       "duration": 10000,
       "settings": {
@@ -754,11 +778,12 @@
         "accessories": [],
         "handLeft": "open",
         "handRight": "point"
-      }
+      },
+      "category": "los-bronces"
     },
     {
       "id": "lb-shrug-open",
-      "name": "LB \u2014 Still open",
+      "name": "LB — Still open",
       "description": "Shrug with a document, sad-neutral, look away then back",
       "duration": 10000,
       "settings": {
@@ -791,11 +816,12 @@
         ],
         "handLeft": "shrug",
         "handRight": "shrug"
-      }
+      },
+      "category": "los-bronces"
     },
     {
       "id": "lb-sources",
-      "name": "LB \u2014 Sources",
+      "name": "LB — Sources",
       "description": "Happy close, document and look at camera",
       "duration": 10000,
       "settings": {
@@ -828,11 +854,12 @@
         ],
         "handLeft": "hold",
         "handRight": "open"
-      }
+      },
+      "category": "los-bronces"
     },
     {
       "id": "gaze-camera",
-      "name": "Gaze \u2014 Camera",
+      "name": "Gaze — Camera",
       "description": "Steady look at the viewer, small saccades only",
       "duration": 10000,
       "settings": {
@@ -863,11 +890,12 @@
         "accessories": [],
         "handLeft": "open",
         "handRight": "open"
-      }
+      },
+      "category": "gaze"
     },
     {
       "id": "gaze-map",
-      "name": "Gaze \u2014 Map / screen",
+      "name": "Gaze — Map / screen",
       "description": "Look down-left at a map or document, slow reading saccades",
       "duration": 10000,
       "settings": {
@@ -900,11 +928,12 @@
         ],
         "handLeft": "hold",
         "handRight": "open"
-      }
+      },
+      "category": "gaze"
     },
     {
       "id": "gaze-away",
-      "name": "Gaze \u2014 Away",
+      "name": "Gaze — Away",
       "description": "Look off to the side, as if weighing a disputed source",
       "duration": 10000,
       "settings": {
@@ -935,11 +964,12 @@
         "accessories": [],
         "handLeft": "open",
         "handRight": "open"
-      }
+      },
+      "category": "gaze"
     },
     {
       "id": "gaze-down-reflect",
-      "name": "Gaze \u2014 Down, reflection",
+      "name": "Gaze — Down, reflection",
       "description": "Look down, slower blinks, quiet head",
       "duration": 10000,
       "settings": {
@@ -970,11 +1000,12 @@
         "accessories": [],
         "handLeft": "open",
         "handRight": "open"
-      }
+      },
+      "category": "gaze"
     },
     {
       "id": "gesture-point",
-      "name": "Gesture \u2014 Pointing",
+      "name": "Gesture — Pointing",
       "description": "Right hand points toward the scene",
       "duration": 10000,
       "settings": {
@@ -1005,11 +1036,12 @@
         "accessories": [],
         "handLeft": "open",
         "handRight": "point"
-      }
+      },
+      "category": "gesture"
     },
     {
       "id": "gesture-explain",
-      "name": "Gesture \u2014 Explaining",
+      "name": "Gesture — Explaining",
       "description": "Both palms open, light head sway",
       "duration": 10000,
       "settings": {
@@ -1040,11 +1072,12 @@
         "accessories": [],
         "handLeft": "explain",
         "handRight": "explain"
-      }
+      },
+      "category": "gesture"
     },
     {
       "id": "gesture-count",
-      "name": "Gesture \u2014 Counting",
+      "name": "Gesture — Counting",
       "description": "Right hand counts three stories",
       "duration": 10000,
       "settings": {
@@ -1075,11 +1108,12 @@
         "accessories": [],
         "handLeft": "open",
         "handRight": "count"
-      }
+      },
+      "category": "gesture"
     },
     {
       "id": "gesture-chin",
-      "name": "Gesture \u2014 Hand to chin",
+      "name": "Gesture — Hand to chin",
       "description": "Concerned hand-to-chin, look down",
       "duration": 10000,
       "settings": {
@@ -1110,11 +1144,12 @@
         "accessories": [],
         "handLeft": "open",
         "handRight": "chin"
-      }
+      },
+      "category": "gesture"
     },
     {
       "id": "gesture-shrug",
-      "name": "Gesture \u2014 Shrug",
+      "name": "Gesture — Shrug",
       "description": "Both hands raised, palms out, unresolved matters",
       "duration": 10000,
       "settings": {
@@ -1145,11 +1180,12 @@
         "accessories": [],
         "handLeft": "shrug",
         "handRight": "shrug"
-      }
+      },
+      "category": "gesture"
     },
     {
       "id": "emotion-concern",
-      "name": "Emotion \u2014 Concern",
+      "name": "Emotion — Concern",
       "description": "Sad brows, frown, look down",
       "duration": 10000,
       "settings": {
@@ -1180,11 +1216,13 @@
         "accessories": [],
         "handLeft": "open",
         "handRight": "open"
-      }
+      },
+      "category": "emotion",
+      "note": "Close variant of sad (downward gaze hold)"
     },
     {
       "id": "emotion-skepticism",
-      "name": "Emotion \u2014 Skepticism",
+      "name": "Emotion — Skepticism",
       "description": "Furrowed brows, look away, magnifier optional",
       "duration": 10000,
       "settings": {
@@ -1215,11 +1253,13 @@
         "accessories": [],
         "handLeft": "open",
         "handRight": "open"
-      }
+      },
+      "category": "emotion",
+      "note": "Bare version of lb-unverified (no magnifier or safety glasses)"
     },
     {
       "id": "emotion-determination",
-      "name": "Emotion \u2014 Determination",
+      "name": "Emotion — Determination",
       "description": "Furrowed brows, steady camera gaze, still head",
       "duration": 10000,
       "settings": {
@@ -1250,7 +1290,30 @@
         "accessories": [],
         "handLeft": "open",
         "handRight": "open"
-      }
+      },
+      "category": "emotion",
+      "note": "Close variant of angry (steady camera gaze, hands rest)"
     }
-  ]
+  ],
+  "assetAudit": {
+    "duplicateBitmaps": [
+      [
+        "hand-left-explain.png",
+        "hand-left-shrug.png"
+      ],
+      [
+        "hand-right-explain.png",
+        "hand-right-shrug.png"
+      ],
+      [
+        "hand-left-hold.png",
+        "hand-right-hold.png"
+      ],
+      [
+        "eye-highlight-left.png",
+        "eye-highlight-right.png"
+      ]
+    ],
+    "note": "explain and shrug hand PNGs share identical bitmaps placed at different Y offsets (64.84% vs 58.97%)."
+  }
 }

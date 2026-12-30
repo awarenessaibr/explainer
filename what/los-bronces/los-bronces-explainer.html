@@ -109,27 +109,35 @@ body.cfg-open #cfg-side{transform:translateX(0)}
 .cfg-char-row{display:flex;align-items:center;gap:10px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
 .cfg-char-row label{font:600 11px/1.35 system-ui;color:var(--mut);margin:0;flex:1}
 .cfg-char-sel{width:150px;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:7px;padding:4px 7px;font:11px system-ui}
+.cfg-char-thumb{position:relative;flex:none;width:50px;height:78px;border-radius:6px;background:radial-gradient(circle at 50% 35%,#262a33 0%,#14161a 100%);border:1px solid var(--line);overflow:hidden}
+.cfg-char-thumb.sm{width:24px;height:38px;border-radius:4px}
+.cfg-char-thumb.md{width:42px;height:66px;border-radius:6px}
+.cfg-char-thumb img{position:absolute;pointer-events:none;user-select:none;display:block}
+.cfg-char-thumb-row{display:flex;align-items:center;gap:9px}
+.cfg-char-thumb-ctrl{flex:1;min-width:0;display:grid;gap:5px}
+.cfg-char-desc{font:500 10.5px/1.3 system-ui;color:var(--mut);margin:0}
 .cfg-char-beat-list{display:grid;gap:6px;padding-right:2px}
 .cfg-char-beat{border:1px solid var(--line);border-radius:8px;background:var(--bg);overflow:hidden}
 .cfg-char-beat.is-now{border-color:var(--ac,#e8625e);box-shadow:0 0 0 1px color-mix(in srgb,var(--ac,#e8625e) 35%,transparent)}
-.cfg-char-beat>summary{display:flex;align-items:center;gap:8px;padding:7px 9px;cursor:pointer;list-style:none;font:600 11.5px/1.3 system-ui;color:var(--fg)}
+.cfg-char-beat>summary{display:flex;align-items:center;gap:8px;padding:5px 9px;cursor:pointer;list-style:none;font:600 11.5px/1.3 system-ui;color:var(--fg)}
 .cfg-char-beat>summary::-webkit-details-marker{display:none}
 .cfg-char-beat>summary::before{content:'▸';font-size:10px;color:var(--mut);flex:none;transition:transform .12s ease}
 .cfg-char-beat[open]>summary::before{transform:rotate(90deg)}
 .cfg-char-beat-title{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.cfg-char-beat-meta{display:flex;align-items:center;gap:5px;flex:none;font:500 10.5px/1 system-ui;color:var(--mut)}
+.cfg-char-beat-meta{display:flex;align-items:center;gap:5px;flex:none;font:500 10.5px/1 system-ui;color:var(--mut);max-width:48%}
+.cfg-char-beat-meta>span:not(.cfg-char-dot):not(.cfg-char-tag){overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .cfg-char-dot{width:7px;height:7px;border-radius:50%;flex:none;background:#8e95a2}
 .cfg-char-dot[data-expr="happy"]{background:#2da44e}
 .cfg-char-dot[data-expr="sad"]{background:#4b83d4}
 .cfg-char-dot[data-expr="surprised"]{background:#d4a017}
 .cfg-char-dot[data-expr="angry"]{background:#e3242f}
 .cfg-char-dot[data-expr="think"]{background:#8a63d2}
-.cfg-char-tag{font:700 9.5px/1 system-ui;letter-spacing:.03em;text-transform:uppercase;padding:2px 5px;border-radius:4px;border:1px solid var(--line);color:var(--mut)}
+.cfg-char-tag{font:700 9.5px/1 system-ui;letter-spacing:.03em;text-transform:uppercase;padding:2px 5px;border-radius:4px;border:1px solid var(--line);color:var(--mut);flex:none}
 .cfg-char-tag.now{border-color:var(--ac,#e8625e);color:var(--ac,#e8625e)}
 .cfg-char-tag.pin{border-color:#6e7681;color:var(--fg)}
 .cfg-char-beat-body{display:grid;gap:7px;padding:0 9px 9px;border-top:1px solid var(--line)}
 .cfg-char-quote{margin:7px 0 0;font:italic 11px/1.38 system-ui;color:var(--mut);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.cfg-char-info{font:500 10.5px/1.25 system-ui;color:var(--mut);display:flex;align-items:center;gap:6px}
+.cfg-char-info{font:500 10.5px/1.25 system-ui;color:var(--mut);display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 .cfg-char-sel{width:100%;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:7px;padding:5px 7px;font:11.5px system-ui}
 .cfg-char-sel optgroup{background:var(--card);color:var(--mut);font-weight:700}
 .cfg-char-sel option{background:var(--card);color:var(--fg);font-weight:400}
@@ -273,7 +281,7 @@ const XD=[["Three files that are easy to mix up. We keep them apart and follow w
 M.forEach((m,i)=>{m[6]=XD[i][0];m[7]=XD[i][1];m[8]=XD[i][2];m[9]=XD[i][3]});
 const QA=[{"id": "what", "q": "What is this walkthrough about?", "k": ["about", "what is this", "los bronces", "summary"], "a": "Los Bronces, a mine run by Anglo American Sur in Chile, and who decided each step from the 2002 sale to the 2026 shutdown. Thirty-six dated events, three separate stories, five presidents.", "e": "happy"}, {"id": "threads", "q": "What are the three stories?", "k": ["three stories", "threads", "three", "separate"], "a": "The Donoso waste dump and its acid drainage, from 2004. The Los Bronces Integrado expansion permit, from 2019. And the spills toward the Mapocho from 25 November 2026. They are separate matters and the walkthrough keeps them apart.", "e": "happy"}, {"id": "labels", "q": "How do I read the party labels?", "k": ["label", "party", "colour", "tag", "read"], "a": "Each decision lists the decision maker's own party and, separately, the government in office. Anyone appointed by a president is marked with that president's party.", "e": "think"}, {"id": "appointed", "q": "Does appointment mean the president decided?", "k": ["appoint", "president directed", "ordered", "pulled the strings", "directed"], "a": "No. Being appointed by a president does not mean the president directed the decision. The colour tells you who was in office, nothing more.", "e": "think"}, {"id": "checks", "q": "What do the check labels mean?", "k": ["check", "verified", "resolutions", "unverified", "files", "web"], "a": "resolutions: matched to the official 2022 or 2023 text. web: confirmed by an online source. files: from your material, not re-checked. unverified: doubtful and needs a primary source.", "e": "neutral"}, {"id": "colours", "q": "What do the colours stand for?", "k": ["colours", "colors", "red", "blue", "navy", "grey"], "a": "Red is left, salmon is centre-left, light blue is centre-right, navy is right. Grey means no party or a court, and white means a private company decision.", "e": "neutral"}, {"id": "when", "q": "What is the timeline in brief?", "k": ["timeline", "when", "dates", "chronology"], "a": "2002 sale. 2004 Donoso approved; 2005 acid drainage. 2007 permit. 2012 Codelco stake. 2015 Donoso closure ordered. 2019 expansion filed. 2022 rejected. 2023 approved. 2024 to 2025 charges and challenges. 2026 new government, spills, halt and a criminal investigation.", "e": "happy"}, {"id": "governments", "q": "Which governments are involved?", "k": ["governments", "presidents", "lagos", "bachelet", "boric", "kast"], "a": "Seven terms, five presidents: Lagos (PPD, centre-left), Bachelet (Socialist, centre-left), Piñera (RN, centre-right), Bachelet again, Piñera again, Boric (Convergencia Social, left) and Kast (Republican, right).", "e": "neutral"}, {"id": "sale2002", "q": "Who cleared the 2002 sale?", "k": ["2002", "sale", "bought", "buys"], "a": "Anglo American bought Los Bronces in October to November 2002. The state miner Enami cleared the sale; the decision maker listed is Alfonso Dulanto, Mining Minister and Enami chair, appointed by Lagos. This comes from your files.", "e": "neutral"}, {"id": "enami", "q": "What is Enami?", "k": ["enami", "state miner"], "a": "The state mining company that cleared the 2002 sale. Its chair at the time was Mining Minister Alfonso Dulanto, independent and close to the Christian Democrats.", "e": "neutral"}, {"id": "donoso", "q": "What is the Donoso dump?", "k": ["donoso", "dump", "waste"], "a": "A waste dump at Los Bronces, approved on 10 February 2004. Acid drainage appeared in 2005, it was used until 2009, closure was ordered in 2015, and a fix approved in November 2026 is due to operate in May 2028.", "e": "sad"}, {"id": "acid", "q": "What is the acid drainage problem?", "k": ["acid", "drainage", "leak", "seep"], "a": "Acid drainage appeared at the Donoso dump in 2005. It is the thread behind the 2015 closure, the 2024 charges and the fix approved in 2026.", "e": "sad"}, {"id": "conama", "q": "Who approved Donoso in 2004?", "k": ["conama", "2004", "approved donoso", "signed"], "a": "The executive director of CONAMA, the environment commission at the time, an office appointed by Lagos. The actual signatory has not been identified.", "e": "think"}, {"id": "permit2007", "q": "What was the 2007 permit?", "k": ["2007", "desarrollo", "3159", "sapag"], "a": "Desarrollo Los Bronces, approved on 26 November 2007 under RE 3159/2007. The head of CONAMA was Álvaro Sapag of the PPD, appointed by Bachelet. It matches the resolutions; the signature was not checked.", "e": "neutral"}, {"id": "fines", "q": "What about the 2011 and 2013 fines?", "k": ["fines", "2011", "2013", "toro"], "a": "Two fines over Donoso are listed for 2011 and 2013 under Ignacio Toro, SEA director until September 2013. Both the attribution and the 2013 date are unverified and need a primary source.", "e": "think"}, {"id": "codelco2012", "q": "When did Codelco come in?", "k": ["2012", "codelco stake", "jofre", "jofré"], "a": "In August 2012 Codelco took a stake in Anglo American Sur. Its chair, Gerardo Jofré, had been made chair by Piñera; no party was found for him.", "e": "neutral"}, {"id": "pinera", "q": "Why does Piñera's RN label have a note?", "k": ["piñera", "pinera", "rn", "renovación"], "a": "Piñera suspended his RN membership while in office. The tables still mark his governments RN, centre-right.", "e": "neutral"}, {"id": "closure2015", "q": "What happened in May 2015?", "k": ["2015", "closure", "closed", "franz"], "a": "On 4 May 2015 the SMA, headed by Cristián Franz, fined the company and ordered the Donoso dump closed. Franz has no confirmed party and is reported close to the Socialist Party.", "e": "surprised"}, {"id": "postponed", "q": "Why was the 2015 deadline postponed?", "k": ["deadline", "postpone", "one-year", "july 2015"], "a": "On 17 July 2015 the one-year deadline for a fix was postponed until all permits exist. The files record the postponement, not a detailed reason.", "e": "surprised"}, {"id": "court2015", "q": "Did a court confirm the closure?", "k": ["court confirm", "september 2015", "environmental court 2015"], "a": "Yes. In September 2015 the Second Environmental Court confirmed the closure.", "e": "neutral"}, {"id": "sma", "q": "What are the SMA and the SEA?", "k": ["sma", "sea", "regulator", "superintendencia"], "a": "The SMA is the environmental regulator that brings charges and orders closures. The SEA is the environmental assessment service that rates projects. CONAMA did that job in 2004 and 2007.", "e": "neutral"}, {"id": "heldback", "q": "Did the company hold back the Donoso study?", "k": ["held back", "hold back", "withheld", "2019 study"], "a": "According to your timeline image, in July 2019 the company held back its finished study for the Donoso fix. It was filed on 8 October 2024.", "e": "surprised"}, {"id": "filed2019", "q": "When was the expansion filed?", "k": ["filed", "19 july", "eia", "impact study"], "a": "On 19 July 2019 Anglo American filed the environmental impact study for Los Bronces Integrado. This date is matched to both resolutions.", "e": "neutral"}, {"id": "integrado", "q": "What is Los Bronces Integrado?", "k": ["integrado", "expansion", "project"], "a": "The expansion project, described in the 2023 resolution as an adjustment and optimisation of the current mine plan. It was rejected in May 2022 and approved on appeal in 2023.", "e": "neutral"}, {"id": "ice", "q": "What did the 22 April 2022 report say?", "k": ["ice", "technical report", "22 april"], "a": "The SEA's technical report, the ICE, recommended rejection of the expansion.", "e": "sad"}, {"id": "topics", "q": "What did the review cover?", "k": ["glacier", "water", "yerba loca", "flora", "fauna", "topics"], "a": "Air quality and health above all, plus glaciers, water, the Yerba Loca protected area, people, flora, fauna, risks and climate change. The 2023 ruling deals with each in its own section.", "e": "think"}, {"id": "rejected", "q": "Why was the expansion rejected?", "k": ["rejected", "reject", "why rejected", "2022"], "a": "On 2 May 2022, RCA 20229900122: the affected area was not properly defined, and a health risk from fine particles could not be ruled out. That is Considerando 6.1.", "e": "sad"}, {"id": "duran", "q": "Who is Valentina Durán?", "k": ["duran", "durán", "valentina"], "a": "The SEA director, appointed directly by Boric; no party found. She led the agency that rejected the project in 2022, and signed the 2023 approval as secretary of the Committee of Ministers.", "e": "neutral"}, {"id": "health", "q": "What was the health risk?", "k": ["health", "particles", "air", "dust"], "a": "A health risk from fine particles in the air. In 2023 the committee still found a significant impact on health risk, but held that the mitigation and offset package ruled the risk out.", "e": "think"}, {"id": "recmod", "q": "Is the 2022 rejection still valid?", "k": ["still valid", "overturned", "rca", "rec", "modif"], "a": "No. The 2023 ruling overturned it: it adds Considerandos 16 to 25 and replaces the operative part. Never report the 2022 rejection on its own; read the two together.", "e": "think"}, {"id": "appeals", "q": "Who appealed the rejection?", "k": ["appeal", "appealed", "reclamacion"], "a": "Anglo American on 13 June 2022, and residents' groups. The company's appeal was upheld; the others were rejected.", "e": "neutral"}, {"id": "nine", "q": "How many appeals were there?", "k": ["how many appeals", "nine", "eight"], "a": "The 2023 resolution counts nine appeals in §3.1 but lists eight numbered appellant entries, one of them the company. That conflict is flagged, not settled.", "e": "think"}, {"id": "article", "q": "Did Greenpeace or Modatima appeal?", "k": ["greenpeace", "modatima", "councillors", "article"], "a": "A news article from August 2026 says so. The appellants listed in the 2023 resolution do not include regional councillors, Modatima or Greenpeace. Flagged, not settled.", "e": "think"}, {"id": "offset", "q": "What changed between 2022 and 2023?", "k": ["offset", "150", "120", "changed"], "a": "On 30 January 2023 the company offered to offset 150% of emissions, up from 120%. Road, bus, heater and monitoring measures were added, and 53 receptors were accepted as the affected population.", "e": "think"}, {"id": "receptors", "q": "What are the 53 receptors?", "k": ["53", "receptors", "affected population"], "a": "The 2023 ruling accepted 53 receptors as the affected population for air quality and health.", "e": "neutral"}, {"id": "conditions", "q": "What conditions were added?", "k": ["conditions", "15.4", "requirements"], "a": "Sections 15.4.1 to 15.4.6 of the 2023 ruling, including glaciers in 15.4.4 and water in 15.4.5.", "e": "neutral"}, {"id": "committee", "q": "Who approved the expansion?", "k": ["committee", "ministers", "approved", "17 april"], "a": "The Committee of Ministers, unanimously, on 17 April 2023: Maisa Rojas (chair), Diego Pardow, Javiera Petersen (deputy), Marcela Hernando, Esteban Valenzuela and Ximena Aguilera. All appointed by Boric.", "e": "surprised"}, {"id": "parties", "q": "What parties were the ministers from?", "k": ["parties of", "ministers party", "communist", "radical", "frvs"], "a": "Rojas independent, Pardow Convergencia Social, Petersen Communist Party, Hernando Radical Party, Valenzuela FRVS, Aguilera independent. Four parties and two independents.", "e": "neutral"}, {"id": "whyapproved", "q": "Why was it approved in 2023?", "k": ["why approved", "reversed", "approve", "how"], "a": "The committee found a significant impact on health risk, and held that the mitigation and offset package was enough to rule that risk out.", "e": "think"}, {"id": "invalidation", "q": "What happened to the invalidation requests?", "k": ["invalidation", "invalidate", "requests"], "a": "Filed from January 2024. On 14 April 2025 the committee unanimously rejected four of them; the resolution giving effect was signed on 28 November 2025.", "e": "neutral"}, {"id": "courtcase", "q": "Is there a court case against the approval?", "k": ["court case", "r-436", "lawsuit approval", "judgment"], "a": "Yes: R-436-2023, with R-589-2026 and R-590-2026 joined. No judgment was found in your files or in searches.", "e": "think"}, {"id": "hearing", "q": "When is the court hearing?", "k": ["hearing", "13 august", "suspended"], "a": "A hearing set for 13 August 2026 was suspended on 4 August. No new date was found.", "e": "think"}, {"id": "fixstudy", "q": "When was the Donoso fix study filed?", "k": ["fix study", "8 october", "2024 study"], "a": "On 8 October 2024, five years after the company held it back in July 2019.", "e": "neutral"}, {"id": "charges2024", "q": "What were the 2024 charges?", "k": ["2024 charges", "four charges", "20 december"], "a": "On 20 December 2024 the SMA, headed by Marie Claude Plumer, filed four charges over Donoso and other issues. They are still open: a revised compliance plan is under review, no penalty.", "e": "neutral"}, {"id": "compliance", "q": "What happened to the compliance plan?", "k": ["compliance", "plan", "sent back"], "a": "Filed on 15 January 2025, sent back on 5 November 2026 by SMA head Emanuel Ibarra. The revised plan is under review.", "e": "neutral"}, {"id": "plumer", "q": "What happened to Marie Claude Plumer?", "k": ["plumer", "marie claude", "resign"], "a": "She headed the SMA when it filed the 2024 charges, appointed by Boric. In March 2026 Kast's government asked her to resign.", "e": "neutral"}, {"id": "works", "q": "Has expansion work started?", "k": ["works", "construction", "started", "bulldozers"], "a": "Yes, according to your files expansion works began in April 2025.", "e": "neutral"}, {"id": "april2025", "q": "Who voted in April 2025?", "k": ["april 2025", "14 april", "williams", "grau"], "a": "Five were present: Rojas (chair), Williams, Grau, Pardow and Aguilera. Agriculture is not listed in the minutes. Earlier notes saying all six was corrected.", "e": "neutral"}, {"id": "codelco", "q": "What is Codelco's role now?", "k": ["codelco", "joint plan", "fontaine", "pacheco", "deal"], "a": "Codelco signed a joint mine plan on 16 September 2025 (chair Máximo Pacheco, Socialist, appointed by Boric) and the deal closed on 24 June 2026 (chair Bernardo Fontaine, independent and right-leaning, appointed by Kast). A review of the deal is pending.", "e": "think"}, {"id": "tapia", "q": "Who is asking about Codelco?", "k": ["tapia", "mas", "committee chair", "review"], "a": "A committee chaired by Cristián Tapia, an elected deputy, independent and aligned with the PPD, has demanded answers. Mining Minister Daniel Mas, independent and appointed by Kast, is also listed as having to decide.", "e": "neutral"}, {"id": "ibarra", "q": "Who is Emanuel Ibarra?", "k": ["ibarra", "emanuel", "sma head"], "a": "The SMA head under Kast; no party found. He sent the compliance plan back, filed the 2026 spill charges and halted the mine. Press reporting in your files says he lobbied for companies; that claim is not confirmed here and stays attributed.", "e": "neutral"}, {"id": "fix2028", "q": "When will Donoso be fixed?", "k": ["fix", "2028", "farías", "farias"], "a": "The Donoso fix was approved on 20 November 2026 by the SEA under Arturo Farías. It is due to operate in May 2028.", "e": "neutral"}, {"id": "suspend", "q": "Did anyone ask to suspend the approval?", "k": ["suspend the approval", "partial suspension", "11 december"], "a": "Yes. On 11 December 2026 the claimants asked the court to partly suspend it. The company opposed on 17 December.", "e": "neutral"}, {"id": "linked", "q": "Are the spills linked to the expansion?", "k": ["linked", "related", "spills expansion", "connected"], "a": "No source in the files links them. The company told the court the spills have nothing to do with the expansion. So the walkthrough keeps the two stories apart.", "e": "think"}, {"id": "spills", "q": "What happened with the spills?", "k": ["spill", "spills", "mapocho", "discharge"], "a": "From 25 November 2026, discharges flowed toward the Mapocho. Charges, a halt and a criminal investigation followed in December.", "e": "sad"}, {"id": "charges2026", "q": "What are the 2026 charges?", "k": ["2026 charges", "three charges", "17 december"], "a": "On 17 December 2026 the SMA filed three charges over the spills. No compliance plan is allowed for them.", "e": "surprised"}, {"id": "shutdown", "q": "Is the mine shut down?", "k": ["shutdown", "halted", "closed", "15 january", "stopped"], "a": "Yes. The SMA halted Los Bronces on 19 December 2026 with court authorisation, later renewed to 15 January 2027. Sernageomin also closed the mine on 23 December.", "e": "surprised"}, {"id": "sernageomin", "q": "What did Sernageomin do?", "k": ["sernageomin", "mining regulator"], "a": "The mining regulator closed the mine on 23 December 2026. That comes from a web source, not your files; your images credited the shutdown to the SMA and the court only.", "e": "neutral"}, {"id": "criminal", "q": "Is there a criminal investigation?", "k": ["criminal", "prosecutor", "parra", "investigation"], "a": "Yes. Regional prosecutor Lorena Parra took charge on 22 December 2026. She is a career prosecutor; no party was found.", "e": "neutral"}, {"id": "wanblad", "q": "Is the CEO a suspect?", "k": ["wanblad", "ceo", "suspect", "duncan"], "a": "CEO Duncan Wanblad gave a statement as a suspect in the criminal investigation. Being a suspect is not a finding of guilt.", "e": "neutral"}, {"id": "cde", "q": "What is the CDE lawsuit?", "k": ["cde", "damage", "lawsuit", "state"], "a": "The CDE, the state's legal body, filed an environmental damage lawsuit. The Second Environmental Court has yet to decide.", "e": "neutral"}, {"id": "vote", "q": "What was the 64 to 44 vote?", "k": ["64", "44", "vote", "lower house", "removal"], "a": "The lower house voted 64 to 44 to ask for SMA head Emanuel Ibarra's removal. President Kast decides whether Ibarra stays.", "e": "neutral"}, {"id": "pattern", "q": "Which side approved what?", "k": ["pattern", "which side", "who decided", "left or right"], "a": "Every colour signed something. Centre-left: sale, Donoso approval, 2007 permit, 2015 closure and postponement. Centre-right: disputed fines, Codelco stake. Left: rejection, then approval, 2024 charges, Codelco plan. Right: Plumer out, Codelco deal closed, Donoso fix, halt.", "e": "think"}, {"id": "leftright", "q": "Did the left approve the expansion?", "k": ["left approve", "boric approved", "left government"], "a": "A committee of six ministers, all appointed by Boric, approved it unanimously in 2023. The same government's SEA had rejected it in 2022. Appointment still does not show who directed either decision.", "e": "think"}, {"id": "boricparty", "q": "What is Boric's party?", "k": ["boric party", "convergencia", "frente amplio"], "a": "Convergencia Social, which merged into Frente Amplio in 2024. The images were not redrawn, so their 2024 to 2026 rows still say Convergencia Social.", "e": "neutral"}, {"id": "open", "q": "What is still open?", "k": ["open", "pending", "unresolved", "still"], "a": "The 2024 Donoso charges, building the Donoso fix, the 2026 spill charges, the shutdown, the criminal investigation, the CDE lawsuit, Codelco's role, the SMA head's future, and the court case against the expansion.", "e": "think"}, {"id": "sources", "q": "Where does this come from?", "k": ["source", "sources", "where from", "evidence"], "a": "The 2022 and 2023 resolutions, the 14 April 2025 minutes, an article dated 11 August 2026, your timeline notes and two timeline images, and one web report for Sernageomin. See the Sources tab on the right.", "e": "happy"}, {"id": "gaps", "q": "What is uncertain?", "k": ["uncertain", "gaps", "doubt", "flagged", "conflict"], "a": "The 2011 and 2013 fines; nine appeals versus eight listed; article names missing from the appellant list; unchecked signatures for 2007 and the Donoso fix; press claims about Ibarra; and a 'Court' tag missing from the images' legend.", "e": "think"}, {"id": "corrections", "q": "What was corrected?", "k": ["corrected", "correction", "fixed", "wrong"], "a": "Five present in April 2025, not six. The August 2026 hearing was suspended. Convergencia Social merged into Frente Amplio in 2024. Parra took charge on 22 December, where an earlier note named two prosecutors. And Sernageomin also closed the mine.", "e": "neutral"}, {"id": "glossary", "q": "What do RCA, REC, ICE and CDE mean?", "k": ["glossary", "rca", "rec", "ice", "acronym"], "a": "RCA: the 2022 environmental rating resolution. REC: the 2023 Committee of Ministers ruling on the appeals. ICE: the SEA's technical report. CDE: the state's legal body. SMA: environmental regulator. SEA: environmental assessment service.", "e": "happy"}];
 /* ===== Beards rig (cut-out layers from beards/assets, driven like composition.json rig v3) ===== */
-const RIG=[["face-base.png",0,0,100,100,1,"face","face","base",1],["shirt.png",1.44,55.13,97.7,37.55,6,"body","shirt","main",1],["beard.png",16.67,35.16,65.8,60.99,8,"beard","beard","main",1],["hand-left.png",0.29,76.56,18.39,10.99,10,"hands","hand-left","open",1],["hand-right.png",81.03,77.11,18.97,11.17,12,"hands","hand-right","open",1],["hair-front.png",8.62,0.18,86.21,62.45,14,"head","hair-front","front",1],["hair-back.png",7.76,0.37,87.36,95.6,16,"head","hair-back","back",1],["ear-left.png",9.2,27.47,14.37,18.32,17,"ears","ear-left","base",1],["ear-right.png",77.59,27.47,17.24,20.15,17,"ears","ear-right","base",1],["mouth-rest.png",36.78,47.25,24.71,8.42,19,"mouth","mouth","rest",1],["mouth-a.png",36.78,47.25,24.71,8.42,19.01,"mouth","mouth","a",0],["mouth-e.png",36.78,47.25,24.71,8.42,19.02,"mouth","mouth","e",0],["mouth-i.png",36.78,47.25,24.71,8.42,19.03,"mouth","mouth","i",0],["mouth-o.png",36.78,47.25,24.71,8.42,19.04,"mouth","mouth","o",0],["mouth-u.png",36.78,47.25,24.71,8.42,19.05,"mouth","mouth","u",0],["mouth-mbp.png",36.78,47.25,24.71,8.42,19.06,"mouth","mouth","mbp",0],["mouth-fv.png",36.78,47.25,24.71,8.42,19.07,"mouth","mouth","fv",0],["mouth-l.png",36.78,47.25,24.71,8.42,19.08,"mouth","mouth","l",0],["mouth-wq.png",36.78,47.25,24.71,8.42,19.09,"mouth","mouth","wq",0],["mouth-smile.png",36.78,47.25,24.71,8.42,19.1,"mouth","mouth","smile",0],["mouth-frown.png",36.78,47.25,24.71,8.42,19.11,"mouth","mouth","frown",0],["mouth-open.png",36.78,47.25,24.71,8.42,19.12,"mouth","mouth","open",0],["mustache-upper.png",29.02,44.32,38.79,12.27,20,"mustache","mustache","upper",1],["eye-white-left.png",26.44,26.56,22.99,15.2,21,"eyes","eye-left","open",1],["pupil-left.png",30.46,32.97,4.31,2.75,22,"pupils","pupil-left","center",1],["eye-white-right.png",48.28,26.74,22.7,15.38,23,"eyes","eye-right","open",1],["pupil-right.png",51.44,33.15,4.31,2.75,24,"pupils","pupil-right","center",1],["eye-highlight-left.png",30.46,32.97,4.31,2.75,25,"highlights","highlight-left","lit",1],["eye-highlight-right.png",51.44,33.15,4.31,2.75,26,"highlights","highlight-right","lit",1],["eyelid-half-left.png",26.44,26.56,22.99,15.2,28,"eyelids","eyelid-left","half",0],["eyelid-closed-left.png",26.44,26.56,22.99,15.2,28,"eyelids","eyelid-left","closed",0],["eyelid-half-right.png",48.28,26.74,22.7,15.38,28,"eyelids","eyelid-right","half",0],["eyelid-closed-right.png",48.28,26.74,22.7,15.38,28,"eyelids","eyelid-right","closed",0],["brow-left-neutral.png",25.57,22.53,21.26,5.86,30,"brows","brow-left","neutral",1],["brow-right-neutral.png",50.86,22.89,21.26,5.86,30,"brows","brow-right","neutral",1],["brow-left-raised.png",25.57,22.53,21.26,5.86,31,"brows","brow-left","raised",0],["brow-right-raised.png",50.86,22.89,21.26,5.86,31,"brows","brow-right","raised",0],["brow-left-furrowed.png",25.57,22.53,21.26,5.86,32,"brows","brow-left","furrowed",0],["brow-right-furrowed.png",50.86,22.89,21.26,5.86,32,"brows","brow-right","furrowed",0],["brow-left-sad.png",25.57,22.53,21.26,5.86,33,"brows","brow-left","sad",0],["brow-right-sad.png",50.86,22.89,21.26,5.86,33,"brows","brow-right","sad",0]],BASE='beards/',av=$('#av'),bub=$('#bub'),G={on:0,expr:'neutral',gx:-.6,gy:-.15,tg:[-.6,-.15],ns:0,nb:2,bl:0,spk:0,vis:'rest',ms:{},br:{},lid:{half:[],closed:[]},pu:[],iv:0,aud:null,blocked:0,sid:0},CHAR_PREFS={size:100,default:'random',beats:{},randomByBeat:{},configs:{}};
+const RIG=[["face-base.png",0,0,100,100,1,"face","face","base",1],["shirt.png",1.44,55.13,97.7,37.55,6,"body","shirt","main",1],["outfit-field-jacket.png",1.44,52.75,97.13,46.7,7,"body","outfit","field-jacket",0],["outfit-hivis-vest.png",2.01,54.21,95.98,43.77,7.2,"body","outfit","hivis-vest",0],["beard.png",16.67,35.16,65.8,60.99,8,"beard","beard","main",1],["hand-left.png",0.29,76.56,18.39,10.99,10,"hands","hand-left","open",1],["hand-right.png",81.03,77.11,18.97,11.17,12,"hands","hand-right","open",1],["prop-document.png",3.74,71.06,34.48,28.02,13.1,"hands","prop","document",0],["prop-map.png",3.16,71.06,38.51,28.75,13.1,"hands","prop","map",0],["prop-clipboard.png",60.06,69.41,36.21,28.21,13.2,"hands","prop","clipboard",0],["prop-magnifier.png",6.61,70.88,31.61,28.57,13.3,"hands","prop","magnifier",0],["hand-left-point.png",0.0,48.35,29.6,24.36,13.4,"hands","hand-left","point",0],["hand-left-explain.png",3.16,64.84,22.41,13.74,13.4,"hands","hand-left","explain",0],["hand-left-shrug.png",0.86,58.97,22.41,13.74,13.4,"hands","hand-left","shrug",0],["hand-left-hold.png",12.36,79.67,20.11,12.09,13.4,"hands","hand-left","hold",0],["hand-right-point.png",70.4,48.35,29.6,24.36,13.5,"hands","hand-right","point",0],["hand-right-explain.png",74.43,64.84,22.41,13.74,13.5,"hands","hand-right","explain",0],["hand-right-count.png",69.25,50.73,29.31,26.74,13.5,"hands","hand-right","count",0],["hand-right-shrug.png",76.72,58.97,22.41,13.74,13.5,"hands","hand-right","shrug",0],["hand-right-hold.png",73.85,77.29,20.11,12.09,13.5,"hands","hand-right","hold",0],["hair-front.png",8.62,0.18,86.21,62.45,14,"head","hair-front","front",1],["hair-back.png",7.76,0.37,87.36,95.6,16,"head","hair-back","back",1],["ear-left.png",9.2,27.47,14.37,18.32,17,"ears","ear-left","base",1],["ear-right.png",77.59,27.47,17.24,20.15,17,"ears","ear-right","base",1],["hat-hardhat.png",10.63,0.0,78.74,22.53,18.5,"head","hat","hardhat",0],["hand-right-chin.png",55.46,46.34,28.16,22.71,18.8,"hands","hand-right","chin",0],["mouth-rest.png",36.78,47.25,24.71,8.42,19,"mouth","mouth","rest",1],["mouth-a.png",36.78,47.25,24.71,8.42,19.01,"mouth","mouth","a",0],["mouth-e.png",36.78,47.25,24.71,8.42,19.02,"mouth","mouth","e",0],["mouth-i.png",36.78,47.25,24.71,8.42,19.03,"mouth","mouth","i",0],["mouth-o.png",36.78,47.25,24.71,8.42,19.04,"mouth","mouth","o",0],["mouth-u.png",36.78,47.25,24.71,8.42,19.05,"mouth","mouth","u",0],["mouth-mbp.png",36.78,47.25,24.71,8.42,19.06,"mouth","mouth","mbp",0],["mouth-fv.png",36.78,47.25,24.71,8.42,19.07,"mouth","mouth","fv",0],["mouth-l.png",36.78,47.25,24.71,8.42,19.08,"mouth","mouth","l",0],["mouth-wq.png",36.78,47.25,24.71,8.42,19.09,"mouth","mouth","wq",0],["mouth-smile.png",36.78,47.25,24.71,8.42,19.1,"mouth","mouth","smile",0],["mouth-frown.png",36.78,47.25,24.71,8.42,19.11,"mouth","mouth","frown",0],["mouth-open.png",36.78,47.25,24.71,8.42,19.12,"mouth","mouth","open",0],["mustache-upper.png",29.02,44.32,38.79,12.27,20,"mustache","mustache","upper",1],["eye-white-left.png",26.44,26.56,22.99,15.2,21,"eyes","eye-left","open",1],["pupil-left.png",30.46,32.97,4.31,2.75,22,"pupils","pupil-left","center",1],["eye-white-right.png",48.28,26.74,22.7,15.38,23,"eyes","eye-right","open",1],["pupil-right.png",51.44,33.15,4.31,2.75,24,"pupils","pupil-right","center",1],["eye-highlight-left.png",30.46,32.97,4.31,2.75,25,"highlights","highlight-left","lit",1],["eye-highlight-right.png",51.44,33.15,4.31,2.75,26,"highlights","highlight-right","lit",1],["eyelid-half-left.png",26.44,26.56,22.99,15.2,28,"eyelids","eyelid-left","half",0],["eyelid-closed-left.png",26.44,26.56,22.99,15.2,28,"eyelids","eyelid-left","closed",0],["eyelid-half-right.png",48.28,26.74,22.7,15.38,28,"eyelids","eyelid-right","half",0],["eyelid-closed-right.png",48.28,26.74,22.7,15.38,28,"eyelids","eyelid-right","closed",0],["glasses-safety.png",8.91,25.09,82.47,15.02,28.5,"head","glasses","safety",0],["brow-left-neutral.png",25.57,22.53,21.26,5.86,30,"brows","brow-left","neutral",1],["brow-right-neutral.png",50.86,22.89,21.26,5.86,30,"brows","brow-right","neutral",1],["brow-left-raised.png",25.57,22.53,21.26,5.86,31,"brows","brow-left","raised",0],["brow-right-raised.png",50.86,22.89,21.26,5.86,31,"brows","brow-right","raised",0],["brow-left-furrowed.png",25.57,22.53,21.26,5.86,32,"brows","brow-left","furrowed",0],["brow-right-furrowed.png",50.86,22.89,21.26,5.86,32,"brows","brow-right","furrowed",0],["brow-left-sad.png",25.57,22.53,21.26,5.86,33,"brows","brow-left","sad",0],["brow-right-sad.png",50.86,22.89,21.26,5.86,33,"brows","brow-right","sad",0]],BASE='beards/',av=$('#av'),bub=$('#bub'),G={on:0,expr:'neutral',gx:-.6,gy:-.15,bx:-.6,by:-.15,tg:[-.6,-.15],ns:0,nb:2,bl:0,spk:0,vis:'rest',ms:{},br:{},lid:{half:[],closed:[]},pu:[],story:{},hl:{},hr:{},iv:0,aud:null,blocked:0,sid:0},CHAR_PREFS={size:100,default:'storyboard',beats:{},randomByBeat:{},configs:{}};
 const VM={m:'mbp',b:'mbp',p:'mbp',f:'fv',v:'fv',l:'l',t:'l',d:'l',n:'l',w:'wq',q:'wq',s:'i',z:'i',c:'e',k:'e',g:'e',h:'e',r:'e',y:'e',j:'e',x:'e'};
 /* ===== voice: optional recorded/TTS clips, one file per line, dropped into beards/audio/ =====
    beards/audio/beats/NN-slug.mp3|wav   what Beards says on each beat
@@ -295,11 +303,19 @@ function setSound(on){SND.on=on;try{localStorage.setItem('atlas.sound',on?'1':'0
  else{loadClip(beatKey(cur));if(G.last)say(G.last[0],G.last[1],null,G.last[2],G.last[3])}}
 window.ATLAS_AUDIO_REPORT=async()=>{const r=[];for(const l of audioLines()){const a=await loadClip(l.key);r.push({file:SND.dir+l.key+'.mp3 | .wav',found:a?'yes':'MISSING',seconds:a?+a.duration.toFixed(1):''})}console.table(r);return r};
 const EXB={neutral:'neutral',happy:'raised',sad:'sad',surprised:'raised',angry:'furrowed',think:'furrowed'},EXM={happy:'smile',sad:'frown',surprised:'open'};
-function buildRig(){const mk=c=>{const d=document.createElement('div');d.className='g';d.style.zIndex=c;av.appendChild(d);return d},bd=mk(1),hd=mk(2),hn=mk(3);G.hd=hd;G.bd=bd;G.bp={};G.fv={};
+function buildRig(){const mk=c=>{const d=document.createElement('div');d.className='g';d.style.zIndex=c;av.appendChild(d);return d},bd=mk(1),hd=mk(2),hn=mk(3);G.hd=hd;G.bd=bd;G.bp={};G.fv={};G.story={};G.hl={};G.hr={};
  RIG.forEach(r=>{const im=new Image();im.src=BASE+(r[0].startsWith('poses/')?r[0]:'assets/'+r[0]);im.className='rl';im.alt='';im.draggable=false;const s=im.style;s.left=r[1]+'%';s.top=r[2]+'%';s.width=r[3]+'%';s.height=r[4]+'%';s.zIndex=Math.round(r[5]*100);s.opacity=r[9];
   (r[6]=='body'?bd:r[6]=='hands'?hn:hd).appendChild(im);const g=r[7],v=r[8];
-  if(g=='mouth')G.ms[v]=im;else if(g.startsWith('brow'))(G.br[v]=G.br[v]||[]).push(im);else if(g.startsWith('eyelid'))G.lid[v].push(im);else if(g.startsWith('pupil')||g.startsWith('highlight'))G.pu.push(im);else if(g==='body'||g.startsWith('body-pose')){const pose=g.startsWith('body-pose')?(g==='body-pose1'?'main':g.replace('body-pose','pose')):v;G.bp[pose]=G.bp[pose]||[];G.bp[pose].push(im);im.style.transition='opacity .45s ease'}else if(g==='face'&&(v.startsWith('pose')||v==='base')){G.fv[v]=G.fv[v]||[];G.fv[v].push(im);im.style.transition='opacity .45s ease'}});
- hd.style.transformOrigin='50% 62%';bd.style.transformOrigin='50% 100%';G.on=1;setExpr('neutral');setBodyPose('main');setFaceVariant('base')}
+  if(g=='mouth')G.ms[v]=im;
+  else if(g.startsWith('brow'))(G.br[v]=G.br[v]||[]).push(im);
+  else if(g.startsWith('eyelid'))G.lid[v].push(im);
+  else if(g.startsWith('pupil')||g.startsWith('highlight'))G.pu.push(im);
+  else if(g==='hand-left'){G.hl[v]=im;im.style.transition='opacity .25s ease'}
+  else if(g==='hand-right'){G.hr[v]=im;im.style.transition='opacity .25s ease'}
+  else if(g==='outfit'||g==='hat'||g==='glasses'||g==='prop'){G.story[r[0]]=im;im.style.transition='opacity .28s ease'}
+  else if(g==='body'||g.startsWith('body-pose')){const pose=g.startsWith('body-pose')?(g==='body-pose1'?'main':g.replace('body-pose','pose')):v;G.bp[pose]=G.bp[pose]||[];G.bp[pose].push(im);im.style.transition='opacity .45s ease'}
+  else if(g==='face'&&(v.startsWith('pose')||v==='base')){G.fv[v]=G.fv[v]||[];G.fv[v].push(im);im.style.transition='opacity .45s ease'}});
+ hd.style.transformOrigin='50% 62%';bd.style.transformOrigin='50% 100%';G.on=1;setExpr('neutral');setBodyPose('main');setFaceVariant('base');applyCharAnim(typeof cur==='number'?cur:0)}
 function buildFallback(){av.innerHTML='<svg class="fb" viewBox="0 0 100 157" style="width:100%;height:100%"><path d="M8 157Q10 100 50 98Q90 100 92 157Z" fill="#473557"/><circle cx="50" cy="55" r="34" fill="#e6b17e"/><path d="M18 58Q20 112 50 112Q80 112 82 58Q66 76 50 70Q34 76 18 58Z" fill="#3a2a20"/><path d="M16 52Q14 14 50 16Q88 14 84 52Q70 30 50 34Q30 30 16 52Z" fill="#3a2a20"/><circle cx="38" cy="52" r="4"/><circle cx="62" cy="52" r="4"/><path d="M40 82Q50 89 60 82" stroke="#fff" stroke-width="3" fill="none"/></svg>'}
 const probe=new Image();probe.onload=buildRig;probe.onerror=buildFallback;probe.src=BASE+'assets/face-base.png';
 function setOp(o,v){for(const k in o)(Array.isArray(o[k])?o[k]:[o[k]]).forEach(i=>i.style.opacity=k==v?1:0)}
@@ -505,67 +521,166 @@ cfgTotN.onchange=()=>{TIMING.totalSec=Math.max(30,Math.min(1800,+cfgTotN.value||
 $('#cfg-rst').onclick=()=>{for(const kind of ['beats','qa'])trackPrefs[kind]=Object.create(null);for(const editor of trackEditors)editor.duration.value='';saveTrackPrefs();TIMING.mode='auto';TIMING.beatSec=12;TIMING.totalSec=180;applyTiming();document.querySelectorAll('.cfg-track').forEach(row=>{const status=row.querySelector('.cfg-track-status');if(status)status.textContent='Uses automatic timing'})};
 
 /* ===== Character animations per beat + global size ===== */
+/* Clean, deduplicated Beards catalog using the real Los Bronces layered assets (character/beards/assets + animations.json) */
 const CHAR_ANIMS=[
- {id:'random',name:'Random per beat',expr:null,body:null,face:'base'},
- {id:'natural',name:'Natural sequence',expr:null,body:null,face:'base'},
- {id:'idle',name:'Idle, waiting',expr:'neutral',body:'main',face:'base'},
- {id:'pose-cycle',name:'Cycle through all poses',expr:'neutral',body:'cycle',face:'base'},
- {id:'pose-1-neutral',name:'Pose 1: neutral',expr:'neutral',body:'main',face:'pose1'},
- {id:'pose-2-relaxed',name:'Pose 2: relaxed',expr:'happy',body:'pose2',face:'pose2'},
- {id:'pose-3-gesture',name:'Pose 3: gesturing',expr:'neutral',body:'pose3',face:'pose3'},
- {id:'pose-4-thinking',name:'Pose 4: thinking',expr:'sad',body:'pose4',face:'pose4'},
- {id:'pose-5-alert',name:'Pose 5: alert',expr:'surprised',body:'pose5',face:'pose5'},
- {id:'pose-6-grounded',name:'Pose 6: grounded',expr:'angry',body:'pose6',face:'pose6'},
- {id:'pose-7',name:'Pose 7',expr:'neutral',body:'pose7',face:'base'},
- {id:'pose-8',name:'Pose 8',expr:'happy',body:'pose8',face:'base'},
- {id:'pose-9',name:'Pose 9',expr:'neutral',body:'pose9',face:'base'},
- {id:'pose-10',name:'Pose 10',expr:'sad',body:'pose10',face:'base'},
- {id:'pose-11',name:'Pose 11',expr:'surprised',body:'pose11',face:'base'},
- {id:'pose-12',name:'Pose 12',expr:'angry',body:'pose12',face:'base'},
- {id:'talk-well-met',name:'Talk: Well met',expr:'neutral',body:'main',face:'base'},
- {id:'talk-entao-ta-neh',name:'Talk: Então tá né (pt)',expr:'sad',body:'main',face:'base'},
- {id:'happy',name:'Happy',expr:'happy',body:'main',face:'base'},
- {id:'sad',name:'Sad',expr:'sad',body:'main',face:'base'},
- {id:'surprised',name:'Surprised',expr:'surprised',body:'main',face:'base'},
- {id:'angry',name:'Angry',expr:'angry',body:'main',face:'base'},
- {id:'blink-test',name:'Blink test',expr:'neutral',body:'main',face:'base'},
- {id:'talk-loop',name:'Continuous talk',expr:'neutral',body:'main',face:'base'},
- {id:'gaze-reading',name:'Gaze: reading',expr:'neutral',body:'main',face:'base'},
- {id:'gaze-pointing',name:'Gaze: pointing',expr:'neutral',body:'main',face:'base'},
- {id:'none',name:'None (keep current)',expr:null,body:null,face:'base'}
+ {id:'storyboard',name:'Los Bronces storyboard',group:'auto',expr:null,desc:'Matches each of the 26 beats to its storyboard look (outfit, prop, hand, gaze, expression)'},
+ {id:'random',name:'Random per beat',group:'auto',expr:null,desc:'Picks a random story look for each beat'},
+ {id:'none',name:'None (keep current)',group:'auto',expr:null,desc:'Keeps whatever Beards is currently wearing and showing'},
+ /* Los Bronces story looks (from character/beards/animations.json) */
+ {id:'lb-welcome',name:'LB · Welcome (field jacket · explain)',group:'story',expr:'happy',outfit:'field-jacket',acc:[],hl:'explain',hr:'explain',gaze:[0,0],desc:'Field jacket, open explaining hands, warm welcome to camera'},
+ {id:'lb-how-to-read',name:'LB · How to read (field jacket · clipboard)',group:'story',expr:'think',outfit:'field-jacket',acc:['clipboard'],hl:'open',hr:'hold',gaze:[-0.25,0.2],desc:'Field jacket, clipboard held, furrowed brows looking at the page'},
+ {id:'lb-timeline',name:'LB · Timeline map (field jacket · map · point)',group:'story',expr:'neutral',outfit:'field-jacket',acc:['map'],hl:'hold',hr:'point',gaze:[-0.35,0.25],desc:'Field jacket, holding site map and pointing along the dates'},
+ {id:'lb-donoso-concern',name:'LB · Donoso concern (mine PPE · sad)',group:'story',expr:'sad',outfit:'mine-ppe',acc:['hardhat','hivis-vest','safety-glasses'],hl:'open',hr:'open',gaze:[-0.1,0.35],desc:'Hard hat, hi-vis vest, safety glasses, looking down at the dump'},
+ {id:'lb-unverified',name:'LB · Unverified (magnifier · glasses)',group:'story',expr:'think',outfit:'default',acc:['magnifier','safety-glasses'],hl:'hold',hr:'open',gaze:[-0.3,0.15],desc:'Safety glasses and magnifier, skeptical brows checking a source'},
+ {id:'lb-rejected',name:'LB · Rejected (field jacket · document · sad)',group:'story',expr:'sad',outfit:'field-jacket',acc:['document'],hl:'hold',hr:'open',gaze:[0,0.05],desc:'Field jacket, holding document, sad frown to camera'},
+ {id:'lb-revelation',name:'LB · Revelation (surprised · explain)',group:'story',expr:'surprised',outfit:'default',acc:[],hl:'explain',hr:'explain',gaze:[0,0],desc:'Wide eyes, open mouth, palms up for the 2023 vote reversal'},
+ {id:'lb-committee',name:'LB · Committee count (field jacket · clipboard · count)',group:'story',expr:'surprised',outfit:'field-jacket',acc:['clipboard'],hl:'open',hr:'count',gaze:[0.05,0],desc:'Field jacket, clipboard, counting members on right hand'},
+ {id:'lb-spills',name:'LB · Spills concern (mine PPE · chin)',group:'story',expr:'sad',outfit:'mine-ppe',acc:['hardhat','hivis-vest'],hl:'open',hr:'chin',gaze:[0.2,0.4],desc:'Hard hat and hi-vis vest, hand to chin, looking down at the river'},
+ {id:'lb-determination',name:'LB · Determination (field jacket · point)',group:'story',expr:'angry',outfit:'field-jacket',acc:[],hl:'open',hr:'point',gaze:[0,0],desc:'Field jacket, furrowed brows, pointing steadily at camera'},
+ {id:'lb-shrug-open',name:'LB · Still open (document · shrug)',group:'story',expr:'sad',outfit:'default',acc:['document'],hl:'shrug',hr:'shrug',gaze:[-0.35,0.1],desc:'Document in hand, shrug, looking away at unresolved matters'},
+ {id:'lb-sources',name:'LB · Sources (field jacket · document · happy)',group:'story',expr:'happy',outfit:'field-jacket',acc:['document'],hl:'hold',hr:'open',gaze:[0,0],desc:'Field jacket, document, smiling close to camera'},
+ /* Individual outfits & props */
+ {id:'outfit-field-jacket',name:'Outfit · Field jacket',group:'gear',expr:'neutral',outfit:'field-jacket',acc:[],hl:'open',hr:'open',gaze:[0,0],desc:'Olive field jacket, neutral stance'},
+ {id:'outfit-hivis-vest',name:'Outfit · Hi-vis vest',group:'gear',expr:'neutral',outfit:'hivis-vest',acc:[],hl:'open',hr:'open',gaze:[0,0],desc:'High-visibility orange vest, neutral stance'},
+ {id:'outfit-mine-ppe',name:'Outfit · Full mine PPE',group:'gear',expr:'neutral',outfit:'mine-ppe',acc:['hardhat','hivis-vest','safety-glasses'],hl:'open',hr:'open',gaze:[0,0],desc:'Hard hat, hi-vis vest and safety glasses'},
+ {id:'prop-clipboard',name:'Prop · Clipboard',group:'gear',expr:'neutral',outfit:'field-jacket',acc:['clipboard'],hl:'open',hr:'hold',gaze:[-0.2,0.2],desc:'Field jacket holding a clipboard'},
+ {id:'prop-document',name:'Prop · Document',group:'gear',expr:'neutral',outfit:'field-jacket',acc:['document'],hl:'hold',hr:'open',gaze:[-0.15,0.15],desc:'Field jacket holding a sealed document'},
+ {id:'prop-map',name:'Prop · Site map',group:'gear',expr:'neutral',outfit:'field-jacket',acc:['map'],hl:'hold',hr:'open',gaze:[-0.35,0.25],desc:'Field jacket holding the site map'},
+ {id:'prop-magnifier',name:'Prop · Magnifier',group:'gear',expr:'think',outfit:'default',acc:['magnifier'],hl:'hold',hr:'open',gaze:[-0.3,0.15],desc:'Magnifying glass held up to inspect claims'},
+ /* Hand gestures */
+ {id:'gesture-point',name:'Gesture · Point right',group:'gesture',expr:'neutral',outfit:'default',acc:[],hl:'open',hr:'point',gaze:[0.35,0.1],desc:'Right hand points toward the scene'},
+ {id:'gesture-point-left',name:'Gesture · Point left',group:'gesture',expr:'neutral',outfit:'default',acc:[],hl:'point',hr:'open',gaze:[-0.35,0.1],desc:'Left hand points toward the scene'},
+ {id:'gesture-explain',name:'Gesture · Explaining',group:'gesture',expr:'happy',outfit:'default',acc:[],hl:'explain',hr:'explain',gaze:[0,0],desc:'Both palms open while explaining'},
+ {id:'gesture-count',name:'Gesture · Counting',group:'gesture',expr:'neutral',outfit:'default',acc:[],hl:'open',hr:'count',gaze:[0.15,0.05],desc:'Right hand counting three items'},
+ {id:'gesture-chin',name:'Gesture · Hand to chin',group:'gesture',expr:'sad',outfit:'default',acc:[],hl:'open',hr:'chin',gaze:[0.1,0.3],desc:'Concerned hand to chin, looking down'},
+ {id:'gesture-shrug',name:'Gesture · Shrug',group:'gesture',expr:'sad',outfit:'default',acc:[],hl:'shrug',hr:'shrug',gaze:[-0.2,0.05],desc:'Both hands raised in a shrug'},
+ /* Expressions */
+ {id:'idle',name:'Idle · waiting',group:'expr',expr:'neutral',outfit:'default',acc:[],hl:'open',hr:'open',gaze:[0,0],desc:'Default black shirt, neutral breathing & blinking'},
+ {id:'happy',name:'Happy',group:'expr',expr:'happy',outfit:'default',acc:[],hl:'open',hr:'open',gaze:[0.05,0],desc:'Raised brows and smile'},
+ {id:'sad',name:'Sad / concern',group:'expr',expr:'sad',outfit:'default',acc:[],hl:'open',hr:'open',gaze:[0,0.25],desc:'Sad brows, frown, downward gaze'},
+ {id:'surprised',name:'Surprised',group:'expr',expr:'surprised',outfit:'default',acc:[],hl:'open',hr:'open',gaze:[0,0],desc:'Raised brows and open mouth'},
+ {id:'angry',name:'Angry / firm',group:'expr',expr:'angry',outfit:'default',acc:[],hl:'open',hr:'open',gaze:[-0.1,0],desc:'Furrowed brows, steady gaze'},
+ {id:'think',name:'Skeptical / thinking',group:'expr',expr:'think',outfit:'default',acc:[],hl:'open',hr:'open',gaze:[-0.35,0.1],desc:'Furrowed brows, looking aside'},
+ /* Talk & gaze */
+ {id:'talk-well-met',name:'Talk · Well met',group:'gaze',expr:'neutral',outfit:'default',acc:[],hl:'open',hr:'point',gaze:[0,0],desc:'Classic lip-sync take'},
+ {id:'talk-entao-ta-neh',name:'Talk · Então tá né (pt)',group:'gaze',expr:'sad',outfit:'default',acc:[],hl:'open',hr:'open',gaze:[-0.05,-0.25],desc:'Portuguese sad lip-sync take'},
+ {id:'talk-loop',name:'Talk · Continuous loop',group:'gaze',expr:'neutral',outfit:'default',acc:[],hl:'open',hr:'explain',gaze:[0.1,0],desc:'Ongoing speaking loop'},
+ {id:'gaze-map',name:'Gaze · Reading map / page',group:'gaze',expr:'neutral',outfit:'default',acc:['map'],hl:'hold',hr:'open',gaze:[-0.4,0.35],desc:'Eyes looking down-left at a map or page'},
+ {id:'gaze-away',name:'Gaze · Looking away',group:'gaze',expr:'neutral',outfit:'default',acc:[],hl:'open',hr:'open',gaze:[-0.55,-0.05],desc:'Looking off to the side, weighing a claim'},
+ {id:'gaze-down-reflect',name:'Gaze · Looking down',group:'gaze',expr:'sad',outfit:'default',acc:[],hl:'open',hr:'open',gaze:[0.05,0.45],desc:'Quiet downward reflection'}
 ];
+/* Beat-by-beat Los Bronces defaults from character/beards/LOS-BRONCES-STORYBOARD.md */
+const STORYBOARD_PRESET=[
+ 'lb-welcome',        // 01 Start
+ 'lb-how-to-read',    // 02 How to read
+ 'lb-timeline',       // 03 At a glance
+ 'prop-document',     // 04 2002 sale
+ 'lb-donoso-concern', // 05 Donoso
+ 'prop-document',     // 06 2007 permit
+ 'lb-unverified',     // 07 2011–2013 fines
+ 'outfit-mine-ppe',   // 08 2015 closure
+ 'prop-clipboard',    // 09 2019 two studies
+ 'lb-how-to-read',    // 10 Review
+ 'lb-rejected',       // 11 2022 rejection
+ 'gesture-shrug',     // 12 Appeals
+ 'lb-determination',  // 13 150% offset
+ 'lb-committee',      // 14 2023 committee
+ 'prop-document',     // 15 Conditions
+ 'gesture-point',     // 16 2024 court
+ 'lb-donoso-concern', // 17 Donoso returns
+ 'outfit-mine-ppe',   // 18 2025 works
+ 'lb-timeline',       // 19 Codelco
+ 'prop-clipboard',    // 20 Kast era
+ 'gesture-chin',      // 21 Court limbo
+ 'lb-spills',         // 22 Spills
+ 'lb-determination',  // 23 Accountability
+ 'lb-revelation',     // 24 Who decided
+ 'lb-shrug-open',     // 25 Still open
+ 'lb-sources'         // 26 Sources
+];
+const LEGACY_ANIM_MAP={'pose-1-neutral':'idle','pose-2-relaxed':'happy','pose-3-gesture':'gesture-explain','pose-4-thinking':'gesture-chin','pose-5-alert':'surprised','pose-6-grounded':'lb-determination','natural':'storyboard','pose-cycle':'storyboard','blink-test':'idle','gaze-reading':'gaze-map','gaze-pointing':'gesture-point','emotion-concern':'sad','emotion-skepticism':'think','emotion-determination':'lb-determination'};
+function normalizeAnimId(id){if(!id)return'';if(CHAR_ANIMS.some(a=>a.id===id))return id;const m=LEGACY_ANIM_MAP[id];return m&&CHAR_ANIMS.some(a=>a.id===m)?m:''}
 const CHAR_PREFS_KEY='atlas.char-anim.v1:'+((window.EXPLAINER_CONFIG&&window.EXPLAINER_CONFIG.page)||location.pathname);
 const CHAR_CONFIGS_KEY='atlas.char-anim.configs.v1:'+((window.EXPLAINER_CONFIG&&window.EXPLAINER_CONFIG.page)||location.pathname);
-try{const s=JSON.parse(localStorage.getItem(CHAR_PREFS_KEY)||'null');if(s){if(Number.isFinite(+s.size)&&+s.size>=50&&+s.size<=200)CHAR_PREFS.size=+s.size;if(s.default&&CHAR_ANIMS.some(a=>a.id===s.default))CHAR_PREFS.default=s.default;if(s.beats&&typeof s.beats==='object')for(const[k,v]of Object.entries(s.beats))if(CHAR_ANIMS.some(a=>a.id===v))CHAR_PREFS.beats[k]=v;if(s.randomByBeat&&typeof s.randomByBeat==='object')for(const[k,v]of Object.entries(s.randomByBeat))if(CHAR_ANIMS.some(a=>a.id===v))CHAR_PREFS.randomByBeat[k]=v}}catch(_){}
+try{const s=JSON.parse(localStorage.getItem(CHAR_PREFS_KEY)||'null');if(s){if(Number.isFinite(+s.size)&&+s.size>=50&&+s.size<=200)CHAR_PREFS.size=+s.size;const nd=normalizeAnimId(s.default);if(nd)CHAR_PREFS.default=nd;if(s.beats&&typeof s.beats==='object')for(const[k,v]of Object.entries(s.beats)){const nv=normalizeAnimId(v);if(nv)CHAR_PREFS.beats[k]=nv}if(s.randomByBeat&&typeof s.randomByBeat==='object')for(const[k,v]of Object.entries(s.randomByBeat)){const nv=normalizeAnimId(v);if(nv)CHAR_PREFS.randomByBeat[k]=nv}}}catch(_){}
 try{const c=JSON.parse(localStorage.getItem(CHAR_CONFIGS_KEY)||'null');if(c&&typeof c==='object')CHAR_PREFS.configs=c}catch(_){}
-var openCharBeats=new Set(),activeCharBeat=0,CHAR_ANIM_GROUPS=[
- ['Auto & presets',a=>['random','natural','pose-cycle','none'].includes(a.id)],
- ['Poses',a=>a.id.startsWith('pose-')&&a.id!=='pose-cycle'],
- ['Expressions',a=>['happy','sad','surprised','angry','idle'].includes(a.id)],
- ['Talk & gaze',a=>a.id.startsWith('talk-')||a.id.startsWith('gaze-')||a.id==='blink-test']
+var openCharBeats=new Set(),activeCharBeat=0,ACC_FILES={clipboard:'prop-clipboard.png',document:'prop-document.png',map:'prop-map.png',magnifier:'prop-magnifier.png',hardhat:'hat-hardhat.png','hivis-vest':'outfit-hivis-vest.png','safety-glasses':'glasses-safety.png','field-jacket':'outfit-field-jacket.png'},CHAR_ANIM_GROUPS=[
+ ['Auto & presets',a=>a.group==='auto'],
+ ['Los Bronces story looks',a=>a.group==='story'],
+ ['Outfits & props',a=>a.group==='gear'],
+ ['Hand gestures',a=>a.group==='gesture'],
+ ['Expressions',a=>a.group==='expr'],
+ ['Talk & gaze',a=>a.group==='gaze']
 ];
 buildCharUI();
 applyCharSize();
 function saveCharPrefs(){try{localStorage.setItem(CHAR_PREFS_KEY,JSON.stringify({size:CHAR_PREFS.size,default:CHAR_PREFS.default,beats:CHAR_PREFS.beats,randomByBeat:CHAR_PREFS.randomByBeat}));$('#cfg-save-status').textContent='Character settings saved'}catch(e){console.error('Could not save character preferences:',e);$('#cfg-save-status').textContent='Could not save the character settings'}}
 function saveCharConfigs(){try{localStorage.setItem(CHAR_CONFIGS_KEY,JSON.stringify(CHAR_PREFS.configs));return true}catch(e){console.error('Could not save character configurations:',e);$('#cfg-save-status').textContent='Could not save the configurations';return false}}
 function charScale(){return CHAR_PREFS.size/100}
-const NATURAL_PRESET=['pose-1-neutral','pose-2-relaxed','pose-3-gesture','pose-4-thinking','pose-5-alert','pose-6-grounded','pose-7','pose-8','pose-9','pose-10','pose-11','pose-12'];
-function randomAnimPool(){return CHAR_ANIMS.filter(a=>!['random','natural','pose-cycle','none'].includes(a.id))}
+function randomAnimPool(){return CHAR_ANIMS.filter(a=>a.group!=='auto')}
 function randomizeRandomBeats(){const pool=randomAnimPool();M.forEach((_,i)=>{const key=beatKey(i);CHAR_PREFS.randomByBeat[key]=pool[Math.floor(Math.random()*pool.length)].id})}
 function beatSelectionForBeat(i){const key=beatKey(i);return CHAR_PREFS.beats[key]||CHAR_PREFS.default}
-function charAnimForBeat(i){const key=beatKey(i),selection=beatSelectionForBeat(i);if(selection==='random'){if(!CHAR_PREFS.randomByBeat[key])randomizeRandomBeats();return CHAR_PREFS.randomByBeat[key]}if(selection==='natural')return NATURAL_PRESET[i%NATURAL_PRESET.length];return selection}
+function charAnimForBeat(i){const key=beatKey(i),selection=beatSelectionForBeat(i);if(selection==='random'){if(!CHAR_PREFS.randomByBeat[key])randomizeRandomBeats();return CHAR_PREFS.randomByBeat[key]}if(selection==='storyboard')return STORYBOARD_PRESET[i%STORYBOARD_PRESET.length]||'idle';return selection}
 function applyCharSize(){$('#cfg-char-size').value=CHAR_PREFS.size;$('#cfg-char-size-val').textContent=CHAR_PREFS.size+'%';av.style.transform=`scale(${charScale()})`;setPos(gl,gt)}
+function animStoryFiles(anim){
+ const show=new Set();if(!anim)return show;
+ const o=anim.outfit||'default';
+ if(o==='field-jacket')show.add('outfit-field-jacket.png');
+ if(o==='hivis-vest'||o==='mine-ppe')show.add('outfit-hivis-vest.png');
+ if(o==='mine-ppe'){show.add('hat-hardhat.png');show.add('glasses-safety.png')}
+ (anim.acc||[]).forEach(k=>{if(ACC_FILES[k])show.add(ACC_FILES[k])});
+ return show;
+}
 function applyCharAnim(i){const anim=CHAR_ANIMS.find(a=>a.id===charAnimForBeat(i));if(!anim||!G.on)return;
- // Handle facial expression
- if(anim.expr!==null)setExpr(anim.expr);
- // Handle body pose
- if(anim.body!==undefined&&anim.body!==null){clearTimeout(G.bpTmr);if(anim.body==='cycle'){G.bodyPoseCycle=true;nextBodyPose()}else{G.bodyPoseCycle=false;setBodyPose(anim.body)}}
- // Handle face variant
- if(anim.face!==undefined&&anim.face!==null){setFaceVariant(anim.face)}}
+ if(anim.id==='none')return;
+ if(anim.expr!==null&&anim.expr!==undefined)setExpr(anim.expr);
+ if(Array.isArray(anim.gaze)){G.bx=anim.gaze[0];G.by=anim.gaze[1];G.tg=[G.bx,G.by]}
+ const show=animStoryFiles(anim);
+ if(G.story)for(const file in G.story)G.story[file].style.opacity=show.has(file)?'1':'0';
+ const hl=anim.hl||'open',hr=anim.hr||'open';
+ if(G.hl)setOp(G.hl,G.hl[hl]?hl:'open');
+ if(G.hr)setOp(G.hr,G.hr[hr]?hr:'open');
+ setFaceVariant('base');
+}
 function setFaceVariant(v){if(!G.on)return;
- // v can be 'base' (use face-base + facial animations) or 'poseN' (use painted pose face, hide facial animations)
- if(v==='base'||!G.fv[v]){G.faceVariant='base';G.usingPoseFace=false;setOp(G.fv,'base');setOp(G.br,G.expr==='think'?'furrowed':G.expr==='happy'?'raised':G.expr==='sad'?'sad':G.expr==='angry'?'furrowed':G.expr==='surprised'?'raised':'neutral');setV(restV());if(G.pu)G.pu.forEach(p=>p.style.opacity='1')}
+ if(v==='base'||!G.fv[v]){G.faceVariant='base';G.usingPoseFace=false;setOp(G.fv,'base');setOp(G.br,EXB[G.expr]||'neutral');setV(restV());if(G.pu)G.pu.forEach(p=>p.style.opacity='1')}
  else{G.faceVariant=v;G.usingPoseFace=true;setOp(G.fv,v);setOp(G.br,'');setOp(G.lid,'');setOp(G.ms,'');if(G.pu)G.pu.forEach(p=>p.style.opacity='0')}}
+function buildCharThumb(anim,sizeCls){
+ const wrap=document.createElement('div');wrap.className='cfg-char-thumb'+(sizeCls?' '+sizeCls:'');
+ wrap.setAttribute('aria-hidden','true');
+ const resolved=anim&&anim.id!=='none'?anim:(CHAR_ANIMS.find(a=>a.id==='idle')||CHAR_ANIMS[0]);
+ const expr=resolved.expr||'neutral',brow=EXB[expr]||'neutral',mouth=EXM[expr]||'rest';
+ const show=animStoryFiles(resolved),hl=resolved.hl||'open',hr=resolved.hr||'open';
+ const gz=Array.isArray(resolved.gaze)?resolved.gaze:[0,0];
+ const sorted=[...RIG].sort((a,b)=>a[5]-b[5]);
+ sorted.forEach(r=>{
+  const file=r[0],g=r[7],v=r[8];
+  let on=r[9]>0;
+  if(g==='mouth')on=v===mouth;
+  else if(g==='brow-left'||g==='brow-right')on=v===brow;
+  else if(g==='eyelid-left'||g==='eyelid-right')on=false;
+  else if(g==='hand-left')on=v===hl;
+  else if(g==='hand-right')on=v===hr;
+  else if(g==='outfit'||g==='hat'||g==='glasses'||g==='prop')on=show.has(file);
+  if(!on)return;
+  const im=document.createElement('img');im.src=BASE+'assets/'+file;im.alt='';im.loading='lazy';im.decoding='async';
+  const s=im.style;s.left=r[1]+'%';s.top=r[2]+'%';s.width=r[3]+'%';s.height=r[4]+'%';s.zIndex=Math.round(r[5]*100);
+  if(g.startsWith('pupil')||g.startsWith('highlight'))s.transform=`translate(${(gz[0]*18).toFixed(1)}%,${(gz[1]*12).toFixed(1)}%)`;
+  wrap.append(im);
+ });
+ return wrap;
+}
+function charAnimSummaryParts(anim){
+ const out=[];if(!anim)return out;
+ if(anim.outfit&&anim.outfit!=='default')out.push(anim.outfit.replace('-',' '));
+ (anim.acc||[]).forEach(k=>{if(anim.outfit==='mine-ppe'&&(k==='hardhat'||k==='hivis-vest'||k==='safety-glasses'))return;out.push(k.replace('-',' '))});
+ const hands=[];
+ if(anim.hl&&anim.hl!=='open')hands.push('L:'+anim.hl);
+ if(anim.hr&&anim.hr!=='open')hands.push('R:'+anim.hr);
+ if(hands.length)out.push(hands.join(' '));
+ if(anim.expr)out.push('expr: '+anim.expr);
+ return out;
+}
 function charBeatSnippet(i){
  const edited=window.NARRATION_EDITOR_STORY_TEXTS;
  const m=M[i];
@@ -600,38 +715,50 @@ function syncActiveCharBeat(){
 }
 function buildCharUI(){
  const def=$('#cfg-char-default');fillGroupedCharSelect(def,CHAR_PREFS.default);
+ const defWrap=def.closest('.cfg-char');
+ if(defWrap){
+  let row=defWrap.querySelector('.cfg-char-thumb-row');
+  if(!row){row=document.createElement('div');row.className='cfg-char-thumb-row';const ctrl=document.createElement('div');ctrl.className='cfg-char-thumb-ctrl';defWrap.append(row);row.append(document.createElement('div'),ctrl);ctrl.append(def)}
+  const defAnim=CHAR_ANIMS.find(a=>a.id===CHAR_PREFS.default);
+  const previewAnim=(defAnim&&defAnim.group!=='auto')?defAnim:CHAR_ANIMS.find(a=>a.id===charAnimForBeat(activeCharBeat));
+  const thumb=buildCharThumb(previewAnim,'md');
+  row.replaceChild(thumb,row.firstChild);
+ }
  def.onchange=()=>{CHAR_PREFS.default=def.value;if(def.value==='random')randomizeRandomBeats();saveCharPrefs();applyCharAnim(activeCharBeat);paintCharInfo();buildCharUI()};
  const size=$('#cfg-char-size');size.oninput=()=>{CHAR_PREFS.size=+size.value;$('#cfg-char-size-val').textContent=CHAR_PREFS.size+'%';applyCharSize();saveCharPrefs()};
  size.onchange=()=>{saveCharPrefs()};
  const list=$('#cfg-char-beat-list');list.innerHTML='';
  M.forEach((m,i)=>{
-  const key=beatKey(i),pinned=Object.prototype.hasOwnProperty.call(CHAR_PREFS.beats,key),selVal=beatSelectionForBeat(i),resolvedId=charAnimForBeat(i),resolved=CHAR_ANIMS.find(a=>a.id===resolvedId)||CHAR_ANIMS[0];
+  const key=beatKey(i),pinned=Object.prototype.hasOwnProperty.call(CHAR_PREFS.beats,key),selVal=beatSelectionForBeat(i),resolvedId=charAnimForBeat(i),resolved=CHAR_ANIMS.find(a=>a.id===resolvedId)||CHAR_ANIMS.find(a=>a.id==='idle')||CHAR_ANIMS[0];
   const isNow=i===activeCharBeat;
   const box=document.createElement('details');box.className='cfg-char-beat'+(isNow?' is-now':'');box.dataset.beat=String(i);box.open=openCharBeats.has(i);
   box.addEventListener('toggle',()=>{box.open?openCharBeats.add(i):openCharBeats.delete(i)});
   const sum=document.createElement('summary');
+  const mini=buildCharThumb(resolved,'sm');
   const title=document.createElement('span');title.className='cfg-char-beat-title';title.textContent=`${String(i+1).padStart(2,'0')} · ${m[0]}`;
   const meta=document.createElement('span');meta.className='cfg-char-beat-meta';
   const dot=document.createElement('span');dot.className='cfg-char-dot';dot.dataset.expr=resolved.expr||'neutral';
-  const resTxt=document.createElement('span');resTxt.textContent=resolved.name;
+  const resTxt=document.createElement('span');resTxt.textContent=resolved.name.replace(/^(LB|Outfit|Prop|Gesture|Gaze|Talk)\s*·\s*/,'');
   meta.append(dot,resTxt);
   if(pinned){const pt=document.createElement('span');pt.className='cfg-char-tag pin';pt.textContent='pinned';meta.append(pt)}
   if(isNow){const nt=document.createElement('span');nt.className='cfg-char-tag now';nt.textContent='now';meta.append(nt)}
-  sum.append(title,meta);
+  sum.append(mini,title,meta);
   const body=document.createElement('div');body.className='cfg-char-beat-body';
   const snippet=charBeatSnippet(i);
   if(snippet){const q=document.createElement('p');q.className='cfg-char-quote';q.textContent=`“${snippet}”`;body.append(q)}
-  const info=document.createElement('div');info.className='cfg-char-info';
-  const idot=document.createElement('span');idot.className='cfg-char-dot';idot.dataset.expr=resolved.expr||'neutral';
-  const parts=[];
-  parts.push(`Playing: ${resolved.name}`);
-  if(resolved.expr)parts.push(`expr: ${resolved.expr}`);
-  if(resolved.body&&resolved.body!=='main')parts.push(`body: ${resolved.body}`);
-  if(resolved.face&&resolved.face!=='base')parts.push(`face: ${resolved.face}`);
-  if(!pinned&&(selVal==='random'||selVal==='natural'))parts.push(selVal==='random'?'from random':'from natural');
-  info.append(idot,document.createTextNode(parts.join(' · ')));
+  const row=document.createElement('div');row.className='cfg-char-thumb-row';
+  const thumb=buildCharThumb(resolved,'');
+  const ctrl=document.createElement('div');ctrl.className='cfg-char-thumb-ctrl';
   const id=`cfg-char-beat-${i+1}`,sel=document.createElement('select');sel.id=id;sel.name=`character-animation-beat-${i+1}`;sel.className='cfg-char-sel';sel.setAttribute('aria-label',`Animation for beat ${i+1}: ${m[0]}`);
   fillGroupedCharSelect(sel,selVal);
+  const info=document.createElement('div');info.className='cfg-char-info';
+  const idot=document.createElement('span');idot.className='cfg-char-dot';idot.dataset.expr=resolved.expr||'neutral';
+  const parts=charAnimSummaryParts(resolved);
+  if(!pinned&&(selVal==='random'||selVal==='storyboard'))parts.push(selVal==='storyboard'?'storyboard':'random');
+  info.append(idot,document.createTextNode(parts.join(' · ')||resolved.name));
+  ctrl.append(sel,info);
+  if(resolved.desc){const d=document.createElement('p');d.className='cfg-char-desc';d.textContent=resolved.desc;ctrl.append(d)}
+  row.append(thumb,ctrl);
   sel.onchange=()=>{CHAR_PREFS.beats[key]=sel.value;saveCharPrefs();if(i===activeCharBeat)applyCharAnim(i);openCharBeats.add(i);buildCharUI()};
   const actions=document.createElement('div');actions.className='cfg-char-beat-actions';
   const goBtn=document.createElement('button');goBtn.type='button';goBtn.dataset.role='go';goBtn.textContent=isNow?'On stage now':'Go to beat';goBtn.disabled=isNow;
@@ -639,30 +766,30 @@ function buildCharUI(){
   const defBtn=document.createElement('button');defBtn.type='button';defBtn.textContent='Use default';defBtn.disabled=!pinned;
   defBtn.onclick=()=>{delete CHAR_PREFS.beats[key];saveCharPrefs();if(i===activeCharBeat)applyCharAnim(i);openCharBeats.add(i);buildCharUI()};
   actions.append(goBtn,defBtn);
-  body.append(info,sel,actions);
+  body.append(row,actions);
   box.append(sum,body);
   list.append(box);
  });
  const footer=document.createElement('div');footer.className='cfg-char-footer';
- const autoBtn=document.createElement('button');autoBtn.type='button';autoBtn.textContent='Randomise all beats';
- autoBtn.onclick=()=>{CHAR_PREFS.default='random';CHAR_PREFS.beats={};randomizeRandomBeats();saveCharPrefs();buildCharUI();applyCharAnim(activeCharBeat);$('#cfg-save-status').textContent='Animations randomised'};
- const resetBtn=document.createElement('button');resetBtn.type='button';resetBtn.textContent='Reset default';
- resetBtn.onclick=resetCharPrefs;
- footer.append(autoBtn,resetBtn);
+ const sbBtn=document.createElement('button');sbBtn.type='button';sbBtn.textContent='Use storyboard';
+ sbBtn.onclick=()=>{CHAR_PREFS.default='storyboard';CHAR_PREFS.beats={};saveCharPrefs();buildCharUI();applyCharAnim(activeCharBeat);paintCharInfo();$('#cfg-save-status').textContent='Applied Los Bronces storyboard'};
+ const autoBtn=document.createElement('button');autoBtn.type='button';autoBtn.textContent='Randomise all';
+ autoBtn.onclick=()=>{CHAR_PREFS.default='random';CHAR_PREFS.beats={};randomizeRandomBeats();saveCharPrefs();buildCharUI();applyCharAnim(activeCharBeat);paintCharInfo();$('#cfg-save-status').textContent='Animations randomised'};
+ footer.append(sbBtn,autoBtn);
  list.append(footer);
  refreshCharConfigSelect();
 }
 function paintCharInfo(){$('#cfg-char-default-val').textContent=CHAR_ANIMS.find(a=>a.id===CHAR_PREFS.default)?.name||CHAR_PREFS.default}
 function refreshCharConfigSelect(){const select=$('#cfg-char-config-select');select.replaceChildren();const placeholder=document.createElement('option');placeholder.value='';placeholder.textContent='Select a saved configuration';select.append(placeholder);Object.keys(CHAR_PREFS.configs).sort().forEach(name=>{const o=document.createElement('option');o.value=name;o.textContent=name;select.append(o)})}
 function charConfigSnapshot(){return{size:CHAR_PREFS.size,default:CHAR_PREFS.default,beats:{...CHAR_PREFS.beats},randomByBeat:{...CHAR_PREFS.randomByBeat}}}
-function applyCharConfig(config){if(!config||typeof config!=='object')return false;if(Number.isFinite(+config.size)&&+config.size>=50&&+config.size<=200)CHAR_PREFS.size=+config.size;if(config.default&&CHAR_ANIMS.some(a=>a.id===config.default))CHAR_PREFS.default=config.default;CHAR_PREFS.beats={};CHAR_PREFS.randomByBeat={};if(config.beats&&typeof config.beats==='object')for(const[k,v]of Object.entries(config.beats))if(CHAR_ANIMS.some(a=>a.id===v))CHAR_PREFS.beats[k]=v;if(config.randomByBeat&&typeof config.randomByBeat==='object')for(const[k,v]of Object.entries(config.randomByBeat))if(CHAR_ANIMS.some(a=>a.id===v))CHAR_PREFS.randomByBeat[k]=v;saveCharPrefs();buildCharUI();applyCharSize();applyCharAnim(cur);paintCharInfo();return true}
+function applyCharConfig(config){if(!config||typeof config!=='object')return false;if(Number.isFinite(+config.size)&&+config.size>=50&&+config.size<=200)CHAR_PREFS.size=+config.size;const nd=normalizeAnimId(config.default);if(nd)CHAR_PREFS.default=nd;CHAR_PREFS.beats={};CHAR_PREFS.randomByBeat={};if(config.beats&&typeof config.beats==='object')for(const[k,v]of Object.entries(config.beats)){const nv=normalizeAnimId(v);if(nv)CHAR_PREFS.beats[k]=nv}if(config.randomByBeat&&typeof config.randomByBeat==='object')for(const[k,v]of Object.entries(config.randomByBeat)){const nv=normalizeAnimId(v);if(nv)CHAR_PREFS.randomByBeat[k]=nv}saveCharPrefs();buildCharUI();applyCharSize();applyCharAnim(activeCharBeat);paintCharInfo();return true}
 function saveNamedCharConfig(){const input=$('#cfg-char-config-name'),name=input.value.trim();if(!name){$('#cfg-save-status').textContent='Enter a configuration name';return}CHAR_PREFS.configs[name]=charConfigSnapshot();if(saveCharConfigs()){refreshCharConfigSelect();$('#cfg-char-config-select').value=name;input.value='';$('#cfg-save-status').textContent=`Saved configuration: ${name}`}}
 function loadNamedCharConfig(){const name=$('#cfg-char-config-select').value;if(!name||!CHAR_PREFS.configs[name]){$('#cfg-save-status').textContent='Select a saved configuration';return}if(applyCharConfig(CHAR_PREFS.configs[name]))$('#cfg-save-status').textContent=`Loaded configuration: ${name}`}
 function deleteNamedCharConfig(){const select=$('#cfg-char-config-select'),name=select.value;if(!name||!CHAR_PREFS.configs[name]){$('#cfg-save-status').textContent='Select a saved configuration';return}delete CHAR_PREFS.configs[name];if(saveCharConfigs()){refreshCharConfigSelect();$('#cfg-save-status').textContent=`Deleted configuration: ${name}`}}
 $('#cfg-char-config-save').onclick=saveNamedCharConfig;
 $('#cfg-char-config-load').onclick=loadNamedCharConfig;
 $('#cfg-char-config-delete').onclick=deleteNamedCharConfig;
-function resetCharPrefs(){CHAR_PREFS.size=100;CHAR_PREFS.default='random';CHAR_PREFS.beats={};CHAR_PREFS.randomByBeat={};randomizeRandomBeats();saveCharPrefs();buildCharUI();applyCharSize();applyCharAnim(cur);paintCharInfo();$('#cfg-save-status').textContent='Character settings reset'}
+function resetCharPrefs(){CHAR_PREFS.size=100;CHAR_PREFS.default='storyboard';CHAR_PREFS.beats={};CHAR_PREFS.randomByBeat={};saveCharPrefs();buildCharUI();applyCharSize();applyCharAnim(activeCharBeat);paintCharInfo();$('#cfg-save-status').textContent='Character settings reset to storyboard'}
 
 /* ===== Body pose cycling ===== */
 const BODY_POSES=['main','pose2','pose3','pose4','pose5','pose6','pose7','pose8','pose9','pose10','pose11','pose12'];

@@ -438,10 +438,14 @@ def composite_character(overrides=None):
             opacity = 1.0
         elif asset.get("role") == "story-layer" and file not in show:
             continue
-        if group in ("brow-left", "brow-right") and variant != brow:
-            continue
-        if group == "mouth" and variant != mouth:
-            continue
+        if group in ("brow-left", "brow-right"):
+            if variant != brow:
+                continue
+            opacity = 1.0
+        if group == "mouth":
+            if variant != mouth:
+                continue
+            opacity = 1.0
         if group in ("eyelid-left", "eyelid-right"):
             continue
         if opacity <= 0 and file not in show:

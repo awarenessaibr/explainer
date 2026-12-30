@@ -33508,7 +33508,7 @@
           "w": 18.39,
           "h": 10.99,
           "rotation": 0,
-          "opacity": 1
+          "opacity": 0
         },
         {
           "time": 45250,
@@ -33517,7 +33517,7 @@
           "w": 18.39,
           "h": 10.99,
           "rotation": 0,
-          "opacity": 1
+          "opacity": 0
         },
         {
           "time": 45500,
@@ -33526,7 +33526,7 @@
           "w": 18.39,
           "h": 10.99,
           "rotation": 0,
-          "opacity": 1
+          "opacity": 0
         },
         {
           "time": 45750,
@@ -33535,7 +33535,7 @@
           "w": 18.39,
           "h": 10.99,
           "rotation": 0,
-          "opacity": 1
+          "opacity": 0
         },
         {
           "time": 46000,
@@ -33544,7 +33544,7 @@
           "w": 18.39,
           "h": 10.99,
           "rotation": 0,
-          "opacity": 1
+          "opacity": 0
         },
         {
           "time": 46250,
@@ -33553,7 +33553,7 @@
           "w": 18.39,
           "h": 10.99,
           "rotation": 0,
-          "opacity": 1
+          "opacity": 0
         },
         {
           "time": 46500,
@@ -35491,7 +35491,7 @@
           "w": 18.97,
           "h": 11.17,
           "rotation": 0,
-          "opacity": 1
+          "opacity": 0
         },
         {
           "time": 45250,
@@ -35500,7 +35500,7 @@
           "w": 18.97,
           "h": 11.17,
           "rotation": 0,
-          "opacity": 1
+          "opacity": 0
         },
         {
           "time": 45500,
@@ -35509,7 +35509,7 @@
           "w": 18.97,
           "h": 11.17,
           "rotation": 0,
-          "opacity": 1
+          "opacity": 0
         },
         {
           "time": 45750,
@@ -35518,7 +35518,7 @@
           "w": 18.97,
           "h": 11.17,
           "rotation": 0,
-          "opacity": 1
+          "opacity": 0
         },
         {
           "time": 46000,
@@ -35527,7 +35527,7 @@
           "w": 18.97,
           "h": 11.17,
           "rotation": 0,
-          "opacity": 1
+          "opacity": 0
         },
         {
           "time": 46250,
@@ -35536,7 +35536,7 @@
           "w": 18.97,
           "h": 11.17,
           "rotation": 0,
-          "opacity": 1
+          "opacity": 0
         },
         {
           "time": 46500,
@@ -102913,7 +102913,7 @@
           "w": 22.41,
           "h": 13.74,
           "rotation": 0,
-          "opacity": 0
+          "opacity": 1
         },
         {
           "time": 45250,
@@ -102922,7 +102922,7 @@
           "w": 22.41,
           "h": 13.74,
           "rotation": 0,
-          "opacity": 0
+          "opacity": 1
         },
         {
           "time": 45500,
@@ -102931,7 +102931,7 @@
           "w": 22.41,
           "h": 13.74,
           "rotation": 0,
-          "opacity": 0
+          "opacity": 1
         },
         {
           "time": 45750,
@@ -102940,7 +102940,7 @@
           "w": 22.41,
           "h": 13.74,
           "rotation": 0,
-          "opacity": 0
+          "opacity": 1
         },
         {
           "time": 46000,
@@ -102949,7 +102949,7 @@
           "w": 22.41,
           "h": 13.74,
           "rotation": 0,
-          "opacity": 0
+          "opacity": 1
         },
         {
           "time": 46250,
@@ -102958,7 +102958,7 @@
           "w": 22.41,
           "h": 13.74,
           "rotation": 0,
-          "opacity": 0
+          "opacity": 1
         },
         {
           "time": 46500,
@@ -104896,7 +104896,7 @@
           "w": 22.41,
           "h": 13.74,
           "rotation": 0,
-          "opacity": 0
+          "opacity": 1
         },
         {
           "time": 45250,
@@ -104905,7 +104905,7 @@
           "w": 22.41,
           "h": 13.74,
           "rotation": 0,
-          "opacity": 0
+          "opacity": 1
         },
         {
           "time": 45500,
@@ -104914,7 +104914,7 @@
           "w": 22.41,
           "h": 13.74,
           "rotation": 0,
-          "opacity": 0
+          "opacity": 1
         },
         {
           "time": 45750,
@@ -104923,7 +104923,7 @@
           "w": 22.41,
           "h": 13.74,
           "rotation": 0,
-          "opacity": 0
+          "opacity": 1
         },
         {
           "time": 46000,
@@ -104932,7 +104932,7 @@
           "w": 22.41,
           "h": 13.74,
           "rotation": 0,
-          "opacity": 0
+          "opacity": 1
         },
         {
           "time": 46250,
@@ -104941,7 +104941,7 @@
           "w": 22.41,
           "h": 13.74,
           "rotation": 0,
-          "opacity": 0
+          "opacity": 1
         },
         {
           "time": 46500,
@@ -117129,8 +117129,8 @@
     "referenceName": "reference.png",
     "referenceUrl": "reference.png",
     "segmentCount": 36,
-    "createdAt": "2026-12-30T07:00:15.000Z",
-    "updatedAt": "2026-12-30T07:00:15.000Z",
+    "createdAt": "2026-12-30T07:50:21.000Z",
+    "updatedAt": "2026-12-30T07:50:21.000Z",
     "storage": "character/beards",
     "context": "Los Bronces looks baked as pre-v3 composition keyframes",
     "director": {
