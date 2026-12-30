@@ -56,7 +56,7 @@ Anglo American bought Los Bronces in October–November 2002, and the state mine
 
 - Dulanto's own party: independent, close to the Christian Democrats
 - Government: Lagos, PPD, centre-left
-- Check: from your files (timeline image 1)
+- Check: confirmed online (BNamericas, 21 Oct 2002)
 
 *In a nutshell:* The story opens with a sale cleared by a minister of a centre-left government.
 
@@ -68,15 +68,15 @@ Anglo American bought Los Bronces in October–November 2002, and the state mine
 
 **2004–2009 · Donoso dump · A waste dump is approved. A year later, acid.**
 
-On 10 February 2004 the Donoso waste dump was approved by the executive director of CONAMA, the environment commission at the time; the signatory has not been identified. Acid drainage appeared at Donoso in 2005, and the dump stayed in use until 2009.
+On 10 February 2004 the Donoso waste dump was approved in RCA 29/2004 by the Metropolitan Region's environment commission (COREMA), part of the CONAMA system at the time; who signed it was not checked. Acid drainage appeared at Donoso in 2005, and the dump stayed in use until 2009.
 
-- Approver: CONAMA executive director, an office appointed by Lagos
+- Approver: COREMA of the Metropolitan Region, under Lagos
 - Acid drainage from 2005
 - Dump used until 2009: a private company decision
 
 *In a nutshell:* Remember the name Donoso. It keeps coming back for more than two decades.
 
-*Narration (sad):* February 2004. The Donoso waste dump is approved by the executive director of CONAMA, the environment commission of the time. We could not identify who actually signed. In 2005, acid drainage appears at the dump, and the dump stays in use until 2009. Hold on to that name, Donoso. It comes back again and again, all the way to 2026.
+*Narration (sad):* February 2004. The Donoso waste dump is approved by the regional environment commission for the Santiago area, COREMA, part of the CONAMA system of the time. Who actually signed has not been checked. In 2005, acid drainage appears at the dump, and the dump stays in use until 2009. Hold on to that name, Donoso. It comes back again and again, all the way to 2026.
 
 *Questions offered:* donoso, acid, conama
 
@@ -98,17 +98,17 @@ On 26 November 2007 the Desarrollo Los Bronces project was approved (RE 3159/200
 
 ## 07 · 2011–2013 (beats/07-pinera-years)
 
-**2011–2013 · Fines and a new partner · Two fines nobody can pin down, and Codelco walks in**
+**2011–2013 · Fines and a new partner · Two fines, an unchecked signature, and Codelco walks in**
 
-Two fines over Donoso are recorded for 2011 and 2013, listed under Ignacio Toro, SEA director until September 2013. That attribution and the 2013 date are unverified. In August 2012 Codelco took a stake in Anglo American Sur; its chair, Gerardo Jofré, had been made chair by Piñera (RN, centre-right).
+The SEA, which then policed environmental permits, fined the company twice over Donoso: 450 UTM in 2011 and 1,000 UTM in 2013. Your files list the fines under Ignacio Toro, SEA director until September 2013; who signed them is unverified. In August 2012 Codelco agreed to buy 24.5% of Anglo American Sur; its chair, Gerardo Jofré, had been made chair by Piñera (RN, centre-right).
 
-- Fines: check label 'unverified'
+- Fines confirmed; signatory: check label 'unverified'
 - Codelco stake: August 2012
-- Piñera suspended his RN membership while in office
+- Piñera resigned from RN in January 2010, as president-elect
 
 *In a nutshell:* One claim that needs a primary source, one ownership change that will matter in 2025 and 2026.
 
-*Narration (think):* Piñera's first term. Two fines over Donoso, in 2011 and 2013, are listed under Ignacio Toro, then director of the SEA. Careful: that attribution needs a primary source, and the 2013 date is not confirmed. Meanwhile, in August 2012, the state company Codelco takes a stake in Anglo American Sur. Its chair, Gerardo Jofré, had been made chair by Piñera. Keep Codelco in mind. It comes back.
+*Narration (think):* Piñera's first term. Two fines over Donoso, in 2011 and 2013, were imposed by the SEA, which then policed permits: 450 and 1,000 monthly tax units. Your files list them under Ignacio Toro, then director of the SEA. Careful: who signed them still needs a primary source. Meanwhile, in August 2012, the state company Codelco takes a stake in Anglo American Sur. Its chair, Gerardo Jofré, had been made chair by Piñera. Keep Codelco in mind. It comes back.
 
 *Questions offered:* fines, codelco2012, pinera
 
@@ -116,7 +116,7 @@ Two fines over Donoso are recorded for 2011 and 2013, listed under Ignacio Toro,
 
 **May–Sep 2015 · Donoso · Closure ordered. Then the deadline melts.**
 
-On 4 May 2015 the environmental regulator, the SMA, headed by Cristián Franz, fined the company and ordered the Donoso dump closed. On 17 July 2015 the one-year deadline for a fix was postponed until all permits exist. In September 2015 the Second Environmental Court confirmed the closure.
+On 4 May 2015 the environmental regulator, the SMA, headed by Cristián Franz, fined the company and ordered the Donoso dump temporarily closed until a permanent fix for its acid drainage is in place. On 17 July 2015, on the company's appeal, the one-year deadline for that fix was set to run only once all permits exist. In September 2015 the Second Environmental Court confirmed the closure.
 
 - Franz: no confirmed party; reported close to the Socialist Party
 - Government: Bachelet, Socialist Party, centre-left
@@ -124,7 +124,7 @@ On 4 May 2015 the environmental regulator, the SMA, headed by Cristián Franz, f
 
 *In a nutshell:* A deadline that waits for every permit to exist is a deadline without a date.
 
-*Narration (surprised):* May 2015, Bachelet's second term. The regulator, the SMA, fines the company and orders the Donoso dump closed. Its head is Cristián Franz: no confirmed party, though reported close to the Socialists. Ten weeks later, on 17 July, the same office postpones the one-year deadline for a fix until all the permits exist. In September, the Second Environmental Court confirms the closure. A deadline with no date is a curious kind of deadline.
+*Narration (surprised):* May 2015, Bachelet's second term. The regulator, the SMA, fines the company and orders the Donoso dump temporarily closed until a permanent fix is in place. Its head is Cristián Franz: no confirmed party, though reported close to the Socialists. Ten weeks later, on 17 July, on the company's appeal, the same office decides that the one-year deadline for a fix will only start once all the permits exist. In September, the Second Environmental Court confirms the closure. A deadline with no date is a curious kind of deadline.
 
 *Questions offered:* closure2015, postponed, court2015, sma
 
@@ -132,9 +132,9 @@ On 4 May 2015 the environmental regulator, the SMA, headed by Cristián Franz, f
 
 **July 2019 · Two moves · One study held back, one study filed**
 
-In July 2019 the company held back its finished study for the Donoso fix (as described in your timeline image). On 19 July 2019 it filed the environmental impact study (EIA) for Los Bronces Integrado, the expansion. Both were private company decisions, under Piñera's second government (RN, centre-right).
+In July 2019 the company held back its finished study for the Donoso fix (its letter to the SMA of 4 July 2019, reported by BioBio). On 19 July 2019 it filed the environmental impact study (EIA) for Los Bronces Integrado, the expansion. Both were private company decisions, under Piñera's second government (RN, centre-right).
 
-- Donoso fix study: held back (from your files)
+- Donoso fix study: held back (confirmed by BioBio)
 - Expansion EIA filed 19 July 2019 (matched to the resolutions)
 - The fix study would not be filed until 8 October 2024
 
@@ -210,19 +210,19 @@ On 30 January 2023, with the appeal pending, Anglo American offered to offset 15
 
 ## 14 · 2023: yes (beats/14-committee)
 
-**17 Apr 2023 · Committee of Ministers · Six ministers, one unanimous yes**
+**17 Apr 2023 · Committee of Ministers · Six members, one unanimous yes**
 
 On 17 April 2023 the Committee of Ministers voted unanimously to approve the expansion. It found a significant impact on health risk, and held that the mitigation and offset package was enough to rule that risk out. All six members were appointed by Boric (Convergencia Social, left).
 
 - Maisa Rojas, Environment Minister, chair: independent, Boric campaign spokesperson · Ximena Aguilera, Health: independent
-- Diego Pardow, Energy: Convergencia Social · Javiera Petersen, deputy Economy Minister: Communist Party
+- Diego Pardow, Energy: Convergencia Social · Javiera Petersen, acting Economy Minister: Communist Party
 - Marcela Hernando, Mining: Radical Party · Esteban Valenzuela, Agriculture: FRVS
 
 *In a nutshell:* Same health impact, new answer: the package was judged enough to rule the risk out.
 
-*Narration (surprised):* The seventeenth of April, 2023. The Committee of Ministers votes, and it is unanimous: approve. Six members, all appointed by Boric, from four parties plus two independents: Environment Minister Maisa Rojas in the chair; Diego Pardow, Energy; Javiera Petersen, deputy Economy minister; Marcela Hernando, Mining; Esteban Valenzuela, Agriculture; and Health Minister Ximena Aguilera. The committee still found a significant health impact. It decided the package now dealt with it.
+*Narration (surprised):* The seventeenth of April, 2023. The Committee of Ministers votes, and it is unanimous: approve. Six members, all appointed by Boric, from four parties plus two independents: Environment Minister Maisa Rojas in the chair; Diego Pardow, Energy; Javiera Petersen, the deputy minister sitting as acting Economy minister; Marcela Hernando, Mining; Esteban Valenzuela, Agriculture; and Health Minister Ximena Aguilera. The committee still found a significant health impact. It decided the package now dealt with it.
 
-*Questions offered:* committee, parties, whyapproved, appointed
+*Questions offered:* committee, parties, whyapproved, appointed, boric
 
 ## 15 · Conditions (beats/15-conditions)
 
@@ -242,9 +242,9 @@ On 8 November 2023 the approval was formalised in Res. Exenta 202399101873, sign
 
 ## 16 · 2024 court (beats/16-challenges)
 
-**Jan 2024 · Court and invalidation · Opponents take the approval to court**
+**Dec 2023 – Jan 2024 · Court and invalidation · Opponents take the approval to court**
 
-In January 2024 opponents filed invalidation requests and court challenges. The court case against the approval is R-436-2023, with R-589-2026 and R-590-2026 later joined to it. No judgment was found in the files or in searches.
+Between 21 December 2023 and 17 January 2024 opponents filed four invalidation requests with the committee, and they also challenged the approval in court. The court case against the approval is R-436-2023, admitted in January 2024, with R-589-2026 and R-590-2026 later joined to it. No judgment was found in the files or in searches.
 
 - Invalidation requests go back to the committee
 - Court case R-436-2023 at the Second Environmental Court
@@ -252,7 +252,7 @@ In January 2024 opponents filed invalidation requests and court challenges. The 
 
 *In a nutshell:* Approval granted is not the end of the road. It is the start of the litigation.
 
-*Narration (neutral):* January 2024. Opponents push back on two fronts: requests to invalidate the approval, and a challenge in court. The court case is R-436-2023, later joined by two more, R-589 and R-590 of 2026. As this walkthrough closes, no judgment has been found.
+*Narration (neutral):* December 2023 and January 2024. Opponents push back on two fronts: requests to invalidate the approval, and a challenge in court. The court case is R-436-2023, later joined by two more, R-589 and R-590 of 2026. As this walkthrough closes, no judgment has been found.
 
 *Questions offered:* invalidation, courtcase, hearing
 
@@ -278,7 +278,7 @@ On 8 October 2024 Anglo American finally filed the Donoso fix study. On 20 Decem
 
 In April 2025 expansion works began. On 14 April 2025 the Committee of Ministers unanimously rejected four invalidation requests. Present: Rojas (chair), Williams, Grau, Pardow and Aguilera: the chair and four ministers; Agriculture is not listed in the minutes. On 28 November 2025 the SEA signed the resolution giving effect to that rejection.
 
-- Works begin: April 2025 (from your files)
+- Works begin: April 2025 (announced 4 Apr 2025)
 - Four invalidation requests rejected 14 Apr 2025 (minutes)
 - Corrected: five present, not six
 
@@ -308,7 +308,7 @@ On 16 September 2025 Codelco signed a joint mine plan; its chair was Máximo Pac
 
 **Mar–Nov 2026 · Regulators · New government, new regulator chief, two Donoso decisions**
 
-In March 2026 Kast's government asked Marie Claude Plumer to resign as SMA head. Under the new SMA head, Emanuel Ibarra, the compliance plan was sent back on 5 November 2026. On 20 November 2026 the SEA, under Arturo Farías, approved the Donoso fix, due to operate in May 2028.
+In March 2026 Kast's government asked Marie Claude Plumer to resign as SMA head. Under the new SMA head, Emanuel Ibarra (in office from 1 September 2026), the SMA ordered corrections to the compliance plan on 5 November 2026. On 20 November 2026 the SEA, under Arturo Farías, approved the Donoso fix, due to operate in May 2028.
 
 - Plumer asked to resign: March 2026
 - Ibarra and Farías: no party found; appointed by Kast
@@ -316,7 +316,7 @@ In March 2026 Kast's government asked Marie Claude Plumer to resign as SMA head.
 
 *In a nutshell:* A fix approved in 2026 is due to run in May 2028, twenty-three years after the acid drainage appeared.
 
-*Narration (neutral):* March 2026. The new Kast government asks the SMA's head, Marie Claude Plumer, to resign. The new SMA head, Emanuel Ibarra, sends the company's compliance plan back in November. On the twentieth, the SEA, now led by Arturo Farías, approves the Donoso fix. It is due to operate in May 2028, twenty-three years after the acid drainage first appeared.
+*Narration (neutral):* March 2026. The new Kast government asks the SMA's head, Marie Claude Plumer, to resign. The new SMA head, Emanuel Ibarra, in office since September, orders corrections to the company's compliance plan in November. On the twentieth, the SEA, now led by Arturo Farías, approves the Donoso fix. It is due to operate in May 2028, twenty-three years after the acid drainage first appeared.
 
 *Questions offered:* plumer, ibarra, fix2028, compliance
 
@@ -324,15 +324,15 @@ In March 2026 Kast's government asked Marie Claude Plumer to resign as SMA head.
 
 **Aug–Dec 2026 · Litigation · A hearing suspended, a suspension requested**
 
-On 4 August 2026 the Second Environmental Court suspended the hearing set for 13 August; no new date has been found. On 11 December 2026 the claimants asked the court to partly suspend the approval. The company opposed on 17 December and told the court the spills have nothing to do with the expansion.
+The Second Environmental Court's hearing set for 13 August 2026 was suspended; the court's notice was first posted on 4 August, so the date of the suspension itself is unconfirmed, and no new date has been found. According to a Chile Ambiental thread, on 11 December 2026 the claimants asked the court to partly suspend the approval, and the company opposed on 17 December, telling the court the spills have nothing to do with the expansion.
 
-- Hearing of 13 Aug: suspended on 4 Aug
+- Hearing of 13 Aug: suspended (date unconfirmed)
 - Partial suspension requested 11 Dec
 - Company: the spills are unrelated to the expansion
 
 *In a nutshell:* No source in the files links the spills to the expansion, so the stories stay apart.
 
-*Narration (think):* Meanwhile the court case drifts. A hearing set for 13 August 2026 is suspended on 4 August, with no new date. On 11 December the claimants ask the court to partly suspend the approval. On the seventeenth the company opposes, and tells the court the spills have nothing to do with the expansion. We found no source that says otherwise, so we keep the two stories apart.
+*Narration (think):* Meanwhile the court case drifts. A hearing set for 13 August 2026 is suspended, with no new date; the court's notice first went up on 4 August. On 11 December, according to a Chile Ambiental thread, the claimants ask the court to partly suspend the approval. On the seventeenth the company opposes, and tells the court the spills have nothing to do with the expansion. We found no source that says otherwise, so we keep the two stories apart.
 
 *Questions offered:* hearing, suspend, linked
 
@@ -356,7 +356,7 @@ On 25 November 2026 discharges toward the Mapocho began. On 17 December the SMA,
 
 **Dec 2026 · Who answers now · A prosecutor, a lawsuit and a vote in Congress**
 
-On 22 December 2026 regional prosecutor Lorena Parra took charge of the criminal investigation; CEO Duncan Wanblad gave a statement as a suspect. The state's legal body, the CDE, filed an environmental damage lawsuit, pending at the Second Environmental Court. The lower house voted 64 to 44 to ask for Ibarra's removal; whether he stays is President Kast's decision.
+On 22 December 2026 regional prosecutor Lorena Parra took charge of the criminal investigation; CEO Duncan Wanblad gave a statement as a suspect on 23 December. The state's legal body, the CDE, filed an environmental damage lawsuit on 21 December (D-100-2026), pending at the Second Environmental Court, and a criminal complaint against two Los Bronces managers. On 22 December the lower house voted 64 to 44, with 11 abstentions, in a non-binding resolution asking for Ibarra's removal; whether he stays is President Kast's decision.
 
 - Parra: career prosecutor, no party found
 - CDE lawsuit: court decision pending
@@ -364,7 +364,7 @@ On 22 December 2026 regional prosecutor Lorena Parra took charge of the criminal
 
 *In a nutshell:* Being a suspect is not a finding of guilt. Every one of these matters is still open.
 
-*Narration (neutral):* December 2026, the accountability end of the story. Regional prosecutor Lorena Parra takes over the criminal investigation on the twenty-second; Anglo American's chief executive, Duncan Wanblad, has given a statement as a suspect. Being a suspect is not a finding of guilt. The state's legal body, the CDE, has filed an environmental damage lawsuit. And the lower house voted 64 to 44 to ask for the SMA head's removal. Whether Emanuel Ibarra stays is President Kast's call.
+*Narration (neutral):* December 2026, the accountability end of the story. Regional prosecutor Lorena Parra takes over the criminal investigation on the twenty-second; Anglo American's chief executive, Duncan Wanblad, gave a statement as a suspect the next day. Being a suspect is not a finding of guilt. The state's legal body, the CDE, has filed an environmental damage lawsuit. And the lower house voted 64 to 44 to ask for the SMA head's removal. Whether Emanuel Ibarra stays is President Kast's call.
 
 *Questions offered:* criminal, wanblad, cde, vote
 
@@ -372,7 +372,7 @@ On 22 December 2026 regional prosecutor Lorena Parra took charge of the criminal
 
 **The political layer · Every colour on the map signed something**
 
-Centre-left governments (Lagos, Bachelet) cleared the sale, approved Donoso and the 2007 permit, ordered the Donoso closure and postponed its fix. Under the centre-right (Piñera) came the disputed fines and the Codelco stake. The left (Boric) rejected the expansion, approved it on appeal, charged the company and signed the Codelco plan. Under the right (Kast) the SMA head was asked to resign, the Codelco deal closed, the Donoso fix was approved and the mine was halted.
+Centre-left governments (Lagos, Bachelet) cleared the sale, approved Donoso and the 2007 permit, ordered the Donoso closure and postponed its fix. Under the centre-right (Piñera) came the SEA's Donoso fines and the Codelco stake. The left (Boric) rejected the expansion, approved it on appeal, charged the company and signed the Codelco plan. Under the right (Kast) the SMA head was asked to resign, the Codelco deal closed, the Donoso fix was approved and the mine was halted.
 
 - No single party owns this story
 - Appointment shows who was in office, not who directed
@@ -380,7 +380,7 @@ Centre-left governments (Lagos, Bachelet) cleared the sale, approved Donoso and 
 
 *In a nutshell:* Colour is context, not command.
 
-*Narration (think):* Step back and look at the colours. Centre-left governments cleared the sale, approved the dump and the 2007 permit, then ordered the Donoso closure and postponed its fix. Under the centre-right came the disputed fines and the Codelco stake. A left government rejected the expansion, then approved it. Under a right government the regulator's head was replaced, the Codelco deal closed, the Donoso fix was approved and the mine was halted. Every colour shows up in this file. None of that proves who pulled the strings.
+*Narration (think):* Step back and look at the colours. Centre-left governments cleared the sale, approved the dump and the 2007 permit, then ordered the Donoso closure and postponed its fix. Under the centre-right came the SEA's Donoso fines and the Codelco stake. A left government rejected the expansion, then approved it. Under a right government the regulator's head was replaced, the Codelco deal closed, the Donoso fix was approved and the mine was halted. Every colour shows up in this file. None of that proves who pulled the strings.
 
 *Questions offered:* pattern, leftright, appointed, boricparty
 
@@ -404,7 +404,7 @@ Centre-left governments (Lagos, Bachelet) cleared the sale, approved Donoso and 
 
 **Check it yourself · What we're sure of, and what we're not**
 
-Expansion events are matched to the 2022 and 2023 resolutions. Many older and 2026 events come from your files and were not re-checked. Flagged: the 2011/2013 fines, appellant counts and names, unchecked signatures for 2007 and the 2026 Donoso fix, the Sernageomin closure (web only), and press claims about Ibarra.
+Expansion events are matched to the 2022 and 2023 resolutions. Older and 2026 events were re-checked online on 30 Dec 2026. Flagged: who signed the 2011/2013 fines, appellant counts and names, unchecked signatures for 2004, 2007 and the 2026 Donoso fix, the date of the hearing's suspension, and press claims about Ibarra.
 
 - Corrected: the 2025 vote had five present, not six
 - Corrected: the August 2026 hearing was suspended, no new date
@@ -412,7 +412,7 @@ Expansion events are matched to the 2022 and 2023 resolutions. Many older and 20
 
 *In a nutshell:* Every label in this walkthrough says how sure we are. Trust the label, then check the source.
 
-*Narration (happy):* Last stop: how sure are we? The expansion's milestones are matched to the official resolutions. Much of the rest comes from your files, and it is marked that way. Some things were corrected along the way: the 2025 vote had five ministers present, not six; the August hearing was suspended; Convergencia Social merged into Frente Amplio in 2024. Others stay flagged: the 2011 and 2013 fines, the appeal counts, and press claims about the regulator's head. The sources are one click away, on the right.
+*Narration (happy):* Last stop: how sure are we? The expansion's milestones are matched to the official resolutions. The rest comes from your files and was re-checked online at the end of December 2026. Some things were corrected along the way: the 2025 vote had five ministers present, not six; the August hearing was suspended; Convergencia Social merged into Frente Amplio in 2024. Others stay flagged: who signed the 2011 and 2013 fines, the appeal counts, and press claims about the regulator's head. The sources are one click away, on the right.
 
 *Questions offered:* sources, gaps, corrections, glossary
 
@@ -443,7 +443,7 @@ Red is left, salmon is centre-left, light blue is centre-right, navy is right. G
 Seven terms, five presidents: Lagos (PPD, centre-left), Bachelet (Socialist, centre-left), Piñera (RN, centre-right), Bachelet again, Piñera again, Boric (Convergencia Social, left) and Kast (Republican, right).
 
 **Who cleared the 2002 sale?** (`qa/sale2002`, neutral)  
-Anglo American bought Los Bronces in October to November 2002. The state miner Enami cleared the sale; the decision maker listed is Alfonso Dulanto, Mining Minister and Enami chair, appointed by Lagos. This comes from your files.
+Anglo American bought Los Bronces in October to November 2002. The state miner Enami cleared the sale; the decision maker listed is Alfonso Dulanto, Mining Minister and Enami chair, appointed by Lagos. This comes from your files and is confirmed by BNamericas (21 Oct 2002).
 
 **What is Enami?** (`qa/enami`, neutral)  
 The state mining company that cleared the 2002 sale. Its chair at the time was Mining Minister Alfonso Dulanto, independent and close to the Christian Democrats.
@@ -455,34 +455,34 @@ A waste dump at Los Bronces, approved on 10 February 2004. Acid drainage appeare
 Acid drainage appeared at the Donoso dump in 2005. It is the thread behind the 2015 closure, the 2024 charges and the fix approved in 2026.
 
 **Who approved Donoso in 2004?** (`qa/conama`, think)  
-The executive director of CONAMA, the environment commission at the time, an office appointed by Lagos. The actual signatory has not been identified.
+The Metropolitan Region's environment commission (COREMA), in RCA 29/2004, under the Lagos government. The individual signatory has not been checked.
 
 **What was the 2007 permit?** (`qa/permit2007`, neutral)  
 Desarrollo Los Bronces, approved on 26 November 2007 under RE 3159/2007. The head of CONAMA was Álvaro Sapag of the PPD, appointed by Bachelet. It matches the resolutions; the signature was not checked.
 
 **What about the 2011 and 2013 fines?** (`qa/fines`, think)  
-Two fines over Donoso are listed for 2011 and 2013 under Ignacio Toro, SEA director until September 2013. Both the attribution and the 2013 date are unverified and need a primary source.
+The SEA fined the company twice over Donoso: 450 UTM in 2011 and 1,000 UTM in 2013 (BioBio, 23 Dec 2026). Your files list the fines under Ignacio Toro, SEA director until September 2013; that attribution is unverified and needs a primary source.
 
 **When did Codelco come in?** (`qa/codelco2012`, neutral)  
-In August 2012 Codelco took a stake in Anglo American Sur. Its chair, Gerardo Jofré, had been made chair by Piñera; no party was found for him.
+In August 2012 Codelco agreed to buy 24.5% of Anglo American Sur. Its chair, Gerardo Jofré, had been made chair by Piñera; no party was found for him.
 
 **Why does Piñera's RN label have a note?** (`qa/pinera`, neutral)  
-Piñera suspended his RN membership while in office. The tables still mark his governments RN, centre-right.
+Piñera resigned from RN in January 2010, as president-elect. The tables still mark his governments RN, centre-right. Kast likewise left the Republican Party on taking office in March 2026, and is still tagged Republican.
 
 **What happened in May 2015?** (`qa/closure2015`, surprised)  
-On 4 May 2015 the SMA, headed by Cristián Franz, fined the company and ordered the Donoso dump closed. Franz has no confirmed party and is reported close to the Socialist Party.
+On 4 May 2015 the SMA, headed by Cristián Franz, fined the company and ordered the Donoso dump temporarily closed until a permanent fix is in place. Franz has no confirmed party and is reported close to the Socialist Party.
 
 **Why was the 2015 deadline postponed?** (`qa/postponed`, surprised)  
-On 17 July 2015 the one-year deadline for a fix was postponed until all permits exist. The files record the postponement, not a detailed reason.
+On 17 July 2015 the SMA (Res. Ex. 586/2015) accepted the company's appeal that the one-year deadline for a fix should run only once all permits were obtained. The company argued the original deadline was impossible to meet (BioBio, 23 Dec 2026).
 
 **Did a court confirm the closure?** (`qa/court2015`, neutral)  
 Yes. In September 2015 the Second Environmental Court confirmed the closure.
 
 **What are the SMA and the SEA?** (`qa/sma`, neutral)  
-The SMA is the environmental regulator that brings charges and orders closures. The SEA is the environmental assessment service that rates projects. CONAMA did that job in 2004 and 2007.
+The SMA is the environmental regulator that brings charges and orders closures. The SEA is the environmental assessment service that rates projects. CONAMA and its regional commissions (COREMA) did that job in 2004 and 2007.
 
 **Did the company hold back the Donoso study?** (`qa/heldback`, surprised)  
-According to your timeline image, in July 2019 the company held back its finished study for the Donoso fix. It was filed on 8 October 2024.
+In a letter to the SMA on 4 July 2019 the company said its study for the Donoso fix was finished but would be filed later (BioBio, 23 Dec 2026). It was filed on 8 October 2024.
 
 **When was the expansion filed?** (`qa/filed2019`, neutral)  
 On 19 July 2019 Anglo American filed the environmental impact study for Los Bronces Integrado. This date is matched to both resolutions.
@@ -515,7 +515,7 @@ Anglo American on 13 June 2022, and residents' groups. The company's appeal was 
 The 2023 resolution counts nine appeals in §3.1 but lists eight numbered appellant entries, one of them the company. That conflict is flagged, not settled.
 
 **Did Greenpeace or Modatima appeal?** (`qa/article`, think)  
-A news article from August 2026 says so. The appellants listed in the 2023 resolution do not include regional councillors, Modatima or Greenpeace. Flagged, not settled.
+A news article from August 2026 says so. The appellants listed in the 2023 resolution do not include regional councillors, Modatima or Greenpeace. Regional councillors did file one of the later invalidation requests, which may explain the article's wording. Flagged, not settled.
 
 **What changed between 2022 and 2023?** (`qa/offset`, think)  
 On 30 January 2023 the company offered to offset 150% of emissions, up from 120%. Road, bus, heater and monitoring measures were added, and 53 receptors were accepted as the affected population.
@@ -527,7 +527,7 @@ The 2023 ruling accepted 53 receptors as the affected population for air quality
 Sections 15.4.1 to 15.4.6 of the 2023 ruling, including glaciers in 15.4.4 and water in 15.4.5.
 
 **Who approved the expansion?** (`qa/committee`, surprised)  
-The Committee of Ministers, unanimously, on 17 April 2023: Maisa Rojas (chair), Diego Pardow, Javiera Petersen (deputy), Marcela Hernando, Esteban Valenzuela and Ximena Aguilera. All appointed by Boric.
+The Committee of Ministers, unanimously, on 17 April 2023: Maisa Rojas (chair), Diego Pardow, Javiera Petersen (acting Economy Minister), Marcela Hernando, Esteban Valenzuela and Ximena Aguilera. All appointed by Boric.
 
 **What parties were the ministers from?** (`qa/parties`, neutral)  
 Rojas independent, Pardow Convergencia Social, Petersen Communist Party, Hernando Radical Party, Valenzuela FRVS, Aguilera independent. Four parties and two independents.
@@ -535,14 +535,17 @@ Rojas independent, Pardow Convergencia Social, Petersen Communist Party, Hernand
 **Why was it approved in 2023?** (`qa/whyapproved`, think)  
 The committee found a significant impact on health risk, and held that the mitigation and offset package was enough to rule that risk out.
 
+**What did Boric say about the approval?** (`qa/boric`, think)  
+On 24 April 2023, at the opening of Expomin in Pudahuel, a week after the committee vote, President Boric defended the approval. He said that when Los Bronces was approved, the government was following the technical recommendations of the bodies in charge, in particular the Environmental Assessment Service (SEA), and that being accused from both sides perhaps meant they were doing something right. The clip is in beat 14. Check: the SEA's own evaluation report of 22 April 2022 recommended rejection, and the SEA rejected the project on 2 May 2022. The approval came from the Committee of Ministers on appeal, after the health and environment undersecretariats backed the strengthened measures. We found no SEA appeal-stage report recommending approval.
+
 **What happened to the invalidation requests?** (`qa/invalidation`, neutral)  
-Filed from January 2024. On 14 April 2025 the committee unanimously rejected four of them; the resolution giving effect was signed on 28 November 2025.
+Filed between 21 December 2023 and 17 January 2024. On 14 April 2025 the committee unanimously rejected four of them; the resolution giving effect was signed on 28 November 2025.
 
 **Is there a court case against the approval?** (`qa/courtcase`, think)  
 Yes: R-436-2023, with R-589-2026 and R-590-2026 joined. No judgment was found in your files or in searches.
 
 **When is the court hearing?** (`qa/hearing`, think)  
-A hearing set for 13 August 2026 was suspended on 4 August. No new date was found.
+A hearing set for 13 August 2026 was suspended; the court's notice was first posted on 4 August, so the exact date of the suspension is unconfirmed. London Mining Network reported the court was a judge short. No new date was found.
 
 **When was the Donoso fix study filed?** (`qa/fixstudy`, neutral)  
 On 8 October 2024, five years after the company held it back in July 2019.
@@ -551,13 +554,13 @@ On 8 October 2024, five years after the company held it back in July 2019.
 On 20 December 2024 the SMA, headed by Marie Claude Plumer, filed four charges over Donoso and other issues. They are still open: a revised compliance plan is under review, no penalty.
 
 **What happened to the compliance plan?** (`qa/compliance`, neutral)  
-Filed on 15 January 2025, sent back on 5 November 2026 by SMA head Emanuel Ibarra. The revised plan is under review.
+Filed on 15 January 2025. On 5 November 2026 the SMA, under Emanuel Ibarra, ordered corrections (about 90 observations, according to the company). The company filed a revised plan in December, which is under review.
 
 **What happened to Marie Claude Plumer?** (`qa/plumer`, neutral)  
 She headed the SMA when it filed the 2024 charges, appointed by Boric. In March 2026 Kast's government asked her to resign.
 
 **Has expansion work started?** (`qa/works`, neutral)  
-Yes, according to your files expansion works began in April 2025.
+Yes. Anglo American announced the start of works on 4 April 2025 (Radio Maray, Cooperativa).
 
 **Who voted in April 2025?** (`qa/april2025`, neutral)  
 Five were present: Rojas (chair), Williams, Grau, Pardow and Aguilera. Agriculture is not listed in the minutes. Earlier notes saying all six was corrected.
@@ -569,46 +572,46 @@ Codelco signed a joint mine plan on 16 September 2025 (chair Máximo Pacheco, So
 A committee chaired by Cristián Tapia, an elected deputy, independent and aligned with the PPD, has demanded answers. Mining Minister Daniel Mas, independent and appointed by Kast, is also listed as having to decide.
 
 **Who is Emanuel Ibarra?** (`qa/ibarra`, neutral)  
-The SMA head under Kast; no party found. He sent the compliance plan back, filed the 2026 spill charges and halted the mine. Press reporting in your files says he lobbied for companies; that claim is not confirmed here and stays attributed.
+The SMA head under Kast; no party found. Under him the SMA ordered corrections to the compliance plan, filed the 2026 spill charges and, with court authorisation, halted the mine. CIPER reported on 15 October 2026 that before his appointment he lobbied for companies facing SMA cases, including Collahuasi; that is CIPER's reporting and stays attributed.
 
 **When will Donoso be fixed?** (`qa/fix2028`, neutral)  
 The Donoso fix was approved on 20 November 2026 by the SEA under Arturo Farías. It is due to operate in May 2028.
 
 **Did anyone ask to suspend the approval?** (`qa/suspend`, neutral)  
-Yes. On 11 December 2026 the claimants asked the court to partly suspend it. The company opposed on 17 December.
+According to a Chile Ambiental thread, yes: on 11 December 2026 the claimants asked the court to partly suspend it, and the company opposed on 17 December. No ruling has been found.
 
 **Are the spills linked to the expansion?** (`qa/linked`, think)  
 No source in the files links them. The company told the court the spills have nothing to do with the expansion. So the walkthrough keeps the two stories apart.
 
 **What happened with the spills?** (`qa/spills`, sad)  
-From 25 November 2026, discharges flowed toward the Mapocho. Charges, a halt and a criminal investigation followed in December.
+From 25 November 2026, discharges flowed into the San Francisco stream, which feeds the Mapocho. Charges, a halt and a criminal investigation followed in December. Seepage continued after the halt; on 29 December the government said it had stopped.
 
 **What are the 2026 charges?** (`qa/charges2026`, surprised)  
-On 17 December 2026 the SMA filed three charges over the spills. No compliance plan is allowed for them.
+On 17 December 2026 the SMA filed three charges over the spills (case D-310-2026): one very serious, one serious and one minor. The company cannot offer a compliance plan, because it filed one in the Donoso case less than three years earlier.
 
 **Is the mine shut down?** (`qa/shutdown`, surprised)  
-Yes. The SMA halted Los Bronces on 19 December 2026 with court authorisation, later renewed to 15 January 2027. Sernageomin also closed the mine on 23 December.
+Yes. The SMA halted Los Bronces on 19 December 2026 with the court's authorisation for 10 days, later renewed to 15 January 2027. Sernageomin also closed the mine on 23 December.
 
 **What did Sernageomin do?** (`qa/sernageomin`, neutral)  
-The mining regulator closed the mine on 23 December 2026. That comes from a web source, not your files; your images credited the shutdown to the SMA and the court only.
+The mining regulator stopped the mine's production on 23 December 2026 as a provisional measure, according to its own statement and press reports; this is not in your files; your images credited the shutdown to the SMA and the court only.
 
 **Is there a criminal investigation?** (`qa/criminal`, neutral)  
 Yes. Regional prosecutor Lorena Parra took charge on 22 December 2026. She is a career prosecutor; no party was found.
 
 **Is the CEO a suspect?** (`qa/wanblad`, neutral)  
-CEO Duncan Wanblad gave a statement as a suspect in the criminal investigation. Being a suspect is not a finding of guilt.
+CEO Duncan Wanblad gave a statement as a suspect in the criminal investigation on 23 December 2026. Being a suspect is not a finding of guilt.
 
 **What is the CDE lawsuit?** (`qa/cde`, neutral)  
-The CDE, the state's legal body, filed an environmental damage lawsuit. The Second Environmental Court has yet to decide.
+The CDE, the state's legal body, filed an environmental damage lawsuit on 21 December 2026 (case D-100-2026). On 24 December the Second Environmental Court ordered precautionary measures; the lawsuit itself has yet to be decided. The CDE also filed a criminal complaint against two Los Bronces managers.
 
 **What was the 64 to 44 vote?** (`qa/vote`, neutral)  
-The lower house voted 64 to 44 to ask for SMA head Emanuel Ibarra's removal. President Kast decides whether Ibarra stays.
+On 22 December 2026 the lower house voted 64 to 44, with 11 abstentions, for a non-binding resolution asking for SMA head Emanuel Ibarra's removal. President Kast decides whether Ibarra stays.
 
 **Which side approved what?** (`qa/pattern`, think)  
-Every colour signed something. Centre-left: sale, Donoso approval, 2007 permit, 2015 closure and postponement. Centre-right: disputed fines, Codelco stake. Left: rejection, then approval, 2024 charges, Codelco plan. Right: Plumer out, Codelco deal closed, Donoso fix, halt.
+Every colour signed something. Centre-left: sale, Donoso approval, 2007 permit, 2015 closure and postponement. Centre-right: SEA fines, Codelco stake. Left: rejection, then approval, 2024 charges, Codelco plan. Right: Plumer out, Codelco deal closed, Donoso fix, halt.
 
 **Did the left approve the expansion?** (`qa/leftright`, think)  
-A committee of six ministers, all appointed by Boric, approved it unanimously in 2023. The same government's SEA had rejected it in 2022. Appointment still does not show who directed either decision.
+A committee of six members, all appointed by Boric, approved it unanimously in 2023. The same government's SEA had rejected it in 2022. Appointment still does not show who directed either decision.
 
 **What is Boric's party?** (`qa/boricparty`, neutral)  
 Convergencia Social, which merged into Frente Amplio in 2024. The images were not redrawn, so their 2024 to 2026 rows still say Convergencia Social.
@@ -620,10 +623,10 @@ The 2024 Donoso charges, building the Donoso fix, the 2026 spill charges, the sh
 The 2022 and 2023 resolutions, the 14 April 2025 minutes, an article dated 11 August 2026, your timeline notes and two timeline images, and one web report for Sernageomin. See the Sources tab on the right.
 
 **What is uncertain?** (`qa/gaps`, think)  
-The 2011 and 2013 fines; nine appeals versus eight listed; article names missing from the appellant list; unchecked signatures for 2007 and the Donoso fix; press claims about Ibarra; and a 'Court' tag missing from the images' legend.
+Who signed the 2011 and 2013 fines; when the August 2026 hearing was suspended; nine appeals versus eight listed; article names missing from the appellant list; unchecked signatures for 2007 and the Donoso fix; press claims about Ibarra; and a 'Court' tag missing from the images' legend.
 
 **What was corrected?** (`qa/corrections`, neutral)  
-Five present in April 2025, not six. The August 2026 hearing was suspended. Convergencia Social merged into Frente Amplio in 2024. Parra took charge on 22 December, where an earlier note named two prosecutors. And Sernageomin also closed the mine.
+Five present in April 2025, not six. The August 2026 hearing was suspended. On 30 Dec 2026 a fact-check also corrected the Donoso approver (COREMA), the temporary nature of the 2015 closure, the start of the invalidation requests (21 Dec 2023), Petersen's role and Piñera's RN membership. Convergencia Social merged into Frente Amplio in 2024. Parra took charge on 22 December, where an earlier note named two prosecutors. And Sernageomin also closed the mine.
 
 **What do RCA, REC, ICE and CDE mean?** (`qa/glossary`, happy)  
 RCA: the 2022 environmental rating resolution. REC: the 2023 Committee of Ministers ruling on the appeals. ICE: the SEA's technical report. CDE: the state's legal body. SMA: environmental regulator. SEA: environmental assessment service.
