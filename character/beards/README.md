@@ -17,6 +17,8 @@ MP4/GIF/SVG/JSON.
 | [`../../projects/Beards/`](../../projects/Beards/) | the same 10 animations baked as selectable compositions |
 | [`composition.json`](composition.json) | the wired composition (rig v3) |
 | [`composition.pre-v3.json`](composition.pre-v3.json) | backup of the original v2 composition |
+| [`los-bronces-animations.json`](los-bronces-animations.json) | Los Bronces looks baked as a pre-v3 composition (`rigVersion: 2`, keyframes only) |
+| [`preview/los-bronces-pre-v3.html`](preview/los-bronces-pre-v3.html) | keyframe player for `los-bronces-animations.json` |
 | [`beards-agent.json`](beards-agent.json) | the agent spec exported for this scene |
 | [`reference.png`](reference.png) | the final assembled image the character was cut from |
 
@@ -68,6 +70,25 @@ python3 character/beards/tools/build-los-bronces-assets.py
 python3 character/beards/tools/wire-los-bronces-pack.py
 # then open character/beards/preview/los-bronces.html
 ```
+
+Players that still read a v2 composition can load
+[`los-bronces-animations.json`](los-bronces-animations.json). It uses the same
+schema as `composition.pre-v3.json`: canvas, a `rigVersion: 2` character block,
+and layers whose motion lives only in `{time, x, y, w, h, rotation, opacity}`
+keyframes. Outfit, accessory, hand, brow, mouth, eyelid, pupil and prop changes
+are opacity and position keyframes, so playback does not need the v3 settings.
+Asset urls are relative (`assets/…`, `reference.png`). Rebuild it with:
+
+```bash
+python3 character/beards/tools/build-los-bronces-pre-v3.py
+python3 character/beards/tools/render-pre-v3-composition.py \
+  character/beards/los-bronces-animations.json --out-dir /tmp/lb-prev3 --step 500
+# then open character/beards/preview/los-bronces-pre-v3.html
+```
+
+The 54 s timeline holds each showcase look for 1.5 s, then the twelve `lb-*`
+takes from `animations.json`. Segment times are listed in
+[`preview/los-bronces-pre-v3-segments.json`](preview/los-bronces-pre-v3-segments.json).
 
 Rebuild the PNGs only from that script. Do not run `tools/build-beards-assets.py`
 after adding generated or drawn art.

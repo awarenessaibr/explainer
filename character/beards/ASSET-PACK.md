@@ -727,6 +727,23 @@ Style lock is unchanged: flat fills, ink `#3a2f26`, skin `#f3c89e`, no logos,
 no readable text. See [`LOS-BRONCES-STORYBOARD.md`](LOS-BRONCES-STORYBOARD.md)
 for which beat uses which layer.
 
+### Pre-v3 composition
+
+[`los-bronces-animations.json`](los-bronces-animations.json) is the same story
+pack written as a LayerStudio v2 composition, matching
+[`composition.pre-v3.json`](composition.pre-v3.json):
+
+- top-level `version`, canvas, `duration`, `referenceLayerId`, `characters`, `layers`, `meta`
+- `characters[0].rigVersion` is `2`, with the original v2 `parts` and `settings` keys
+- every layer has the v2 fields (`url`, `frames`, box, `z`, `visible`, `keyframes`, …)
+- each keyframe is `{time, x, y, w, h, rotation, opacity}`
+
+Looks, outfits, accessories, gesture hands, gazes, emotions and the twelve
+`lb-*` beat animations are baked into those keyframes. A v2 player only has to
+interpolate the tracks. Rebuild with
+`python3 tools/build-los-bronces-pre-v3.py` and play
+[`preview/los-bronces-pre-v3.html`](preview/los-bronces-pre-v3.html).
+
 ---
 
 ## Appendix A — visual references
@@ -748,6 +765,9 @@ for which beat uses which layer.
 | `preview/beards-gif-export-check.gif` | a GIF exported with no keyframes: the rig auto-applied, 100 animated frames |
 | `preview/beards-animation-library.png` | the baked **Beards** project with the one-tap Animations panel |
 | `preview/los-bronces.html` | interactive Los Bronces story-pack preview |
+| `los-bronces-animations.json` | Los Bronces looks baked as a pre-v3 composition |
+| `preview/los-bronces-pre-v3.html` | keyframe player for that composition |
+| `preview/beards-lb-pre-v3-sheet.png` | frames rendered from the pre-v3 keyframes |
 | `preview/beards-los-bronces-assets.png` | contact sheet of the new story layers |
 | `preview/beards-los-bronces-looks.png` | assembled looks: PPE, field jacket, gestures, props |
 | `assets/manifest.json` | machine-readable asset list |
