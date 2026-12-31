@@ -24,3 +24,15 @@ O texto é para moradores de Gurupi, em português. Ele apresenta inconsistênci
 - O vídeo MP4 e os PDFs do Diário Oficial.
 - Arquivos de áudio gravados.
 - Imagens geradas.
+
+## Segundo passeio: os 16 casos
+
+Abra `gurupi-casos-explainer.html`. É o mesmo motor, em português, com um passo para cada caso de C01 a C16. O primeiro passeio continua em `gurupi-explainer.html`. Cada um aponta para o outro.
+
+- `gurupi-casos-docs.js` e `docs/md/C01.md` a `C16.md`, com os `.md.js`.
+- `audio/gurupi-casos-explainer/`: CSVs e `script.md`.
+- `image_prompts-casos.md`.
+- `research/casos/`: os 16 dossiês e `casos-resumo.csv`.
+- `docs_catalogue-casos.csv`.
+
+Este passeio não embute o vídeo da prefeita. Esse vídeo continua no primeiro explicador.

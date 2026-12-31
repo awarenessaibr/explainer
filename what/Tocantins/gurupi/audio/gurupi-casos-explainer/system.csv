@@ -1,0 +1,4 @@
+key,file,text
+system/ask-prompt,audio/gurupi-casos-explainer/voices/Padrao/system/ask-prompt.mp3,Tem uma pergunta? Escolha uma abaixo ou escreva a sua.
+system/not-found,audio/gurupi-casos-explainer/voices/Padrao/system/not-found.mp3,Ainda não tenho resposta pronta para isso. Tente uma destas.
+system/thinking,audio/gurupi-casos-explainer/voices/Padrao/system/thinking.mp3,Deixe eu pensar…
