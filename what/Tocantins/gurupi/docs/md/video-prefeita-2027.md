@@ -1,0 +1,11 @@
+# Transcrição do vídeo da prefeita sobre 2027
+
+Vídeo da prefeita de Gurupi (Josi Nunes) sobre 2027 — Facebook reel https://www.facebook.com/share/v/19g3H34WXN/ (id 1225758653487129; arquivo baixado: facebook_reel_1225758653487129.mp4). Transcrição fornecida pelo usuário:
+
+Minha gente querida de Gurupi, hoje eu quero bater um papo com vocês sobre a realidade que estamos (0:07) enfrentando em nosso município e algumas decisões que precisamos tomar para 2027. Assim como muitos (0:16) municípios brasileiros, Gurupi enfrenta um cenário financeiro desafiador e 2027 ainda será um ano de (0:23) muitas incertezas. Diante dessa realidade, precisamos fazer alguns ajustes administrativos, (0:30) colocar tudo na ponta do lápis e agir com responsabilidade na aplicação dos recursos (0:36) públicos.
+Nossa prioridade é garantir os investimentos na saúde, na educação e na (0:41) assistência social, manter os serviços essenciais e dar continuidade a inúmeras obras que estão (0:47) acontecendo em nossa cidade, preservando as conquistas que tivemos até aqui. Afinal, (0:53) Gurupi não pode parar. Teremos que adotar algumas medidas em 2027.
+A retomada da jornada de oito (1:01) horas de trabalho para os servidores. Essa reorganização vai nos permitir otimizar (1:07) nossas equipes, reduzir despesas e melhorar o atendimento à nossa população. Outra medida é (1:13) repensar nosso calendário de eventos, como por exemplo, o nosso carnaval, que faz parte da nossa (1:19) tradição e movimenta a economia da nossa cidade.
+Ao longo da nossa gestão, o carnaval sempre foi (1:25) realizado também com o apoio e os recursos de importantes parceiros. Infelizmente, para 2027, (1:32) até o momento, não conseguimos viabilizar todos os recursos necessários para a realização desta (1:39) festa. Seguimos em busca, mas precisamos ter responsabilidade e respeitar as prioridades (1:46) da nossa população.
+Sabemos que nem sempre é fácil tomar determinadas decisões, mas precisamos (1:52) respeitar a realidade financeira do nosso município. Seguimos trabalhando, buscando recursos e novas (2:00) parcerias para que Gurupi continue avançando. Meu compromisso é manter uma gestão transparente, (2:07) com responsabilidade financeira e, acima de tudo, com respeito às necessidades da nossa gente.
+(2:14) Um grande abraço.
+

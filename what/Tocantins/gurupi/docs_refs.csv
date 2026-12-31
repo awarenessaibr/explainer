@@ -1,0 +1,62 @@
+beat,scene,label,doc,doc_title,page,role,note
+1,1,Início,investigacao,"Investigação cidadã: administração de Gurupi, 2020–2026",,source,Documento principal da investigação cidadã
+2,1,Como ler,investigacao,"Investigação cidadã: administração de Gurupi, 2020–2026",,source,Aviso: o documento não acusa crime
+3,1,17 casos,tabela-casos,Tabela inicial dos 17 casos,,source,Os 17 casos da Fase 1
+3,1,17 casos,investigacao,"Investigação cidadã: administração de Gurupi, 2020–2026",,source,Tabela dos 17 casos
+4,1,Diário,matches,Cruzamento dos 17 casos com o Diário Oficial,,source,91 ocorrências em 86 edições
+4,1,Diário,investigacao,"Investigação cidadã: administração de Gurupi, 2020–2026",,source,Fase 2
+5,1,Fora do Diário,investigacao,"Investigação cidadã: administração de Gurupi, 2020–2026",,source,Por que 10 casos não aparecem no Diário municipal
+6,1,133 menções,analise-trevo,Análise das 133 menções ao Trevo da Praia,,source,133 menções em 54 edições
+6,1,133 menções,investigacao,"Investigação cidadã: administração de Gurupi, 2020–2026",,source,O que não foi encontrado
+7,1,REURB,do-603,"Diário Oficial nº 603, 10/10/2022: abertura da REURB-S",,source,Abertura da REURB-S
+7,1,REURB,do-1113,"Diário Oficial nº 1113, 23/10/2024: editais da REURB",,source,Editais e matrículas
+7,1,REURB,analise-trevo,Análise das 133 menções ao Trevo da Praia,,source,Menções da REURB
+8,1,CRF,do-1132,"Diário Oficial nº 1132, 25/11/2024: conclusão da REURB",,source,Decisão de conclusão e lista não publicada
+8,1,CRF,do-1113,"Diário Oficial nº 1113, 23/10/2024: editais da REURB",,source,Matrícula 25.286 nos editais
+9,1,Lote 13,do-1369,"Diário Oficial nº 1369, 19/11/2025: desmembramento do lote 13",,source,Decreto 1.451/2025
+9,1,Lote 13,do-1497,"Diário Oficial nº 1497, 08/06/2026: republicação do lote 13",,source,Republicação de 08/06/2026
+10,1,Servidores,analise-trevo,Análise das 133 menções ao Trevo da Praia,,source,Nomes notificados e vínculos no Diário
+10,1,Servidores,do-1113,"Diário Oficial nº 1113, 23/10/2024: editais da REURB",,source,Editais de 23/10/2024
+11,1,Site,revisao-site,Revisão dos 50 documentos do site da Prefeitura,,source,50 documentos do site
+12,1,Dez/2024,comparativo,Comparativo dos números das entregas de títulos,,source,"143, 139 e 142"
+12,1,Dez/2024,n-2024-12-10_prefeitura-gurupi-secom_famil,"Famílias do Distrito Trevo da Praia recebem títulos de regularização fundiária nesta quinta-feira, 12",,source,Anúncio de 10/12/2024
+12,1,Dez/2024,n-2024-12-12_prefeitura-gurupi-secom_apos-,"Após quase 50 anos de espera, moradores do Trevo da Praia comemoram a entrega de escrituras de imóveis",,source,Nota de 12/12/2024
+13,1,2025–2026,comparativo,Comparativo dos números das entregas de títulos,,source,Divergências de 2025 e 2026
+13,1,2025–2026,n-2025-07-14_prefeitura-gurupi-secom_ultim,Gurupi avança na regularização fundiária com última etapa para a entrega de mais 87 títulos no Trevo da Praia e início do processo no Cidade Industrial,,source,87 e 67 em julho de 2025
+13,1,2025–2026,n-2025-08-27_prefeitura-gurupi-secom_mais-,Prefeitura de Gurupi entrega escrituras de imóveis no povoado Trevo da Praia e garante segurança jurídica para mais 86 famílias após décadas de espera,,source,86 famílias em agosto
+13,1,2025–2026,n-2026-03-23_tjto_semana-solo-seguro-titul,Semana Solo Seguro: CGJUS entrega títulos de propriedade e garante segurança jurídica a famílias de Gurupi e Paraíso,,source,"71 títulos, TJTO"
+14,1,Soma,comparativo,Comparativo dos números das entregas de títulos,,source,Soma 296/299 e os seis nomes
+15,1,Vídeo,transcricao,Transcrição do vídeo da prefeita sobre 2027,,source,Transcrição do vídeo
+16,1,Carnaval,investigacao,"Investigação cidadã: administração de Gurupi, 2020–2026",,source,"Mínimo de R$ 3.231.700,00"
+16,1,Carnaval,matches,Cruzamento dos 17 casos com o Diário Oficial,,source,29 edições do Carnaval 2026
+17,1,2027,do-1631,"Diário Oficial nº 1631, 22/12/2026: Lei 2.889/2026",,source,Lei 2.889/2026
+17,1,2027,do-1156,"Diário Oficial extra nº 1156, 30/12/2024: Lei 2.741/2024",,source,Lei 2.741/2024
+17,1,2027,do-1478,"Diário Oficial nº 1478, 08/05/2026: show de R$ 150.000,00",,source,"Show de R$ 150.000,00"
+18,1,Transparência,investigacao,"Investigação cidadã: administração de Gurupi, 2020–2026",,source,Gestão transparente e listas não publicadas
+18,1,Transparência,revisao-site,Revisão dos 50 documentos do site da Prefeitura,,source,Decisão 01/2026 de outro processo
+19,1,Lacunas,investigacao,"Investigação cidadã: administração de Gurupi, 2020–2026",,source,As 12 inconsistências
+20,1,Pedido LAI,pedido-lai,Pedido LAI à Prefeitura e à Câmara de Gurupi,,source,Texto do pedido
+21,1,Prazo,pedido-lai,Pedido LAI à Prefeitura e à Câmara de Gurupi,,source,Prazo de 20+10 dias
+22,1,Próximos,investigacao,"Investigação cidadã: administração de Gurupi, 2020–2026",,source,Próximos passos
+22,1,Próximos,pedido-lai,Pedido LAI à Prefeitura e à Câmara de Gurupi,,source,Pedido a protocolar
+13,2,2025–2026,comparativo,Comparativo dos números das entregas de títulos,,source,Divergências de 2025 e 2026
+13,2,2025–2026,n-2025-07-14_prefeitura-gurupi-secom_ultim,Gurupi avança na regularização fundiária com última etapa para a entrega de mais 87 títulos no Trevo da Praia e início do processo no Cidade Industrial,,source,87 e 67 em julho de 2025
+13,2,2025–2026,n-2025-08-27_prefeitura-gurupi-secom_mais-,Prefeitura de Gurupi entrega escrituras de imóveis no povoado Trevo da Praia e garante segurança jurídica para mais 86 famílias após décadas de espera,,source,86 famílias em agosto
+13,2,2025–2026,n-2026-03-23_tjto_semana-solo-seguro-titul,Semana Solo Seguro: CGJUS entrega títulos de propriedade e garante segurança jurídica a famílias de Gurupi e Paraíso,,source,"71 títulos, TJTO"
+Q&A,,reurb: O que é REURB?,do-603,"Diário Oficial nº 603, 10/10/2022: abertura da REURB-S",,source,Abertura da REURB-S
+Q&A,,crf: O que é CRF?,do-1132,"Diário Oficial nº 1132, 25/11/2024: conclusão da REURB",,source,A decisão remete à lista anexa
+Q&A,,list: A lista de beneficiários foi publicada?,do-1132,"Diário Oficial nº 1132, 25/11/2024: conclusão da REURB",,source,Lista não publicada
+Q&A,,list: A lista de beneficiários foi publicada?,revisao-site,Revisão dos 50 documentos do site da Prefeitura,,source,Também ausente nos 50 documentos
+Q&A,,matricula: Por que 25.286 e 20.457 não batem?,do-1113,"Diário Oficial nº 1113, 23/10/2024: editais da REURB",,source,Editais com 25.286
+Q&A,,matricula: Por que 25.286 e 20.457 não batem?,do-1132,"Diário Oficial nº 1132, 25/11/2024: conclusão da REURB",,source,Decisão com 20.457
+Q&A,,lote13: O que aconteceu com o lote 13 da quadra 37?,do-1369,"Diário Oficial nº 1369, 19/11/2025: desmembramento do lote 13",,source,Decreto 1.451/2025
+Q&A,,republish: Por que o desmembramento foi republicado?,do-1497,"Diário Oficial nº 1497, 08/06/2026: republicação do lote 13",,source,Republicação
+Q&A,,lai: Como faço um pedido LAI?,pedido-lai,Pedido LAI à Prefeitura e à Câmara de Gurupi,,source,Texto do pedido
+Q&A,,deadline: Qual o prazo do pedido LAI?,pedido-lai,Pedido LAI à Prefeitura e à Câmara de Gurupi,,source,Prazo legal
+Q&A,,numbers: Por que os números não batem?,comparativo,Comparativo dos números das entregas de títulos,,source,Comparativo
+Q&A,,salary: Qual o salário da prefeita em 2027?,do-1631,"Diário Oficial nº 1631, 22/12/2026: Lei 2.889/2026",,source,Lei 2.889/2026
+Q&A,,show: Quanto custou o show do asfalto?,do-1478,"Diário Oficial nº 1478, 08/05/2026: show de R$ 150.000,00",,source,Contratação do show
+Q&A,,video: O que a prefeita disse no vídeo de 2027?,transcricao,Transcrição do vídeo da prefeita sobre 2027,,source,Transcrição
+Q&A,,sources: De onde vêm os dados?,investigacao,"Investigação cidadã: administração de Gurupi, 2020–2026",,source,Fontes reunidas
+Q&A,,cases17: Quais são os 17 casos?,tabela-casos,Tabela inicial dos 17 casos,,source,Tabela dos 17 casos
+Q&A,,matched: Quantos casos aparecem no Diário?,matches,Cruzamento dos 17 casos com o Diário Oficial,,source,Cruzamento

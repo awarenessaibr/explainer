@@ -1,0 +1,1 @@
+PDFs do Diário Oficial do Município de Gurupi, um diretório por ano: diario-oficial/<AAAA>/<arquivo>.pdf. Os PDFs não vieram nos anexos; os caminhos usados pelo explicador seguem os nomes de arquivo de matches.csv e de mencoes-trevo-da-praia.csv.
